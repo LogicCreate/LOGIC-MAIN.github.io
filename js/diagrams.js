@@ -307,6 +307,45 @@
       return wrapHeader(d, body12);
     }
 
+    if (diagId === 'd13_rpa_healing') {
+      var rArrow = loc.rtl ? '←' : '→';
+      var layersHtml = (d.layers || []).map(function (ly, idx) {
+        var bColors = ['#059669', '#0067c0', '#d97706', '#475569'];
+        var bgColors = ['#ecfdf5', '#eff6ff', '#fffbeb', '#f8fafc'];
+        var col = bColors[idx % 4];
+        var bg = bgColors[idx % 4];
+        var card =
+          '<div style="flex:1;min-width:145px;background:' + bg + ';border:2px solid ' + col + ';border-radius:10px;padding:11px 10px;text-align:center;">' +
+            '<div style="display:inline-block;background:' + col + ';color:#ffffff;border-radius:999px;padding:1px 9px;font-size:0.72rem;font-weight:800;margin-bottom:5px;">L' + (idx + 1) + '</div>' +
+            '<div style="font-size:0.86rem;font-weight:750;color:#0f172a;margin-bottom:3px;">' + esc(ly[0]) + '</div>' +
+            '<div style="font-size:0.77rem;color:#475569;line-height:1.4;">' + esc(ly[1]) + '</div>' +
+          '</div>';
+        if (idx < d.layers.length - 1) {
+          card += '<div style="font-weight:800;color:#059669;font-size:1.15rem;align-self:center;">' + rArrow + '</div>';
+        }
+        return card;
+      }).join('');
+
+      var pillsHtml = (d.hud_pills || []).map(function (pl) {
+        return '<span style="display:inline-flex;align-items:center;gap:5px;background:#1e293b;color:#f8fafc;border:1px solid #334155;border-radius:999px;padding:4px 11px;font-size:0.8rem;font-weight:650;">' + esc(pl) + '</span>';
+      }).join('');
+
+      var body13 =
+        '<div style="background:#0f172a;color:#f8fafc;border-radius:10px;padding:12px 16px;margin-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">' +
+          '<div style="display:flex;align-items:center;gap:10px;">' +
+            '<span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:#ef4444;box-shadow:0 0 0 4px rgba(239,68,68,0.28);"></span>' +
+            '<strong style="font-size:0.9rem;">' + esc(d.rec_bar) + '</strong>' +
+          '</div>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:6px;">' + pillsHtml + '</div>' +
+        '</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px;">' + layersHtml + '</div>' +
+        '<div style="background:#ecfdf5;border:1.5px solid #10b981;border-radius:9px;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-size:0.85rem;">' +
+          '<div style="font-weight:700;color:#065f46;">' + esc(d.ai_loop) + '</div>' +
+          '<div style="font-weight:650;color:#0067c0;">[' + esc(d.btn_pick) + '] · [' + esc(d.btn_hl) + ']</div>' +
+        '</div>';
+      return wrapHeader(d, body13);
+    }
+
     return '';
   }
 

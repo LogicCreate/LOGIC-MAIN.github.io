@@ -1,0 +1,393 @@
+{
+  "version": "0.0.0.95",
+  "position": {
+    "x": 375.0,
+    "y": 325.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "rpa_records",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          3,
+          3
+        ],
+        "value": [
+          [
+            "山田 太郎",
+            "営業第一部",
+            "A-1001"
+          ],
+          [
+            "佐藤 花子",
+            "カスタマーサクセス部",
+            "A-1002"
+          ],
+          [
+            "鈴木 健一",
+            "情報システム部",
+            "A-1003"
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "name": "row_idx",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 3,
+        "name": "row_count",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 4,
+        "name": "cur_name",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 5,
+        "name": "cur_dept",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "cur_code",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 7,
+        "name": "line_msg",
+        "type": "string",
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 75.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "outputclear",
+        "position": {
+          "x": 350.0,
+          "y": 225.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "arraysize",
+        "position": {
+          "x": 350.0,
+          "y": 375.0
+        },
+        "params": [
+          {
+            "variable": 1
+          },
+          {
+            "type": "number",
+            "value": "1"
+          },
+          {
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "assign",
+        "position": {
+          "x": 350.0,
+          "y": 525.0
+        },
+        "params": [
+          {
+            "variable": 2
+          },
+          {
+            "type": "number",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 675.0
+        },
+        "params": [
+          {
+            "variable": 2
+          },
+          {
+            "type": "condition",
+            "value": "<"
+          },
+          {
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "arrayget",
+        "position": {
+          "x": 350.0,
+          "y": 850.0
+        },
+        "params": [
+          {
+            "variable": 1
+          },
+          {
+            "type": "string",
+            "value": "row_idx, 0"
+          },
+          {
+            "variable": 4
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "arrayget",
+        "position": {
+          "x": 350.0,
+          "y": 1000.0
+        },
+        "params": [
+          {
+            "variable": 1
+          },
+          {
+            "type": "string",
+            "value": "row_idx, 1"
+          },
+          {
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "arrayget",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        },
+        "params": [
+          {
+            "variable": 1
+          },
+          {
+            "type": "string",
+            "value": "row_idx, 2"
+          },
+          {
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "type": "addstring",
+        "position": {
+          "x": 350.0,
+          "y": 1300.0
+        },
+        "params": [
+          {
+            "variable": 6
+          },
+          {
+            "type": "string",
+            "value": " : "
+          },
+          {
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "type": "addstring",
+        "position": {
+          "x": 350.0,
+          "y": 1450.0
+        },
+        "params": [
+          {
+            "variable": 7
+          },
+          {
+            "variable": 4
+          },
+          {
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "type": "output",
+        "position": {
+          "x": 350.0,
+          "y": 1600.0
+        },
+        "params": [
+          {
+            "variable": 7
+          },
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "type": "increment",
+        "position": {
+          "x": 350.0,
+          "y": 1750.0
+        },
+        "params": [
+          {
+            "variable": 2
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "type": "output",
+        "position": {
+          "x": 650.0,
+          "y": 850.0
+        },
+        "params": [
+          {
+            "type": "string",
+            "value": "✅ 全レコードの自動処理ループが完了しました！"
+          },
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "type": "end",
+        "position": {
+          "x": 650.0,
+          "y": 1025.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15,
+        "branch": "true"
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 16,
+        "to": 17
+      },
+      {
+        "id": 107,
+        "from": 17,
+        "to": 18
+      },
+      {
+        "id": 108,
+        "from": 18,
+        "to": 19
+      },
+      {
+        "id": 109,
+        "from": 19,
+        "to": 20
+      },
+      {
+        "id": 110,
+        "from": 20,
+        "to": 21
+      },
+      {
+        "id": 111,
+        "from": 21,
+        "to": 14
+      },
+      {
+        "id": 112,
+        "from": 14,
+        "to": 22,
+        "branch": "false"
+      },
+      {
+        "id": 113,
+        "from": 22,
+        "to": 23
+      }
+    ],
+    "comments": [
+      {
+        "id": 300,
+        "text": "第17章サンプル：操作記録RPA『✨ AIで変数化・ループ化』が生成する2次元テーブル (rpa_records) 自動反復パターン",
+        "position": {
+          "x": 625.0,
+          "y": 350.0
+        },
+        "size": {
+          "width": 340.0,
+          "height": 110.0
+        }
+      }
+    ]
+  }
+}

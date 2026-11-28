@@ -206,7 +206,8 @@
     setText('nav-download', loc.nav.download);
     setText('nav-home', loc.nav.home);
     if (loc.guide && loc.guide.diagrams && loc.guide.diagrams.c3_cat_chart) {
-      setText('nav-version-pill', '213 ' + loc.guide.diagrams.c3_cat_chart.unit + ' · 97 🌐');
+      var totN = getManifest().totalNodes || 221;
+      setText('nav-version-pill', totN + ' ' + loc.guide.diagrams.c3_cat_chart.unit + ' · 97 🌐');
     }
 
     setText('ft-rights', loc.nav.rights);
@@ -356,9 +357,10 @@
     setText('ref-th-params', ru.th_params);
 
     var manifest = getManifest();
+    var totalNodeCnt = manifest.totalNodes || loc.nodes.length || 221;
     var pillsWrap = document.getElementById('ref-cat-pills');
     if (pillsWrap) {
-      var pHtml = '<button type="button" class="cat-pill' + (activeCategoryFilter === '' ? ' active' : '') + '" data-cat="">' + esc(ru.all_cat) + ' (213)</button>';
+      var pHtml = '<button type="button" class="cat-pill' + (activeCategoryFilter === '' ? ' active' : '') + '" data-cat="">' + esc(ru.all_cat) + ' (' + totalNodeCnt + ')</button>';
       for (var i = 0; i < manifest.categoryOrder.length; i++) {
         var cJa = manifest.categoryOrder[i];
         var cLoc = (loc.categories && loc.categories[cJa]) ? loc.categories[cJa] : cJa;
@@ -398,7 +400,7 @@
         '</tr>'
       );
     }
-    setText('ref-showing-count', ru.showing + ' ' + rows.length + ' / 213');
+    setText('ref-showing-count', ru.showing + ' ' + rows.length + ' / ' + totalNodeCnt);
     var tbody = document.getElementById('ref-tbody');
     if (tbody) tbody.innerHTML = rows.join('');
   }
@@ -552,7 +554,7 @@
       }
     }
 
-    // Part VIII Banner + 213-Node Interactive Encyclopedia
+    // Part VIII Banner + 221-Node Interactive Encyclopedia
     setText('part-7', 'VIII — ' + g.toc_reference + ' · ' + g.toc_cheatsheets + ' · ' + g.toc_faq);
     renderNodeReference(loc);
 
