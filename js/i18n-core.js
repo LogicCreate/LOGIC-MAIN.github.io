@@ -53,7 +53,10 @@
     try {
       var params = new URLSearchParams(window.location.search);
       var qLang = resolveLangCode(params.get('lang'));
-      if (qLang) return qLang;
+      if (qLang) {
+        try { localStorage.setItem('logicpad_lang', qLang); } catch (eStore) {}
+        return qLang;
+      }
     } catch (e) {}
 
     try {

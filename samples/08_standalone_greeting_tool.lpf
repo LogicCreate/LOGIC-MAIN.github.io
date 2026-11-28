@@ -1,0 +1,347 @@
+{
+  "version": "0.0.0.96",
+  "position": {
+    "x": 350.0,
+    "y": 425.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_user_name",
+        "type": "string",
+        "value": "営業部 各位"
+      },
+      {
+        "id": 2,
+        "name": "in_repeat_count",
+        "type": "number",
+        "value": "3"
+      },
+      {
+        "id": 3,
+        "name": "in_urgent_flag",
+        "type": "bool",
+        "value": false
+      },
+      {
+        "id": 4,
+        "name": "tmp_i",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 5,
+        "name": "tmp_prefix",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "out_message",
+        "type": "string",
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 75.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "outputclear",
+        "position": {
+          "x": 350.0,
+          "y": 200.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 350.0
+        },
+        "params": [
+          {
+            "variable": 3
+          },
+          {
+            "type": "string",
+            "value": "="
+          },
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "assign",
+        "position": {
+          "x": 350.0,
+          "y": 500.0
+        },
+        "params": [
+          {
+            "variable": 5
+          },
+          {
+            "type": "string",
+            "value": "【至急連絡】"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 500.0
+        },
+        "params": [
+          {
+            "variable": 5
+          },
+          {
+            "type": "string",
+            "value": "【定例案内】"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "assign",
+        "position": {
+          "x": 350.0,
+          "y": 650.0
+        },
+        "params": [
+          {
+            "variable": 4
+          },
+          {
+            "type": "number",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "variable": 4
+          },
+          {
+            "type": "string",
+            "value": "<"
+          },
+          {
+            "variable": 2
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "addstring",
+        "position": {
+          "x": 350.0,
+          "y": 950.0
+        },
+        "params": [
+          {
+            "variable": 5
+          },
+          {
+            "variable": 1
+          },
+          {
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "type": "addstring",
+        "position": {
+          "x": 350.0,
+          "y": 1100.0
+        },
+        "params": [
+          {
+            "variable": 6
+          },
+          {
+            "type": "string",
+            "value": " 様：本日の自動集計処理が正常に完了しました。"
+          },
+          {
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "type": "output",
+        "position": {
+          "x": 350.0,
+          "y": 1250.0
+        },
+        "params": [
+          {
+            "variable": 6
+          },
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "type": "increment",
+        "position": {
+          "x": 350.0,
+          "y": 1400.0
+        },
+        "params": [
+          {
+            "variable": 4
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "type": "end",
+        "position": {
+          "x": 625.0,
+          "y": 800.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13,
+        "condition": true,
+        "params": [
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "from": 12,
+        "to": 14,
+        "condition": false,
+        "params": [
+          {
+            "type": "bool",
+            "value": false
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 107,
+        "from": 16,
+        "to": 17,
+        "condition": true,
+        "params": [
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "from": 17,
+        "to": 18
+      },
+      {
+        "id": 109,
+        "from": 18,
+        "to": 19
+      },
+      {
+        "id": 110,
+        "from": 19,
+        "to": 20
+      },
+      {
+        "id": 111,
+        "from": 20,
+        "to": 16
+      },
+      {
+        "id": 112,
+        "from": 16,
+        "to": 21,
+        "condition": false,
+        "params": [
+          {
+            "type": "bool",
+            "value": false
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "id": 300,
+        "position": {
+          "x": 625.0,
+          "y": 75.0
+        },
+        "width": 350.0,
+        "height": 150.0,
+        "params": [
+          {
+            "type": "string",
+            "value": "第18章ハンズオン：単体 .exe 配布サンプル\nCtrl+Shift+B で in_user_name, in_repeat_count, in_urgent_flag にチェックを入れて .exe を作成すると、入力フォーム付きミニツールになります！"
+          }
+        ]
+      }
+    ]
+  }
+}

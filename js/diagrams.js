@@ -304,7 +304,39 @@
           '</div>' +
           '<div style="background:#0f172a;color:#a7f3d0;border-radius:8px;padding:10px 14px;text-align:center;font-size:0.85rem;font-weight:600;">' + esc(d.git_box) + '</div>' +
         '</div>';
-      return wrapHeader(d, body12);
+      var html12 = wrapHeader(d, body12);
+      if (dg.d14_standalone_exe) {
+        html12 += renderDiagram('d14_standalone_exe', loc, manifest);
+      }
+      return html12;
+    }
+
+    if (diagId === 'd14_standalone_exe') {
+      var mCards = (d.modes || []).map(function (m, idx) {
+        var bCols = ['#059669', '#0067c0', '#7c3aed', '#d97706'];
+        var bgCols = ['#ecfdf5', '#eff6ff', '#f5f3ff', '#fffbeb'];
+        return (
+          '<div style="background:' + bgCols[idx % 4] + ';border:1.8px solid ' + bCols[idx % 4] + ';border-radius:9px;padding:10px 11px;">' +
+            '<div style="font-size:0.73rem;font-weight:800;color:' + bCols[idx % 4] + ';margin-bottom:3px;">MODE ' + (idx + 1) + '</div>' +
+            '<div style="font-size:0.84rem;font-weight:700;color:#0f172a;line-height:1.4;">' + esc(m) + '</div>' +
+          '</div>'
+        );
+      }).join('');
+      var secPills = (d.secrets || []).map(function (sc) {
+        return '<div style="flex:1;min-width:190px;background:#ffffff;border:1.5px solid #cbd5e1;border-radius:8px;padding:8px 10px;font-size:0.8rem;font-weight:650;color:#1e293b;">🔒 ' + esc(sc) + '</div>';
+      }).join('');
+      var body14 =
+        '<div style="background:#0f172a;color:#f8fafc;border-radius:10px;padding:12px 16px;margin-bottom:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">' +
+          '<strong style="font-size:0.9rem;color:#34d399;">📦 ' + esc(d.wizard_bar) + '</strong>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:8px;">' +
+            '<span style="background:#065f46;color:#ecfdf5;border-radius:999px;padding:4px 11px;font-size:0.79rem;font-weight:700;">' + esc(d.fmt_single) + '</span>' +
+            '<span style="background:#1e3a8a;color:#eff6ff;border-radius:999px;padding:4px 11px;font-size:0.79rem;font-weight:700;">' + esc(d.fmt_portable) + '</span>' +
+          '</div>' +
+        '</div>' +
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:9px;margin-bottom:12px;">' + mCards + '</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">' + secPills + '</div>' +
+        '<div style="background:#f0fdf4;border:1.5px solid #10b981;border-radius:8px;padding:9px 14px;text-align:center;font-size:0.84rem;font-weight:700;color:#065f46;">✨ ' + esc(d.footer) + '</div>';
+      return wrapHeader(d, body14);
     }
 
     if (diagId === 'd13_rpa_healing') {
