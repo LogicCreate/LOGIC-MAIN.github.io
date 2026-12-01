@@ -1199,3 +1199,50 @@ table.lp-table th {
   .lang-cur-native { max-width: 68px; }
   .lang-picker-btn { padding: 6px 8px; gap: 5px; }
 }
+
+/* Embedded v0.0.0.98 Real UI Feature Captures inside Guidebook */
+.guide-shot-wrap {
+  margin-top: 14px;
+  background: #161a23;
+  border: 1px solid #334155;
+  border-radius: 11px;
+  padding: 12px;
+  text-align: center;
+}
+.guide-shot-wrap img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+.guide-shot-cap {
+  margin-top: 8px;
+  font-size: 0.81rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+.ux-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ux-badge-card {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+.ux-badge-card strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #0067c0;
+  margin-bottom: 3px;
+}
+.ux-badge-card span {
+  display: block;
+  font-size: 0.81rem;
+  color: #475569;
+  line-height: 1.45;
+}
