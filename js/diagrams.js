@@ -65,7 +65,7 @@
             '<div style="font-size:0.82rem;color:#475569;line-height:1.5;">' + esc(d.items[i][1]) + '</div>' +
           '</div>';
       }
-      var shotSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_2.webp?v=99';
+      var shotSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_2.webp?v=100';
       var body2 =
         '<div class="window-frame light" style="margin-bottom:16px;">' +
           '<div class="window-titlebar"><div class="win-tb-left"><img src="icon.png" alt=""><span>LogicPad (' + esc(loc.code.toUpperCase()) + ')</span></div><div class="win-dots"><span>—</span><span>□</span><span>✕</span></div></div>' +
@@ -113,7 +113,7 @@
             '<div class="cat-bar-val">' + cnt + ' ' + esc(d.unit) + '</div>' +
           '</div>';
       }
-      var shotAiSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_1.webp?v=99';
+      var shotAiSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_1.webp?v=100';
       var body3 =
         '<div style="display:grid;gap:4px;">' + rowsHtml + '</div>' +
         '<div style="margin-top:14px;padding-top:10px;border-top:1px solid #e2e8f0;font-size:0.86rem;font-weight:650;color:#059669;text-align:center;">' +
@@ -391,7 +391,7 @@
     }
 
     if (diagId === 'd16_web_api') {
-      var shotWebSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_4.webp?v=99';
+      var shotWebSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_4.webp?v=100';
       var body16 =
         '<div class="window-frame light">' +
           '<div class="window-titlebar"><div class="win-tb-left"><img src="icon.png" alt=""><span>web_excel_python.lpf — LogicPad (' + esc(loc.code.toUpperCase()) + ')</span></div><div class="win-dots"><span>—</span><span>□</span><span>✕</span></div></div>' +
