@@ -83,7 +83,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=102';
+      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=103';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -249,7 +249,7 @@
       else win.classList.remove('light');
     }
     if (img) {
-      img.src = 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=102';
+      img.src = 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=103';
     }
     if (wt) wt.textContent = sm.title;
     if (cap) cap.textContent = h.sc_caps[homeSlideIdx - 1] || '';
