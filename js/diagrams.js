@@ -65,7 +65,7 @@
             '<div style="font-size:0.82rem;color:#475569;line-height:1.5;">' + esc(d.items[i][1]) + '</div>' +
           '</div>';
       }
-      var shotSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_2.webp?v=108';
+      var shotSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_2.webp?v=109';
       var body2 =
         '<div class="window-frame light" style="margin-bottom:16px;">' +
           '<div class="window-titlebar"><div class="win-tb-left"><img src="icon.png" alt=""><span>LogicPad (' + esc(loc.code.toUpperCase()) + ')</span></div><div class="win-dots"><span>—</span><span>□</span><span>✕</span></div></div>' +
@@ -86,11 +86,11 @@
       var body2b =
         '<div class="ux-badge-grid">' + bCards + '</div>' +
         '<div class="guide-shot-wrap">' +
-          '<img src="assets/guide/prop_ux_v98.webp" alt="' + esc(d.title) + '" loading="lazy">' +
+          '<img src="assets/guide/prop_ux_v98.webp?v=109" alt="' + esc(d.title) + '" loading="lazy">' +
           (d.shot1_cap ? '<div class="guide-shot-cap">' + esc(d.shot1_cap) + '</div>' : '') +
         '</div>' +
         '<div class="guide-shot-wrap">' +
-          '<img src="assets/guide/nodesearch_v98.webp" alt="' + esc(d.shot2_cap || d.title) + '" loading="lazy">' +
+          '<img src="assets/guide/nodesearch_v98.webp?v=109" alt="' + esc(d.shot2_cap || d.title) + '" loading="lazy">' +
           (d.shot2_cap ? '<div class="guide-shot-cap">' + esc(d.shot2_cap) + '</div>' : '') +
         '</div>';
       return wrapHeader(d, body2b);
@@ -113,7 +113,7 @@
             '<div class="cat-bar-val">' + cnt + ' ' + esc(d.unit) + '</div>' +
           '</div>';
       }
-      var shotAiSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_1.webp?v=108';
+      var shotAiSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_1.webp?v=109';
       var body3 =
         '<div style="display:grid;gap:4px;">' + rowsHtml + '</div>' +
         '<div style="margin-top:14px;padding-top:10px;border-top:1px solid #e2e8f0;font-size:0.86rem;font-weight:650;color:#059669;text-align:center;">' +
@@ -180,7 +180,7 @@
           '</div>' +
         '</div>' +
         '<div class="guide-shot-wrap">' +
-          '<img src="assets/guide/vardlg_v98.webp" alt="' + esc(d.vardlg_cap || d.title) + '" loading="lazy">' +
+          '<img src="assets/guide/vardlg_v98.webp?v=109" alt="' + esc(d.vardlg_cap || d.title) + '" loading="lazy">' +
           (d.vardlg_cap ? '<div class="guide-shot-cap">' + esc(d.vardlg_cap) + '</div>' : '') +
         '</div>';
       return wrapHeader(d, body5);
@@ -304,7 +304,7 @@
       var body10 =
         '<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">' + stHtml + '</div>' +
         '<div class="guide-shot-wrap">' +
-          '<img src="assets/guide/settings_llm_v98.webp" alt="' + esc(d.title) + '" loading="lazy">' +
+          '<img src="assets/guide/settings_llm_v98.webp?v=109" alt="' + esc(d.title) + '" loading="lazy">' +
         '</div>';
       return wrapHeader(d, body10);
     }
@@ -372,7 +372,7 @@
         '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">' + secPills + '</div>' +
         '<div style="background:#f0fdf4;border:1.5px solid #10b981;border-radius:8px;padding:9px 14px;text-align:center;font-size:0.84rem;font-weight:700;color:#065f46;">✨ ' + esc(d.footer) + '</div>' +
         '<div class="guide-shot-wrap">' +
-          '<img src="assets/guide/standalone_wizard_v98.webp" alt="' + esc(d.wizard_bar) + '" loading="lazy">' +
+          '<img src="assets/guide/standalone_wizard_v98.webp?v=109" alt="' + esc(d.wizard_bar) + '" loading="lazy">' +
         '</div>';
       return wrapHeader(d, body14);
     }
@@ -391,7 +391,7 @@
     }
 
     if (diagId === 'd16_web_api') {
-      var shotWebSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_4.webp?v=108';
+      var shotWebSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_4.webp?v=109';
       var body16 =
         '<div class="window-frame light">' +
           '<div class="window-titlebar"><div class="win-tb-left"><img src="icon.png" alt=""><span>web_excel_python.lpf — LogicPad (' + esc(loc.code.toUpperCase()) + ')</span></div><div class="win-dots"><span>—</span><span>□</span><span>✕</span></div></div>' +
@@ -437,7 +437,7 @@
           '<div style="font-weight:650;color:#0067c0;">[' + esc(d.btn_pick) + '] · [' + esc(d.btn_hl) + ']</div>' +
         '</div>' +
         '<div class="guide-shot-wrap">' +
-          '<img src="assets/guide/rpa_preview_v98.webp" alt="' + esc(d.rec_bar) + '" loading="lazy">' +
+          '<img src="assets/guide/rpa_preview_v98.webp?v=109" alt="' + esc(d.rec_bar) + '" loading="lazy">' +
         '</div>';
       return wrapHeader(d, body13);
     }
