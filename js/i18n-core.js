@@ -405,12 +405,12 @@
     var totalNodeCnt = manifest.totalNodes || loc.nodes.length || 221;
     var pillsWrap = document.getElementById('ref-cat-pills');
     if (pillsWrap) {
-      var pHtml = '<button type="button" class="cat-pill' + (activeCategoryFilter === '' ? ' active' : '') + '" data-cat="">' + esc(ru.all_cat) + ' (' + totalNodeCnt + ')</button>';
+      var pHtml = '<button type="button" class="cat-pill' + (activeCategoryFilter === '' ? ' active' : '') + '" data-cat=""><bdi>' + esc(ru.all_cat) + '</bdi> <span class="ltr-token">(' + totalNodeCnt + ')</span></button>';
       for (var i = 0; i < manifest.categoryOrder.length; i++) {
         var cJa = manifest.categoryOrder[i];
         var cLoc = (loc.categories && loc.categories[cJa]) ? loc.categories[cJa] : cJa;
         var cnt = manifest.categoryCounts[cJa] || 0;
-        pHtml += '<button type="button" class="cat-pill' + (activeCategoryFilter === cJa ? ' active' : '') + '" data-cat="' + esc(cJa) + '">' + esc(cLoc) + ' (' + cnt + ')</button>';
+        pHtml += '<button type="button" class="cat-pill' + (activeCategoryFilter === cJa ? ' active' : '') + '" data-cat="' + esc(cJa) + '"><bdi>' + esc(cLoc) + '</bdi> <span class="ltr-token">(' + cnt + ')</span></button>';
       }
       pillsWrap.innerHTML = pHtml;
       var btns = pillsWrap.querySelectorAll('.cat-pill');
@@ -701,22 +701,22 @@
       }
       var allForLvl = activeSampleCat === -1 ? catalog.length : (lvlCounts[1] + lvlCounts[2] + lvlCounts[3]);
       var lvlDefs = [
-        [0, ui.lvl_all + ' (' + allForLvl + ')'],
-        [1, ui.lvl1 + ' (' + lvlCounts[1] + ')'],
-        [2, ui.lvl2 + ' (' + lvlCounts[2] + ')'],
-        [3, ui.lvl3 + ' (' + lvlCounts[3] + ')']
+        [0, ui.lvl_all, allForLvl],
+        [1, ui.lvl1, lvlCounts[1]],
+        [2, ui.lvl2, lvlCounts[2]],
+        [3, ui.lvl3, lvlCounts[3]]
       ];
       lvlWrap.innerHTML = lvlDefs.map(function (d) {
-        return '<button type="button" class="smp-lvl-pill' + (activeSampleLvl === d[0] ? ' active' : '') + '" data-smp-lvl="' + d[0] + '">' + esc(d[1]) + '</button>';
+        return '<button type="button" class="smp-lvl-pill' + (activeSampleLvl === d[0] ? ' active' : '') + '" data-smp-lvl="' + d[0] + '"><bdi>' + esc(d[1]) + '</bdi> <span class="ltr-token">(' + d[2] + ')</span></button>';
       }).join('');
     }
 
     // 15 Category filter pills
     var catWrap = document.getElementById('smp-1050-cats');
     if (catWrap) {
-      var cHtml = '<button type="button" class="cat-pill' + (activeSampleCat === -1 ? ' active' : '') + '" data-smp-cat="-1">' + esc(ui.all_cat) + '</button>';
+      var cHtml = '<button type="button" class="cat-pill' + (activeSampleCat === -1 ? ' active' : '') + '" data-smp-cat="-1"><bdi>' + esc(ui.all_cat) + '</bdi></button>';
       for (var ci = 0; ci < sloc.cats.length; ci++) {
-        cHtml += '<button type="button" class="cat-pill' + (activeSampleCat === ci ? ' active' : '') + '" data-smp-cat="' + ci + '">' + esc(sloc.cats[ci][0]) + ' (70)</button>';
+        cHtml += '<button type="button" class="cat-pill' + (activeSampleCat === ci ? ' active' : '') + '" data-smp-cat="' + ci + '"><bdi>' + esc(sloc.cats[ci][0]) + '</bdi> <span class="ltr-token">(70)</span></button>';
       }
       catWrap.innerHTML = cHtml;
     }
