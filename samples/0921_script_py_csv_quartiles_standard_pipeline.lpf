@@ -1,0 +1,186 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_script_tag",
+        "type": "string",
+        "value": "SCR_PYSTAT"
+      },
+      {
+        "id": 2,
+        "name": "steps_arr",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          3
+        ],
+        "value": [
+          "python",
+          "powershell",
+          "csharp"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "[SCR_PYSTAT] Polyglot OK"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "output_clear",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "run_python",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "python_code",
+            "type": "string",
+            "value": "import statistics\nvals = [72, 85, 91, 68, 95, 88]\nprint(f'Mean={statistics.mean(vals):.1f} Median={statistics.median(vals):.1f}')"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "run_powershell",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "powershell_code",
+            "type": "string",
+            "value": "Get-Process | Select-Object -First 3 Name"
+          },
+          {
+            "key": "exit_code_variable",
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0921 [SCR_PYSTAT]\nFile: 0921_script_py_csv_quartiles_standard_pipeline.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0921 [SCR_PYSTAT]",
+              "File: 0921_script_py_csv_quartiles_standard_pipeline.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

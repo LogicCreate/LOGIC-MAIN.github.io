@@ -1,0 +1,227 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_operator_name",
+        "type": "string",
+        "value": "営業第一部 山田"
+      },
+      {
+        "id": 2,
+        "name": "work_items",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          2
+        ],
+        "value": [
+          "営業第一部 山田",
+          "MOD_AUTH"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "in_target_count",
+        "type": "number",
+        "value": "5"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "out_summary",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "in_dry_run",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "output_clear",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "logic_op",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "and"
+          },
+          {
+            "key": "value_1",
+            "variable": 6
+          },
+          {
+            "key": "value_2",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "output_variable",
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "string_concat",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "value_1",
+            "type": "string",
+            "value": "[MOD_AUTH] "
+          },
+          {
+            "key": "value_2",
+            "variable": 1
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "run_workflow",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "type": "string",
+            "value": "01_hello_logicpad.lpf"
+          },
+          {
+            "key": "share_variables",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0981 [MOD_AUTH]\nFile: 0981_tool_subflow_auth_log_standard_pipeline.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0981 [MOD_AUTH]",
+              "File: 0981_tool_subflow_auth_log_standard_pipeline.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

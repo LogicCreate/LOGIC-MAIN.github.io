@@ -1,0 +1,276 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_target_name",
+        "type": "string",
+        "value": "maint_window.txt"
+      },
+      {
+        "id": 2,
+        "name": "audit_items",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          2
+        ],
+        "value": [
+          "maint_window.txt",
+          "tasklist.exe"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "夜間メンテナンス前確認・省電力"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "app_get_path",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "env_set",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "env_name",
+            "type": "string",
+            "value": "MAINT_WINDOW"
+          },
+          {
+            "key": "cell_value",
+            "type": "string",
+            "value": "23:00"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "value_1",
+            "variable": 3
+          },
+          {
+            "key": "operator",
+            "type": "condition",
+            "value": ">="
+          },
+          {
+            "key": "value_2",
+            "variable": 4
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "crypto_hash",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "string"
+          },
+          {
+            "key": "input",
+            "variable": 1
+          },
+          {
+            "key": "algorithm",
+            "type": "string",
+            "value": "SHA-256"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "target_variable",
+            "variable": 5
+          },
+          {
+            "key": "value",
+            "type": "string",
+            "value": "[OPS_MAINT] Below threshold - skipped"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14,
+        "condition": true,
+        "params": [
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15,
+        "condition": false,
+        "params": [
+          {
+            "type": "bool",
+            "value": false
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 107,
+        "from": 16,
+        "to": 17
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0902 [OPS_MAINT]\nFile: 0902_sysops_night_maint_guard_threshold_branch.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0902 [OPS_MAINT]",
+              "File: 0902_sysops_night_maint_guard_threshold_branch.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

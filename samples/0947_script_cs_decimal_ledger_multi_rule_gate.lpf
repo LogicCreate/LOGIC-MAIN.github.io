@@ -1,0 +1,284 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_script_tag",
+        "type": "string",
+        "value": "SCR_CSDEC"
+      },
+      {
+        "id": 2,
+        "name": "steps_arr",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          3
+        ],
+        "value": [
+          "python",
+          "powershell",
+          "csharp"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "0"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "[SCR_CSDEC] Polyglot OK"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 9,
+        "name": "gate_approved",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "run_python",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "python_code",
+            "type": "string",
+            "value": "from fractions import Fraction\nprint('Exact=', Fraction(1, 3) + Fraction(1, 6))"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "logic_op",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "and"
+          },
+          {
+            "key": "value_1",
+            "variable": 6
+          },
+          {
+            "key": "value_2",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "output_variable",
+            "variable": 9
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "value_1",
+            "variable": 9
+          },
+          {
+            "key": "operator",
+            "type": "condition",
+            "value": "="
+          },
+          {
+            "key": "value_2",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "run_vbnet",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "vb_code",
+            "type": "string",
+            "value": "System.Console.WriteLine(128500 * 1.1)"
+          },
+          {
+            "key": "exit_code_variable",
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "target_variable",
+            "variable": 5
+          },
+          {
+            "key": "value",
+            "type": "string",
+            "value": "[SCR_CSDEC] Held by approval gate"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14,
+        "condition": true,
+        "params": [
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15,
+        "condition": false,
+        "params": [
+          {
+            "type": "bool",
+            "value": false
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 107,
+        "from": 16,
+        "to": 17
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0947 [SCR_CSDEC]\nFile: 0947_script_cs_decimal_ledger_multi_rule_gate.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0947 [SCR_CSDEC]",
+              "File: 0947_script_cs_decimal_ledger_multi_rule_gate.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

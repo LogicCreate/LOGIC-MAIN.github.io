@@ -1,0 +1,251 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_api_url",
+        "type": "string",
+        "value": "https://api.example.com/v1/orders/sync"
+      },
+      {
+        "id": 2,
+        "name": "items_arr",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          1
+        ],
+        "value": [
+          "result.order_status"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "200"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "200"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "{\"order_id\":\"ORD-9001\",\"priority\":\"high\"}"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 7,
+        "name": "api_token",
+        "type": "string",
+        "secret": true,
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "output_clear",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "http_request",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "url",
+            "variable": 1
+          },
+          {
+            "key": "http_method",
+            "type": "string",
+            "value": "POST"
+          },
+          {
+            "key": "headers",
+            "type": "string",
+            "value": "Accept: application/json\nUser-Agent: LogicPad/0.0.0.110"
+          },
+          {
+            "key": "body",
+            "type": "string",
+            "value": "{\"order_id\":\"ORD-9001\",\"priority\":\"high\"}"
+          },
+          {
+            "key": "status_code_variable",
+            "variable": 3
+          },
+          {
+            "key": "response_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "json_get",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "json_text",
+            "variable": 5
+          },
+          {
+            "key": "json_path",
+            "type": "string",
+            "value": "result.order_status"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "json_set",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "json_text",
+            "type": "string",
+            "value": "{\"status\":\"ok\"}"
+          },
+          {
+            "key": "json_path",
+            "type": "string",
+            "value": "trace.tag"
+          },
+          {
+            "key": "cell_value",
+            "type": "string",
+            "value": "API_ORDER"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0361 [API_ORDER]\nFile: 0361_api_order_webhook_standard_pipeline.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0361 [API_ORDER]",
+              "File: 0361_api_order_webhook_standard_pipeline.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

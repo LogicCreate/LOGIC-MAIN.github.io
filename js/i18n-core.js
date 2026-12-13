@@ -1,12 +1,23 @@
 /* LogicPad 97-Language Site Core Engine (Home, Complete Guidebook & Privacy Policy) */
 (function () {
   window.__LP_LOCALES = window.__LP_LOCALES || {};
+  window.__LP_SAMPLE_LOCALES = window.__LP_SAMPLE_LOCALES || {};
   var pendingCallbacks = {};
+  var pendingSampleCallbacks = {};
 
   window.__LP_REGISTER_LOCALE = function (code, payload) {
     window.__LP_LOCALES[code] = payload;
     var cbs = pendingCallbacks[code] || [];
     delete pendingCallbacks[code];
+    for (var i = 0; i < cbs.length; i++) {
+      try { cbs[i](payload); } catch (err) { console.error(err); }
+    }
+  };
+
+  window.__LP_REGISTER_SAMPLE_LOCALE = function (code, payload) {
+    window.__LP_SAMPLE_LOCALES[code] = payload;
+    var cbs = pendingSampleCallbacks[code] || [];
+    delete pendingSampleCallbacks[code];
     for (var i = 0; i < cbs.length; i++) {
       try { cbs[i](payload); } catch (err) { console.error(err); }
     }
@@ -18,6 +29,10 @@
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
+  }
+
+  function fmtCode(s) {
+    return esc(s).replace(/`([^`]+)`/g, '<code class="ltr-token">$1</code>');
   }
 
   function getManifest() {
@@ -83,7 +98,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=110';
+      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=111';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -92,14 +107,41 @@
     }
   }
 
+  function loadSampleLocale(code, callback) {
+    var target = resolveLangCode(code) || 'en';
+    if (window.__LP_SAMPLE_LOCALES[target]) {
+      callback(window.__LP_SAMPLE_LOCALES[target]);
+      return;
+    }
+    var firstWaiter = !pendingSampleCallbacks[target];
+    pendingSampleCallbacks[target] = pendingSampleCallbacks[target] || [];
+    pendingSampleCallbacks[target].push(callback);
+    if (firstWaiter) {
+      var sc = document.createElement('script');
+      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=111';
+      sc.async = true;
+      sc.onerror = function () {
+        if (target !== 'en') loadSampleLocale('en', callback);
+      };
+      document.head.appendChild(sc);
+    }
+  }
+
   /* State */
   var activeLangCode = 'en';
   var activeLocale = null;
+  var activeSampleLocale = null;
   var homeSlideIdx = 1;
   var activeCategoryFilter = '';
   var activeNodeQuery = '';
   var activeCheatTab = 0;
   var activeFaqTab = 'faq';
+  var activeSampleCat = -1;
+  var activeSampleLvl = 0;
+  var activeSampleQuery = '';
+  var activeSamplePage = 1;
+  var expandedSamples = { 1: true };
+  var SAMPLE_PAGE_SIZE = 20;
 
   function findLangMeta(code) {
     var langs = getManifest().languages;
@@ -249,7 +291,7 @@
       else win.classList.remove('light');
     }
     if (img) {
-      img.src = 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=110';
+      img.src = 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=111';
     }
     if (wt) wt.textContent = sm.title;
     if (cap) cap.textContent = h.sc_caps[homeSlideIdx - 1] || '';
@@ -564,7 +606,7 @@
     // Cheat Sheets
     renderCheatSheets(loc);
 
-    // Sample .lpf Downloads
+    // Sample .lpf Downloads (8 Core Tutorials + 1,050 Practical Business Catalog)
     var su = g.samples_ui;
     setText('smp-h2', su.h2);
     setText('smp-p', su.p);
@@ -581,9 +623,302 @@
         );
       }).join('');
     }
+    var reqLang = loc.code;
+    loadSampleLocale(reqLang, function (sloc) {
+      if (activeLangCode !== reqLang) return;
+      activeSampleLocale = sloc;
+      renderSamples1050(loc, sloc);
+    });
 
     // FAQ & Glossary
     renderFaqAndGlossary(loc);
+  }
+
+  function buildNodeLookup(loc) {
+    var map = {};
+    var arr = (loc && loc.nodes) ? loc.nodes : [];
+    for (var i = 0; i < arr.length; i++) {
+      var n = arr[i];
+      map[n[0]] = {
+        id: n[0],
+        type: n[1] || '',
+        catJa: n[2] || '',
+        catLoc: n[3] || '',
+        name: n[4] || n[1] || '',
+        desc: n[5] || '',
+        params: n[6] || []
+      };
+    }
+    return map;
+  }
+
+  function buildPageList(cur, total) {
+    if (total <= 7) {
+      var all = [];
+      for (var i = 1; i <= total; i++) all.push(i);
+      return all;
+    }
+    var pages = [1];
+    var lo = Math.max(2, cur - 1);
+    var hi = Math.min(total - 1, cur + 1);
+    if (lo > 2) pages.push(0);
+    for (var p = lo; p <= hi; p++) pages.push(p);
+    if (hi < total - 1) pages.push(0);
+    pages.push(total);
+    return pages;
+  }
+
+  function renderSamples1050(loc, sloc) {
+    if (!loc || !sloc) return;
+    var ui = sloc.ui;
+    setText('smp-h2', ui.h2);
+    setText('smp-p', ui.p);
+    setText('smp-tut-h3', ui.tut_h3);
+    setText('smp-cat-h3', ui.cat_h3);
+
+    var tocSmp = document.querySelector('#guide-toc-list a[href="#samples"]');
+    if (tocSmp && tocSmp.textContent.indexOf('1,058') === -1 && tocSmp.textContent.indexOf('1058') === -1) {
+      tocSmp.textContent = loc.guide.toc_samples + ' (1,058)';
+    }
+
+    var searchEl = document.getElementById('smp-1050-search');
+    if (searchEl) searchEl.placeholder = ui.search_ph;
+
+    var catalog = window.__LP_SAMPLES_1050 || [];
+    var listEl = document.getElementById('smp-1050-list');
+    if (!listEl || !catalog.length) return;
+
+    var nodeMap = buildNodeLookup(loc);
+
+    // Difficulty filter pills
+    var lvlWrap = document.getElementById('smp-1050-lvls');
+    if (lvlWrap) {
+      var lvlCounts = [catalog.length, 0, 0, 0];
+      for (var li = 0; li < catalog.length; li++) {
+        if (activeSampleCat === -1 || catalog[li].cat === activeSampleCat) {
+          lvlCounts[catalog[li].lvl] = (lvlCounts[catalog[li].lvl] || 0) + 1;
+        }
+      }
+      var allForLvl = activeSampleCat === -1 ? catalog.length : (lvlCounts[1] + lvlCounts[2] + lvlCounts[3]);
+      var lvlDefs = [
+        [0, ui.lvl_all + ' (' + allForLvl + ')'],
+        [1, ui.lvl1 + ' (' + lvlCounts[1] + ')'],
+        [2, ui.lvl2 + ' (' + lvlCounts[2] + ')'],
+        [3, ui.lvl3 + ' (' + lvlCounts[3] + ')']
+      ];
+      lvlWrap.innerHTML = lvlDefs.map(function (d) {
+        return '<button type="button" class="smp-lvl-pill' + (activeSampleLvl === d[0] ? ' active' : '') + '" data-smp-lvl="' + d[0] + '">' + esc(d[1]) + '</button>';
+      }).join('');
+    }
+
+    // 15 Category filter pills
+    var catWrap = document.getElementById('smp-1050-cats');
+    if (catWrap) {
+      var cHtml = '<button type="button" class="cat-pill' + (activeSampleCat === -1 ? ' active' : '') + '" data-smp-cat="-1">' + esc(ui.all_cat) + '</button>';
+      for (var ci = 0; ci < sloc.cats.length; ci++) {
+        cHtml += '<button type="button" class="cat-pill' + (activeSampleCat === ci ? ' active' : '') + '" data-smp-cat="' + ci + '">' + esc(sloc.cats[ci][0]) + ' (70)</button>';
+      }
+      catWrap.innerHTML = cHtml;
+    }
+
+    var catBanner = document.getElementById('smp-1050-cat-desc');
+    if (catBanner) {
+      if (activeSampleCat >= 0 && sloc.cats[activeSampleCat]) {
+        catBanner.style.display = 'block';
+        catBanner.innerHTML = '<strong>' + esc(sloc.cats[activeSampleCat][0]) + '</strong> — ' + esc(sloc.cats[activeSampleCat][1]);
+      } else {
+        catBanner.style.display = 'none';
+      }
+    }
+
+    var q = activeSampleQuery.trim().toLowerCase();
+    var matched = [];
+    for (var si = 0; si < catalog.length; si++) {
+      var s = catalog[si];
+      if (activeSampleCat !== -1 && s.cat !== activeSampleCat) continue;
+      if (activeSampleLvl !== 0 && s.lvl !== activeSampleLvl) continue;
+      if (q) {
+        var idPad = ('0000' + s.id).slice(-4);
+        var domName = (sloc.doms[s.cat] && sloc.doms[s.cat][s.dom]) ? sloc.doms[s.cat][s.dom] : '';
+        var patName = (sloc.pats[s.pat] && sloc.pats[s.pat][0]) ? sloc.pats[s.pat][0] : '';
+        var catName = (sloc.cats[s.cat] && sloc.cats[s.cat][0]) ? sloc.cats[s.cat][0] : '';
+        var nodeTokens = [];
+        for (var k = 0; k < s.nodes.length; k++) {
+          var nm0 = nodeMap[s.nodes[k][0]];
+          nodeTokens.push(s.nodes[k][1]);
+          if (nm0) nodeTokens.push(nm0.name);
+        }
+        var hay = ('#' + idPad + ' ' + s.file + ' ' + s.tag + ' ' + catName + ' ' + domName + ' ' + patName + ' ' + nodeTokens.join(' ')).toLowerCase();
+        if (hay.indexOf(q) === -1) continue;
+      }
+      matched.push(s);
+    }
+
+    var totalPages = Math.max(1, Math.ceil(matched.length / SAMPLE_PAGE_SIZE));
+    if (activeSamplePage > totalPages) activeSamplePage = totalPages;
+    if (activeSamplePage < 1) activeSamplePage = 1;
+    var startIdx = (activeSamplePage - 1) * SAMPLE_PAGE_SIZE;
+    var pageItems = matched.slice(startIdx, startIdx + SAMPLE_PAGE_SIZE);
+
+    var rangeTxt = matched.length > 0 ? (' (' + (startIdx + 1) + '–' + (startIdx + pageItems.length) + ')') : '';
+    setText('smp-1050-count', ui.showing + ' ' + matched.length + ' / ' + catalog.length + rangeTxt);
+
+    var arrowSym = loc.rtl ? '←' : '→';
+    var cardsHtml = [];
+    for (var pi = 0; pi < pageItems.length; pi++) {
+      var item = pageItems[pi];
+      var idStr = '#' + ('0000' + item.id).slice(-4);
+      var catPair = sloc.cats[item.cat] || ['', ''];
+      var patTri = sloc.pats[item.pat] || ['', '', ''];
+      var domTitle = (sloc.doms[item.cat] && sloc.doms[item.cat][item.dom]) ? sloc.doms[item.cat][item.dom] : item.file;
+      var fullTitle = domTitle + ' — ' + patTri[0];
+      var lvlLbl = item.lvl === 1 ? ui.lvl1 : (item.lvl === 2 ? ui.lvl2 : ui.lvl3);
+      var isOpen = !!expandedSamples[item.id];
+
+      var chips = [];
+      for (var ni = 0; ni < item.nodes.length; ni++) {
+        var nd = item.nodes[ni];
+        var nInfo = nodeMap[nd[0]] || { name: nd[1], type: nd[1], desc: '', catLoc: '', params: [] };
+        chips.push('<span class="smp-node-chip">' + esc(nInfo.name) + ' <small class="ltr-token">' + esc(nd[1]) + '</small></span>');
+      }
+      var flowStrip = '<div class="smp-flow-strip">' + chips.join('<span class="smp-flow-arrow">' + arrowSym + '</span>') + '</div>';
+
+      var detailHtml = '';
+      if (isOpen) {
+        var stepsHtml = [];
+        for (var st = 0; st < item.nodes.length; st++) {
+          var stNode = item.nodes[st];
+          var stMeta = nodeMap[stNode[0]] || { name: stNode[1], type: stNode[1], desc: '', catLoc: '', params: [] };
+          var stType = stNode[1];
+          var stParams = Array.isArray(stNode[2]) ? stNode[2] : (stNode[2] ? [stNode[2]] : []);
+          var descFull = esc(stMeta.desc) + (sloc.tpl && sloc.tpl[stType] ? (' ' + fmtCode(sloc.tpl[stType])) : '');
+
+          var pBadges = [];
+          for (var pIdx = 0; pIdx < stParams.length; pIdx++) {
+            var pVal = stParams[pIdx];
+            if (pVal === '' || pVal == null) continue;
+            var pName = (stMeta.params && stMeta.params[pIdx]) ? stMeta.params[pIdx] : ('#' + pIdx);
+            pBadges.push('<span class="smp-param-kv"><strong>' + esc(pName) + ':</strong> <code class="ltr-token">' + esc(pVal) + '</code></span>');
+          }
+          var paramsLine = pBadges.length
+            ? ('<div class="smp-step-params"><span>' + esc(ui.params_lbl) + ':</span> ' + pBadges.join('') + '</div>')
+            : '';
+
+          stepsHtml.push(
+            '<div class="smp-step-item">' +
+              '<div class="smp-step-head">' +
+                '<span class="smp-step-num">' + esc(ui.step_lbl + ' ' + (st + 1)) + '</span>' +
+                '<strong>' + esc(stMeta.name) + '</strong>' +
+                '<span class="type-pill">' + esc(stType) + '</span>' +
+                (stMeta.catLoc ? ('<span class="smp-step-cat">' + esc(stMeta.catLoc) + '</span>') : '') +
+              '</div>' +
+              '<div class="smp-step-desc">' + descFull + '</div>' +
+              paramsLine +
+            '</div>'
+          );
+        }
+
+        var varRows = [];
+        for (var vi = 0; vi < item.vars.length; vi++) {
+          var vr = item.vars[vi]; // [name, shape, initVal, roleCode]
+          var vRoleDesc = (sloc.roles && sloc.roles[vr[3]]) ? sloc.roles[vr[3]] : ((sloc.roles && sloc.roles.out) || '');
+          var dispVal = vr[2] === '' ? '""' : vr[2];
+          varRows.push(
+            '<tr>' +
+              '<td class="ltr-token"><code>$' + esc(vr[0]) + '</code></td>' +
+              '<td><span class="type-pill">' + esc(vr[1]) + '</span></td>' +
+              '<td class="ltr-token"><code>' + esc(dispVal) + '</code></td>' +
+              '<td>' + fmtCode(vRoleDesc) + '</td>' +
+            '</tr>'
+          );
+        }
+
+        detailHtml =
+          '<div class="smp-detail-box">' +
+            '<div class="smp-detail-sec">' +
+              '<h5>' + esc(ui.sec_scene) + '</h5>' +
+              '<p><strong>' + esc(catPair[0] + ' · ' + domTitle) + '</strong> — ' + esc(catPair[1]) + '</p>' +
+              '<p style="margin-top:7px;">' + fmtCode(patTri[1]) + '</p>' +
+            '</div>' +
+            '<div class="smp-detail-sec">' +
+              '<h5>' + esc(ui.sec_flow) + '</h5>' +
+              '<div class="smp-steps-list">' + stepsHtml.join('') + '</div>' +
+            '</div>' +
+            '<div class="smp-detail-sec">' +
+              '<h5>' + esc(ui.sec_vars) + '</h5>' +
+              '<div class="table-scroll">' +
+                '<table class="lp-table">' +
+                  '<thead><tr>' +
+                    '<th>' + esc(ui.th_vname) + '</th>' +
+                    '<th>' + esc(ui.th_vtype) + '</th>' +
+                    '<th>' + esc(ui.th_vval) + '</th>' +
+                    '<th>' + esc(ui.th_vrole) + '</th>' +
+                  '</tr></thead>' +
+                  '<tbody>' + varRows.join('') + '</tbody>' +
+                '</table>' +
+              '</div>' +
+            '</div>' +
+            '<div class="smp-detail-sec smp-tips-sec">' +
+              '<h5>' + esc(ui.sec_tips) + '</h5>' +
+              '<p>' + fmtCode(patTri[2]) + '</p>' +
+            '</div>' +
+          '</div>';
+      }
+
+      cardsHtml.push(
+        '<article class="smp-1050-card' + (isOpen ? ' expanded' : '') + '" id="sample-' + item.id + '">' +
+          '<div class="smp-card-top">' +
+            '<span class="smp-id-badge ltr-token">' + idStr + '</span>' +
+            '<button type="button" class="smp-cat-badge" data-smp-cat="' + item.cat + '">' + esc(catPair[0]) + '</button>' +
+            '<span class="smp-lvl-badge smp-lvl-' + item.lvl + '">' + esc(lvlLbl) + '</span>' +
+            '<span class="smp-nodecnt-badge">' + item.nodes.length + ' ' + esc(ui.nodes_unit) + '</span>' +
+            '<span class="smp-file-code ltr-token">' + esc(item.file) + '</span>' +
+          '</div>' +
+          '<h4 class="smp-card-title">' + esc(fullTitle) + '</h4>' +
+          '<p class="smp-card-summary">' + fmtCode(patTri[1]) + '</p>' +
+          flowStrip +
+          '<div class="smp-card-actions">' +
+            '<button type="button" class="smp-toggle-btn' + (isOpen ? ' open' : '') + '" data-smp-toggle="' + item.id + '" aria-expanded="' + (isOpen ? 'true' : 'false') + '">' +
+              esc(isOpen ? ui.btn_close : ui.btn_open) +
+            '</button>' +
+            '<a class="btn-emerald smp-dl-btn" href="samples/' + encodeURIComponent(item.file) + '" download>' + esc(ui.btn_dl) + '</a>' +
+          '</div>' +
+          detailHtml +
+        '</article>'
+      );
+    }
+
+    listEl.innerHTML = cardsHtml.join('');
+
+    // Top mini pager & Bottom full pager
+    var pagerTop = document.getElementById('smp-1050-pager-top');
+    if (pagerTop) {
+      pagerTop.innerHTML = totalPages > 1
+        ? ('<button type="button" class="smp-page-btn" data-smp-page="' + (activeSamplePage - 1) + '"' + (activeSamplePage <= 1 ? ' disabled' : '') + '>' + esc(ui.prev_btn) + '</button>' +
+           '<span class="ltr-token" style="font-weight:700;padding:0 4px;">' + activeSamplePage + ' / ' + totalPages + '</span>' +
+           '<button type="button" class="smp-page-btn" data-smp-page="' + (activeSamplePage + 1) + '"' + (activeSamplePage >= totalPages ? ' disabled' : '') + '>' + esc(ui.next_btn) + '</button>')
+        : '';
+    }
+
+    var pagerEl = document.getElementById('smp-1050-pager');
+    if (pagerEl) {
+      if (totalPages <= 1) {
+        pagerEl.innerHTML = '';
+      } else {
+        var pList = buildPageList(activeSamplePage, totalPages);
+        var pBtns = ['<button type="button" class="smp-page-btn" data-smp-page="' + (activeSamplePage - 1) + '" data-smp-scroll="1"' + (activeSamplePage <= 1 ? ' disabled' : '') + '>' + esc(ui.prev_btn) + '</button>'];
+        for (var bi = 0; bi < pList.length; bi++) {
+          var pg = pList[bi];
+          if (pg === 0) {
+            pBtns.push('<span style="color:#94a3b8;padding:0 4px;">…</span>');
+          } else {
+            pBtns.push('<button type="button" class="smp-page-btn ltr-token' + (pg === activeSamplePage ? ' active' : '') + '" data-smp-page="' + pg + '" data-smp-scroll="1">' + pg + '</button>');
+          }
+        }
+        pBtns.push('<button type="button" class="smp-page-btn" data-smp-page="' + (activeSamplePage + 1) + '" data-smp-scroll="1"' + (activeSamplePage >= totalPages ? ' disabled' : '') + '>' + esc(ui.next_btn) + '</button>');
+        pagerEl.innerHTML = pBtns.join('');
+      }
+    }
   }
 
   /* =========================================================
@@ -710,6 +1045,58 @@
         if (activeLocale) renderNodeReference(activeLocale);
       });
     }
+
+    var smpSearch = document.getElementById('smp-1050-search');
+    if (smpSearch) {
+      smpSearch.addEventListener('input', function () {
+        activeSampleQuery = this.value || '';
+        activeSamplePage = 1;
+        if (activeLocale && activeSampleLocale) renderSamples1050(activeLocale, activeSampleLocale);
+      });
+    }
+
+    var smpWrap = document.getElementById('smp-1050-wrap');
+    if (smpWrap) {
+      smpWrap.addEventListener('click', function (ev) {
+        if (!ev.target || !activeLocale || !activeSampleLocale) return;
+        var toggleBtn = ev.target.closest('[data-smp-toggle]');
+        if (toggleBtn) {
+          var sid = parseInt(toggleBtn.getAttribute('data-smp-toggle'), 10);
+          if (sid) {
+            expandedSamples[sid] = !expandedSamples[sid];
+            renderSamples1050(activeLocale, activeSampleLocale);
+          }
+          return;
+        }
+        var catBtn = ev.target.closest('[data-smp-cat]');
+        if (catBtn) {
+          activeSampleCat = parseInt(catBtn.getAttribute('data-smp-cat'), 10);
+          if (isNaN(activeSampleCat)) activeSampleCat = -1;
+          activeSamplePage = 1;
+          renderSamples1050(activeLocale, activeSampleLocale);
+          return;
+        }
+        var lvlBtn = ev.target.closest('[data-smp-lvl]');
+        if (lvlBtn) {
+          activeSampleLvl = parseInt(lvlBtn.getAttribute('data-smp-lvl'), 10) || 0;
+          activeSamplePage = 1;
+          renderSamples1050(activeLocale, activeSampleLocale);
+          return;
+        }
+        var pgBtn = ev.target.closest('[data-smp-page]');
+        if (pgBtn && !pgBtn.disabled) {
+          var nextPg = parseInt(pgBtn.getAttribute('data-smp-page'), 10);
+          if (nextPg >= 1) {
+            activeSamplePage = nextPg;
+            renderSamples1050(activeLocale, activeSampleLocale);
+            if (pgBtn.getAttribute('data-smp-scroll') === '1') {
+              smpWrap.scrollIntoView({ behavior: 'smooth' });
+            }
+          }
+        }
+      });
+    }
+
     var initial = detectInitialLang();
     loadLocale(initial, applyLocale);
   });

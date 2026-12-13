@@ -1,0 +1,257 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_excel_path",
+        "type": "string",
+        "value": "C:\\Work\\quarterly_kpi_dashboard.xlsx"
+      },
+      {
+        "id": 2,
+        "name": "sheet_table",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          3,
+          2
+        ],
+        "value": [
+          [
+            "Metric",
+            "Score"
+          ],
+          [
+            "SLA_Uptime",
+            "99"
+          ],
+          [
+            "CSAT_Index",
+            "94"
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "90"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "90"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "[PMO_KPI] Ready"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "output_clear",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "excel_get_info",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "variable": 1
+          },
+          {
+            "key": "sheet_name",
+            "type": "string",
+            "value": "KPI_Metrics"
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "last_row"
+          },
+          {
+            "key": "output_variable",
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "excel_get_range",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "variable": 1
+          },
+          {
+            "key": "sheet_name",
+            "type": "string",
+            "value": "KPI_Metrics"
+          },
+          {
+            "key": "cell_range",
+            "type": "string",
+            "value": "A1:C20"
+          },
+          {
+            "key": "output_variable",
+            "variable": 2
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "excel_set_cell",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "variable": 1
+          },
+          {
+            "key": "sheet_name",
+            "type": "string",
+            "value": "KPI_Metrics"
+          },
+          {
+            "key": "column_number",
+            "type": "number",
+            "value": "4"
+          },
+          {
+            "key": "row_number",
+            "type": "number",
+            "value": "1"
+          },
+          {
+            "key": "cell_value",
+            "type": "string",
+            "value": "VERIFIED_PMO_KPI"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0061 [PMO_KPI]\nFile: 0061_excel_project_kpi_standard_pipeline.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0061 [PMO_KPI]",
+              "File: 0061_excel_project_kpi_standard_pipeline.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

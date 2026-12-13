@@ -1,0 +1,228 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_approver",
+        "type": "string",
+        "value": "情報システム部長"
+      },
+      {
+        "id": 2,
+        "name": "work_items",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          2
+        ],
+        "value": [
+          "情報システム部長",
+          "TOOL_GATE"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "in_budget_jpy",
+        "type": "number",
+        "value": "250000"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "out_summary",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "in_urgent_flag",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "logic_op",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "and"
+          },
+          {
+            "key": "value_1",
+            "variable": 6
+          },
+          {
+            "key": "value_2",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "output_variable",
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "catch_error",
+        "position": {
+          "x": 625.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 13,
+        "type": "run_workflow",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "type": "string",
+            "value": "08_standalone_greeting_tool.lpf"
+          },
+          {
+            "key": "share_variables",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "target_variable",
+            "variable": 5
+          },
+          {
+            "key": "value",
+            "type": "string",
+            "value": "[TOOL_GATE] Fallback recovery applied"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 11,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 12,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #1044 [TOOL_GATE]\nFile: 1044_tool_approval_gate_exe_error_self_heal.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #1044 [TOOL_GATE]",
+              "File: 1044_tool_approval_gate_exe_error_self_heal.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

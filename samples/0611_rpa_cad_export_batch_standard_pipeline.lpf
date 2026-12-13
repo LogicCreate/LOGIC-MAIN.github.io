@@ -1,0 +1,350 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_entry_value",
+        "type": "string",
+        "value": "C:\\Out\\PDF"
+      },
+      {
+        "id": 2,
+        "name": "rpa_batch_2d",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          2,
+          2
+        ],
+        "value": [
+          [
+            "C:\\Out\\PDF",
+            "OK"
+          ],
+          [
+            "C:\\Out\\PDF-B",
+            "OK"
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 7,
+        "name": "snap_img",
+        "type": "image",
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "output_clear",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "window_control",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "target_window",
+            "type": "string",
+            "value": "図面出力ツール"
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "activate"
+          },
+          {
+            "key": "x",
+            "type": "number",
+            "value": "0"
+          },
+          {
+            "key": "y",
+            "type": "number",
+            "value": "0"
+          },
+          {
+            "key": "width",
+            "type": "number",
+            "value": "1280"
+          },
+          {
+            "key": "height",
+            "type": "number",
+            "value": "800"
+          },
+          {
+            "key": "output_variable",
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "ui_wait",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "ui_selector",
+            "type": "string",
+            "value": "wnd=図面出力ツール;aid=txtOutputDir"
+          },
+          {
+            "key": "wait_condition",
+            "type": "string",
+            "value": "enabled"
+          },
+          {
+            "key": "expected_text",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "timeout_sec",
+            "type": "number",
+            "value": "10"
+          },
+          {
+            "key": "output_variable",
+            "variable": 6
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "ui_set_value",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "ui_selector",
+            "type": "string",
+            "value": "wnd=図面出力ツール;aid=txtOutputDir"
+          },
+          {
+            "key": "input",
+            "variable": 1
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "auto_value_or_ime"
+          },
+          {
+            "key": "secret_key_name",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "timeout_sec",
+            "type": "number",
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "ui_click",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "ui_selector",
+            "type": "string",
+            "value": "wnd=図面出力ツール;aid=btnExportPdf"
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "click"
+          },
+          {
+            "key": "fallback_image_variable",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "timeout_sec",
+            "type": "number",
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "ui_get_value",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        },
+        "params": [
+          {
+            "key": "ui_selector",
+            "type": "string",
+            "value": "wnd=図面出力ツール;aid=lblProgress"
+          },
+          {
+            "key": "ui_attribute",
+            "type": "string",
+            "value": "text_or_value"
+          },
+          {
+            "key": "timeout_sec",
+            "type": "number",
+            "value": "10"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 1325.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1500.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 16,
+        "to": 17
+      },
+      {
+        "id": 107,
+        "from": 17,
+        "to": 18
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0611 [RPA_CAD]\nFile: 0611_rpa_cad_export_batch_standard_pipeline.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0611 [RPA_CAD]",
+              "File: 0611_rpa_cad_export_batch_standard_pipeline.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

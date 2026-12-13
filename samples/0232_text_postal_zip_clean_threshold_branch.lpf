@@ -1,0 +1,297 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_raw_text",
+        "type": "string",
+        "value": "送付先 〒100-0005 東京都千代田区丸の内 1-1-1"
+      },
+      {
+        "id": 2,
+        "name": "matches_arr",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          1
+        ],
+        "value": [
+          "TXT_POSTAL"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "7"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "TXT_POSTAL"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "string_trim",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 1
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "both"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "string_regex",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "match_all"
+          },
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "pattern",
+            "type": "string",
+            "value": "\\d{3}-\\d{4}"
+          },
+          {
+            "key": "replacement",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "ignore_case",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "output_variable",
+            "variable": 2
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "value_1",
+            "variable": 3
+          },
+          {
+            "key": "operator",
+            "type": "condition",
+            "value": ">="
+          },
+          {
+            "key": "value_2",
+            "variable": 4
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "array_join",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "array_variable",
+            "variable": 2
+          },
+          {
+            "key": "delimiter",
+            "type": "string",
+            "value": ", "
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "target_variable",
+            "variable": 5
+          },
+          {
+            "key": "value",
+            "type": "string",
+            "value": "[TXT_POSTAL] Below threshold - skipped"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14,
+        "condition": true,
+        "params": [
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15,
+        "condition": false,
+        "params": [
+          {
+            "type": "bool",
+            "value": false
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 107,
+        "from": 16,
+        "to": 17
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0232 [TXT_POSTAL]\nFile: 0232_text_postal_zip_clean_threshold_branch.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0232 [TXT_POSTAL]",
+              "File: 0232_text_postal_zip_clean_threshold_branch.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

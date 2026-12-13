@@ -65,7 +65,7 @@
             '<div style="font-size:0.82rem;color:#475569;line-height:1.5;">' + esc(d.items[i][1]) + '</div>' +
           '</div>';
       }
-      var shotSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_2.webp?v=110';
+      var shotSrc = 'assets/ui/' + encodeURIComponent(loc.shot) + '_2.webp?v=111';
       var body2 =
         '<div class="window-frame light" style="margin-bottom:16px;">' +
           '<div class="window-titlebar"><div class="win-tb-left"><img src="icon.png" alt=""><span>LogicPad (' + esc(loc.code.toUpperCase()) + ')</span></div><div class="win-dots"><span>—</span><span>□</span><span>✕</span></div></div>' +

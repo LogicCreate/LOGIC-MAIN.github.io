@@ -1,0 +1,253 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_target_name",
+        "type": "string",
+        "value": "batch_done.wav"
+      },
+      {
+        "id": 2,
+        "name": "audit_items",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          2
+        ],
+        "value": [
+          "batch_done.wav",
+          "wmplayer.exe"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "音声読み上げ＋トースト完了案内"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "app_get_path",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "env_set",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "env_name",
+            "type": "string",
+            "value": "ALERT_VOLUME"
+          },
+          {
+            "key": "cell_value",
+            "type": "string",
+            "value": "80"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "run_workflow",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "type": "string",
+            "value": "01_hello_logicpad.lpf"
+          },
+          {
+            "key": "share_variables",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        }
+      },
+      {
+        "id": 90,
+        "type": "catch_all",
+        "position": {
+          "x": 625.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 91,
+        "type": "file_append",
+        "position": {
+          "x": 625.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "output_file_path",
+            "type": "string",
+            "value": "C:\\Logs\\sysops_error.log"
+          },
+          {
+            "key": "input",
+            "type": "string",
+            "value": "[OPS_TTS] Unhandled error caught"
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "encoding",
+            "type": "string",
+            "value": "utf-8"
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "type": "end",
+        "position": {
+          "x": 625.0,
+          "y": 450.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 90,
+        "to": 91
+      },
+      {
+        "id": 106,
+        "from": 91,
+        "to": 92
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0899 [OPS_TTS]\nFile: 0899_sysops_voice_tts_alert_subflow_modular.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0899 [OPS_TTS]",
+              "File: 0899_sysops_voice_tts_alert_subflow_modular.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

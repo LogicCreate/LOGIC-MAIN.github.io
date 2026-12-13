@@ -1,0 +1,271 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_csv_path",
+        "type": "string",
+        "value": "C:\\Data\\campaign_leads_raw.csv"
+      },
+      {
+        "id": 2,
+        "name": "table_2d",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          4,
+          2
+        ],
+        "value": [
+          [
+            "Email",
+            "Score"
+          ],
+          [
+            "tanaka@example.jp",
+            "88"
+          ],
+          [
+            "sato@example.jp",
+            "92"
+          ],
+          [
+            "tanaka@example.jp",
+            "88"
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "4"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "[CRM_LEADS] CSV Loaded"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 7,
+        "name": "flat_tags",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          3
+        ],
+        "value": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "csv_read",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "variable": 1
+          },
+          {
+            "key": "delimiter",
+            "type": "string",
+            "value": ","
+          },
+          {
+            "key": "encoding",
+            "type": "string",
+            "value": "utf-8"
+          },
+          {
+            "key": "skip_header",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "output_variable",
+            "variable": 2
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "catch_error",
+        "position": {
+          "x": 625.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 13,
+        "type": "csv_write",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "array_variable",
+            "variable": 2
+          },
+          {
+            "key": "output_file_path",
+            "type": "string",
+            "value": "C:\\Data\\clean_leads.csv"
+          },
+          {
+            "key": "delimiter",
+            "type": "string",
+            "value": ","
+          },
+          {
+            "key": "encoding",
+            "type": "string",
+            "value": "utf-8-bom"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "target_variable",
+            "variable": 5
+          },
+          {
+            "key": "value",
+            "type": "string",
+            "value": "[CRM_LEADS] Fallback recovery applied"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 11,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 12,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0084 [CRM_LEADS]\nFile: 0084_csv_crm_dedup_leads_error_self_heal.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0084 [CRM_LEADS]",
+              "File: 0084_csv_crm_dedup_leads_error_self_heal.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

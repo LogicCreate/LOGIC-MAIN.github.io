@@ -1,0 +1,254 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_source_text",
+        "type": "string",
+        "value": "contact: info@logicpad.org"
+      },
+      {
+        "id": 2,
+        "name": "work_items",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          2
+        ],
+        "value": [
+          "contact: info@logicpad.org",
+          "TOOL_REGEX"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "in_limit_rows",
+        "type": "number",
+        "value": "50"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1"
+      },
+      {
+        "id": 5,
+        "name": "out_summary",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "in_unique_only",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 9,
+        "name": "user_confirmed",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "dialog_confirm",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "title",
+            "type": "string",
+            "value": "TOOL_REGEX Execution"
+          },
+          {
+            "key": "message",
+            "type": "string",
+            "value": "Run email_extract_exe automation now?"
+          },
+          {
+            "key": "output_variable",
+            "variable": 9
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "if",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "value_1",
+            "variable": 9
+          },
+          {
+            "key": "operator",
+            "type": "condition",
+            "value": "="
+          },
+          {
+            "key": "value_2",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "output_get_text",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "assign",
+        "position": {
+          "x": 625.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "target_variable",
+            "variable": 5
+          },
+          {
+            "key": "value",
+            "type": "string",
+            "value": "[TOOL_REGEX] Cancelled by operator"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13,
+        "condition": true,
+        "params": [
+          {
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "from": 12,
+        "to": 14,
+        "condition": false,
+        "params": [
+          {
+            "type": "bool",
+            "value": false
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "from": 13,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 106,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #1028 [TOOL_REGEX]\nFile: 1028_tool_email_extract_exe_interactive_confirm.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #1028 [TOOL_REGEX]",
+              "File: 1028_tool_email_extract_exe_interactive_confirm.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_target_dir",
+        "type": "string",
+        "value": "C:\\Work\\IncomingInvoices"
+      },
+      {
+        "id": 2,
+        "name": "found_files",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          1
+        ],
+        "value": [
+          "C:\\Work\\IncomingInvoices\\inv_202612.pdf"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "512000"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "1024"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "[PDF_INV] Archive Ready"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 9,
+        "name": "run_timestamp",
+        "type": "string",
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "date_now",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "output_variable",
+            "variable": 9
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "date_format",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "format"
+          },
+          {
+            "key": "input",
+            "variable": 9
+          },
+          {
+            "key": "format",
+            "type": "string",
+            "value": "yyyy-MM-dd HH:mm:ss"
+          },
+          {
+            "key": "output_variable",
+            "variable": 9
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "folder_create",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "folder_path",
+            "type": "string",
+            "value": "C:\\Work\\IncomingInvoices"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "path_info",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "type": "string",
+            "value": "C:\\Work\\IncomingInvoices\\inv_202612.pdf"
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "size"
+          },
+          {
+            "key": "output_variable",
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "string_concat",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "value_1",
+            "variable": 9
+          },
+          {
+            "key": "value_2",
+            "type": "string",
+            "value": " [PDF_INV] OK"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "file_append",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        },
+        "params": [
+          {
+            "key": "output_file_path",
+            "type": "string",
+            "value": "C:\\Logs\\file_audit.log"
+          },
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          },
+          {
+            "key": "encoding",
+            "type": "string",
+            "value": "utf-8"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 1325.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1500.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 16,
+        "to": 17
+      },
+      {
+        "id": 107,
+        "from": 17,
+        "to": 18
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0156 [PDF_INV]\nFile: 0156_file_invoice_pdf_audit_timestamped_audit.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0156 [PDF_INV]",
+              "File: 0156_file_invoice_pdf_audit_timestamped_audit.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

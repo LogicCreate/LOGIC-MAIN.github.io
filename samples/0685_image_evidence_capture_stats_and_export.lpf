@@ -1,0 +1,359 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_image_path",
+        "type": "string",
+        "value": "C:\\Evidence\\screen_raw.png"
+      },
+      {
+        "id": 2,
+        "name": "tags_arr",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          1
+        ],
+        "value": [
+          "AUDIT:20261213-OK"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "1280"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "320"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": "AUDIT:20261213-OK"
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 7,
+        "name": "work_img",
+        "type": "image",
+        "value": ""
+      },
+      {
+        "id": 8,
+        "name": "qr_img",
+        "type": "image",
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "image_create",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        },
+        "params": [
+          {
+            "key": "width",
+            "type": "number",
+            "value": "1280"
+          },
+          {
+            "key": "height",
+            "type": "number",
+            "value": "720"
+          },
+          {
+            "key": "output_variable",
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "type": "image_qr_encode",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "type": "string",
+            "value": "AUDIT:20261213-OK"
+          },
+          {
+            "key": "output_variable",
+            "variable": 8
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "image_composite",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "image",
+            "variable": 7
+          },
+          {
+            "key": "overlay_image",
+            "variable": 8
+          },
+          {
+            "key": "x",
+            "type": "number",
+            "value": "24"
+          },
+          {
+            "key": "y",
+            "type": "number",
+            "value": "24"
+          },
+          {
+            "key": "opacity",
+            "type": "number",
+            "value": "95"
+          },
+          {
+            "key": "output_variable",
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "image_draw_text",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "image",
+            "variable": 7
+          },
+          {
+            "key": "input",
+            "type": "string",
+            "value": "EVIDENCE OK"
+          },
+          {
+            "key": "x",
+            "type": "number",
+            "value": "24"
+          },
+          {
+            "key": "y",
+            "type": "number",
+            "value": "672"
+          },
+          {
+            "key": "font_size",
+            "type": "number",
+            "value": "22"
+          },
+          {
+            "key": "color",
+            "type": "color",
+            "value": "#10B981"
+          },
+          {
+            "key": "font_name",
+            "type": "string",
+            "value": "Segoe UI"
+          },
+          {
+            "key": "output_variable",
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "image_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input_file_path",
+            "type": "string",
+            "value": "C:\\Evidence\\screen_annotated.png"
+          },
+          {
+            "key": "variable",
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "image_flood_fill",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        },
+        "params": [
+          {
+            "key": "image",
+            "variable": 7
+          },
+          {
+            "key": "action_mode",
+            "type": "string",
+            "value": "border_fill"
+          },
+          {
+            "key": "x",
+            "type": "number",
+            "value": "0"
+          },
+          {
+            "key": "y",
+            "type": "number",
+            "value": "0"
+          },
+          {
+            "key": "color",
+            "type": "color",
+            "value": "#FFFFFF"
+          },
+          {
+            "key": "tolerance",
+            "type": "number",
+            "value": "15"
+          },
+          {
+            "key": "output_variable",
+            "variable": 7
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 1325.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1500.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      },
+      {
+        "id": 106,
+        "from": 16,
+        "to": 17
+      },
+      {
+        "id": 107,
+        "from": 17,
+        "to": 18
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0685 [IMG_EVID]\nFile: 0685_image_evidence_capture_stats_and_export.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0685 [IMG_EVID]",
+              "File: 0685_image_evidence_capture_stats_and_export.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}

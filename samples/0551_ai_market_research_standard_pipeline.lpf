@@ -1,0 +1,252 @@
+{
+  "lpf_version": 2,
+  "version": "0.0.0.110",
+  "position": {
+    "x": 350.0,
+    "y": 300.0
+  },
+  "zoom": 1.0,
+  "objects": {
+    "variables": [
+      {
+        "id": 1,
+        "name": "in_source_doc",
+        "type": "string",
+        "value": "定型転記・集計の自動化により月間120時間の工数削減と転記ミスゼロを達成。"
+      },
+      {
+        "id": 2,
+        "name": "chunks_arr",
+        "type": "string",
+        "is_array": true,
+        "shape": [
+          1
+        ],
+        "value": [
+          "定型転記・集計の自動化により月間120時間の工数削減と転記ミスゼロを達成。"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "metric_val",
+        "type": "number",
+        "value": "37"
+      },
+      {
+        "id": 4,
+        "name": "threshold_val",
+        "type": "number",
+        "value": "10"
+      },
+      {
+        "id": 5,
+        "name": "status_msg",
+        "type": "string",
+        "value": ""
+      },
+      {
+        "id": 6,
+        "name": "ok_flag",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "id": 7,
+        "name": "ai_api_key",
+        "type": "string",
+        "secret": true,
+        "value": ""
+      },
+      {
+        "id": 8,
+        "name": "ref_image",
+        "type": "image",
+        "value": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": 10,
+        "type": "start",
+        "position": {
+          "x": 350.0,
+          "y": 100.0
+        }
+      },
+      {
+        "id": 11,
+        "type": "output_clear",
+        "position": {
+          "x": 350.0,
+          "y": 275.0
+        }
+      },
+      {
+        "id": 12,
+        "type": "string_length",
+        "position": {
+          "x": 350.0,
+          "y": 450.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 1
+          },
+          {
+            "key": "output_variable",
+            "variable": 3
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "type": "ai_perplexity",
+        "position": {
+          "x": 350.0,
+          "y": 625.0
+        },
+        "params": [
+          {
+            "key": "model",
+            "type": "string",
+            "value": "sonar"
+          },
+          {
+            "key": "api_key",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "system_prompt",
+            "type": "string",
+            "value": "最新の業務自動化・デスクトップRPA導入効果について経営層向け3行ブリーフィングを作成してください。"
+          },
+          {
+            "key": "user_prompt",
+            "variable": 1
+          },
+          {
+            "key": "assistant_prompt",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "type": "ai_deepl",
+        "position": {
+          "x": 350.0,
+          "y": 800.0
+        },
+        "params": [
+          {
+            "key": "api_key",
+            "type": "string",
+            "value": ""
+          },
+          {
+            "key": "text",
+            "variable": 5
+          },
+          {
+            "key": "target_language",
+            "type": "string",
+            "value": "KO"
+          },
+          {
+            "key": "output_variable",
+            "variable": 5
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "type": "output_write",
+        "position": {
+          "x": 350.0,
+          "y": 975.0
+        },
+        "params": [
+          {
+            "key": "input",
+            "variable": 5
+          },
+          {
+            "key": "append_newline",
+            "type": "bool",
+            "value": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "type": "end",
+        "position": {
+          "x": 350.0,
+          "y": 1150.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": 100,
+        "from": 10,
+        "to": 11
+      },
+      {
+        "id": 101,
+        "from": 11,
+        "to": 12
+      },
+      {
+        "id": 102,
+        "from": 12,
+        "to": 13
+      },
+      {
+        "id": 103,
+        "from": 13,
+        "to": 14
+      },
+      {
+        "id": 104,
+        "from": 14,
+        "to": 15
+      },
+      {
+        "id": 105,
+        "from": 15,
+        "to": 16
+      }
+    ],
+    "comments": [
+      {
+        "id": 500,
+        "position": {
+          "x": 25.0,
+          "y": 100.0
+        },
+        "width": 275.0,
+        "height": 125.0,
+        "text": "Sample #0551 [AI_RESEARCH]\nFile: 0551_ai_market_research_standard_pipeline.lpf\nPress F5 to run or Ctrl+Shift+B to build a standalone .exe.",
+        "params": [
+          {
+            "type": "string",
+            "lines": [
+              "Sample #0551 [AI_RESEARCH]",
+              "File: 0551_ai_market_research_standard_pipeline.lpf",
+              "Press F5 to run or Ctrl+Shift+B to build a standalone .exe."
+            ],
+            "eol": "\n"
+          }
+        ]
+      }
+    ]
+  }
+}
