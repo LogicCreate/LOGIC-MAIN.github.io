@@ -82,7 +82,7 @@
       },
       {
         "id": 11,
-        "type": "outputclear",
+        "type": "output_clear",
         "position": {
           "x": 350.0,
           "y": 225.0
@@ -90,7 +90,7 @@
       },
       {
         "id": 12,
-        "type": "arraysize",
+        "type": "array_size",
         "position": {
           "x": 350.0,
           "y": 375.0
@@ -147,7 +147,7 @@
       },
       {
         "id": 15,
-        "type": "arrayget",
+        "type": "array_get",
         "position": {
           "x": 350.0,
           "y": 850.0
@@ -167,7 +167,7 @@
       },
       {
         "id": 16,
-        "type": "arrayget",
+        "type": "array_get",
         "position": {
           "x": 350.0,
           "y": 1000.0
@@ -187,7 +187,7 @@
       },
       {
         "id": 17,
-        "type": "arrayget",
+        "type": "array_get",
         "position": {
           "x": 350.0,
           "y": 1150.0
@@ -207,7 +207,7 @@
       },
       {
         "id": 18,
-        "type": "addstring",
+        "type": "string_concat",
         "position": {
           "x": 350.0,
           "y": 1300.0
@@ -227,7 +227,7 @@
       },
       {
         "id": 19,
-        "type": "addstring",
+        "type": "string_concat",
         "position": {
           "x": 350.0,
           "y": 1450.0
@@ -246,7 +246,7 @@
       },
       {
         "id": 20,
-        "type": "output",
+        "type": "output_write",
         "position": {
           "x": 350.0,
           "y": 1600.0
@@ -276,7 +276,7 @@
       },
       {
         "id": 22,
-        "type": "output",
+        "type": "output_write",
         "position": {
           "x": 650.0,
           "y": 850.0

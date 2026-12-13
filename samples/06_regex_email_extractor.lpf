@@ -47,7 +47,7 @@
       },
       {
         "id": 11,
-        "type": "stringtrim",
+        "type": "string_trim",
         "position": {
           "x": 350.0,
           "y": 275.0
@@ -67,7 +67,7 @@
       },
       {
         "id": 12,
-        "type": "regex",
+        "type": "string_regex",
         "position": {
           "x": 350.0,
           "y": 450.0
@@ -99,7 +99,7 @@
       },
       {
         "id": 13,
-        "type": "arrayjoin",
+        "type": "array_join",
         "position": {
           "x": 350.0,
           "y": 625.0
@@ -119,7 +119,7 @@
       },
       {
         "id": 14,
-        "type": "output",
+        "type": "output_write",
         "position": {
           "x": 350.0,
           "y": 800.0

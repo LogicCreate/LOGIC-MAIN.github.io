@@ -69,7 +69,7 @@
       },
       {
         "id": 13,
-        "type": "isprime",
+        "type": "is_prime",
         "position": {
           "x": 350.0,
           "y": 625.0
@@ -106,7 +106,7 @@
       },
       {
         "id": 15,
-        "type": "output",
+        "type": "output_write",
         "position": {
           "x": 350.0,
           "y": 975.0

@@ -31,7 +31,7 @@
       },
       {
         "id": 11,
-        "type": "jsonset",
+        "type": "json_set",
         "position": {
           "x": 350.0,
           "y": 275.0
@@ -55,7 +55,7 @@
       },
       {
         "id": 12,
-        "type": "jsonget",
+        "type": "json_get",
         "position": {
           "x": 350.0,
           "y": 450.0
@@ -75,7 +75,7 @@
       },
       {
         "id": 13,
-        "type": "output",
+        "type": "output_write",
         "position": {
           "x": 350.0,
           "y": 625.0

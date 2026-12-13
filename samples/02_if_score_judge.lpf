@@ -86,7 +86,7 @@
       },
       {
         "id": 14,
-        "type": "output",
+        "type": "output_write",
         "position": {
           "x": 350.0,
           "y": 625.0
