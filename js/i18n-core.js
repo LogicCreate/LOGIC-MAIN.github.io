@@ -109,7 +109,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=113';
+      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=114';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -129,7 +129,7 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=113';
+      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=114';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
@@ -149,7 +149,7 @@
     pendingFaqCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=113';
+      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=114';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadFaqLocale('en', callback);
@@ -338,6 +338,119 @@
     }
   }
 
+  var PROMO_CHAPTER_STARTS = [2.2, 12.0, 23.0, 33.0, 42.0, 50.0];
+  var activePromoChapter = 0;
+
+  function formatSecMMSS(sec) {
+    var s = Math.max(0, Math.floor(sec || 0));
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' + r : r);
+  }
+
+  function chapterIndexForTime(t) {
+    var idx = 0;
+    for (var i = 0; i < PROMO_CHAPTER_STARTS.length; i++) {
+      if (t >= PROMO_CHAPTER_STARTS[i] - 0.15) idx = i;
+    }
+    return idx;
+  }
+
+  function updatePromoLiveChapterUI(chIdx) {
+    if (!activeLocale || !activeLocale.home || !activeLocale.home.promo) return;
+    var pr = activeLocale.home.promo;
+    var chs = pr.chapters || [];
+    if (!chs.length) return;
+    var safeIdx = Math.max(0, Math.min(chs.length - 1, chIdx));
+    activePromoChapter = safeIdx;
+    var item = chs[safeIdx];
+    setText('vid-live-time', item[0]);
+    setText('vid-live-title', item[1]);
+    setText('vid-live-desc', item[2]);
+
+    var tabsWrap = document.getElementById('vid-chapter-tabs');
+    if (tabsWrap) {
+      var btns = tabsWrap.querySelectorAll('.promo-ch-btn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle('active', i === safeIdx);
+      }
+    }
+  }
+
+  function syncPromoSoundLabel() {
+    if (!activeLocale || !activeLocale.home || !activeLocale.home.promo) return;
+    var pr = activeLocale.home.promo;
+    var vid = document.getElementById('lp-promo-video');
+    var isMuted = !vid || vid.muted;
+    setText('vid-icon-sound', isMuted ? '🔇' : '🔊');
+    setText('vid-lbl-sound', isMuted ? pr.unmute : pr.mute);
+  }
+
+  function renderPromoVideoSection(loc) {
+    var h = loc.home;
+    var pr = h && h.promo;
+    if (!pr) return;
+
+    setText('hero-btn-explore', pr.btn_hero || h.btn_explore);
+    setText('vid-badge', pr.badge);
+    setText('vid-h2', pr.h2);
+    setText('vid-p', pr.p);
+    setText('vid-lbl-replay', pr.replay);
+    syncPromoSoundLabel();
+
+    var vid = document.getElementById('lp-promo-video');
+    if (vid) {
+      var targetTag = (loc.code === 'ja') ? 'ja' : 'en';
+      var wantSrc = 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=114';
+      var wantPoster = 'assets/video/poster_' + targetTag + '.webp?v=114';
+      if (vid.getAttribute('data-vid-lang') !== targetTag) {
+        var prevTime = vid.currentTime || 0;
+        var wasPaused = vid.paused;
+        vid.setAttribute('data-vid-lang', targetTag);
+        vid.setAttribute('poster', wantPoster);
+        vid.setAttribute('src', wantSrc);
+        try {
+          vid.load();
+          if (prevTime > 0.5) {
+            vid.addEventListener('loadedmetadata', function onMeta() {
+              vid.removeEventListener('loadedmetadata', onMeta);
+              try { vid.currentTime = Math.min(prevTime, (vid.duration || 60) - 0.2); } catch (eSeek) {}
+              if (!wasPaused) { var p1 = vid.play(); if (p1 && p1.catch) p1.catch(function () {}); }
+            });
+          } else if (!wasPaused) {
+            var p2 = vid.play();
+            if (p2 && p2.catch) p2.catch(function () {});
+          }
+        } catch (eVid) {}
+      }
+    }
+
+    var tabsWrap = document.getElementById('vid-chapter-tabs');
+    if (tabsWrap && pr.chapters) {
+      tabsWrap.innerHTML = pr.chapters.map(function (ch, idx) {
+        return (
+          '<button type="button" class="promo-ch-btn' + (idx === activePromoChapter ? ' active' : '') + '" data-promo-ch="' + idx + '">' +
+            '<span class="promo-ch-time ltr-token">' + esc(ch[0]) + '</span>' +
+            '<bdi>' + esc(ch[1]) + '</bdi>' +
+          '</button>'
+        );
+      }).join('');
+    }
+    updatePromoLiveChapterUI(activePromoChapter);
+  }
+
+  window.focusPromoTour = function () {
+    var vid = document.getElementById('lp-promo-video');
+    if (vid) {
+      try {
+        if (vid.paused) {
+          var p = vid.play();
+          if (p && p.catch) p.catch(function () {});
+        }
+      } catch (e) {}
+    }
+  };
+
   function renderHomePage(loc) {
     document.title = loc.meta.home_title;
     var md = document.querySelector('meta[name="description"]');
@@ -347,7 +460,9 @@
     setText('hero-lead', h.hero_lead);
     setText('hero-btn-store', h.btn_store);
     setText('hero-btn-guide', h.btn_guide);
-    setText('hero-btn-explore', h.btn_explore);
+    setText('hero-btn-explore', (h.promo && h.promo.btn_hero) ? h.promo.btn_hero : h.btn_explore);
+
+    renderPromoVideoSection(loc);
 
     setText('m1-val', h.m1_val); setText('m1-lbl', h.m1_lbl);
     setText('m2-val', h.m2_val); setText('m2-lbl', h.m2_lbl);
@@ -1238,6 +1353,94 @@
           var nextCat = parseInt(fqCatBtn.getAttribute('data-fq-cat'), 10);
           activeFaqCat = isNaN(nextCat) ? -1 : nextCat;
           renderFaqAndGlossary(activeLocale, activeFaqLocale);
+        }
+      });
+    }
+
+    var promoSec = document.getElementById('tour');
+    var promoVid = document.getElementById('lp-promo-video');
+    if (promoSec && promoVid) {
+      var syncPlayBtn = function () {
+        setText('vid-icon-play', promoVid.paused ? '▶' : '❚❚');
+      };
+      promoVid.addEventListener('play', syncPlayBtn);
+      promoVid.addEventListener('pause', syncPlayBtn);
+      promoVid.addEventListener('click', function () {
+        if (promoVid.paused) { var p = promoVid.play(); if (p && p.catch) p.catch(function () {}); }
+        else promoVid.pause();
+      });
+      promoVid.addEventListener('timeupdate', function () {
+        var cur = promoVid.currentTime || 0;
+        var dur = promoVid.duration || 60;
+        setText('vid-time-label', formatSecMMSS(cur) + ' / ' + formatSecMMSS(dur));
+        var fill = document.getElementById('vid-progress-fill');
+        if (fill && dur > 0) {
+          fill.style.width = Math.min(100, Math.max(0, (cur / dur) * 100)).toFixed(2) + '%';
+        }
+        var nextCh = chapterIndexForTime(cur);
+        if (nextCh !== activePromoChapter) {
+          updatePromoLiveChapterUI(nextCh);
+        }
+      });
+
+      var btnPlay = document.getElementById('vid-btn-play');
+      if (btnPlay) {
+        btnPlay.addEventListener('click', function () {
+          if (promoVid.paused) { var p = promoVid.play(); if (p && p.catch) p.catch(function () {}); }
+          else promoVid.pause();
+        });
+      }
+      var btnSound = document.getElementById('vid-btn-sound');
+      if (btnSound) {
+        btnSound.addEventListener('click', function () {
+          promoVid.muted = !promoVid.muted;
+          if (!promoVid.muted && promoVid.paused) {
+            var p = promoVid.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+          syncPromoSoundLabel();
+        });
+      }
+      var btnReplay = document.getElementById('vid-btn-replay');
+      if (btnReplay) {
+        btnReplay.addEventListener('click', function () {
+          try { promoVid.currentTime = 0; } catch (e) {}
+          updatePromoLiveChapterUI(0);
+          var p = promoVid.play();
+          if (p && p.catch) p.catch(function () {});
+        });
+      }
+      var btnFs = document.getElementById('vid-btn-fs');
+      if (btnFs) {
+        btnFs.addEventListener('click', function () {
+          if (promoVid.requestFullscreen) promoVid.requestFullscreen();
+          else if (promoVid.webkitRequestFullscreen) promoVid.webkitRequestFullscreen();
+        });
+      }
+      var progTrack = document.getElementById('vid-progress-track');
+      if (progTrack) {
+        progTrack.addEventListener('click', function (ev) {
+          var rect = progTrack.getBoundingClientRect();
+          if (rect.width > 0) {
+            var frac = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
+            var dur = promoVid.duration || 60;
+            try { promoVid.currentTime = frac * dur; } catch (e) {}
+            updatePromoLiveChapterUI(chapterIndexForTime(frac * dur));
+          }
+        });
+      }
+      promoSec.addEventListener('click', function (ev) {
+        if (!ev.target) return;
+        var chBtn = ev.target.closest('[data-promo-ch]');
+        if (chBtn) {
+          var chIdx = parseInt(chBtn.getAttribute('data-promo-ch'), 10) || 0;
+          var seekT = PROMO_CHAPTER_STARTS[chIdx] || 0;
+          try { promoVid.currentTime = seekT; } catch (e) {}
+          updatePromoLiveChapterUI(chIdx);
+          if (promoVid.paused) {
+            var p = promoVid.play();
+            if (p && p.catch) p.catch(function () {});
+          }
         }
       });
     }

@@ -1683,3 +1683,220 @@ table.lp-table th {
 .fq-gloss-grid .faq-item + .faq-item {
   margin-top: 0;
 }
+
+/* =========================================================
+   Top-Page 60-Second Hands-On Promo Video Theater
+   ========================================================= */
+.promo-tour-section {
+  padding-top: 56px;
+  padding-bottom: 24px;
+}
+
+.promo-chapter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.promo-ch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.promo-ch-btn:hover {
+  border-color: var(--ms-blue);
+  color: var(--ms-blue);
+}
+
+.promo-ch-btn.active {
+  background: var(--ms-blue);
+  border-color: var(--ms-blue);
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(0, 103, 192, 0.22);
+}
+
+.promo-ch-time {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--bg-muted);
+  color: var(--text-main);
+}
+
+.promo-ch-btn.active .promo-ch-time {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.promo-theater-card {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0b101b;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  box-shadow: var(--shadow-window);
+}
+
+.promo-video-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0b101b;
+}
+
+.promo-video-el {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.promo-controls-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #131b2b;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  color: #e2e8f0;
+  direction: ltr;
+}
+
+.promo-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(30, 41, 59, 0.85);
+  color: #f8fafc;
+  font-size: 0.9rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.promo-ctrl-btn:hover {
+  background: #0067c0;
+  border-color: #38bdf8;
+}
+
+.promo-time-label {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.promo-progress-track {
+  position: relative;
+  flex: 1;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.24);
+  cursor: pointer;
+  overflow: hidden;
+  min-width: 60px;
+}
+
+.promo-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0078d4, #38bdf8);
+  transition: width 0.08s linear;
+}
+
+.promo-ctrl-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  background: rgba(3, 105, 161, 0.85);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.15s ease;
+}
+
+.promo-ctrl-pill:hover {
+  background: #0284c7;
+}
+
+.promo-ctrl-pill.secondary {
+  border-color: rgba(148, 163, 184, 0.28);
+  background: rgba(30, 41, 59, 0.85);
+  color: #e2e8f0;
+}
+
+.promo-ctrl-pill.secondary:hover {
+  background: rgba(51, 65, 85, 0.95);
+}
+
+.promo-live-caption {
+  padding: 12px 18px;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-light);
+  color: var(--text-sub);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.promo-live-step {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: var(--ms-blue-soft);
+  color: var(--ms-blue);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.promo-live-caption strong {
+  color: var(--text-main);
+  font-weight: 650;
+}
+
+.promo-live-sep {
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .promo-controls-bar {
+    flex-wrap: wrap;
+    padding: 9px 12px;
+  }
+  .promo-progress-track {
+    order: -1;
+    flex-basis: 100%;
+    margin-bottom: 4px;
+  }
+}

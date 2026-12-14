@@ -13,7 +13,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="css/site.css?v=113">
+  <link rel="stylesheet" href="css/site.css?v=114">
   <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
 </head>
 <body data-page="home">
@@ -81,7 +81,12 @@
         </svg>
         <span id="hero-btn-guide">Read Getting Started &amp; Full Guide</span>
       </a>
-      <a class="btn-secondary" href="#showcase" id="hero-btn-explore">Explore Interface</a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Watch 60s Product Tour</span>
+      </a>
     </div>
 
     <div class="metrics-bar">
@@ -104,6 +109,63 @@
     </div>
   </div>
 </header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">60-Second Hands-On Product Tour</span>
+    <h2 id="vid-h2">See LogicPad in Action in 60 Seconds</h2>
+    <p id="vid-p">Experience real step-by-step workflow building—from visual node search, AI Chat generation, and 0 ms live execution to the Excel-style 2D array grid, self-healing RPA, and single-file .exe export.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        src="assets/video/logicpad_promo_en.mp4?v=114"
+        poster="assets/video/poster_en.webp?v=114"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      ></video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 1:00</span>
+
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Sound ON</span>
+      </button>
+
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Replay</span>
+      </button>
+
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:02</span>
+      <strong id="vid-live-title">1. Visual Nodes</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Search 'csv' in the left Node Browser and drop standard nodes onto the grid—connecting Read CSV → If Branch → Write Excel Range visually.</span>
+    </div>
+  </div>
+</section>
 
 <section class="page-section" id="showcase">
   <div class="section-header">
@@ -204,7 +266,7 @@
   </div>
 </footer>
 
-<script src="js/lang-manifest.js?v=113"></script>
-<script src="js/i18n-core.js?v=113"></script>
+<script src="js/lang-manifest.js?v=114"></script>
+<script src="js/i18n-core.js?v=114"></script>
 </body>
 </html>
