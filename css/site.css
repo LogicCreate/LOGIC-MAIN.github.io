@@ -1641,3 +1641,45 @@ table.lp-table th {
   .smp-1050-card { padding: 14px; }
   .smp-detail-sec { padding: 12px; }
 }
+
+/* =========================================================
+   120-FAQ & 120-Glossary Interactive Explorer
+   ========================================================= */
+.fq-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-bottom: 16px;
+}
+
+.fq-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 6px;
+}
+
+.fq-id-badge {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--ms-blue);
+  color: #ffffff;
+  padding: 1px 8px;
+  border-radius: 5px;
+}
+
+.fq-id-badge.gloss {
+  background: var(--lp-emerald);
+}
+
+.fq-gloss-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 12px;
+}
+
+.fq-gloss-grid .faq-item + .faq-item {
+  margin-top: 0;
+}

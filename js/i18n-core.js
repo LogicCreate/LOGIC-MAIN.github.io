@@ -2,8 +2,10 @@
 (function () {
   window.__LP_LOCALES = window.__LP_LOCALES || {};
   window.__LP_SAMPLE_LOCALES = window.__LP_SAMPLE_LOCALES || {};
+  window.__LP_FAQ_LOCALES = window.__LP_FAQ_LOCALES || {};
   var pendingCallbacks = {};
   var pendingSampleCallbacks = {};
+  var pendingFaqCallbacks = {};
 
   window.__LP_REGISTER_LOCALE = function (code, payload) {
     window.__LP_LOCALES[code] = payload;
@@ -18,6 +20,15 @@
     window.__LP_SAMPLE_LOCALES[code] = payload;
     var cbs = pendingSampleCallbacks[code] || [];
     delete pendingSampleCallbacks[code];
+    for (var i = 0; i < cbs.length; i++) {
+      try { cbs[i](payload); } catch (err) { console.error(err); }
+    }
+  };
+
+  window.__LP_REGISTER_FAQ_LOCALE = function (code, payload) {
+    window.__LP_FAQ_LOCALES[code] = payload;
+    var cbs = pendingFaqCallbacks[code] || [];
+    delete pendingFaqCallbacks[code];
     for (var i = 0; i < cbs.length; i++) {
       try { cbs[i](payload); } catch (err) { console.error(err); }
     }
@@ -98,7 +109,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=111';
+      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=113';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -118,10 +129,30 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=111';
+      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=113';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
+      };
+      document.head.appendChild(sc);
+    }
+  }
+
+  function loadFaqLocale(code, callback) {
+    var target = resolveLangCode(code) || 'en';
+    if (window.__LP_FAQ_LOCALES[target]) {
+      callback(window.__LP_FAQ_LOCALES[target]);
+      return;
+    }
+    var firstWaiter = !pendingFaqCallbacks[target];
+    pendingFaqCallbacks[target] = pendingFaqCallbacks[target] || [];
+    pendingFaqCallbacks[target].push(callback);
+    if (firstWaiter) {
+      var sc = document.createElement('script');
+      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=113';
+      sc.async = true;
+      sc.onerror = function () {
+        if (target !== 'en') loadFaqLocale('en', callback);
       };
       document.head.appendChild(sc);
     }
@@ -131,11 +162,14 @@
   var activeLangCode = 'en';
   var activeLocale = null;
   var activeSampleLocale = null;
+  var activeFaqLocale = null;
   var homeSlideIdx = 1;
   var activeCategoryFilter = '';
   var activeNodeQuery = '';
   var activeCheatTab = 0;
   var activeFaqTab = 'faq';
+  var activeFaqCat = -1;
+  var activeFaqQuery = '';
   var activeSampleCat = -1;
   var activeSampleLvl = 0;
   var activeSampleQuery = '';
@@ -485,28 +519,103 @@
     }
   }
 
-  function renderFaqAndGlossary(loc) {
+  function renderFaqAndGlossary(loc, floc) {
     var fq = loc.guide.faq;
-    setText('fq-h2', fq.h2);
-    var tabsEl = document.getElementById('fq-tabs');
-    if (tabsEl) {
-      tabsEl.innerHTML =
-        '<button type="button" class="tab-btn' + (activeFaqTab === 'faq' ? ' active' : '') + '" data-fq="faq">' + esc(fq.q_tab) + '</button>' +
-        '<button type="button" class="tab-btn' + (activeFaqTab === 'glossary' ? ' active' : '') + '" data-fq="glossary">' + esc(fq.g_tab) + '</button>';
-      var btns = tabsEl.querySelectorAll('[data-fq]');
-      for (var i = 0; i < btns.length; i++) {
-        btns[i].addEventListener('click', function () {
-          activeFaqTab = this.getAttribute('data-fq');
-          renderFaqAndGlossary(activeLocale);
-        });
+    var isGloss = activeFaqTab === 'glossary';
+
+    if (floc && floc.ui && floc.items && floc.glossary) {
+      var fui = floc.ui;
+      setText('fq-h2', fui.h2);
+      setText('fq-lead', fui.lead);
+
+      var tocFq = document.querySelector('#guide-toc-list a[href="#faq"]');
+      if (tocFq && tocFq.textContent.indexOf('120') === -1) {
+        tocFq.textContent = loc.guide.toc_faq + ' (120+120)';
       }
+
+      var tabsEl = document.getElementById('fq-tabs');
+      if (tabsEl) {
+        tabsEl.innerHTML =
+          '<button type="button" class="tab-btn' + (!isGloss ? ' active' : '') + '" data-fq="faq">' + esc(fui.q_tab) + '</button>' +
+          '<button type="button" class="tab-btn' + (isGloss ? ' active' : '') + '" data-fq="glossary">' + esc(fui.g_tab) + '</button>';
+      }
+
+      var ctrlWrap = document.getElementById('fq-controls');
+      if (ctrlWrap) ctrlWrap.style.display = 'flex';
+      var fqSearch = document.getElementById('fq-search-input');
+      if (fqSearch) fqSearch.placeholder = fui.search_ph;
+
+      var cats = isGloss ? (floc.g_cats || []) : (floc.q_cats || []);
+      var rawList = isGloss ? (floc.glossary || []) : (floc.items || []);
+      if (activeFaqCat >= cats.length) activeFaqCat = -1;
+
+      var catCounts = [];
+      for (var ci = 0; ci < cats.length; ci++) catCounts.push(0);
+      for (var ri = 0; ri < rawList.length; ri++) {
+        var cIdx = rawList[ri][0];
+        if (cIdx >= 0 && cIdx < catCounts.length) catCounts[cIdx]++;
+      }
+
+      var pillsEl = document.getElementById('fq-cat-pills');
+      if (pillsEl) {
+        var pHtml = '<button type="button" class="cat-pill' + (activeFaqCat === -1 ? ' active' : '') + '" data-fq-cat="-1"><bdi>' + esc(fui.all_cat) + '</bdi> <span class="ltr-token">(' + rawList.length + ')</span></button>';
+        for (var cj = 0; cj < cats.length; cj++) {
+          pHtml += '<button type="button" class="cat-pill' + (activeFaqCat === cj ? ' active' : '') + '" data-fq-cat="' + cj + '"><bdi>' + esc(cats[cj]) + '</bdi> <span class="ltr-token">(' + catCounts[cj] + ')</span></button>';
+        }
+        pillsEl.innerHTML = pHtml;
+      }
+
+      var q = activeFaqQuery.trim().toLowerCase();
+      var cards = [];
+      for (var idx = 0; idx < rawList.length; idx++) {
+        var entry = rawList[idx]; // [catIdx, qOrTerm, aOrDef]
+        var eCat = entry[0];
+        if (activeFaqCat !== -1 && eCat !== activeFaqCat) continue;
+        var idBadge = (isGloss ? 'G' : 'Q') + ('000' + (idx + 1)).slice(-3);
+        var catTitle = cats[eCat] || '';
+        if (q) {
+          var hay = (idBadge + ' ' + catTitle + ' ' + entry[1] + ' ' + entry[2]).toLowerCase();
+          if (hay.indexOf(q) === -1) continue;
+        }
+        cards.push(
+          '<div class="faq-item">' +
+            '<div class="fq-card-meta">' +
+              '<span class="fq-id-badge ltr-token' + (isGloss ? ' gloss' : '') + '">' + idBadge + '</span>' +
+              '<button type="button" class="smp-cat-badge" data-fq-cat="' + eCat + '">' + esc(catTitle) + '</button>' +
+            '</div>' +
+            '<p class="faq-q">' + fmtCode(entry[1]) + '</p>' +
+            '<p class="faq-a">' + fmtCode(entry[2]) + '</p>' +
+          '</div>'
+        );
+      }
+
+      setText('fq-showing-count', (isGloss ? fui.showing_g : fui.showing_q) + ' ' + cards.length + ' / ' + rawList.length);
+      var bodyEl = document.getElementById('fq-body');
+      if (bodyEl) {
+        bodyEl.innerHTML = isGloss
+          ? ('<div class="fq-gloss-grid">' + cards.join('') + '</div>')
+          : cards.join('');
+      }
+      return;
+    }
+
+    // Fallback before i18n/faq/<code>.js finishes loading
+    setText('fq-h2', fq.h2);
+    setText('fq-lead', '');
+    var ctrlFallback = document.getElementById('fq-controls');
+    if (ctrlFallback) ctrlFallback.style.display = 'none';
+    var tabsFallback = document.getElementById('fq-tabs');
+    if (tabsFallback) {
+      tabsFallback.innerHTML =
+        '<button type="button" class="tab-btn' + (!isGloss ? ' active' : '') + '" data-fq="faq">' + esc(fq.q_tab) + '</button>' +
+        '<button type="button" class="tab-btn' + (isGloss ? ' active' : '') + '" data-fq="glossary">' + esc(fq.g_tab) + '</button>';
     }
     var body = document.getElementById('fq-body');
     if (!body) return;
-    var list = activeFaqTab === 'glossary' ? fq.glossary : fq.items;
+    var list = isGloss ? fq.glossary : fq.items;
     body.innerHTML = list.map(function (item, idx) {
       var qTxt = String(item[0] || '');
-      var prefix = (activeFaqTab === 'faq' && !/^(Q?\d+[\.\:：])/i.test(qTxt)) ? ((idx + 1) + '. ') : '';
+      var prefix = (!isGloss && !/^(Q?\d+[\.\:：])/i.test(qTxt)) ? ((idx + 1) + '. ') : '';
       return '<div class="faq-item"><p class="faq-q">' + esc(prefix + qTxt) + '</p><p class="faq-a">' + esc(item[1]) + '</p></div>';
     }).join('');
   }
@@ -630,8 +739,13 @@
       renderSamples1050(loc, sloc);
     });
 
-    // FAQ & Glossary
-    renderFaqAndGlossary(loc);
+    // FAQ & Glossary (120 FAQs + 120 Glossary Terms)
+    renderFaqAndGlossary(loc, (activeFaqLocale && activeLangCode === reqLang) ? activeFaqLocale : null);
+    loadFaqLocale(reqLang, function (floc) {
+      if (activeLangCode !== reqLang) return;
+      activeFaqLocale = floc;
+      renderFaqAndGlossary(loc, floc);
+    });
   }
 
   function buildNodeLookup(loc) {
@@ -1093,6 +1207,37 @@
               smpWrap.scrollIntoView({ behavior: 'smooth' });
             }
           }
+        }
+      });
+    }
+
+    var fqSearchInput = document.getElementById('fq-search-input');
+    if (fqSearchInput) {
+      fqSearchInput.addEventListener('input', function () {
+        activeFaqQuery = this.value || '';
+        if (activeLocale) renderFaqAndGlossary(activeLocale, activeFaqLocale);
+      });
+    }
+
+    var fqSec = document.getElementById('faq');
+    if (fqSec) {
+      fqSec.addEventListener('click', function (ev) {
+        if (!ev.target || !activeLocale) return;
+        var tabBtn = ev.target.closest('[data-fq]');
+        if (tabBtn) {
+          var nextTab = tabBtn.getAttribute('data-fq') || 'faq';
+          if (nextTab !== activeFaqTab) {
+            activeFaqTab = nextTab;
+            activeFaqCat = -1;
+          }
+          renderFaqAndGlossary(activeLocale, activeFaqLocale);
+          return;
+        }
+        var fqCatBtn = ev.target.closest('[data-fq-cat]');
+        if (fqCatBtn) {
+          var nextCat = parseInt(fqCatBtn.getAttribute('data-fq-cat'), 10);
+          activeFaqCat = isNaN(nextCat) ? -1 : nextCat;
+          renderFaqAndGlossary(activeLocale, activeFaqLocale);
         }
       });
     }
