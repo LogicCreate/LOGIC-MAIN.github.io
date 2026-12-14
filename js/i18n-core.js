@@ -109,7 +109,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=114';
+      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=115';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -129,7 +129,7 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=114';
+      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=115';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
@@ -149,7 +149,7 @@
     pendingFaqCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=114';
+      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=115';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadFaqLocale('en', callback);
@@ -401,8 +401,8 @@
     var vid = document.getElementById('lp-promo-video');
     if (vid) {
       var targetTag = (loc.code === 'ja') ? 'ja' : 'en';
-      var wantSrc = 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=114';
-      var wantPoster = 'assets/video/poster_' + targetTag + '.webp?v=114';
+      var wantSrc = 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=115';
+      var wantPoster = 'assets/video/poster_' + targetTag + '.webp?v=115';
       if (vid.getAttribute('data-vid-lang') !== targetTag) {
         var prevTime = vid.currentTime || 0;
         var wasPaused = vid.paused;
