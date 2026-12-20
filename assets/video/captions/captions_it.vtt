@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Creazione variabili e griglia 2D compatibile con Excel] Partendo da un'area di lavoro pulita in modalità chiara, costruiamo 'SalesReportTool.lpf' dall'inizio alla fine.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Creazione variabili e griglia 2D compatibile con Excel] Fai clic su '+ Nuovo' nelle variabili e digita carattere per carattere i percorsi e la soglia numerica (1000).
+
+3
+00:00:45.283 --> 00:00:50.845
+[Creazione variabili e griglia 2D compatibile con Excel] Fai doppio clic su 'sales_table' per aprire l'editor a griglia 2D compatibile con Microsoft Excel.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Creazione variabili e griglia 2D compatibile con Excel] Modifica le celle con un clic oppure copia e incolla tabelle direttamente da Excel con Ctrl+C / Ctrl+V.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Ricerca nodi, trascinamento, frecce e proprietà] Digita nella ricerca nodi, trascina 'Leggi CSV' sul foglio e collega le variabili nel pannello Proprietà.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Ricerca nodi, trascinamento, frecce e proprietà] Posiziona 'Diramazione condizionale' e digita direttamente il numero '1000' come valore di confronto.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Ricerca nodi, trascinamento, frecce e proprietà] Aggiungi 'Scrivi intervallo Excel' sul ramo TRUE e inserisci il foglio 'Summary' e la cella 'A2'.
+
+8
+00:02:54.615 --> 00:03:40.033
+[Ricerca nodi, trascinamento, frecce e proprietà] Trascina una freccia dalla porta destra della condizione fino a 'Fine' per un collegamento simmetrico.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Esecuzione passo-passo (1x) e velocità massima (0 ms)] Avvia l'esecuzione a velocità 1x per seguire l'evidenziazione blu dei nodi, i log e le variabili in tempo reale.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Esecuzione passo-passo (1x) e velocità massima (0 ms)] Apri il menu velocità accanto a Esegui, seleziona 'Massima (0 ms zero attese)' ed esegui istantaneamente.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Estendere lo stesso flusso con la Chat IA (Ctrl+Space)] Apri la Chat IA (Ctrl+Space) e chiedi di aggiungere un riepilogo ChatGPT e una notifica Slack al flusso.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Estendere lo stesso flusso con la Chat IA (Ctrl+Space)] Senza cancellare il lavoro, l'IA collega i nodi ChatGPT e Slack con note esplicative allo stesso flusso.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Estendere lo stesso flusso con la Chat IA (Ctrl+Space)] Esegui il flusso esteso a 8 nodi per verificare il riepilogo IA e l'invio a Slack tramite TLS 1.3 nativo.
+
+14
+00:05:12.926 --> 00:05:27.507
+[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] Controlla le azioni registrate (Ctrl+Shift+R) nell'anteprima RPA e compilale direttamente nel flusso.
+
+15
+00:05:27.507 --> 00:05:45.293
+[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] I nodi RPA auto-riparanti a 4 livelli mostrano condizioni di attesa completamente tradotte in italiano.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Premi Ctrl+Shift+B per aprire la creazione guidata .exe e seleziona i parametri di input per l'utente.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Digita 'C:\Tools\SalesReportTool.exe'; chiavi API e token sono protetti automaticamente con DPAPI.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Fai clic su Crea per generare un file .exe autonomo eseguibile su qualsiasi PC Windows 10/11.

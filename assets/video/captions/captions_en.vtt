@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Preparing Variables & Excel-Compatible 2D Array Grid] Starting from a clean Light Mode workspace, we build 'SalesReportTool.lpf' continuously from scratch.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Preparing Variables & Excel-Compatible 2D Array Grid] Click '+ New' in the Variables pane and type file paths and our numeric threshold (1000) character by character.
+
+3
+00:00:45.283 --> 00:00:50.845
+[Preparing Variables & Excel-Compatible 2D Array Grid] Double-click 'sales_table' to open the Excel-compatible 2D Array Grid editor.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Preparing Variables & Excel-Compatible 2D Array Grid] Click cells directly to edit values or press Ctrl+C / Ctrl+V to paste spreadsheet rows straight from Excel.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Node Search, Drag Placement, Port Wiring & Properties] Type character by character in Node Search, drag 'Read CSV' onto the canvas, and bind 'csv_path' & 'sales_table'.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Node Search, Drag Placement, Port Wiring & Properties] Drag 'Conditional Branch (If)' onto the flow and type the literal comparison number '1000' directly in Properties.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Node Search, Drag Placement, Port Wiring & Properties] Place 'Write Excel Range' on the TRUE branch and type the target worksheet 'Summary' and start cell 'A2'.
+
+8
+00:02:54.615 --> 00:03:40.033
+[Node Search, Drag Placement, Port Wiring & Properties] After adding Output and End, drag a live arrow from the If node's right port to End for clean symmetric routing.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Standard (1x) Trace vs. Zero-Wait Max (0 ms) Execution] Click Run (1x speed) to trace each node step-by-step with blue highlights, live Output logs, and variable updates.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Standard (1x) Trace vs. Zero-Wait Max (0 ms) Execution] Open the Playback Speed dropdown next to Play, select 'Max (0 ms Zero-Wait)', and run instantaneously.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Open AI Chat (Ctrl+Space) and type a request to extend our current workflow with AI summarization and Slack alerts.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Without clearing our work, AI seamlessly splices ChatGPT + Post to Slack nodes and notes into the same flow.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Run the expanded 8-node pipeline to verify AI executive summary generation and native TLS 1.3 Slack delivery.
+
+14
+00:05:12.926 --> 00:05:27.507
+[Recording & Splicing 4-Layer Self-Healing RPA (Ctrl+Shift+R)] Open recorded actions (Ctrl+Shift+R) in the RPA Preview dialog and click Compile to append UI Automation steps.
+
+15
+00:05:27.507 --> 00:05:45.293
+[Recording & Splicing 4-Layer Self-Healing RPA (Ctrl+Shift+R)] 4-layer self-healing UI Wait & Click nodes join the workflow with fully localized wait conditions in Properties.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Press Ctrl+Shift+B to open the Standalone .exe Builder and check the public input variables for the end-user GUI form.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Type 'C:\Tools\SalesReportTool.exe' and the app title while DPAPI / AES-256-GCM automatically protects API secrets.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Click Build to generate a standalone .exe ready to run on any Windows 10/11 PC without LogicPad installed.

@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Değişkenleri ve Excel Uyumlu 2B Dizi Tablosunu Hazırlama] Temiz bir Açık Mod çalışma alanından başlayarak 'SalesReportTool.lpf' aracını sıfırdan adım adım kuruyoruz.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Değişkenleri ve Excel Uyumlu 2B Dizi Tablosunu Hazırlama] Değişkenler panelinde '+ Yeni'ye tıklayıp dosya yollarını ve sayısal eşiği (1000) harf harf yazıyoruz.
+
+3
+00:00:45.283 --> 00:00:50.845
+[Değişkenleri ve Excel Uyumlu 2B Dizi Tablosunu Hazırlama] Excel uyumlu 2 boyutlu tablo düzenleyicisini açmak için 'sales_table' değişkenine çift tıklıyoruz.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Değişkenleri ve Excel Uyumlu 2B Dizi Tablosunu Hazırlama] Hücrelere tıklayarak değerleri düzenleyin veya Ctrl+C / Ctrl+V ile doğrudan Excel'den tablo yapıştırın.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Düğüm Arama, Sürükleme, Port Bağlantısı ve Özellikler] Düğüm aramada harf harf yazıp 'CSV Oku' düğümünü tuvale sürüklüyor ve Özellikler'den değişkenleri bağlıyoruz.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Düğüm Arama, Sürükleme, Port Bağlantısı ve Özellikler] 'Koşullu Dallanma' düğümünü yerleştirip karşılaştırma alanına doğrudan '1000' sayısını yazıyoruz.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Düğüm Arama, Sürükleme, Port Bağlantısı ve Özellikler] TRUE dalına 'Excel Aralığı Yaz' ekleyip sayfa adını 'Summary' ve başlangıç hücresini 'A2' olarak giriyoruz.
+
+8
+00:02:54.615 --> 00:03:40.033
+[Düğüm Arama, Sürükleme, Port Bağlantısı ve Özellikler] Koşul düğümünün sağ portundan 'Bitiş' düğümüne ok sürükleyerek simetrik bağlantıyı tamamlıyoruz.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Standart Hız (1x) İzleme ve Maksimum Hız (0 ms) Çalıştırma] Çalıştır'a (1x) tıklayarak mavi düğüm vurgularını, çıktı günlüğünü ve değişken güncellemelerini izliyoruz.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Standart Hız (1x) İzleme ve Maksimum Hız (0 ms) Çalıştırma] Oynat düğmesinin sağındaki hız menüsünden 'Maksimum (0 ms Beklemesiz)' seçip anında çalıştırıyoruz.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Mevcut Akışı YZ Sohbet ile Canlı Genişletme (Ctrl+Space)] YZ Sohbet'i (Ctrl+Space) açıp mevcut akışın sonuna ChatGPT özeti ve Slack bildirimi eklemesini yazıyoruz.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Mevcut Akışı YZ Sohbet ile Canlı Genişletme (Ctrl+Space)] Çalışmamızı silmeden, YZ doğrudan aynı akışa ChatGPT, Slack düğümlerini ve açıklama notlarını bağlar.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Mevcut Akışı YZ Sohbet ile Canlı Genişletme (Ctrl+Space)] Genişletilen 8 düğümlü akışı çalıştırarak YZ özetini ve yerel TLS 1.3 üzerinden Slack gönderimini doğruluyoruz.
+
+14
+00:05:12.926 --> 00:05:27.507
+[4 Katmanlı RPA Kaydı ve Akışa Ekleme (Ctrl+Shift+R)] Kaydedilen işlemleri (Ctrl+Shift+R) RPA önizleme penceresinde inceleyip akışa dönüştürüyoruz.
+
+15
+00:05:27.507 --> 00:05:45.293
+[4 Katmanlı RPA Kaydı ve Akışa Ekleme (Ctrl+Shift+R)] Pencere taşınsa bile çalışan 4 katmanlı RPA düğümleri, Türkçe bekleme koşullarıyla akışa eklenir.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Bağımsız Windows .exe Dosyası Oluşturma (Ctrl+Shift+B)] Ctrl+Shift+B ile bağımsız .exe sihirbazını açıp kullanıcı giriş formunda görünecek değişkenleri seçiyoruz.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Bağımsız Windows .exe Dosyası Oluşturma (Ctrl+Shift+B)] 'C:\Tools\SalesReportTool.exe' yolunu yazıyoruz; API sırları Windows DPAPI ile otomatik korunur.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Bağımsız Windows .exe Dosyası Oluşturma (Ctrl+Shift+B)] Oluştur'a tıklayarak LogicPad kurulu olmayan her Windows 10/11 PC'de çalışan tekil .exe'yi üretiyoruz.

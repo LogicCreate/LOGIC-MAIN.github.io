@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Menyiapkan Variabel & Grid Array 2D Kompatibel Excel] Dimulai dari kanvas Mode Terang yang bersih, kita membangun 'SalesReportTool.lpf' secara utuh dari awal.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Menyiapkan Variabel & Grid Array 2D Kompatibel Excel] Klik '+ Baru' di panel Variabel lalu ketik jalur file serta ambang angka (1000) karakter demi karakter.
+
+3
+00:00:45.283 --> 00:00:50.845
+[Menyiapkan Variabel & Grid Array 2D Kompatibel Excel] Klik dua kali 'sales_table' untuk membuka editor Grid Array 2D yang kompatibel dengan Excel.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Menyiapkan Variabel & Grid Array 2D Kompatibel Excel] Klik sel untuk mengedit nilai secara langsung atau salin-tempel tabel dari Excel dengan Ctrl+C / Ctrl+V.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Pencarian Node, Seret ke Kanvas, Sambungan & Properti] Ketik di kotak pencarian node, seret 'Baca CSV' ke kanvas, dan hubungkan variabel di panel Properti.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Pencarian Node, Seret ke Kanvas, Sambungan & Properti] Seret node 'Percabangan Kondisional' dan ketik angka literal '1000' langsung pada properti perbandingan.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Pencarian Node, Seret ke Kanvas, Sambungan & Properti] Tempatkan 'Tulis Rentang Excel' di cabang TRUE lalu ketik nama lembar 'Summary' dan sel awal 'A2'.
+
+8
+00:02:54.615 --> 00:03:40.033
+[Pencarian Node, Seret ke Kanvas, Sambungan & Properti] Tarik panah langsung dari port kanan node kondisi menuju 'Selesai' untuk jalur cabang yang simetris.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Pelacakan Standar (1x) vs. Kecepatan Maksimum (0 md)] Klik Jalankan (1x) untuk memantau sorotan biru pada tiap node, log keluaran, dan perubahan nilai variabel.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Pelacakan Standar (1x) vs. Kecepatan Maksimum (0 md)] Buka menu kecepatan di kanan tombol Putar, pilih 'Maksimum (0 md Tanpa Tunggu)', dan jalankan seketika.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Memperluas Alur yang Sama dengan Chat AI (Ctrl+Space)] Buka Chat AI (Ctrl+Space) dan minta penambahan ringkasan ChatGPT serta notifikasi Slack ke alur ini.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Memperluas Alur yang Sama dengan Chat AI (Ctrl+Space)] Tanpa menghapus kanvas, AI menyisipkan node ChatGPT, Slack, dan catatan penjelasan ke alur yang sama.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Memperluas Alur yang Sama dengan Chat AI (Ctrl+Space)] Jalankan alur 8 node yang telah diperluas untuk memverifikasi ringkasan AI dan pengiriman Slack TLS 1.3.
+
+14
+00:05:12.926 --> 00:05:27.507
+[Merekam & Menyisipkan RPA 4-Lapis (Ctrl+Shift+R)] Tinjau rekaman aksi (Ctrl+Shift+R) di jendela pratinjau RPA lalu klik Kompilasi untuk menggabungkannya.
+
+15
+00:05:27.507 --> 00:05:45.293
+[Merekam & Menyisipkan RPA 4-Lapis (Ctrl+Shift+R)] Node RPA pemulihan mandiri 4-lapis ditambahkan lengkap dengan kondisi tunggu berbahasa Indonesia.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Membangun File .exe Windows Mandiri (Ctrl+Shift+B)] Tekan Ctrl+Shift+B untuk membuka wizard .exe mandiri dan centang parameter input publik bagi pengguna.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Membangun File .exe Windows Mandiri (Ctrl+Shift+B)] Ketik 'C:\Tools\SalesReportTool.exe'; kunci rahasia API dilindungi otomatis oleh Windows DPAPI.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Membangun File .exe Windows Mandiri (Ctrl+Shift+B)] Klik Bangun untuk menghasilkan file .exe mandiri yang siap dijalankan di PC Windows 10/11 mana pun.

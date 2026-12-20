@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Creación de variables y cuadrícula 2D compatible con Excel] Partiendo de un lienzo limpio en modo claro, construimos «SalesReportTool.lpf» paso a paso sin saltos.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Creación de variables y cuadrícula 2D compatible con Excel] Haga clic en «+ Nuevo» en Variables y escriba carácter por carácter las rutas y el umbral numérico (1000).
+
+3
+00:00:45.283 --> 00:00:50.845
+[Creación de variables y cuadrícula 2D compatible con Excel] Haga doble clic en «sales_table» para abrir la cuadrícula de matriz 2D compatible con Microsoft Excel.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Creación de variables y cuadrícula 2D compatible con Excel] Edite celdas directamente con un clic o copie y pegue tablas desde Excel mediante Ctrl+C / Ctrl+V.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Búsqueda de nodos, arrastre, cableado y propiedades] Escriba en el buscador de nodos, arrastre «Leer CSV» al lienzo y vincule las variables en Propiedades.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Búsqueda de nodos, arrastre, cableado y propiedades] Arrastre «Bifurcación condicional» y escriba directamente el número literal «1000» en el panel de propiedades.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Búsqueda de nodos, arrastre, cableado y propiedades] Coloque «Escribir rango Excel» en la rama TRUE e introduzca la hoja «Summary» y la celda inicial «A2».
+
+8
+00:02:54.615 --> 00:03:40.033
+[Búsqueda de nodos, arrastre, cableado y propiedades] Arrastre una flecha desde el puerto derecho de la condición hasta «Fin» para lograr un trazado simétrico.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Ejecución paso a paso (1x) frente a velocidad máxima (0 ms)] Pulse Ejecutar (1x) para seguir el resaltado azul en tiempo real, el registro de salida y las variables.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Ejecución paso a paso (1x) frente a velocidad máxima (0 ms)] Abra el selector de velocidad junto a Reproducir, elija «Máxima (0 ms sin espera)» y ejecute al instante.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Ampliación del mismo flujo con el Chat de IA (Ctrl+Space)] Abra el Chat de IA (Ctrl+Space) y pida añadir un resumen con ChatGPT y una alerta de Slack al flujo actual.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Ampliación del mismo flujo con el Chat de IA (Ctrl+Space)] Sin borrar nuestro trabajo, la IA inserta nodos de ChatGPT, Slack y comentarios en el mismo flujo.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Ampliación del mismo flujo con el Chat de IA (Ctrl+Space)] Ejecute el flujo ampliado de 8 nodos para comprobar el resumen de IA y el envío a Slack con TLS 1.3 nativo.
+
+14
+00:05:12.926 --> 00:05:27.507
+[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Revise los pasos grabados (Ctrl+Shift+R) en la vista previa de RPA y compílelos dentro del diagrama.
+
+15
+00:05:27.507 --> 00:05:45.293
+[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Se añaden nodos RPA autocurativos de 4 capas con condiciones de espera totalmente traducidas al español.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Pulse Ctrl+Shift+B para abrir el asistente .exe y marque las variables de entrada para el formulario GUI.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Escriba «C:\Tools\SalesReportTool.exe»; las claves secretas quedan protegidas automáticamente con DPAPI.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Pulse Compilar para obtener un .exe independiente listo para ejecutarse en cualquier PC Windows 10/11.

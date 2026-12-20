@@ -124,14 +124,16 @@
       <video
         id="lp-promo-video"
         class="promo-video-el"
-        src="assets/video/logicpad_promo_en.mp4?v=116"
-        poster="assets/video/poster_en.webp?v=116"
+        src="assets/video/logicpad_promo_en.mp4?v=120"
+        poster="assets/video/poster_en.webp?v=120"
         autoplay
         muted
         loop
         playsinline
         preload="metadata"
-      ></video>
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="assets/video/captions/captions_en.vtt?v=120">
+      </video>
     </div>
 
     <div class="promo-controls-bar">
@@ -139,9 +141,9 @@
         <span id="vid-icon-play">❚❚</span>
       </button>
 
-      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 1:00</span>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 6:36</span>
 
-      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" tabindex="0">
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="396" aria-valuenow="0" tabindex="0">
         <div class="promo-progress-fill" id="vid-progress-fill"></div>
       </div>
 

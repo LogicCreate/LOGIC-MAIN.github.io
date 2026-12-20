@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Tạo biến và bảng mảng 2 chiều tương thích Excel] Bắt đầu từ khung vẽ Chế độ Sáng trống, chúng ta xây dựng công cụ 'SalesReportTool.lpf' liền mạch từ đầu.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Tạo biến và bảng mảng 2 chiều tương thích Excel] Nhấp '+ Mới' trong danh sách biến và gõ từng ký tự đường dẫn tệp cùng ngưỡng so sánh số (1000).
+
+3
+00:00:45.283 --> 00:00:50.845
+[Tạo biến và bảng mảng 2 chiều tương thích Excel] Nhấp đúp vào biến 'sales_table' để mở trình chỉnh sửa lưới mảng 2 chiều tương thích với Excel.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Tạo biến và bảng mảng 2 chiều tương thích Excel] Nhấp trực tiếp vào ô để sửa số liệu hoặc nhấn Ctrl+C / Ctrl+V để dán bảng hai chiều từ Excel.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Gõ từng chữ vào ô tìm kiếm nút, kéo 'Đọc CSV' vào khung vẽ và gắn biến trong bảng Thuộc tính.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Kéo nút 'Rẽ nhánh điều kiện' vào luồng và gõ trực tiếp hằng số '1000' vào ô giá trị so sánh.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Đặt 'Ghi vùng Excel' ở nhánh TRUE rồi nhập tên trang tính 'Summary' và ô bắt đầu 'A2'.
+
+8
+00:02:54.615 --> 00:03:40.033
+[Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Kéo mũi tên từ cổng bên phải của nút điều kiện tới nút 'Kết thúc' để tạo đường nối đối xứng đẹp mắt.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Chạy từng bước (1x) và tốc độ tối đa không chờ (0 ms)] Nhấp Chạy (1x) để theo dõi viền xanh trên từng nút đang chạy, nhật ký đầu ra và giá trị biến.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Chạy từng bước (1x) và tốc độ tối đa không chờ (0 ms)] Mở menu tốc độ cạnh nút Chạy, chọn 'Tối đa (0 ms không trễ)' và chạy lại hoàn tất tức thì.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Mở rộng trực tiếp quy trình bằng Trò chuyện AI (Ctrl+Space)] Mở Trò chuyện AI (Ctrl+Space) và nhập yêu cầu thêm tóm tắt ChatGPT cùng thông báo Slack vào luồng.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Mở rộng trực tiếp quy trình bằng Trò chuyện AI (Ctrl+Space)] Không xóa quy trình cũ, AI tự động chèn nút ChatGPT, nút Slack và ghi chú giải thích vào cuối luồng.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Mở rộng trực tiếp quy trình bằng Trò chuyện AI (Ctrl+Space)] Chạy quy trình 8 nút đã mở rộng để kiểm tra bản tóm tắt AI và gửi thông báo Slack qua TLS 1.3 gốc.
+
+14
+00:05:12.926 --> 00:05:27.507
+[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Xem lại các bước đã ghi (Ctrl+Shift+R) trong hộp thoại RPA và nhấp Biên dịch để ghép vào sơ đồ.
+
+15
+00:05:27.507 --> 00:05:45.293
+[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Các nút RPA tự phục hồi 4 lớp được thêm vào cùng điều kiện chờ giao diện hiển thị bằng tiếng Việt.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhấn Ctrl+Shift+B mở trình tạo .exe độc lập và tích chọn các biến đầu vào cho biểu mẫu người dùng.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhập 'C:\Tools\SalesReportTool.exe'; khóa bí mật API được bảo vệ tự động bằng Windows DPAPI.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhấp Tạo để xuất tệp .exe độc lập chạy ngay trên mọi máy tính Windows 10/11 không cần cài LogicPad.

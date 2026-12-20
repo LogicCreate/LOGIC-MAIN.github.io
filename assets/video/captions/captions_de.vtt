@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:09.000 --> 00:00:16.236
+[Variablen anlegen & Excel-kompatibles 2D-Array-Grid] Wir starten im einheitlichen Light Mode auf einer leeren Arbeitsfläche und erstellen 'SalesReportTool.lpf' Schritt für Schritt.
+
+2
+00:00:16.236 --> 00:00:45.283
+[Variablen anlegen & Excel-kompatibles 2D-Array-Grid] Im Variablenfenster auf '+ Neu' klicken und Dateipfade sowie den Schwellenwert (1000) Zeichen für Zeichen eingeben.
+
+3
+00:00:45.283 --> 00:00:50.845
+[Variablen anlegen & Excel-kompatibles 2D-Array-Grid] Doppelklick auf 'sales_table', um den Excel-kompatiblen 2D-Tabelleneditor zu öffnen.
+
+4
+00:00:50.845 --> 00:01:17.445
+[Variablen anlegen & Excel-kompatibles 2D-Array-Grid] Zellen direkt anklicken und bearbeiten oder Tabellenzeilen per Ctrl+C / Ctrl+V aus Excel einfügen.
+
+5
+00:01:17.445 --> 00:01:48.786
+[Knotensuche, Drag & Drop, Pfeilverbindung & Eigenschaften] In der Knotensuche tippen, 'CSV lesen' auf die Fläche ziehen und Variablen im Eigenschaftenfenster zuweisen.
+
+6
+00:01:48.786 --> 00:02:26.939
+[Knotensuche, Drag & Drop, Pfeilverbindung & Eigenschaften] 'Bedingte Verzweigung' platzieren und den Vergleichswert '1000' direkt als Zahl in die Eigenschaften tippen.
+
+7
+00:02:26.939 --> 00:02:54.615
+[Knotensuche, Drag & Drop, Pfeilverbindung & Eigenschaften] Auf dem TRUE-Zweig 'Excel-Bereich schreiben' einfügen und Tabellenblatt 'Summary' sowie Startzelle 'A2' eingeben.
+
+8
+00:02:54.615 --> 00:03:40.033
+[Knotensuche, Drag & Drop, Pfeilverbindung & Eigenschaften] Nach Ausgabe- und Endknoten einen Pfeil direkt vom rechten Port der Verzweigung symmetrisch zum Ende ziehen.
+
+9
+00:03:40.033 --> 00:04:09.294
+[Standardlauf (1x) im Vergleich zu Max-Tempo (0 ms)] Auf 'Ausführen' (1x) klicken und die aktive blaue Knotenmarkierung samt Ausgabelog live verfolgen.
+
+10
+00:04:09.294 --> 00:04:26.772
+[Standardlauf (1x) im Vergleich zu Max-Tempo (0 ms)] Geschwindigkeitsmenü neben Start öffnen, 'Maximal (0 ms ohne Wartezeit)' wählen und sofort ausführen.
+
+11
+00:04:26.772 --> 00:04:43.998
+[Denselben Workflow per KI-Chat erweitern (Ctrl+Space)] KI-Chat (Ctrl+Space) öffnen und eine KI-Zusammenfassung samt Slack-Benachrichtigung anfordern.
+
+12
+00:04:43.998 --> 00:05:00.762
+[Denselben Workflow per KI-Chat erweitern (Ctrl+Space)] Ohne den Entwurf zu löschen, ergänzt die KI nahtlos ChatGPT- und Slack-Knoten im bestehenden Workflow.
+
+13
+00:05:00.762 --> 00:05:12.926
+[Denselben Workflow per KI-Chat erweitern (Ctrl+Space)] Den erweiterten 8-Knoten-Ablauf starten und KI-Analyse sowie nativen TLS-1.3-Slack-Versand prüfen.
+
+14
+00:05:12.926 --> 00:05:27.507
+[Selbstheilende RPA aufzeichnen & einfügen (Ctrl+Shift+R)] Aufgezeichnete Aktionen (Ctrl+Shift+R) in der RPA-Vorschau prüfen und direkt in den Ablauf kompilieren.
+
+15
+00:05:27.507 --> 00:05:45.293
+[Selbstheilende RPA aufzeichnen & einfügen (Ctrl+Shift+R)] 4-stufig selbstheilende UI-Knoten werden eingefügt – inklusive deutschsprachiger Wartebedingungen.
+
+16
+00:05:45.293 --> 00:06:03.370
+[Als eigenständige Windows-.exe verpacken (Ctrl+Shift+B)] Mit Ctrl+Shift+B den .exe-Assistenten öffnen und öffentliche Eingabeparameter für das Benutzerformular anhaken.
+
+17
+00:06:03.370 --> 00:06:15.436
+[Als eigenständige Windows-.exe verpacken (Ctrl+Shift+B)] Ausgabepfad 'C:\Tools\SalesReportTool.exe' eingeben; API-Schlüssel werden per Windows DPAPI geschützt.
+
+18
+00:06:15.436 --> 00:06:27.000
+[Als eigenständige Windows-.exe verpacken (Ctrl+Shift+B)] Auf Erstellen klicken – die fertige Einzeldatei-.exe läuft auf jedem Windows-10/11-PC ohne LogicPad.
