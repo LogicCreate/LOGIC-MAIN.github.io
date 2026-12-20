@@ -1,73 +1,85 @@
 WEBVTT
 
 1
-00:00:09.000 --> 00:00:16.236
-[Preparando variáveis e grade 2D compatível com Excel] Começando em uma tela limpa no modo claro, criamos o 'SalesReportTool.lpf' continuamente do zero.
+00:00:05.500 --> 00:00:12.387
+[Preparando variáveis e grade 2D compatível com Excel] Começando em uma nova tela, criamos o 'SalesReportTool.lpf' continuamente do zero.
 
 2
-00:00:16.236 --> 00:00:45.283
+00:00:12.387 --> 00:00:27.021
 [Preparando variáveis e grade 2D compatível com Excel] Clique em '+ Novo' na lista de variáveis e digite os caminhos e o limite numérico (1000) letra por letra.
 
 3
-00:00:45.283 --> 00:00:50.845
+00:00:27.021 --> 00:00:32.600
 [Preparando variáveis e grade 2D compatível com Excel] Clique duas vezes em 'sales_table' para abrir o editor de grade 2D compatível com o Excel.
 
 4
-00:00:50.845 --> 00:01:17.445
+00:00:32.600 --> 00:00:50.754
 [Preparando variáveis e grade 2D compatível com Excel] Clique nas células para editar valores ou use Ctrl+C / Ctrl+V para colar tabelas diretamente do Excel.
 
 5
-00:01:17.445 --> 00:01:48.786
+00:00:50.754 --> 00:01:13.734
 [Busca de nós, arraste, conexão de setas e propriedades] Digite na busca de nós, arraste 'Ler CSV' para a tela e vincule as variáveis no painel de Propriedades.
 
 6
-00:01:48.786 --> 00:02:26.939
+00:01:13.734 --> 00:01:36.435
 [Busca de nós, arraste, conexão de setas e propriedades] Posicione 'Desvio Condicional' e digite o valor numérico '1000' diretamente no campo de comparação.
 
 7
-00:02:26.939 --> 00:02:54.615
-[Busca de nós, arraste, conexão de setas e propriedades] Adicione 'Gravar Intervalo Excel' no ramo TRUE e digite a planilha 'Summary' e a célula inicial 'A2'.
+00:01:36.435 --> 00:01:44.059
+[Busca de nós, arraste, conexão de setas e propriedades] Ao clicar duas vezes em um nó na paleta, ele é posicionado e conectado automaticamente abaixo do nó selecionado.
 
 8
-00:02:54.615 --> 00:03:40.033
-[Busca de nós, arraste, conexão de setas e propriedades] Arraste uma seta da porta direita da condição até o nó 'Fim' para criar um traçado simétrico limpo.
+00:01:44.059 --> 00:01:48.685
+[Busca de nós, arraste, conexão de setas e propriedades] Adicione 'Gravar Intervalo Excel' no ramo TRUE e digite a planilha 'Summary' e a célula inicial 'A2'.
 
 9
-00:03:40.033 --> 00:04:09.294
-[Execução passo a passo (1x) vs. velocidade máxima (0 ms)] Clique em Executar (1x) para acompanhar o destaque azul em cada nó, o log de saída e as variáveis.
+00:01:48.685 --> 00:01:56.309
+[Busca de nós, arraste, conexão de setas e propriedades] Ao clicar duas vezes em um nó na paleta, ele é posicionado e conectado automaticamente abaixo do nó selecionado.
 
 10
-00:04:09.294 --> 00:04:26.772
-[Execução passo a passo (1x) vs. velocidade máxima (0 ms)] Abra o menu de velocidade ao lado de Executar, escolha 'Máxima (0 ms sem espera)' e rode instantaneamente.
+00:01:56.309 --> 00:02:13.992
+[Busca de nós, arraste, conexão de setas e propriedades] Arraste uma seta da porta direita da condição até o nó 'Fim' para criar um traçado simétrico limpo.
 
 11
-00:04:26.772 --> 00:04:43.998
-[Expandindo o mesmo fluxo com o Chat de IA (Ctrl+Space)] Abra o Chat de IA (Ctrl+Space) e peça para adicionar um resumo via ChatGPT e um alerta no Slack.
+00:02:13.992 --> 00:02:30.850
+[Busca de nós, arraste, conexão de setas e propriedades] Pressione as teclas de seta ↑ / ↓ na tela para mover a seleção rapidamente entre os nós conectados.
 
 12
-00:04:43.998 --> 00:05:00.762
-[Expandindo o mesmo fluxo com o Chat de IA (Ctrl+Space)] Sem apagar o fluxo atual, a IA conecta automaticamente os nós do ChatGPT, Slack e notas explicativas.
+00:02:30.850 --> 00:03:01.793
+[Execução passo a passo (1x) vs. velocidade máxima (0 ms)] Clique em Executar (1x) para acompanhar o destaque azul em cada nó, o log de saída e as variáveis.
 
 13
-00:05:00.762 --> 00:05:12.926
-[Expandindo o mesmo fluxo com o Chat de IA (Ctrl+Space)] Execute o fluxo expandido de 8 nós para validar o resumo de IA e o envio ao Slack via TLS 1.3 nativo.
+00:03:01.793 --> 00:03:20.455
+[Execução passo a passo (1x) vs. velocidade máxima (0 ms)] Abra o menu de velocidade ao lado de Executar, escolha 'Máxima (0 ms sem espera)' e rode instantaneamente.
 
 14
-00:05:12.926 --> 00:05:27.507
-[Gravação e integração de RPA autorreparável (Ctrl+Shift+R)] Visualize as ações gravadas (Ctrl+Shift+R) na janela de RPA e clique em Compilar para integrá-las.
+00:03:20.455 --> 00:03:29.470
+[Expandindo o mesmo fluxo com o Chat de IA (Ctrl+Space)] Abra o Chat de IA (Ctrl+Space) e peça para adicionar um resumo via ChatGPT e um alerta no Slack.
 
 15
-00:05:27.507 --> 00:05:45.293
-[Gravação e integração de RPA autorreparável (Ctrl+Shift+R)] Nós RPA autorreparáveis de 4 camadas são adicionados com condições de espera traduzidas em português.
+00:03:29.470 --> 00:03:43.819
+[Expandindo o mesmo fluxo com o Chat de IA (Ctrl+Space)] Sem apagar o fluxo atual, a IA conecta automaticamente os nós do ChatGPT, Slack e notas explicativas.
 
 16
-00:05:45.293 --> 00:06:03.370
-[Empacotamento em executável .exe autônomo (Ctrl+Shift+B)] Pressione Ctrl+Shift+B para abrir o assistente .exe e marque os parâmetros públicos do formulário inicial.
+00:03:43.819 --> 00:03:57.649
+[Expandindo o mesmo fluxo com o Chat de IA (Ctrl+Space)] Execute o fluxo expandido de 8 nós para validar o resumo de IA e o envio ao Slack via TLS 1.3 nativo.
 
 17
-00:06:03.370 --> 00:06:15.436
-[Empacotamento em executável .exe autônomo (Ctrl+Shift+B)] Digite 'C:\Tools\SalesReportTool.exe'; chaves de API e tokens são protegidos via Windows DPAPI.
+00:03:57.649 --> 00:04:13.126
+[Gravação e integração de RPA autorreparável (Ctrl+Shift+R)] Visualize as ações gravadas (Ctrl+Shift+R) na janela de RPA e clique em Compilar para integrá-las.
 
 18
-00:06:15.436 --> 00:06:27.000
+00:04:13.126 --> 00:04:33.118
+[Gravação e integração de RPA autorreparável (Ctrl+Shift+R)] Nós RPA autorreparáveis de 4 camadas são adicionados com condições de espera traduzidas em português.
+
+19
+00:04:33.118 --> 00:04:50.152
+[Empacotamento em executável .exe autônomo (Ctrl+Shift+B)] Pressione Ctrl+Shift+B para abrir o assistente .exe e marque os parâmetros públicos do formulário inicial.
+
+20
+00:04:50.152 --> 00:04:57.603
+[Empacotamento em executável .exe autônomo (Ctrl+Shift+B)] Digite 'C:\Tools\SalesReportTool.exe'; chaves de API e tokens são protegidos via Windows DPAPI.
+
+21
+00:04:57.603 --> 00:05:10.000
 [Empacotamento em executável .exe autônomo (Ctrl+Shift+B)] Clique em Construir para gerar um .exe único pronto para rodar em qualquer PC Windows 10/11.

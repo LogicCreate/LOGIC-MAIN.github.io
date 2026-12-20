@@ -1,73 +1,85 @@
 WEBVTT
 
 1
-00:00:09.000 --> 00:00:16.236
-[Preparing Variables & Excel-Compatible 2D Array Grid] Starting from a clean Light Mode workspace, we build 'SalesReportTool.lpf' continuously from scratch.
+00:00:05.500 --> 00:00:12.387
+[Preparing Variables & Excel-Compatible 2D Array Grid] Starting from a new workspace, we build 'SalesReportTool.lpf' continuously from scratch.
 
 2
-00:00:16.236 --> 00:00:45.283
+00:00:12.387 --> 00:00:27.021
 [Preparing Variables & Excel-Compatible 2D Array Grid] Click '+ New' in the Variables pane and type file paths and our numeric threshold (1000) character by character.
 
 3
-00:00:45.283 --> 00:00:50.845
+00:00:27.021 --> 00:00:32.600
 [Preparing Variables & Excel-Compatible 2D Array Grid] Double-click 'sales_table' to open the Excel-compatible 2D Array Grid editor.
 
 4
-00:00:50.845 --> 00:01:17.445
+00:00:32.600 --> 00:00:50.754
 [Preparing Variables & Excel-Compatible 2D Array Grid] Click cells directly to edit values or press Ctrl+C / Ctrl+V to paste spreadsheet rows straight from Excel.
 
 5
-00:01:17.445 --> 00:01:48.786
-[Node Search, Drag Placement, Port Wiring & Properties] Type character by character in Node Search, drag 'Read CSV' onto the canvas, and bind 'csv_path' & 'sales_table'.
+00:00:50.754 --> 00:01:13.734
+[Node Search, Drag Placement, Port Wiring & Properties] Quickly filter Node Search and drag 'Read CSV' onto the canvas, then bind variables in Properties.
 
 6
-00:01:48.786 --> 00:02:26.939
-[Node Search, Drag Placement, Port Wiring & Properties] Drag 'Conditional Branch (If)' onto the flow and type the literal comparison number '1000' directly in Properties.
+00:01:13.734 --> 00:01:36.435
+[Node Search, Drag Placement, Port Wiring & Properties] Drag 'Conditional Branch (If)' onto the canvas and type the comparison number '1000' directly in Properties.
 
 7
-00:02:26.939 --> 00:02:54.615
-[Node Search, Drag Placement, Port Wiring & Properties] Place 'Write Excel Range' on the TRUE branch and type the target worksheet 'Summary' and start cell 'A2'.
+00:01:36.435 --> 00:01:44.059
+[Node Search, Drag Placement, Port Wiring & Properties] Double-clicking any palette node automatically places and connects it below the selected node.
 
 8
-00:02:54.615 --> 00:03:40.033
-[Node Search, Drag Placement, Port Wiring & Properties] After adding Output and End, drag a live arrow from the If node's right port to End for clean symmetric routing.
+00:01:44.059 --> 00:01:48.685
+[Node Search, Drag Placement, Port Wiring & Properties] Type target worksheet 'Summary' and start cell 'A2' on the double-clicked 'Write Excel Range' node.
 
 9
-00:03:40.033 --> 00:04:09.294
-[Standard (1x) Trace vs. Zero-Wait Max (0 ms) Execution] Click Run (1x speed) to trace each node step-by-step with blue highlights, live Output logs, and variable updates.
+00:01:48.685 --> 00:01:56.309
+[Node Search, Drag Placement, Port Wiring & Properties] Double-clicking any palette node automatically places and connects it below the selected node.
 
 10
-00:04:09.294 --> 00:04:26.772
-[Standard (1x) Trace vs. Zero-Wait Max (0 ms) Execution] Open the Playback Speed dropdown next to Play, select 'Max (0 ms Zero-Wait)', and run instantaneously.
+00:01:56.309 --> 00:02:13.992
+[Node Search, Drag Placement, Port Wiring & Properties] Double-click 'Output' and 'End' to chain them, then drag an arrow from If's right port to End.
 
 11
-00:04:26.772 --> 00:04:43.998
-[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Open AI Chat (Ctrl+Space) and type a request to extend our current workflow with AI summarization and Slack alerts.
+00:02:13.992 --> 00:02:30.850
+[Node Search, Drag Placement, Port Wiring & Properties] Press the Up / Down arrow keys on the canvas to step selection directly from node to node.
 
 12
-00:04:43.998 --> 00:05:00.762
-[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Without clearing our work, AI seamlessly splices ChatGPT + Post to Slack nodes and notes into the same flow.
+00:02:30.850 --> 00:03:01.793
+[Standard (1x) Trace vs. Zero-Wait Max (0 ms) Execution] Click Run (1x speed) to trace each node step-by-step with blue highlights, live Output logs, and variable updates.
 
 13
-00:05:00.762 --> 00:05:12.926
-[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Run the expanded 8-node pipeline to verify AI executive summary generation and native TLS 1.3 Slack delivery.
+00:03:01.793 --> 00:03:20.455
+[Standard (1x) Trace vs. Zero-Wait Max (0 ms) Execution] Open the Playback Speed dropdown next to Play, select 'Max (0 ms Zero-Wait)', and run instantaneously.
 
 14
-00:05:12.926 --> 00:05:27.507
-[Recording & Splicing 4-Layer Self-Healing RPA (Ctrl+Shift+R)] Open recorded actions (Ctrl+Shift+R) in the RPA Preview dialog and click Compile to append UI Automation steps.
+00:03:20.455 --> 00:03:29.470
+[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Open AI Chat (Ctrl+Space) and type a request to extend our current workflow with AI summarization and Slack alerts.
 
 15
-00:05:27.507 --> 00:05:45.293
-[Recording & Splicing 4-Layer Self-Healing RPA (Ctrl+Shift+R)] 4-layer self-healing UI Wait & Click nodes join the workflow with fully localized wait conditions in Properties.
+00:03:29.470 --> 00:03:43.819
+[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Without clearing our work, AI seamlessly splices ChatGPT + Post to Slack nodes and notes into the same flow.
 
 16
-00:05:45.293 --> 00:06:03.370
-[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Press Ctrl+Shift+B to open the Standalone .exe Builder and check the public input variables for the end-user GUI form.
+00:03:43.819 --> 00:03:57.649
+[Extending the Same Workflow Live with AI Chat (Ctrl+Space)] Run the expanded 8-node pipeline to verify AI executive summary generation and native TLS 1.3 Slack delivery.
 
 17
-00:06:03.370 --> 00:06:15.436
-[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Type 'C:\Tools\SalesReportTool.exe' and the app title while DPAPI / AES-256-GCM automatically protects API secrets.
+00:03:57.649 --> 00:04:13.126
+[Recording & Splicing 4-Layer Self-Healing RPA (Ctrl+Shift+R)] Open recorded actions (Ctrl+Shift+R) in the RPA Preview dialog and click Compile to append UI Automation steps.
 
 18
-00:06:15.436 --> 00:06:27.000
+00:04:13.126 --> 00:04:33.118
+[Recording & Splicing 4-Layer Self-Healing RPA (Ctrl+Shift+R)] 4-layer self-healing UI Wait & Click nodes join the workflow with fully localized wait conditions in Properties.
+
+19
+00:04:33.118 --> 00:04:50.152
+[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Press Ctrl+Shift+B to open the Standalone .exe Builder and check the public input variables for the end-user GUI form.
+
+20
+00:04:50.152 --> 00:04:57.603
+[Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Type 'C:\Tools\SalesReportTool.exe' and the app title while DPAPI / AES-256-GCM automatically protects API secrets.
+
+21
+00:04:57.603 --> 00:05:10.000
 [Packaging into a Standalone Windows .exe (Ctrl+Shift+B)] Click Build to generate a standalone .exe ready to run on any Windows 10/11 PC without LogicPad installed.

@@ -1,73 +1,85 @@
 WEBVTT
 
 1
-00:00:09.000 --> 00:00:16.236
-[Variables et grille de tableau 2D compatible Excel] Depuis un espace de travail vierge en mode clair, nous construisons « SalesReportTool.lpf » de bout en bout.
+00:00:05.500 --> 00:00:12.387
+[Variables et grille de tableau 2D compatible Excel] Depuis un nouvel espace de travail, nous construisons « SalesReportTool.lpf » de bout en bout.
 
 2
-00:00:16.236 --> 00:00:45.283
+00:00:12.387 --> 00:00:27.021
 [Variables et grille de tableau 2D compatible Excel] Cliquez sur « + Nouveau » dans les variables et saisissez les chemins ainsi que le seuil numérique (1000).
 
 3
-00:00:45.283 --> 00:00:50.845
+00:00:27.021 --> 00:00:32.600
 [Variables et grille de tableau 2D compatible Excel] Double-cliquez sur « sales_table » pour ouvrir l'éditeur de tableau 2D compatible avec Excel.
 
 4
-00:00:50.845 --> 00:01:17.445
+00:00:32.600 --> 00:00:50.754
 [Variables et grille de tableau 2D compatible Excel] Modifiez directement les cellules ou copiez-collez vos tableaux Excel dans les deux sens avec Ctrl+C / Ctrl+V.
 
 5
-00:01:17.445 --> 00:01:48.786
+00:00:50.754 --> 00:01:13.734
 [Recherche de nœuds, placement, câblage et propriétés] Saisissez votre recherche caractère par caractère, glissez « Lire CSV » sur le canevas et liez les variables.
 
 6
-00:01:48.786 --> 00:02:26.939
+00:01:13.734 --> 00:01:36.435
 [Recherche de nœuds, placement, câblage et propriétés] Placez un branchement conditionnel et tapez directement la valeur numérique « 1000 » dans les propriétés.
 
 7
-00:02:26.939 --> 00:02:54.615
-[Recherche de nœuds, placement, câblage et propriétés] Ajoutez « Écrire plage Excel » sur la branche TRUE et saisissez la feuille « Summary » et la cellule « A2 ».
+00:01:36.435 --> 00:01:44.059
+[Recherche de nœuds, placement, câblage et propriétés] Un double-clic sur un nœud de la palette le place et le relie automatiquement sous le nœud sélectionné.
 
 8
-00:02:54.615 --> 00:03:40.033
-[Recherche de nœuds, placement, câblage et propriétés] Tirez une flèche depuis le port droit de la condition vers « Fin » pour un tracé symétrique sans chevauchement.
+00:01:44.059 --> 00:01:48.685
+[Recherche de nœuds, placement, câblage et propriétés] Ajoutez « Écrire plage Excel » sur la branche TRUE et saisissez la feuille « Summary » et la cellule « A2 ».
 
 9
-00:03:40.033 --> 00:04:09.294
-[Suivi pas à pas (1x) et vitesse maximale sans attente (0 ms)] Lancez l'exécution standard (1x) pour suivre la surbrillance bleue de chaque étape et le journal de sortie.
+00:01:48.685 --> 00:01:56.309
+[Recherche de nœuds, placement, câblage et propriétés] Un double-clic sur un nœud de la palette le place et le relie automatiquement sous le nœud sélectionné.
 
 10
-00:04:09.294 --> 00:04:26.772
-[Suivi pas à pas (1x) et vitesse maximale sans attente (0 ms)] Ouvrez le menu de vitesse à droite du bouton Lecture, choisissez « Maximum (0 ms) » et exécutez instantanément.
+00:01:56.309 --> 00:02:13.992
+[Recherche de nœuds, placement, câblage et propriétés] Tirez une flèche depuis le port droit de la condition vers « Fin » pour un tracé symétrique sans chevauchement.
 
 11
-00:04:26.772 --> 00:04:43.998
-[Enrichir le même flux en direct avec le Chat IA (Ctrl+Space)] Ouvrez le Chat IA (Ctrl+Space) et demandez l'ajout d'une synthèse ChatGPT et d'une notification Slack.
+00:02:13.992 --> 00:02:30.850
+[Recherche de nœuds, placement, câblage et propriétés] Appuyez sur les touches fléchées ↑ / ↓ du canevas pour passer rapidement d'un nœud connecté au suivant.
 
 12
-00:04:43.998 --> 00:05:00.762
-[Enrichir le même flux en direct avec le Chat IA (Ctrl+Space)] Sans effacer le canevas, l'IA insère directement les nœuds ChatGPT, Slack et les notes explicatives dans le flux.
+00:02:30.850 --> 00:03:01.793
+[Suivi pas à pas (1x) et vitesse maximale sans attente (0 ms)] Lancez l'exécution standard (1x) pour suivre la surbrillance bleue de chaque étape et le journal de sortie.
 
 13
-00:05:00.762 --> 00:05:12.926
-[Enrichir le même flux en direct avec le Chat IA (Ctrl+Space)] Exécutez le pipeline enrichi de 8 nœuds pour vérifier le résumé IA et l'envoi Slack via TLS 1.3 natif.
+00:03:01.793 --> 00:03:20.455
+[Suivi pas à pas (1x) et vitesse maximale sans attente (0 ms)] Ouvrez le menu de vitesse à droite du bouton Lecture, choisissez « Maximum (0 ms) » et exécutez instantanément.
 
 14
-00:05:12.926 --> 00:05:27.507
-[Enregistrement RPA auto-réparateur à 4 niveaux (Ctrl+Shift+R)] Prévisualisez les actions enregistrées (Ctrl+Shift+R) et cliquez sur Compiler pour intégrer l'automatisation UI.
+00:03:20.455 --> 00:03:29.470
+[Enrichir le même flux en direct avec le Chat IA (Ctrl+Space)] Ouvrez le Chat IA (Ctrl+Space) et demandez l'ajout d'une synthèse ChatGPT et d'une notification Slack.
 
 15
-00:05:27.507 --> 00:05:45.293
-[Enregistrement RPA auto-réparateur à 4 niveaux (Ctrl+Shift+R)] Les nœuds RPA auto-réparateurs à 4 niveaux s'ajoutent avec leurs conditions d'attente traduites en français.
+00:03:29.470 --> 00:03:43.819
+[Enrichir le même flux en direct avec le Chat IA (Ctrl+Space)] Sans effacer le canevas, l'IA insère directement les nœuds ChatGPT, Slack et les notes explicatives dans le flux.
 
 16
-00:05:45.293 --> 00:06:03.370
-[Génération d'un exécutable autonome .exe (Ctrl+Shift+B)] Appuyez sur Ctrl+Shift+B et cochez les variables publiques qui formeront le formulaire d'entrée utilisateur.
+00:03:43.819 --> 00:03:57.649
+[Enrichir le même flux en direct avec le Chat IA (Ctrl+Space)] Exécutez le pipeline enrichi de 8 nœuds pour vérifier le résumé IA et l'envoi Slack via TLS 1.3 natif.
 
 17
-00:06:03.370 --> 00:06:15.436
-[Génération d'un exécutable autonome .exe (Ctrl+Shift+B)] Saisissez « C:\Tools\SalesReportTool.exe » ; les clés API et jetons sont chiffrés automatiquement via DPAPI.
+00:03:57.649 --> 00:04:13.126
+[Enregistrement RPA auto-réparateur à 4 niveaux (Ctrl+Shift+R)] Prévisualisez les actions enregistrées (Ctrl+Shift+R) et cliquez sur Compiler pour intégrer l'automatisation UI.
 
 18
-00:06:15.436 --> 00:06:27.000
+00:04:13.126 --> 00:04:33.118
+[Enregistrement RPA auto-réparateur à 4 niveaux (Ctrl+Shift+R)] Les nœuds RPA auto-réparateurs à 4 niveaux s'ajoutent avec leurs conditions d'attente traduites en français.
+
+19
+00:04:33.118 --> 00:04:50.152
+[Génération d'un exécutable autonome .exe (Ctrl+Shift+B)] Appuyez sur Ctrl+Shift+B et cochez les variables publiques qui formeront le formulaire d'entrée utilisateur.
+
+20
+00:04:50.152 --> 00:04:57.603
+[Génération d'un exécutable autonome .exe (Ctrl+Shift+B)] Saisissez « C:\Tools\SalesReportTool.exe » ; les clés API et jetons sont chiffrés automatiquement via DPAPI.
+
+21
+00:04:57.603 --> 00:05:10.000
 [Génération d'un exécutable autonome .exe (Ctrl+Shift+B)] Cliquez sur Générer pour créer un fichier .exe autonome prêt à fonctionner sur tout PC Windows 10/11.
