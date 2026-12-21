@@ -1,85 +1,89 @@
 WEBVTT
 
 1
-00:00:05.500 --> 00:00:12.387
+00:00:04.200 --> 00:00:06.750
 [Creación de variables y cuadrícula 2D compatible con Excel] Partiendo de un nuevo lienzo, construimos «SalesReportTool.lpf» paso a paso desde cero.
 
 2
-00:00:12.387 --> 00:00:27.021
+00:00:06.750 --> 00:00:16.161
 [Creación de variables y cuadrícula 2D compatible con Excel] Haga clic en «+ Nuevo» en Variables y escriba carácter por carácter las rutas y el umbral numérico (1000).
 
 3
-00:00:27.021 --> 00:00:32.600
+00:00:16.161 --> 00:00:18.871
 [Creación de variables y cuadrícula 2D compatible con Excel] Haga doble clic en «sales_table» para abrir la cuadrícula de matriz 2D compatible con Microsoft Excel.
 
 4
-00:00:32.600 --> 00:00:50.754
+00:00:18.871 --> 00:00:27.953
 [Creación de variables y cuadrícula 2D compatible con Excel] Edite celdas directamente con un clic o copie y pegue tablas desde Excel mediante Ctrl+C / Ctrl+V.
 
 5
-00:00:50.754 --> 00:01:13.734
+00:00:27.953 --> 00:00:40.603
 [Búsqueda de nodos, arrastre, cableado y propiedades] Escriba en el buscador de nodos, arrastre «Leer CSV» al lienzo y vincule las variables en Propiedades.
 
 6
-00:01:13.734 --> 00:01:36.435
+00:00:40.603 --> 00:00:54.408
 [Búsqueda de nodos, arrastre, cableado y propiedades] Arrastre «Bifurcación condicional» y escriba directamente el número literal «1000» en el panel de propiedades.
 
 7
-00:01:36.435 --> 00:01:44.059
+00:00:54.408 --> 00:00:58.618
 [Búsqueda de nodos, arrastre, cableado y propiedades] Al hacer doble clic en un nodo de la paleta, se coloca y conecta automáticamente debajo del nodo actual.
 
 8
-00:01:44.059 --> 00:01:48.685
+00:00:58.618 --> 00:01:02.039
 [Búsqueda de nodos, arrastre, cableado y propiedades] Coloque «Escribir rango Excel» en la rama TRUE e introduzca la hoja «Summary» y la celda inicial «A2».
 
 9
-00:01:48.685 --> 00:01:56.309
+00:01:02.039 --> 00:01:06.249
 [Búsqueda de nodos, arrastre, cableado y propiedades] Al hacer doble clic en un nodo de la paleta, se coloca y conecta automáticamente debajo del nodo actual.
 
 10
-00:01:56.309 --> 00:02:13.992
+00:01:06.249 --> 00:01:15.483
 [Búsqueda de nodos, arrastre, cableado y propiedades] Arrastre una flecha desde el puerto derecho de la condición hasta «Fin» para lograr un trazado simétrico.
 
 11
-00:02:13.992 --> 00:02:30.850
+00:01:15.483 --> 00:01:23.015
 [Búsqueda de nodos, arrastre, cableado y propiedades] Use las teclas de flecha ↑ / ↓ en el lienzo para desplazar la selección rápidamente al siguiente nodo.
 
 12
-00:02:30.850 --> 00:03:01.793
+00:01:23.015 --> 00:01:27.135
 [Ejecución paso a paso (1x) frente a velocidad máxima (0 ms)] Pulse Ejecutar (1x) para seguir el resaltado azul en tiempo real, el registro de salida y las variables.
 
 13
-00:03:01.793 --> 00:03:20.455
+00:01:27.135 --> 00:01:34.833
 [Ejecución paso a paso (1x) frente a velocidad máxima (0 ms)] Abra el selector de velocidad junto a Reproducir, elija «Máxima (0 ms sin espera)» y ejecute al instante.
 
 14
-00:03:20.455 --> 00:03:29.470
+00:01:34.833 --> 00:01:40.015
 [Ampliación del mismo flujo con el Chat de IA (Ctrl+Space)] Abra el Chat de IA (Ctrl+Space) y pida añadir un resumen con ChatGPT y una alerta de Slack al flujo actual.
 
 15
-00:03:29.470 --> 00:03:43.819
+00:01:40.015 --> 00:01:46.358
 [Ampliación del mismo flujo con el Chat de IA (Ctrl+Space)] Sin borrar nuestro trabajo, la IA inserta nodos de ChatGPT, Slack y comentarios en el mismo flujo.
 
 16
-00:03:43.819 --> 00:03:57.649
+00:01:46.358 --> 00:01:51.048
 [Ampliación del mismo flujo con el Chat de IA (Ctrl+Space)] Ejecute el flujo ampliado de 8 nodos para comprobar el resumen de IA y el envío a Slack con TLS 1.3 nativo.
 
 17
-00:03:57.649 --> 00:04:13.126
-[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Revise los pasos grabados (Ctrl+Shift+R) en la vista previa de RPA y compílelos dentro del diagrama.
+00:01:51.048 --> 00:02:04.938
+[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Pulse Grabar (Ctrl+Shift+R), realice los clics y escriba la ruta en el portal de destino, y pulse Finalizar en la barra superior.
 
 18
-00:04:13.126 --> 00:04:33.118
-[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Se añaden nodos RPA autocurativos de 4 capas con condiciones de espera totalmente traducidas al español.
+00:02:04.938 --> 00:02:07.928
+[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Revise los 4 pasos recién grabados en la vista previa de RPA y compílelos directamente dentro del diagrama.
 
 19
-00:04:33.118 --> 00:04:50.152
-[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Pulse Ctrl+Shift+B para abrir el asistente .exe y marque las variables de entrada para el formulario GUI.
+00:02:07.928 --> 00:02:16.663
+[Grabación e integración de RPA autocurativa (Ctrl+Shift+R)] Se añaden nodos RPA autocurativos de 4 capas con condiciones de espera totalmente traducidas al español.
 
 20
-00:04:50.152 --> 00:04:57.603
-[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Escriba «C:\Tools\SalesReportTool.exe»; las claves secretas quedan protegidas automáticamente con DPAPI.
+00:02:16.663 --> 00:02:24.945
+[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Pulse Ctrl+Shift+B para abrir el asistente .exe y marque las variables de entrada para el formulario GUI.
 
 21
-00:04:57.603 --> 00:05:10.000
+00:02:24.945 --> 00:02:29.240
+[Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Escriba «C:\Tools\SalesReportTool.exe»; las claves secretas quedan protegidas automáticamente con DPAPI.
+
+22
+00:02:29.240 --> 00:02:32.380
 [Compilación de ejecutable autónomo .exe (Ctrl+Shift+B)] Pulse Compilar para obtener un .exe independiente listo para ejecutarse en cualquier PC Windows 10/11.

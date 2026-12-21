@@ -1,85 +1,89 @@
 WEBVTT
 
 1
-00:00:05.500 --> 00:00:12.387
+00:00:04.200 --> 00:00:06.750
 [Tạo biến và bảng mảng 2 chiều tương thích Excel] Bắt đầu từ khung vẽ mới, chúng ta xây dựng công cụ 'SalesReportTool.lpf' liền mạch từ đầu.
 
 2
-00:00:12.387 --> 00:00:27.021
+00:00:06.750 --> 00:00:16.161
 [Tạo biến và bảng mảng 2 chiều tương thích Excel] Nhấp '+ Mới' trong danh sách biến và gõ từng ký tự đường dẫn tệp cùng ngưỡng so sánh số (1000).
 
 3
-00:00:27.021 --> 00:00:32.600
+00:00:16.161 --> 00:00:18.871
 [Tạo biến và bảng mảng 2 chiều tương thích Excel] Nhấp đúp vào biến 'sales_table' để mở trình chỉnh sửa lưới mảng 2 chiều tương thích với Excel.
 
 4
-00:00:32.600 --> 00:00:50.754
+00:00:18.871 --> 00:00:27.953
 [Tạo biến và bảng mảng 2 chiều tương thích Excel] Nhấp trực tiếp vào ô để sửa số liệu hoặc nhấn Ctrl+C / Ctrl+V để dán bảng hai chiều từ Excel.
 
 5
-00:00:50.754 --> 00:01:13.734
+00:00:27.953 --> 00:00:40.603
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Gõ từng chữ vào ô tìm kiếm nút, kéo 'Đọc CSV' vào khung vẽ và gắn biến trong bảng Thuộc tính.
 
 6
-00:01:13.734 --> 00:01:36.435
+00:00:40.603 --> 00:00:54.408
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Kéo nút 'Rẽ nhánh điều kiện' vào luồng và gõ trực tiếp hằng số '1000' vào ô giá trị so sánh.
 
 7
-00:01:36.435 --> 00:01:44.059
+00:00:54.408 --> 00:00:58.618
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Nhấp đúp vào nút trên bảng chọn để tự động đặt và nối dây ngay bên dưới nút đang chọn.
 
 8
-00:01:44.059 --> 00:01:48.685
+00:00:58.618 --> 00:01:02.039
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Đặt 'Ghi vùng Excel' ở nhánh TRUE rồi nhập tên trang tính 'Summary' và ô bắt đầu 'A2'.
 
 9
-00:01:48.685 --> 00:01:56.309
+00:01:02.039 --> 00:01:06.249
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Nhấp đúp vào nút trên bảng chọn để tự động đặt và nối dây ngay bên dưới nút đang chọn.
 
 10
-00:01:56.309 --> 00:02:13.992
+00:01:06.249 --> 00:01:15.483
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Kéo mũi tên từ cổng bên phải của nút điều kiện tới nút 'Kết thúc' để tạo đường nối đối xứng đẹp mắt.
 
 11
-00:02:13.992 --> 00:02:30.850
+00:01:15.483 --> 00:01:23.015
 [Tìm kiếm nút, kéo thả, nối mũi tên & nhập thuộc tính] Nhấn phím mũi tên ↑ / ↓ trên khung vẽ để di chuyển nhanh vùng chọn sang nút tiếp theo.
 
 12
-00:02:30.850 --> 00:03:01.793
+00:01:23.015 --> 00:01:27.135
 [Chạy từng bước (1x) và tốc độ tối đa không chờ (0 ms)] Nhấp Chạy (1x) để theo dõi viền xanh trên từng nút đang chạy, nhật ký đầu ra và giá trị biến.
 
 13
-00:03:01.793 --> 00:03:20.455
+00:01:27.135 --> 00:01:34.833
 [Chạy từng bước (1x) và tốc độ tối đa không chờ (0 ms)] Mở menu tốc độ cạnh nút Chạy, chọn 'Tối đa (0 ms không trễ)' và chạy lại hoàn tất tức thì.
 
 14
-00:03:20.455 --> 00:03:29.470
+00:01:34.833 --> 00:01:40.015
 [Mở rộng trực tiếp quy trình bằng Trò chuyện AI (Ctrl+Space)] Mở Trò chuyện AI (Ctrl+Space) và nhập yêu cầu thêm tóm tắt ChatGPT cùng thông báo Slack vào luồng.
 
 15
-00:03:29.470 --> 00:03:43.819
+00:01:40.015 --> 00:01:46.358
 [Mở rộng trực tiếp quy trình bằng Trò chuyện AI (Ctrl+Space)] Không xóa quy trình cũ, AI tự động chèn nút ChatGPT, nút Slack và ghi chú giải thích vào cuối luồng.
 
 16
-00:03:43.819 --> 00:03:57.649
+00:01:46.358 --> 00:01:51.048
 [Mở rộng trực tiếp quy trình bằng Trò chuyện AI (Ctrl+Space)] Chạy quy trình 8 nút đã mở rộng để kiểm tra bản tóm tắt AI và gửi thông báo Slack qua TLS 1.3 gốc.
 
 17
-00:03:57.649 --> 00:04:13.126
-[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Xem lại các bước đã ghi (Ctrl+Shift+R) trong hộp thoại RPA và nhấp Biên dịch để ghép vào sơ đồ.
+00:01:51.048 --> 00:02:04.938
+[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Nhấp nút Ghi (Ctrl+Shift+R), thực hiện nhấp chuột và gõ đường dẫn tệp trực tiếp trên cổng báo cáo, rồi nhấp Hoàn tất ở thanh trên.
 
 18
-00:04:13.126 --> 00:04:33.118
-[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Các nút RPA tự phục hồi 4 lớp được thêm vào cùng điều kiện chờ giao diện hiển thị bằng tiếng Việt.
+00:02:04.938 --> 00:02:07.928
+[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Xem lại 4 bước vừa ghi trong hộp thoại xem trước RPA và nhấp Biên dịch để ghép vào sơ đồ.
 
 19
-00:04:33.118 --> 00:04:50.152
-[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhấn Ctrl+Shift+B mở trình tạo .exe độc lập và tích chọn các biến đầu vào cho biểu mẫu người dùng.
+00:02:07.928 --> 00:02:16.663
+[Ghi thao tác RPA tự phục hồi 4 lớp (Ctrl+Shift+R)] Các nút RPA tự phục hồi 4 lớp được thêm vào cùng điều kiện chờ giao diện hiển thị bằng tiếng Việt.
 
 20
-00:04:50.152 --> 00:04:57.603
-[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhập 'C:\Tools\SalesReportTool.exe'; khóa bí mật API được bảo vệ tự động bằng Windows DPAPI.
+00:02:16.663 --> 00:02:24.945
+[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhấn Ctrl+Shift+B mở trình tạo .exe độc lập và tích chọn các biến đầu vào cho biểu mẫu người dùng.
 
 21
-00:04:57.603 --> 00:05:10.000
+00:02:24.945 --> 00:02:29.240
+[Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhập 'C:\Tools\SalesReportTool.exe'; khóa bí mật API được bảo vệ tự động bằng Windows DPAPI.
+
+22
+00:02:29.240 --> 00:02:32.380
 [Đóng gói thành tệp thực thi .exe độc lập (Ctrl+Shift+B)] Nhấp Tạo để xuất tệp .exe độc lập chạy ngay trên mọi máy tính Windows 10/11 không cần cài LogicPad.

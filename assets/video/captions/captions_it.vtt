@@ -1,85 +1,89 @@
 WEBVTT
 
 1
-00:00:05.500 --> 00:00:12.387
+00:00:04.200 --> 00:00:06.750
 [Creazione variabili e griglia 2D compatibile con Excel] Partendo da una nuova area di lavoro, costruiamo 'SalesReportTool.lpf' dall'inizio alla fine.
 
 2
-00:00:12.387 --> 00:00:27.021
+00:00:06.750 --> 00:00:16.161
 [Creazione variabili e griglia 2D compatibile con Excel] Fai clic su '+ Nuovo' nelle variabili e digita carattere per carattere i percorsi e la soglia numerica (1000).
 
 3
-00:00:27.021 --> 00:00:32.600
+00:00:16.161 --> 00:00:18.871
 [Creazione variabili e griglia 2D compatibile con Excel] Fai doppio clic su 'sales_table' per aprire l'editor a griglia 2D compatibile con Microsoft Excel.
 
 4
-00:00:32.600 --> 00:00:50.754
+00:00:18.871 --> 00:00:27.953
 [Creazione variabili e griglia 2D compatibile con Excel] Modifica le celle con un clic oppure copia e incolla tabelle direttamente da Excel con Ctrl+C / Ctrl+V.
 
 5
-00:00:50.754 --> 00:01:13.734
+00:00:27.953 --> 00:00:40.603
 [Ricerca nodi, trascinamento, frecce e proprietà] Digita nella ricerca nodi, trascina 'Leggi CSV' sul foglio e collega le variabili nel pannello Proprietà.
 
 6
-00:01:13.734 --> 00:01:36.435
+00:00:40.603 --> 00:00:54.408
 [Ricerca nodi, trascinamento, frecce e proprietà] Posiziona 'Diramazione condizionale' e digita direttamente il numero '1000' come valore di confronto.
 
 7
-00:01:36.435 --> 00:01:44.059
+00:00:54.408 --> 00:00:58.618
 [Ricerca nodi, trascinamento, frecce e proprietà] Un doppio clic su un nodo nella tavolozza lo posiziona e lo collega automaticamente sotto il nodo attivo.
 
 8
-00:01:44.059 --> 00:01:48.685
+00:00:58.618 --> 00:01:02.039
 [Ricerca nodi, trascinamento, frecce e proprietà] Aggiungi 'Scrivi intervallo Excel' sul ramo TRUE e inserisci il foglio 'Summary' e la cella 'A2'.
 
 9
-00:01:48.685 --> 00:01:56.309
+00:01:02.039 --> 00:01:06.249
 [Ricerca nodi, trascinamento, frecce e proprietà] Un doppio clic su un nodo nella tavolozza lo posiziona e lo collega automaticamente sotto il nodo attivo.
 
 10
-00:01:56.309 --> 00:02:13.992
+00:01:06.249 --> 00:01:15.483
 [Ricerca nodi, trascinamento, frecce e proprietà] Trascina una freccia dalla porta destra della condizione fino a 'Fine' per un collegamento simmetrico.
 
 11
-00:02:13.992 --> 00:02:30.850
+00:01:15.483 --> 00:01:23.015
 [Ricerca nodi, trascinamento, frecce e proprietà] Usa i tasti freccia ↑ / ↓ sul foglio per spostare rapidamente la selezione da un nodo al successivo.
 
 12
-00:02:30.850 --> 00:03:01.793
+00:01:23.015 --> 00:01:27.135
 [Esecuzione passo-passo (1x) e velocità massima (0 ms)] Avvia l'esecuzione a velocità 1x per seguire l'evidenziazione blu dei nodi, i log e le variabili in tempo reale.
 
 13
-00:03:01.793 --> 00:03:20.455
+00:01:27.135 --> 00:01:34.833
 [Esecuzione passo-passo (1x) e velocità massima (0 ms)] Apri il menu velocità accanto a Esegui, seleziona 'Massima (0 ms zero attese)' ed esegui istantaneamente.
 
 14
-00:03:20.455 --> 00:03:29.470
+00:01:34.833 --> 00:01:40.015
 [Estendere lo stesso flusso con la Chat IA (Ctrl+Space)] Apri la Chat IA (Ctrl+Space) e chiedi di aggiungere un riepilogo ChatGPT e una notifica Slack al flusso.
 
 15
-00:03:29.470 --> 00:03:43.819
+00:01:40.015 --> 00:01:46.358
 [Estendere lo stesso flusso con la Chat IA (Ctrl+Space)] Senza cancellare il lavoro, l'IA collega i nodi ChatGPT e Slack con note esplicative allo stesso flusso.
 
 16
-00:03:43.819 --> 00:03:57.649
+00:01:46.358 --> 00:01:51.048
 [Estendere lo stesso flusso con la Chat IA (Ctrl+Space)] Esegui il flusso esteso a 8 nodi per verificare il riepilogo IA e l'invio a Slack tramite TLS 1.3 nativo.
 
 17
-00:03:57.649 --> 00:04:13.126
-[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] Controlla le azioni registrate (Ctrl+Shift+R) nell'anteprima RPA e compilale direttamente nel flusso.
+00:01:51.048 --> 00:02:04.938
+[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] Avvia la registrazione (Ctrl+Shift+R), esegui clic e inserimento file nel portale di destinazione, poi premi Fine sulla barra in alto.
 
 18
-00:04:13.126 --> 00:04:33.118
-[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] I nodi RPA auto-riparanti a 4 livelli mostrano condizioni di attesa completamente tradotte in italiano.
+00:02:04.938 --> 00:02:07.928
+[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] Controlla i 4 passaggi appena registrati nell'anteprima RPA e compilali direttamente nel flusso.
 
 19
-00:04:33.118 --> 00:04:50.152
-[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Premi Ctrl+Shift+B per aprire la creazione guidata .exe e seleziona i parametri di input per l'utente.
+00:02:07.928 --> 00:02:16.663
+[Registrazione RPA auto-riparante a 4 livelli (Ctrl+Shift+R)] I nodi RPA auto-riparanti a 4 livelli mostrano condizioni di attesa completamente tradotte in italiano.
 
 20
-00:04:50.152 --> 00:04:57.603
-[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Digita 'C:\Tools\SalesReportTool.exe'; chiavi API e token sono protetti automaticamente con DPAPI.
+00:02:16.663 --> 00:02:24.945
+[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Premi Ctrl+Shift+B per aprire la creazione guidata .exe e seleziona i parametri di input per l'utente.
 
 21
-00:04:57.603 --> 00:05:10.000
+00:02:24.945 --> 00:02:29.240
+[Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Digita 'C:\Tools\SalesReportTool.exe'; chiavi API e token sono protetti automaticamente con DPAPI.
+
+22
+00:02:29.240 --> 00:02:32.380
 [Creazione di un eseguibile .exe autonomo (Ctrl+Shift+B)] Fai clic su Crea per generare un file .exe autonomo eseguibile su qualsiasi PC Windows 10/11.
