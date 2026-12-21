@@ -109,7 +109,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=117';
+      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=123';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -129,7 +129,7 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=117';
+      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=123';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
@@ -149,7 +149,7 @@
     pendingFaqCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=117';
+      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=123';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadFaqLocale('en', callback);

@@ -157,12 +157,12 @@
         },
         "params": [
           {
-            "key": "api_key",
+            "key": "client_id",
             "type": "string",
             "value": ""
           },
           {
-            "key": "api_secret",
+            "key": "client_secret",
             "type": "string",
             "value": ""
           },
@@ -172,7 +172,7 @@
             "value": ""
           },
           {
-            "key": "access_token_secret",
+            "key": "refresh_token",
             "type": "string",
             "value": ""
           },
