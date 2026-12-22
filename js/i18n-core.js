@@ -402,10 +402,10 @@
     if (vid) {
       var PROMO_VIDEO_MAP = {"ja": "ja", "en": "en", "en-US": "en", "en-GB": "en", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "ko": "ko", "de": "de", "lb": "de", "fr": "fr", "br": "fr", "es": "es", "ca": "es", "gl": "es", "eu": "es", "pt": "pt", "pt-BR": "pt", "pt-PT": "pt", "it": "it", "mt": "it", "ru": "ru", "be": "ru", "kk": "ru", "ky": "ru", "tg": "ru", "tt": "ru", "ba": "ru", "uk": "ru", "id": "id", "ms": "id", "tr": "tr", "az": "tr", "vi": "vi", "ar": "ar"};
       var targetTag = PROMO_VIDEO_MAP[loc.code] || 'en';
-      var wantSrc = 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=122';
-      var wantPoster = 'assets/video/poster_' + targetTag + '.webp?v=122';
+      var wantSrc = 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=123';
+      var wantPoster = 'assets/video/poster_' + targetTag + '.webp?v=123';
       var trk = document.getElementById('lp-promo-track');
-      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', 'assets/video/captions/captions_' + targetTag + '.vtt?v=122'); }
+      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', 'assets/video/captions/captions_' + targetTag + '.vtt?v=123'); }
       if (vid.getAttribute('data-vid-lang') !== targetTag) {
         var prevTime = vid.currentTime || 0;
         var wasPaused = vid.paused;
