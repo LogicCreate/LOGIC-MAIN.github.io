@@ -50,6 +50,10 @@
     return BASE + (code === 'ja' ? 'ja/solutions/' : 'solutions/');
   }
 
+  function pressPrefixForLang(code) {
+    return BASE + (code === 'ja' ? 'ja/press/' : 'press/');
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;')
@@ -130,7 +134,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = BASE + 'i18n/' + encodeURIComponent(target) + '.js?v=127';
+      sc.src = BASE + 'i18n/' + encodeURIComponent(target) + '.js?v=128';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -150,7 +154,7 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = BASE + 'i18n/samples/' + encodeURIComponent(target) + '.js?v=127';
+      sc.src = BASE + 'i18n/samples/' + encodeURIComponent(target) + '.js?v=128';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
@@ -170,7 +174,7 @@
     pendingFaqCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = BASE + 'i18n/faq/' + encodeURIComponent(target) + '.js?v=127';
+      sc.src = BASE + 'i18n/faq/' + encodeURIComponent(target) + '.js?v=128';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadFaqLocale('en', callback);
@@ -236,6 +240,11 @@
     var solLinks = document.querySelectorAll('a[data-solutions-link]');
     for (var s = 0; s < solLinks.length; s++) {
       solLinks[s].setAttribute('href', solutionsPrefixForLang(code));
+    }
+    var pressLinks = document.querySelectorAll('a[data-press-link]');
+    for (var p = 0; p < pressLinks.length; p++) {
+      pressLinks[p].setAttribute('href', pressPrefixForLang(code));
+      pressLinks[p].textContent = (code === 'ja') ? 'プレスキット' : 'Press Kit';
     }
   }
 
@@ -487,7 +496,7 @@
       else win.classList.remove('light');
     }
     if (img) {
-      img.src = BASE + 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=127';
+      img.src = BASE + 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=128';
     }
     if (wt) wt.textContent = sm.title;
     if (cap) cap.textContent = h.sc_caps[homeSlideIdx - 1] || '';
@@ -564,10 +573,10 @@
     if (vid) {
       var PROMO_VIDEO_MAP = {"ja": "ja", "en": "en", "en-US": "en", "en-GB": "en", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "ko": "ko", "de": "de", "lb": "de", "fr": "fr", "br": "fr", "es": "es", "ca": "es", "gl": "es", "eu": "es", "pt": "pt", "pt-BR": "pt", "pt-PT": "pt", "it": "it", "mt": "it", "ru": "ru", "be": "ru", "kk": "ru", "ky": "ru", "tg": "ru", "tt": "ru", "ba": "ru", "uk": "ru", "id": "id", "ms": "id", "tr": "tr", "az": "tr", "vi": "vi", "ar": "ar"};
       var targetTag = PROMO_VIDEO_MAP[loc.code] || 'en';
-      var wantSrc = BASE + 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=127';
-      var wantPoster = BASE + 'assets/video/poster_' + targetTag + '.webp?v=127';
+      var wantSrc = BASE + 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=128';
+      var wantPoster = BASE + 'assets/video/poster_' + targetTag + '.webp?v=128';
       var trk = document.getElementById('lp-promo-track');
-      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', BASE + 'assets/video/captions/captions_' + targetTag + '.vtt?v=127'); }
+      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', BASE + 'assets/video/captions/captions_' + targetTag + '.vtt?v=128'); }
       if (vid.getAttribute('data-vid-lang') !== targetTag) {
         var prevTime = vid.currentTime || 0;
         var wasPaused = vid.paused;
@@ -1391,7 +1400,7 @@
       return;
     }
 
-    if (pageKind === 'recipe' || pageKind === 'solution') {
+    if (pageKind === 'recipe' || pageKind === 'solution' || pageKind === 'press') {
       var altMap = window.__LP_ALT_LANG_URLS || {};
       if (altMap[resolved]) {
         window.location.href = altMap[resolved] + hash;

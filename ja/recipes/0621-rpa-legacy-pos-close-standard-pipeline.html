@@ -15,20 +15,20 @@
   <meta property="og:description" content="【09. デスクトップRPA・UI操作】店舗POS精算アプリの日次締め自動操作を「標準ストレート自動実行フロー」で自動化するLogicPad実践レシピ（#0621・全9ノード：出力クリア, ウィンドウ操作, UI要素待機, UI要素テキスト入力, UI要素クリック, UI要素の値・状態取得, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/recipes/0621-rpa-legacy-pos-close-standard-pipeline.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=128">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="店舗POS精算アプリの日次締め自動操作（標準ストレート自動実行フロー）の自動化レシピ #0621 | LogicPad">
   <meta name="twitter:description" content="【09. デスクトップRPA・UI操作】店舗POS精算アプリの日次締め自動操作を「標準ストレート自動実行フロー」で自動化するLogicPad実践レシピ（#0621・全9ノード：出力クリア, ウィンドウ操作, UI要素待機, UI要素テキスト入力, UI要素クリック, UI要素の値・状態取得, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=128">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=127">
+  <link rel="stylesheet" href="../../css/site.css?v=128">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0621-rpa-legacy-pos-close-standard-pipeline.html", "en": "../../recipes/0621-rpa-legacy-pos-close-standard-pipeline.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"店舗POS精算アプリの日次締め自動操作 — 標準ストレート自動実行フロー","description":"入力から加工・保存・結果出力までを一直線につないだ最も分かりやすい基本構成です。毎日の定型作業をワンクリック（F5）でミスなく完了させたい場面に最適です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"出力クリア (output_clear)","text":"出力ウィンドウの文字をクリアします。"},{"@type":"HowToStep","position":3,"name":"ウィンドウ操作 (window_control)","text":"指定ウィンドウの前面化・最大化・最小化・移動／リサイズ・閉じる・位置サイズ取得を行います。"},{"@type":"HowToStep","position":4,"name":"UI要素待機 (ui_wait)","text":"対象のUI要素が出現・消滅・有効化、または指定テキストを含む状態になるまで待機します。"},{"@type":"HowToStep","position":5,"name":"UI要素テキスト入力 (ui_set_value)","text":"日本語IME確定文字列やDPAPI保護シークレットをUI入力欄へ直接設定または自動入力します。"},{"@type":"HowToStep","position":6,"name":"UI要素クリック (ui_click)","text":"Windows UI Automationと4層自己修復エンジンでデスクトップ上のボタンやUI要素をクリック・トグル・バックグラウンド実行します。"},{"@type":"HowToStep","position":7,"name":"UI要素の値・状態取得 (ui_get_value)","text":"指定したUI要素のテキスト、現在値、有効/チェック状態、矩形座標を取得して変数に格納します。"},{"@type":"HowToStep","position":8,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"09. デスクトップRPA・UI操作","item":"https://logicpad.org/ja/recipes/category-09-desktop-rpa-ui-control.html"},{"@type":"ListItem","position":4,"name":"#0621 店舗POS精算アプリの日次締め自動操作","item":"https://logicpad.org/ja/recipes/0621-rpa-legacy-pos-close-standard-pipeline.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"店舗POS精算アプリの日次締め自動操作 — 標準ストレート自動実行フロー","description":"入力から加工・保存・結果出力までを一直線につないだ最も分かりやすい基本構成です。毎日の定型作業をワンクリック（F5）でミスなく完了させたい場面に最適です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=128","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"出力クリア (output_clear)","text":"出力ウィンドウの文字をクリアします。"},{"@type":"HowToStep","position":3,"name":"ウィンドウ操作 (window_control)","text":"指定ウィンドウの前面化・最大化・最小化・移動／リサイズ・閉じる・位置サイズ取得を行います。"},{"@type":"HowToStep","position":4,"name":"UI要素待機 (ui_wait)","text":"対象のUI要素が出現・消滅・有効化、または指定テキストを含む状態になるまで待機します。"},{"@type":"HowToStep","position":5,"name":"UI要素テキスト入力 (ui_set_value)","text":"日本語IME確定文字列やDPAPI保護シークレットをUI入力欄へ直接設定または自動入力します。"},{"@type":"HowToStep","position":6,"name":"UI要素クリック (ui_click)","text":"Windows UI Automationと4層自己修復エンジンでデスクトップ上のボタンやUI要素をクリック・トグル・バックグラウンド実行します。"},{"@type":"HowToStep","position":7,"name":"UI要素の値・状態取得 (ui_get_value)","text":"指定したUI要素のテキスト、現在値、有効/チェック状態、矩形座標を取得して変数に格納します。"},{"@type":"HowToStep","position":8,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"09. デスクトップRPA・UI操作","item":"https://logicpad.org/ja/recipes/category-09-desktop-rpa-ui-control.html"},{"@type":"ListItem","position":4,"name":"#0621 店舗POS精算アプリの日次締め自動操作","item":"https://logicpad.org/ja/recipes/0621-rpa-legacy-pos-close-standard-pipeline.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -164,6 +164,7 @@
       <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
       <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
       <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="../../ja/press/" data-press-link id="ft-press">プレスキット</a>
       <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
       <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
       <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
@@ -171,7 +172,7 @@
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=127"></script>
-<script src="../../js/i18n-core.js?v=127"></script>
+<script src="../../js/lang-manifest.js?v=128"></script>
+<script src="../../js/i18n-core.js?v=128"></script>
 </body>
 </html>

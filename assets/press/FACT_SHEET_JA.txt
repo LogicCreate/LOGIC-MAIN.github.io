@@ -1,0 +1,41 @@
+========================================================================
+LogicPad 公式メディア向けファクトシート（v1.0.121.0）
+========================================================================
+ソフト名        : LogicPad（ロジックパッド）
+最新バージョン  : 1.0.121.0
+開発・公開元    : Kenji / LogicPad Project
+対応OS          : Windows 10 / Windows 11（64-bit / x64）
+配布形態        : Microsoft Store 公式配信（15日間・全機能無料試用あり）
+                  ※価格・地域別表示は Microsoft Store ページをご参照ください
+Microsoft Store : https://apps.microsoft.com/detail/9P3KN8CGSW72
+WinGet 導入     : winget install 9P3KN8CGSW72
+公式サイト      : https://logicpad.org/ja/
+公式プレスキット: https://logicpad.org/ja/press/
+お問い合わせ    : contact@logicpad.org（取材・レビュー・法人大量導入相談）
+
+【主な特長】
+1. 純粋 C++ / Direct2D ネイティブ実装の軽快なモダン UI「Bento Glass」
+   - Electron や .NET ランタイムに依存しないネイティブ実装で瞬時に起動。
+   - 6段階の再生スピード（0.25x〜最速 0ms 待ちゼロ）＆ F10 ステップ実行対応。
+2. 全 221 種の標準ノード＆組込 Python 3.13（Pillow 同梱）
+   - 4層自己修復 RPA（UIA / アンカー / 画像 / オフライン Windows OCR）
+   - Excel / CSV 2次元配列一括処理・双方向コピペ
+   - 内蔵 Edge WebView2 ブラウザ自動化（ChromeDriver 更新トラブル不要）
+   - 純粋 C++ ネイティブ通信（SMTP/IMAP・Teams・Slack・LINE・Discord・X OAuth 2.0）
+3. 内蔵 AI チャット（Ctrl+Space）＆ ローカル LLM（Ollama / LM Studio）対応
+   - 自然言語からフローチャートを自動生成・既存フローを非破壊拡張。
+   - 5層ローカル機密マスクにより API キーやトークンを外部送信前に端末内保護。
+4. 作ったフローを約 860 KB〜の単体 .exe へ 1 クリックビルド（Ctrl+Shift+B）
+   - 依存ツリーシェイキング自動軽量化、起動時 GUI 入力フォーム自動生成、
+     CLI 引数（--var:）、Windows DPAPI 保護＆AES-256-GCM 暗号化、電子署名対応。
+5. 高解像度フローチャート PNG 書き出し ＆ クリップボードコピー（v1.0.121.0 新機能）
+   - Ctrl+Shift+E / Ctrl+Shift+C で 2x/3x 高精細ベクター PNG（SNSカード枠・現在テーマ・
+     32bit 背景透過）を 1 クリック出力。手順書・資料・SNS 共有に最適。
+6. Web サンプル 1,058 選を 1 クリック起動（logicpad:// URI プロトコル・v1.0.121.0）
+   - logicpad.org の全 1,058 レシピをワンクリックでキャンバスへ安全に展開（自動実行しない閲覧専用起動）。
+7. 全 97 言語 UI 対応（Microsoft Store 86 言語対応）＆ Git フレンドリー .lpf v2 形式
+
+【メディア掲載・画像利用ポリシー】
+本プレスキット内のスクリーンショット・アイコン素材は、報道記事・ソフトレビュー・
+ブログ・SNS 紹介・動画解説においてクレジット表記のみで自由にご利用いただけます。
+========================================================================

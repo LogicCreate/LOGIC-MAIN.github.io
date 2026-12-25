@@ -15,20 +15,20 @@
   <meta property="og:description" content="ブラックボックス化した夜間 .bat や PowerShell スクリプトの無言停止を防止。視覚的な例外キャッチ（catch_error）と Slack/Teams/メール即時通知を備えた単体 .exe バッチへ刷新。15日間無料試用あり。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=128">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="バッチファイル(.bat)・PowerShell定期処理を可視化＆Slack/Teams通知自動化 | LogicPad">
   <meta name="twitter:description" content="ブラックボックス化した夜間 .bat や PowerShell スクリプトの無言停止を防止。視覚的な例外キャッチ（catch_error）と Slack/Teams/メール即時通知を備えた単体 .exe バッチへ刷新。15日間無料試用あり。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=128">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=127">
+  <link rel="stylesheet" href="../../css/site.css?v=128">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/solutions/windows-task-scheduler-batch-automation.html", "en": "../../solutions/windows-task-scheduler-batch-automation.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"バッチファイル（.bat）・PowerShell の夜間定期処理を可視化＆エラー時 Slack / Teams 自動通知付きにする方法","description":"ブラックボックス化した夜間 .bat や PowerShell スクリプトの無言停止を防止。視覚的な例外キャッチ（catch_error）と Slack/Teams/メール即時通知を備えた単体 .exe バッチへ刷新。15日間無料試用あり。","inLanguage":"ja","url":"https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"用途別活用法","item":"https://logicpad.org/ja/solutions/"},{"@type":"ListItem","position":3,"name":"脱ブラックボックス .bat · 夜間バッチ可視化","item":"https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Windows タスクスケジューラにはどのように登録すればよいですか？","acceptedAnswer":{"@type":"Answer","text":"Ctrl+Shift+B で単体 .exe を出力し、タスクスケジューラの「操作 → プログラムの開始」にその .exe パスを指定するだけです。必要に応じて引数欄に --var:変数名=値 を渡せます。"}},{"@type":"Question","name":"バッチが異常終了したとき、タスクスケジューラ側にエラー終了コード（Exit Code != 0）を返せますか？","acceptedAnswer":{"@type":"Answer","text":"はい。未捕捉エラー発生時は標準エラー出力へ詳細を出力し終了コード 1 を返すため、タスクスケジューラの履歴や監視ツール側でも正確に異常検知できます。"}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"バッチファイル（.bat）・PowerShell の夜間定期処理を可視化＆エラー時 Slack / Teams 自動通知付きにする方法","description":"ブラックボックス化した夜間 .bat や PowerShell スクリプトの無言停止を防止。視覚的な例外キャッチ（catch_error）と Slack/Teams/メール即時通知を備えた単体 .exe バッチへ刷新。15日間無料試用あり。","inLanguage":"ja","url":"https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html","image":"https://logicpad.org/assets/showcase_ja_1.png?v=128","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"用途別活用法","item":"https://logicpad.org/ja/solutions/"},{"@type":"ListItem","position":3,"name":"脱ブラックボックス .bat · 夜間バッチ可視化","item":"https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Windows タスクスケジューラにはどのように登録すればよいですか？","acceptedAnswer":{"@type":"Answer","text":"Ctrl+Shift+B で単体 .exe を出力し、タスクスケジューラの「操作 → プログラムの開始」にその .exe パスを指定するだけです。必要に応じて引数欄に --var:変数名=値 を渡せます。"}},{"@type":"Question","name":"バッチが異常終了したとき、タスクスケジューラ側にエラー終了コード（Exit Code != 0）を返せますか？","acceptedAnswer":{"@type":"Answer","text":"はい。未捕捉エラー発生時は標準エラー出力へ詳細を出力し終了コード 1 を返すため、タスクスケジューラの履歴や監視ツール側でも正確に異常検知できます。"}}]}]}</script>
 </head>
 <body data-page="solution">
 <nav class="site-nav" aria-label="Primary">
@@ -147,6 +147,7 @@
       <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
       <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
       <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="../../ja/press/" data-press-link id="ft-press">プレスキット</a>
       <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
       <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
       <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
@@ -154,7 +155,7 @@
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=127"></script>
-<script src="../../js/i18n-core.js?v=127"></script>
+<script src="../../js/lang-manifest.js?v=128"></script>
+<script src="../../js/i18n-core.js?v=128"></script>
 </body>
 </html>

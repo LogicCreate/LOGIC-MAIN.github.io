@@ -30846,4 +30846,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html"/>
   </url>
+  <url>
+    <loc>https://logicpad.org/ja/press/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/press/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/press/"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/press/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/press/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/press/"/>
+  </url>
 </urlset>

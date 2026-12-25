@@ -2636,4 +2636,122 @@ table.lp-table th {
   margin-bottom: 10px;
 }
 
+/* ==========================================================================
+   WinGet 1-Line CLI Install Pill & Official Press Kit Gallery (Initiative #3)
+   ========================================================================== */
+
+.winget-pill-wrap {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.winget-pill {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px 12px 8px 16px;
+  border-radius: 10px;
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+  direction: ltr;
+}
+
+.winget-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.winget-cmd {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #f8fafc;
+  background: transparent;
+  border: none;
+  padding: 0 2px;
+  user-select: all;
+}
+
+.winget-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(30, 41, 59, 0.9);
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.winget-copy-btn:hover {
+  background: #0067c0;
+  border-color: #38bdf8;
+}
+
+.press-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.press-shot-card {
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.press-shot-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background: #0f172a;
+}
+
+.press-shot-card.raw-ui img {
+  aspect-ratio: 2 / 1;
+}
+
+.press-shot-meta {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.press-shot-caption {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.4;
+}
+
+.press-boilerplate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+
 

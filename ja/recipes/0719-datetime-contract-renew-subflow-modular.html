@@ -15,20 +15,20 @@
   <meta property="og:description" content="【11. 日時計算・期限・定時実行】契約更新60日前アラート対象日の逆算判定を「汎用例外ハンドラ＋共通サブフロー分割設計」で自動化するLogicPad実践レシピ（#0719・全9ノード：現在日時取得, 日時計算, サブフロー実行, 出力, 汎用例外, ファイル追記）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/recipes/0719-datetime-contract-renew-subflow-modular.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=128">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="契約更新60日前アラート対象日の逆算判定（汎用例外ハンドラ＋共通サブフロー分割設計）の自動化レシピ #0719 | LogicPad">
   <meta name="twitter:description" content="【11. 日時計算・期限・定時実行】契約更新60日前アラート対象日の逆算判定を「汎用例外ハンドラ＋共通サブフロー分割設計」で自動化するLogicPad実践レシピ（#0719・全9ノード：現在日時取得, 日時計算, サブフロー実行, 出力, 汎用例外, ファイル追記）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=128">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=127">
+  <link rel="stylesheet" href="../../css/site.css?v=128">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0719-datetime-contract-renew-subflow-modular.html", "en": "../../recipes/0719-datetime-contract-renew-subflow-modular.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"契約更新60日前アラート対象日の逆算判定 — 汎用例外ハンドラ＋共通サブフロー分割設計","description":"右列に catch_all（汎用例外）を配置してフロー全体の予期せぬエラーを一括捕捉・ログ記録しつつ、run_workflow で共通サブフローを呼び出す大規模開発向けのモジュラー構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"現在日時取得 (date_now)","text":"現在日時を取得します。"},{"@type":"HowToStep","position":3,"name":"日時計算 (date_calc)","text":"日時への日・時・分・秒・月・年の加減算、または2つの日時の差分を計算します。"},{"@type":"HowToStep","position":4,"name":"サブフロー実行 (run_workflow)","text":"別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。"},{"@type":"HowToStep","position":5,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":6,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"},{"@type":"HowToStep","position":7,"name":"汎用例外 (catch_all)","text":"例外が設定されていないノードで例外が発生した際に実行されます。 フロー内のどこで予期せぬ実行時エラーが発生しても一括捕捉し、エラーログ記録へ安全に誘導する全体例外ハンドラです。"},{"@type":"HowToStep","position":8,"name":"ファイル追記 (file_append)","text":"指定ファイルの末尾にテキストを追記します（ログ出力等に最適）。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"11. 日時計算・期限・定時実行","item":"https://logicpad.org/ja/recipes/category-11-date-deadlines-schedules.html"},{"@type":"ListItem","position":4,"name":"#0719 契約更新60日前アラート対象日の逆算判定","item":"https://logicpad.org/ja/recipes/0719-datetime-contract-renew-subflow-modular.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"契約更新60日前アラート対象日の逆算判定 — 汎用例外ハンドラ＋共通サブフロー分割設計","description":"右列に catch_all（汎用例外）を配置してフロー全体の予期せぬエラーを一括捕捉・ログ記録しつつ、run_workflow で共通サブフローを呼び出す大規模開発向けのモジュラー構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=128","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"現在日時取得 (date_now)","text":"現在日時を取得します。"},{"@type":"HowToStep","position":3,"name":"日時計算 (date_calc)","text":"日時への日・時・分・秒・月・年の加減算、または2つの日時の差分を計算します。"},{"@type":"HowToStep","position":4,"name":"サブフロー実行 (run_workflow)","text":"別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。"},{"@type":"HowToStep","position":5,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":6,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"},{"@type":"HowToStep","position":7,"name":"汎用例外 (catch_all)","text":"例外が設定されていないノードで例外が発生した際に実行されます。 フロー内のどこで予期せぬ実行時エラーが発生しても一括捕捉し、エラーログ記録へ安全に誘導する全体例外ハンドラです。"},{"@type":"HowToStep","position":8,"name":"ファイル追記 (file_append)","text":"指定ファイルの末尾にテキストを追記します（ログ出力等に最適）。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"11. 日時計算・期限・定時実行","item":"https://logicpad.org/ja/recipes/category-11-date-deadlines-schedules.html"},{"@type":"ListItem","position":4,"name":"#0719 契約更新60日前アラート対象日の逆算判定","item":"https://logicpad.org/ja/recipes/0719-datetime-contract-renew-subflow-modular.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -164,6 +164,7 @@
       <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
       <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
       <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="../../ja/press/" data-press-link id="ft-press">プレスキット</a>
       <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
       <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
       <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
@@ -171,7 +172,7 @@
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=127"></script>
-<script src="../../js/i18n-core.js?v=127"></script>
+<script src="../../js/lang-manifest.js?v=128"></script>
+<script src="../../js/i18n-core.js?v=128"></script>
 </body>
 </html>

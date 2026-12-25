@@ -1,0 +1,42 @@
+========================================================================
+LogicPad Official Media & Press Fact Sheet (v1.0.121.0)
+========================================================================
+Product Name    : LogicPad
+Latest Version  : 1.0.121.0
+Developer       : Kenji / LogicPad Project
+Platform        : Windows 10 / Windows 11 (64-bit / x64)
+Distribution    : Microsoft Store (Official 15-day full-feature Free Trial)
+                  * See Microsoft Store listing for current regional pricing
+Microsoft Store : https://apps.microsoft.com/detail/9P3KN8CGSW72
+WinGet CLI      : winget install 9P3KN8CGSW72
+Website         : https://logicpad.org/
+Press Kit       : https://logicpad.org/press/
+Press Contact   : contact@logicpad.org (Press, Reviews & Volume Licensing)
+
+KEY HIGHLIGHTS:
+1. Pure Native C++ / Direct2D Modern "Bento Glass" Workspace
+   - Instant startup without Electron or heavy managed runtimes; 6 playback speeds
+     (0.25x to 0 ms zero-wait) plus F10 step-by-step live debugging.
+2. 221 Built-In Nodes + Zero-Config Bundled Python 3.13 (with Pillow)
+   - 4-layer self-healing desktop RPA (UIA, label anchor, template match, offline Windows OCR)
+   - Excel/CSV 2D array grids with bidirectional Ctrl+C/V copy-paste
+   - Dockable Edge WebView2 browser automation (zero ChromeDriver mismatch errors)
+   - Pure native C++ TLS networking (SMTP/IMAP, Teams, Slack, LINE, Discord, X OAuth 2.0)
+3. Built-In AI Flowchart Co-Pilot (Ctrl+Space) & Local LLMs (Ollama / LM Studio)
+   - Generate or non-destructively extend workflows from plain English; protected by
+     5-layer local secret redaction and zero developer telemetry.
+4. Compile Any Workflow to a Standalone Windows .exe (~860 KB+ via Ctrl+Shift+B)
+   - Automatic dependency tree-shaking, auto-generated startup GUI input forms,
+     --var: CLI flags, Windows DPAPI secret vaulting, AES-256-GCM bytecode, Authenticode signing.
+5. High-DPI Flowchart PNG Export & Clipboard Copy (New in v1.0.121.0)
+   - Press Ctrl+Shift+E / Ctrl+Shift+C for 2x/3x vector PNGs (Social Card frame,
+     Current Theme, or true 32-bit Transparent PNG) with optional credit toggle.
+6. 1-Click Web Sample Launcher (logicpad:// Protocol · 1,058 Ready-to-Run Samples)
+   - Open any of the 1,058 workflow blueprints on logicpad.org directly onto the canvas
+     with strict open-only security (never auto-executes) and offline caching.
+7. 97 Built-In UI Languages (86 Store Languages) & Git-Friendly Deterministic .lpf v2 JSON
+
+EDITORIAL LICENSE:
+All screenshots, icons, and press images in this kit may be freely published in
+editorial articles, software reviews, YouTube videos, blogs, and social posts about LogicPad.
+========================================================================

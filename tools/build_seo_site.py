@@ -27,7 +27,7 @@ from datetime import date
 SITE_DIR = r"D:\develop\logic\LOGIC-MAIN.github.io"
 BASE_URL = "https://logicpad.org"
 TODAY_ISO = date.today().isoformat()
-ASSET_VER = "127"
+ASSET_VER = "128"
 STORE_URL = "https://apps.microsoft.com/detail/9P3KN8CGSW72"
 
 sys.path.insert(0, os.path.join(SITE_DIR, "tools"))
@@ -282,6 +282,8 @@ def build_footer_html(loc: dict, base_rel: str, is_dedicated_lang_dir: bool, kee
 
     rec_href = f"{base_rel}ja/recipes/" if code == "ja" else f"{base_rel}recipes/"
     sol_href = f"{base_rel}ja/solutions/" if code == "ja" else f"{base_rel}solutions/"
+    press_href = f"{base_rel}ja/press/" if code == "ja" else f"{base_rel}press/"
+    press_lbl = "プレスキット" if code == "ja" else "Press Kit"
     kl_attr = " data-keep-lang" if keep_lang else ""
 
     return f"""<footer>
@@ -292,6 +294,7 @@ def build_footer_html(loc: dict, base_rel: str, is_dedicated_lang_dir: bool, kee
       <a href="{esc(guide_href)}"{kl_attr} id="ft-guide">{esc(nav.get('guide', 'Getting Started & Guide'))}</a>
       <a href="{esc(rec_href)}" data-recipes-link id="ft-recipes">{esc(nav.get('recipes', '1,058 Recipes'))}</a>
       <a href="{esc(sol_href)}" data-solutions-link id="ft-solutions">{esc(nav.get('solutions', 'Solutions'))}</a>
+      <a href="{esc(press_href)}" data-press-link id="ft-press">{esc(press_lbl)}</a>
       <a href="{STORE_URL}" target="_blank" rel="noopener">Microsoft Store</a>
       <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">{esc(nav.get('release_notes', 'Release Notes'))}</a>
       <a href="{esc(priv_href)}"{kl_attr} id="ft-privacy">{esc(nav.get('privacy', 'Privacy Policy'))}</a>
@@ -719,6 +722,13 @@ def render_home_ssr(loc: dict, sloc: dict, lang_meta: dict, canonical_url: str, 
         <span class="trial-check" aria-hidden="true">✓</span>
         <span id="dl-trial-badge-txt">{esc(trial_txt)}</span>
       </span>
+    </div>
+    <div class="winget-pill-wrap">
+      <div class="winget-pill" aria-label="Install via Windows Package Manager (WinGet)">
+        <span class="winget-tag">WinGet CLI</span>
+        <code class="winget-cmd" id="winget-install-cmd">winget install 9P3KN8CGSW72</code>
+        <button type="button" class="winget-copy-btn" data-copy-target="winget-install-cmd" data-copied-label="{esc('✓ コピー済' if code == 'ja' else '✓ Copied')}">{esc('コピー' if code == 'ja' else 'Copy')}</button>
+      </div>
     </div>
     <div class="store-badge-wrap">
       <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="{esc(code.split('-')[0])}" animation="on"></ms-store-badge>
@@ -2197,6 +2207,258 @@ def render_recipes_pages(locales: dict, slocales: dict, lang_meta_map: dict, cat
     return ja_urls, en_urls
 
 
+def render_press_pages(locales: dict, lang_meta_map: dict):
+    """Generates Official Media & Press Kit pages (/ja/press/index.html & /press/index.html)."""
+    urls_out = []
+    press_hreflangs = [
+        ("ja", f"{BASE_URL}/ja/press/"),
+        ("en", f"{BASE_URL}/press/"),
+        ("x-default", f"{BASE_URL}/press/"),
+    ]
+    slides_ja = [
+        ("ja_01_ai_chat_dark.png", "AIチャットによるフローチャート自動構築（ダークテーマ・1920×1080）"),
+        ("ja_02_2d_array_excel_light.png", "Excel双方向コピペ対応 2次元配列グリッド（ライトテーマ・1920×1080）"),
+        ("ja_03_local_llm_ollama_dark.png", "ローカルAI（Ollama / LM Studio）＆ 5層機密保護（1920×1080）"),
+        ("ja_04_webview2_python_light.png", "内蔵 Edge WebView2 × Python 3.13 × Excel 連携（1920×1080）"),
+        ("ja_05_rpa_self_healing_dark.png", "4層自己修復デスクトップRPA ＆ 操作記録（1920×1080）"),
+        ("ja_06_standalone_exe_builder_light.png", "単体実行ファイル（.exe）ビルダー（約860KB〜・1920×1080）"),
+    ]
+    slides_en = [
+        ("en_01_ai_chat_dark.png", "AI Chat Auto-Builds Flowcharts (Dark Theme · 1920×1080)"),
+        ("en_02_2d_array_excel_light.png", "Excel-Compatible 2D Array Grid (Light Theme · 1920×1080)"),
+        ("en_03_local_llm_ollama_dark.png", "Local LLM (Ollama / LM Studio) & 5-Layer Secret Masking (1920×1080)"),
+        ("en_04_webview2_python_light.png", "Built-In Edge WebView2 × Python 3.13 × Excel (1920×1080)"),
+        ("en_05_rpa_self_healing_dark.png", "4-Layer Self-Healing Desktop RPA & Recorder (1920×1080)"),
+        ("en_06_standalone_exe_builder_light.png", "Standalone Windows .exe Compiler (~860 KB+ · 1920×1080)"),
+    ]
+    raw_ja = [
+        ("raw_ja_dark_ai_workflow.png", "実画面キャプチャ（ダーク・AI＋Web＋Python＋Excel）"),
+        ("raw_ja_light_2d_array_grid.png", "実画面キャプチャ（ライト・2次元配列変数エディタ）"),
+        ("raw_ja_dark_local_llm.png", "実画面キャプチャ（ダーク・ローカルLLM連携）"),
+        ("raw_ja_light_web_excel_python.png", "実画面キャプチャ（ライト・Webブラウザ＆Excel連携）"),
+    ]
+    raw_en = [
+        ("raw_en_dark_ai_workflow.png", "Raw Borderless UI (Dark · AI + Web + Python + Excel)"),
+        ("raw_en_light_2d_array_grid.png", "Raw Borderless UI (Light · 2D Array Variable Editor)"),
+        ("raw_en_dark_local_llm.png", "Raw Borderless UI (Dark · Local LLM Pipeline)"),
+        ("raw_en_light_web_excel_python.png", "Raw Borderless UI (Light · Built-In Browser & Excel)"),
+    ]
+
+    for lang_key in ("ja", "en"):
+        is_ja = (lang_key == "ja")
+        loc = locales[lang_key]
+        lmeta = lang_meta_map[lang_key]
+        out_dir = os.path.join(SITE_DIR, "ja", "press") if is_ja else os.path.join(SITE_DIR, "press")
+        os.makedirs(out_dir, exist_ok=True)
+        base_rel = "../../" if is_ja else "../"
+        home_rel = "../"
+        home_url = f"{BASE_URL}/ja/" if is_ja else f"{BASE_URL}/"
+        canon = f"{BASE_URL}/ja/press/" if is_ja else f"{BASE_URL}/press/"
+        trial_txt = loc["home"]["trial_badge"]
+
+        title = "公式プレスキット・メディア掲載用素材（報道・レビュー窓口） | LogicPad" if is_ja else "Official Press Kit & Media Assets (Reviews, Editorial & Logos) | LogicPad"
+        desc = "窓の杜・Vector・ITメディア・ブロガー・YouTuber向けの LogicPad 公式プレスキット。v1.0.121.0 ファクトシート、1920×1080 高解像度スクリーンショット、透過アイコン、記事用紹介文を一括ダウンロード可能。" if is_ja else "Official LogicPad press kit for journalists, reviewers, bloggers, and creators. Download the v1.0.121.0 fact sheet, 1920×1080 Bento Glass screenshots, borderless UI captures, transparent icons, and copy-ready descriptions."
+
+        json_ld = {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebPage",
+                    "name": title,
+                    "description": desc,
+                    "inLanguage": lang_key,
+                    "url": canon,
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "LogicPad", "item": home_url},
+                        {"@type": "ListItem", "position": 2, "name": ("公式プレスキット" if is_ja else "Press Kit"), "item": canon},
+                    ],
+                },
+            ],
+        }
+        head = build_head_meta(
+            title=title,
+            desc=desc,
+            canonical_url=canon,
+            lang_code=lang_key,
+            base_rel=base_rel,
+            hreflang_links=press_hreflangs,
+            json_ld_obj=json_ld,
+            page_fixed_lang=lang_key,
+            alt_lang_urls={"ja": f"{base_rel}ja/press/", "en": f"{base_rel}press/"},
+        )
+
+        if is_ja:
+            facts = [
+                ("ソフトウェア名", "LogicPad（ロジックパッド）"),
+                ("最新バージョン", "1.0.121.0"),
+                ("開発・公開元", "Kenji / LogicPad Project"),
+                ("対応 OS", "Windows 10 / Windows 11（64-bit / x64）"),
+                ("配布形態・試用版", "Microsoft Store 公式配信（15 日間すべての機能を無料で試用可能。※最新の表示価格は Store ページをご参照ください）"),
+                ("Microsoft Store URL", f'<a href="{STORE_URL}" target="_blank" rel="noopener">{STORE_URL}</a>（Product ID: <code class="ltr-token">9P3KN8CGSW72</code>）'),
+                ("WinGet CLI 導入", '<code class="ltr-token">winget install 9P3KN8CGSW72</code>'),
+                ("技術アーキテクチャ", "純粋 C++ / Direct2D ネイティブ UI（Bento Glass）＋ 組込 Python 3.13（Pillow 同梱）＋ オフライン Windows WinRT OCR ＋ 純粋 C++ Schannel TLS 通信"),
+                ("主なスペック", "全 221 標準ノード / 全 97 言語 UI（Store 86 言語対応） / 約 860 KB〜の単体 .exe コンパイラ / Web 1,058 サンプル 1 クリック起動（logicpad://） / 高解像度 PNG 書き出し（Ctrl+Shift+E）"),
+                ("取材・レビュー・大量導入窓口", '<a href="mailto:contact@logicpad.org">contact@logicpad.org</a> または <a href="../../feedback.html" target="_blank" rel="noopener">フィードバックフォーム</a>'),
+            ]
+            short_bp = "LogicPad は、フローチャートを描く感覚で Windows の日常業務や AI 連携を自動化できる純粋 C++ / Direct2D ネイティブのビジュアル自動化・RPA ソフトです。全 221 種の標準ノード、内蔵 AI チャット、ローカル LLM（Ollama）対応、4 層自己修復 RPA、約 860 KB〜の単体 .exe 配布機能を備え、Microsoft Store で 15 日間の全機能無料試用が可能です。"
+            med_bp = "LogicPad（ロジックパッド）は、Electron 等の重いランタイムに頼らない純粋 C++ / Direct2D ネイティブ実装により高速起動と軽快な操作性を実現した Windows 向けビジュアルプログラミング＆RPA ツールです。Excel / CSV 2 次元配列一括処理、内蔵 Edge WebView2 ブラウザ自動化、完全オフライン Windows OCR、ChatGPT / Claude / Gemini / ローカル Ollama 連携、組込 Python 3.13 を 1 本に統合。作成したワークフローは Ctrl+Shift+B で単体 .exe にコンパイルして LogicPad 未導入の PC へ配布できるほか、v1.0.121.0 では高解像度 PNG 書き出し（背景透過・SNS カード枠）および logicpad.org 上の 1,058 サンプルを 1 クリックで開く logicpad:// 連携にも対応しました。"
+            highlights = [
+                ("純粋 C++ / Direct2D ネイティブ高速動作", "モダン UI「Bento Glass」をライト／ダーク両対応でネイティブ実装。6 段階の実行速度（0.25x〜最速 0ms）と F10 ステップデバッグに対応します。"),
+                ("約 860 KB〜の単体 .exe 配布（Ctrl+Shift+B）", "依存ツリーシェイキング・起動時 GUI 入力フォーム自動生成・--var: CLI 引数・Windows DPAPI 機密保護・AES-256-GCM バイトコード・Authenticode 電子署名を標準装備。"),
+                ("内蔵 AI チャット（5 層ローカル機密マスク）＆ Ollama 対応", "自然言語からフローを自動構築・非破壊拡張。API キーやパスワードは送信前に端末内で 5 層マスク保護され、ローカル LLM なら外部通信ゼロで運用できます。"),
+                ("高解像度フローチャート PNG 出力（v1.0.121.0）", "Ctrl+Shift+E / Ctrl+Shift+C で 2x/3x 高精細ベクター PNG（SNS カード枠・現在テーマ・32bit 背景透過）を保存・クリップボードコピー可能。"),
+                ("1,058 サンプルの 1 クリック起動（logicpad://）", "公式サイト上の 1,058 レシピをワンクリックでキャンバスへ安全に展開（自動実行を絶対に抑止する閲覧専用起動ロック＆オフラインキャッシュ搭載）。"),
+                ("全 97 言語 UI ＆ Git フレンドリー .lpf v2 形式", "97 言語の UI を内蔵しつつ、整形済み JSON（.lpf v2）で 1 ノードの変更が Git 上で 1〜数行のクリーンな差分として管理できます。"),
+            ]
+        else:
+            facts = [
+                ("Product Name", "LogicPad"),
+                ("Latest Version", "1.0.121.0"),
+                ("Developer", "Kenji / LogicPad Project"),
+                ("Platform", "Windows 10 / Windows 11 (64-bit / x64)"),
+                ("Distribution & Trial", "Microsoft Store — Official 15-day full-feature Free Trial available (see Store listing for current regional pricing)"),
+                ("Microsoft Store URL", f'<a href="{STORE_URL}" target="_blank" rel="noopener">{STORE_URL}</a> (Product ID: <code class="ltr-token">9P3KN8CGSW72</code>)'),
+                ("WinGet CLI", '<code class="ltr-token">winget install 9P3KN8CGSW72</code>'),
+                ("Core Architecture", "Pure Native C++ / Direct2D Bento Glass UI + Bundled Python 3.13 (Pillow) + Offline Windows WinRT OCR + Native Schannel TLS"),
+                ("Key Capabilities", "221 Built-In Nodes / 97 UI Languages (86 Store Languages) / ~860 KB+ Standalone .exe Compiler / 1,058 Web Samples via logicpad:// / High-DPI PNG Export (Ctrl+Shift+E)"),
+                ("Press & Volume Inquiries", '<a href="mailto:contact@logicpad.org">contact@logicpad.org</a> or <a href="../feedback.html" target="_blank" rel="noopener">Feedback Form</a>'),
+            ]
+            short_bp = "LogicPad is a pure native C++ / Direct2D visual programming and Windows RPA tool that lets anyone automate desktop tasks, Excel 2D grids, web portals, and cloud or local Ollama AI models like drawing a flowchart—and compile workflows into ~860 KB+ standalone .exe utilities. Available on Microsoft Store with a 15-day full-feature Free Trial."
+            med_bp = "Built from the ground up in native C++ and Direct2D without Electron overhead, LogicPad combines 221 built-in automation nodes, an Excel-compatible 2D array grid, dockable Edge WebView2 browser automation, offline Windows OCR, bundled Python 3.13, 4-layer self-healing RPA, and a built-in AI Chat Co-Pilot with 5-layer local secret masking. Any workflow compiles via Ctrl+Shift+B into a standalone Windows .exe with auto-generated startup input forms and DPAPI/AES-256-GCM protection. Version 1.0.121.0 adds 2x/3x High-DPI flowchart PNG export (Social Card, Theme, or true alpha=0 Transparent PNG) and 1-click logicpad:// web launching across 1,058 workflow recipes on logicpad.org."
+            highlights = [
+                ("Pure Native C++ / Direct2D Speed", "Modern Bento Glass Light & Dark workspace with instant startup, 6 execution speeds (0.25x to 0 ms zero-wait), and live F10 step debugging."),
+                ("~860 KB+ Standalone .exe Export (Ctrl+Shift+B)", "Automatic dependency tree-shaking, auto-generated startup GUI forms, --var: CLI arguments, Windows DPAPI vaulting, AES-256-GCM bytecode, and .pfx signing."),
+                ("Built-In AI Chat (5-Layer Secret Masking) & Local Ollama", "Generate or extend flows in plain language with zero developer telemetry and native support for Ollama, LM Studio, vLLM, ChatGPT, Claude, and Gemini."),
+                ("High-DPI Flowchart PNG Export (New in v1.0.121.0)", "Press Ctrl+Shift+E / Ctrl+Shift+C for crisp 2x/3x vector PNGs in Social Card Frame, Current Theme, or true 32-bit Transparent PNG mode."),
+                ("1-Click logicpad:// Launcher for 1,058 Web Recipes", "Open any sample directly from logicpad.org onto the canvas with strict open-only security (never auto-executes) and offline caching."),
+                ("97 UI Languages & Git-Friendly .lpf v2 JSON", "Localized across 97 UI languages while keeping deterministic, human- and AI-readable .lpf v2 JSON files that diff cleanly in Git."),
+            ]
+
+        facts_rows = "".join(f"<tr><th style='width:28%;text-align:left;background:#f8fafc;'>{esc(k)}</th><td>{v}</td></tr>" for k, v in facts)
+        hl_cards = "".join(
+            f'<div class="feature-card"><span class="feature-tag">0{i+1}</span><h3>{esc(ht[0])}</h3><p>{esc(ht[1])}</p></div>'
+            for i, ht in enumerate(highlights)
+        )
+        slides = slides_ja if is_ja else slides_en
+        raws = raw_ja if is_ja else raw_en
+        dl_lbl = "PNG保存" if is_ja else "Download PNG"
+        slide_cards = "".join(
+            f'<div class="press-shot-card"><a href="{base_rel}assets/press/{fn}" target="_blank" rel="noopener">'
+            f'<img src="{base_rel}assets/press/{fn}?v={ASSET_VER}" alt="{esc(cap)}" loading="lazy"></a>'
+            f'<div class="press-shot-meta"><span class="press-shot-caption">{esc(cap)}</span>'
+            f'<a class="smp-permalink-btn" href="{base_rel}assets/press/{fn}" download>{esc(dl_lbl)}</a></div></div>'
+            for fn, cap in slides
+        )
+        raw_cards = "".join(
+            f'<div class="press-shot-card raw-ui"><a href="{base_rel}assets/press/{fn}" target="_blank" rel="noopener">'
+            f'<img src="{base_rel}assets/press/{fn}?v={ASSET_VER}" alt="{esc(cap)}" loading="lazy"></a>'
+            f'<div class="press-shot-meta"><span class="press-shot-caption">{esc(cap)}</span>'
+            f'<a class="smp-permalink-btn" href="{base_rel}assets/press/{fn}" download>{esc(dl_lbl)}</a></div></div>'
+            for fn, cap in raws
+        )
+
+        page_html = f"""<!doctype html>
+<html lang="{lang_key}">
+<head>
+{head}
+</head>
+<body data-page="press">
+{build_nav_html(loc, lmeta, base_rel, "solution", False)}
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="{home_rel}">{esc("LogicPad ホーム" if is_ja else "LogicPad Home")}</a> <span>/</span>
+    <span>{esc("公式プレスキット" if is_ja else "Press Kit")}</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">{esc("報道・レビュー・メディア掲載用 公式プレスキット" if is_ja else "Official Media, Editorial & Press Kit")}</span>
+      <span class="smp-nodecnt-badge ltr-token">v1.0.121.0</span>
+    </div>
+    <h1>{esc("LogicPad 公式プレスキット ＆ メディア素材集" if is_ja else "LogicPad Official Press Kit & High-Resolution Media Assets")}</h1>
+    <p class="recipe-lead">{esc(desc)}</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-emerald" href="{base_rel}assets/press/logicpad_press_kit_v1.0.121.0.zip" download>{esc("📦 メディア素材一式（ZIP）をダウンロード" if is_ja else "📦 Download Complete Press Kit (ZIP)")}</a>
+      <a class="btn-store" href="{STORE_URL}" target="_blank" rel="noopener">{esc(loc['home']['btn_store'])}</a>
+      <a class="btn-secondary" href="mailto:contact@logicpad.org">{esc("取材・レビュー窓口: contact@logicpad.org" if is_ja else "Press Contact: contact@logicpad.org")}</a>
+    </div>
+    <div style="margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>{esc(trial_txt)}</span></span>
+      <div class="winget-pill" style="margin:0;">
+        <span class="winget-tag">WinGet CLI</span>
+        <code class="winget-cmd" id="press-winget-cmd">winget install 9P3KN8CGSW72</code>
+        <button type="button" class="winget-copy-btn" data-copy-target="press-winget-cmd" data-copied-label="{esc('✓ コピー済' if is_ja else '✓ Copied')}">{esc('コピー' if is_ja else 'Copy')}</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>{esc("基本ファクトシート（記事・レビュー執筆用）" if is_ja else "Quick Fact Sheet")}</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <tbody>{facts_rows}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>{esc("そのまま引用できる公式紹介文（コピー対応）" if is_ja else "Copy-Ready Boilerplate Descriptions")}</h2>
+    <div class="press-boilerplate-grid">
+      <div class="ai-prompt-box" style="margin-top:0;">
+        <strong style="display:block;margin-bottom:6px;color:var(--ms-blue);">{esc("ショート版（約150字・ニュースリード向け）" if is_ja else "Short Description (~50 words)")}</strong>
+        <p class="ai-prompt-text" id="press-bp-short">{esc(short_bp)}</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="press-bp-short" data-copied-label="{esc('✓ コピーしました' if is_ja else '✓ Copied!')}">{esc("ショート版をコピー" if is_ja else "Copy Short Description")}</button>
+      </div>
+      <div class="ai-prompt-box" style="margin-top:0;">
+        <strong style="display:block;margin-bottom:6px;color:var(--ms-blue);">{esc("スタンダード版（約350字・ソフト紹介記事向け）" if is_ja else "Standard Editorial Overview (~100 words)")}</strong>
+        <p class="ai-prompt-text" id="press-bp-med">{esc(med_bp)}</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="press-bp-med" data-copied-label="{esc('✓ コピーしました' if is_ja else '✓ Copied!')}">{esc("スタンダード版をコピー" if is_ja else "Copy Standard Overview")}</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>{esc("レビュワー・編集部向け 注目ポイント 6 選" if is_ja else "6 Key Highlights for Reviewers & Editors")}</h2>
+    <div class="features">{hl_cards}</div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>{esc("公式プレス用スクリーンショット（1920×1080・転載自由）" if is_ja else "Official Press Screenshots (1920×1080 · Free for Editorial Use)")}</h2>
+    <p style="margin:0 0 14px;color:var(--text-sub);font-size:0.9rem;">{esc("報道記事・ソフトレビュー・技術ブログ・YouTube 解説動画・SNS 投稿にてクレジット表記のみで自由にご利用いただけます。" if is_ja else "All screenshots and icons below may be freely published in news articles, software reviews, YouTube videos, blogs, and social posts about LogicPad.")}</p>
+    <div class="press-gallery-grid">{slide_cards}</div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>{esc("見出しなし実画面スクリーンショット ＆ 透過アイコン" if is_ja else "Borderless Raw UI Captures & Transparent App Icons")}</h2>
+    <div class="press-gallery-grid">{raw_cards}</div>
+    <div style="margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:16px;border-radius:12px;background:var(--bg-page);border:1px solid var(--border-light);">
+      <img src="{base_rel}assets/press/logicpad_icon_256.png?v={ASSET_VER}" width="64" height="64" alt="LogicPad transparent icon" style="border-radius:14px;background:#fff;padding:6px;border:1px solid var(--border-light);">
+      <div style="flex:1;min-width:220px;">
+        <strong>{esc("LogicPad 公式折り紙ヨットアイコン（透過 PNG）" if is_ja else "LogicPad Official Origami Sailboat Icon (Transparent PNG)")}</strong>
+        <p style="margin:4px 0 0;font-size:0.86rem;color:var(--text-sub);">{esc("512×512 および 256×256 の背景透過 PNG。記事アイキャッチやソフト一覧アイコンにご利用ください。" if is_ja else "512×512 and 256×256 transparent PNG assets for review thumbnails, articles, and directories.")}</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a class="smp-permalink-btn" href="{base_rel}assets/press/logicpad_icon_512.png" download>512×512 PNG</a>
+        <a class="smp-permalink-btn" href="{base_rel}assets/press/logicpad_icon_256.png" download>256×256 PNG</a>
+        <a class="smp-permalink-btn" href="{base_rel}assets/press/FACT_SHEET_{'JA' if is_ja else 'EN'}.txt" download>{esc("ファクトシート (.txt)" if is_ja else "Fact Sheet (.txt)")}</a>
+      </div>
+    </div>
+  </section>
+</main>
+{build_footer_html(loc, base_rel, False)}
+<script src="{base_rel}js/lang-manifest.js?v={ASSET_VER}"></script>
+<script src="{base_rel}js/i18n-core.js?v={ASSET_VER}"></script>
+</body>
+</html>
+"""
+        open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8").write(page_html)
+        urls_out.append((canon, press_hreflangs))
+    return urls_out
+
+
 def write_sitemaps_and_robots(core_clusters: list, sol_entries: list, ja_recipe_urls: list, en_recipe_urls: list):
     sitemaps_dir = os.path.join(SITE_DIR, "sitemaps")
     os.makedirs(sitemaps_dir, exist_ok=True)
@@ -2342,9 +2604,11 @@ def main():
         core_clusters.append((g_url, prio_g, guide_hreflangs))
         core_clusters.append((p_url, "0.35", priv_hreflangs))
 
-    # 3) Use-Case Solution & Tool Comparison Landing Pages (JA & EN = 30 pages)
+    # 3) Use-Case Solution & Tool Comparison Landing Pages (JA & EN = 30 pages) + Official Press Kit (2 pages)
     print("Rendering 30 Use-Case Solution & Tool Comparison landing pages (JA & EN)...")
     sol_entries = render_solutions_pages(locales, slocales, lang_meta_map, catalog_by_id)
+    print("Rendering 2 Official Media & Press Kit pages (/ja/press/ & /press/)...")
+    sol_entries.extend(render_press_pages(locales, lang_meta_map))
 
     # 4) Programmatic SEO Recipe Hubs, 15 Categories, 8 Tutorials & 1,050 Recipes (JA & EN = 2,148 pages)
     print("Rendering 2,148 Programmatic SEO Recipe pages (JA & EN)...")

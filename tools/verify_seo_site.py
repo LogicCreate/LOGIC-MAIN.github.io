@@ -150,7 +150,7 @@ def main():
     all_html_files.sort()
     print(f"[1/5] Discovered {len(all_html_files)} generated SEO HTML pages ({total_html_bytes / (1024*1024):.2f} MB)")
 
-    expected_count = 3 + (len(manifest["languages"]) * 3) + 30 + (2 * (1 + 15 + 8 + 1050))
+    expected_count = 3 + (len(manifest["languages"]) * 3) + 32 + (2 * (1 + 15 + 8 + 1050))
     errors = []
     if len(all_html_files) != expected_count:
         errors.append(f"Expected {expected_count} generated HTML pages, found {len(all_html_files)}")

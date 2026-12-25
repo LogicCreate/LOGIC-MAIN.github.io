@@ -15,20 +15,20 @@
   <meta property="og:description" content="[15. Subflows, Recovery &amp; .exe] Automate CSV Batch Filter &amp; BOM Exporter (.exe Ready) using the Operator Confirmation Dialog Guard pattern in LogicPad (#1008, 7 nodes: Confirm Dialog, conditional branch, Stores output in variable, Assign to variable, Output). Downloadable .lpf workflow, parameters, ">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/recipes/1008-tool-csv-batch-exe-interactive-confirm.html">
-  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=127">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=128">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CSV Batch Filter &amp; BOM Exporter (.exe Ready): Operator Confirmation Dialog Guard — Windows Automation Recipe #1008 | LogicPad">
   <meta name="twitter:description" content="[15. Subflows, Recovery &amp; .exe] Automate CSV Batch Filter &amp; BOM Exporter (.exe Ready) using the Operator Confirmation Dialog Guard pattern in LogicPad (#1008, 7 nodes: Confirm Dialog, conditional branch, Stores output in variable, Assign to variable, Output). Downloadable .lpf workflow, parameters, ">
-  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=127">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=128">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../icon.png">
   <link rel="apple-touch-icon" href="../icon.png">
-  <link rel="stylesheet" href="../css/site.css?v=127">
+  <link rel="stylesheet" href="../css/site.css?v=128">
   <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/1008-tool-csv-batch-exe-interactive-confirm.html", "en": "../recipes/1008-tool-csv-batch-exe-interactive-confirm.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"CSV Batch Filter & BOM Exporter (.exe Ready) — Operator Confirmation Dialog Guard","description":"Prompts the user with a native dialog_confirm Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Confirm Dialog (dialog_confirm)","text":"Displays a Yes/No confirmation dialog and stores the user's choice in a boolean variable."},{"@type":"HowToStep","position":3,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":4,"name":"Stores output in variable (output_get_text)","text":"Assigns the text of the output as a string to a variable."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"15. Subflows, Recovery & .exe","item":"https://logicpad.org/recipes/category-15-subflows-recovery-standalone-exe.html"},{"@type":"ListItem","position":4,"name":"#1008 CSV Batch Filter & BOM Exporter (.exe Ready)","item":"https://logicpad.org/recipes/1008-tool-csv-batch-exe-interactive-confirm.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"CSV Batch Filter & BOM Exporter (.exe Ready) — Operator Confirmation Dialog Guard","description":"Prompts the user with a native dialog_confirm Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=128","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Confirm Dialog (dialog_confirm)","text":"Displays a Yes/No confirmation dialog and stores the user's choice in a boolean variable."},{"@type":"HowToStep","position":3,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":4,"name":"Stores output in variable (output_get_text)","text":"Assigns the text of the output as a string to a variable."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"15. Subflows, Recovery & .exe","item":"https://logicpad.org/recipes/category-15-subflows-recovery-standalone-exe.html"},{"@type":"ListItem","position":4,"name":"#1008 CSV Batch Filter & BOM Exporter (.exe Ready)","item":"https://logicpad.org/recipes/1008-tool-csv-batch-exe-interactive-confirm.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -164,6 +164,7 @@ Define input parameters with an in_ prefix so they can be exposed on a standalon
       <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
       <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
       <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="../press/" data-press-link id="ft-press">Press Kit</a>
       <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
       <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
       <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
@@ -171,7 +172,7 @@ Define input parameters with an in_ prefix so they can be exposed on a standalon
     </div>
   </div>
 </footer>
-<script src="../js/lang-manifest.js?v=127"></script>
-<script src="../js/i18n-core.js?v=127"></script>
+<script src="../js/lang-manifest.js?v=128"></script>
+<script src="../js/i18n-core.js?v=128"></script>
 </body>
 </html>
