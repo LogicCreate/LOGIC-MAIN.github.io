@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confidential NDA Risk Summary via Local LLM (Ollama): Threshold Conditional Branch &amp; Merge — Windows Automation Recipe #0522 | LogicPad</title>
+  <meta name="description" content="[08. Generative AI &amp; Local LLM] Automate Confidential NDA Risk Summary via Local LLM (Ollama) using the Threshold Conditional Branch &amp; Merge pattern in LogicPad (#0522, 8 nodes: character string length, OpenAI Compatible, conditional branch, DeepL, Assign to variable, Output). Downloadable .lpf work">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/0522-ai-local-llm-nda-threshold-branch.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0522-ai-local-llm-nda-threshold-branch.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0522-ai-local-llm-nda-threshold-branch.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0522-ai-local-llm-nda-threshold-branch.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Confidential NDA Risk Summary via Local LLM (Ollama): Threshold Conditional Branch &amp; Merge — Windows Automation Recipe #0522 | LogicPad">
+  <meta property="og:description" content="[08. Generative AI &amp; Local LLM] Automate Confidential NDA Risk Summary via Local LLM (Ollama) using the Threshold Conditional Branch &amp; Merge pattern in LogicPad (#0522, 8 nodes: character string length, OpenAI Compatible, conditional branch, DeepL, Assign to variable, Output). Downloadable .lpf work">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/0522-ai-local-llm-nda-threshold-branch.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Confidential NDA Risk Summary via Local LLM (Ollama): Threshold Conditional Branch &amp; Merge — Windows Automation Recipe #0522 | LogicPad">
+  <meta name="twitter:description" content="[08. Generative AI &amp; Local LLM] Automate Confidential NDA Risk Summary via Local LLM (Ollama) using the Threshold Conditional Branch &amp; Merge pattern in LogicPad (#0522, 8 nodes: character string length, OpenAI Compatible, conditional branch, DeepL, Assign to variable, Output). Downloadable .lpf work">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0522-ai-local-llm-nda-threshold-branch.html", "en": "../recipes/0522-ai-local-llm-nda-threshold-branch.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Confidential NDA Risk Summary via Local LLM (Ollama) — Threshold Conditional Branch & Merge","description":"Evaluates a computed metric ($metric_val) against a business threshold ($threshold_val) with an if node, running the primary action when met and recording a clean skip status otherwise before merging.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"character string length (string_length)","text":"Obtains the length of a string."},{"@type":"HowToStep","position":3,"name":"OpenAI Compatible (ai_openai_compatible)","text":"Sends the value to a service compatible with OpenAI's API and stores the result in an output variable (including local LLMs such as Ollama, LM Studio, and vLLM)."},{"@type":"HowToStep","position":4,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":5,"name":"DeepL (ai_deepl)","text":"Sends the specified text to DeepL and stores the translation in an output variable."},{"@type":"HowToStep","position":6,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":7,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":8,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"08. Generative AI & Local LLM","item":"https://logicpad.org/recipes/category-08-generative-ai-local-llm.html"},{"@type":"ListItem","position":4,"name":"#0522 Confidential NDA Risk Summary via Local LLM (Ollama)","item":"https://logicpad.org/recipes/0522-ai-local-llm-nda-threshold-branch.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-08-generative-ai-local-llm.html">08. Generative AI &amp; Local LLM</a> <span>/</span>
+    <span class="ltr-token">#0522</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0522</span>
+        <a class="smp-cat-badge" href="category-08-generative-ai-local-llm.html" style="text-decoration:none;">08. Generative AI &amp; Local LLM</a>
+        <span class="smp-lvl-badge smp-lvl-1">Beginner</span>
+        <span class="smp-nodecnt-badge">8 nodes</span>
+        <span class="smp-file-code ltr-token">0522_ai_local_llm_nda_threshold_branch.lpf</span>
+      </div>
+      <h1>Confidential NDA Risk Summary via Local LLM (Ollama) — Threshold Conditional Branch &amp; Merge</h1>
+      <p class="recipe-lead"><strong>08. Generative AI &amp; Local LLM · Confidential NDA Risk Summary via Local LLM (Ollama)</strong> — 70 AI recipes for meeting summaries, sentiment analysis, DeepL translation, local Ollama NDA review, and code/SQL auditing.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">Evaluates a computed metric (<code class="ltr-token">$metric_val</code>) against a business threshold (<code class="ltr-token">$threshold_val</code>) with an <code class="ltr-token">if</code> node, running the primary action when met and recording a clean skip status otherwise before merging.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/0522_ai_local_llm_nda_threshold_branch.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. character string length</div><div class="bf-node-param ltr-token">$in_source_doc · $metric_val</div></div><span class="bf-node-type">string_length</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. OpenAI Compatible</div><div class="bf-node-param ltr-token">http://localhost:11434/v1/chat/compl... · llama3.2 · $in_source_doc</div></div><span class="bf-node-type">ai_openai_compatible</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">4. conditional branch</div><div class="bf-node-param ltr-token">$metric_val · &gt;= · $threshold_val</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. DeepL</div><div class="bf-node-param ltr-token">$status_msg · EN · $status_msg</div></div><span class="bf-node-type">ai_deepl</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. Assign to variable</div><div class="bf-node-param ltr-token">$status_msg · [AI_LOCAL] Below threshold - skipped</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">7. Output</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>character string length</strong><span class="type-pill">string_length</span><span class="smp-step-cat">Strings</span></div><div class="smp-step-desc">Obtains the length of a string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$in_source_doc</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$metric_val</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>OpenAI Compatible</strong><span class="type-pill">ai_openai_compatible</span><span class="smp-step-cat">AI</span></div><div class="smp-step-desc">Sends the value to a service compatible with OpenAI&#x27;s API and stores the result in an output variable (including local LLMs such as Ollama, LM Studio, and vLLM).</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Base URL:</strong> <code class="ltr-token">http://localhost:11434/v1/chat/compl...</code></span><span class="smp-param-kv"><strong>model:</strong> <code class="ltr-token">llama3.2</code></span><span class="smp-param-kv"><strong>user:</strong> <code class="ltr-token">$in_source_doc</code></span><span class="smp-param-kv"><strong>system:</strong> <code class="ltr-token">社内機密契約書の重要リスク条項（賠償上限・解約通知期間）を要約してくださ...</code></span><span class="smp-param-kv"><strong>image:</strong> <code class="ltr-token">$ref_image</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$status_msg</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>conditional branch</strong><span class="type-pill">if</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column).</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Value 1:</strong> <code class="ltr-token">$metric_val</code></span><span class="smp-param-kv"><strong>Operator (=/!=/&lt;/&lt;=/&gt;...):</strong> <code class="ltr-token">&gt;=</code></span><span class="smp-param-kv"><strong>Value2:</strong> <code class="ltr-token">$threshold_val</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>DeepL</strong><span class="type-pill">ai_deepl</span><span class="smp-step-cat">AI</span></div><div class="smp-step-desc">Sends the specified text to DeepL and stores the translation in an output variable.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>text:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Target Language:</strong> <code class="ltr-token">EN</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$status_msg</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>Assign to variable</strong><span class="type-pill">assign</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>variable name:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>value:</strong> <code class="ltr-token">[AI_LOCAL] Below threshold - skipped</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 8</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_source_doc</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>第12条：損害賠償の上限は直近12ヶ月間の委託料総額とし、解約は60日前書面通知を要する。</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$chunks_arr</code></td><td><span class="type-pill">string[1]</span></td><td class="ltr-token"><code>[&quot;第12条：損害賠償の上限は直近12ヶ月間の委託料総額とし、解約は60日前書面通知を要する。&quot;</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>45</code></td><td>Computed numeric metric (stores row count, total amount, text length, or HTTP status code).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>10</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr><tr><td class="ltr-token"><code>$ai_api_key</code></td><td><span class="type-pill">secret</span></td><td class="ltr-token"><code>******</code></td><td>Protected secret variable (stored blank in .lpf via secret: true and resolved automatically at runtime from OS environment variables or Windows Credential Manager).</td></tr><tr><td class="ltr-token"><code>$ref_image</code></td><td><span class="type-pill">image</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;Threshold Conditional Branch &amp; Merge&#x27; workflow for &#x27;Confidential NDA Risk Summary via Local LLM (Ollama)&#x27;.
+Recommended nodes: character string length, OpenAI Compatible, conditional branch, DeepL, Assign to variable, Output.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">Adjust <code class="ltr-token">$threshold_val</code> to match your team&#x27;s alert or approval rule. Notice how both the True branch (main column) and False branch (right column) merge cleanly into the final output step.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">ai_local_llm_nda_threshold_branch.exe --var:in_source_doc=第12条：損害賠償の上限は直近12ヶ月間の委託料総額とし、解約は60日前書面通知を要する。</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Confidential NDA Risk Summary via Local LLM (Ollama)</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0521-ai-local-llm-nda-standard-pipeline.html"><span class="rel-pat-id">#0521 · 7 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link current" href="0522-ai-local-llm-nda-threshold-branch.html"><span class="rel-pat-id">#0522 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="0523-ai-local-llm-nda-table-loop-scan.html"><span class="rel-pat-id">#0523 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link" href="0524-ai-local-llm-nda-error-self-heal.html"><span class="rel-pat-id">#0524 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="0525-ai-local-llm-nda-stats-and-export.html"><span class="rel-pat-id">#0525 · 7 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="0526-ai-local-llm-nda-timestamped-audit.html"><span class="rel-pat-id">#0526 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="0527-ai-local-llm-nda-multi-rule-gate.html"><span class="rel-pat-id">#0527 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link" href="0528-ai-local-llm-nda-interactive-confirm.html"><span class="rel-pat-id">#0528 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="0529-ai-local-llm-nda-subflow-modular.html"><span class="rel-pat-id">#0529 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="0530-ai-local-llm-nda-standalone-exe-tool.html"><span class="rel-pat-id">#0530 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0521-ai-local-llm-nda-standard-pipeline.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#0521 Confidential NDA Risk Summary via Local LLM (Ollama) — Standard Straight-Through Pipeline</span>
+      </a>
+      <a class="pn-card" href="0523-ai-local-llm-nda-table-loop-scan.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#0523 Confidential NDA Risk Summary via Local LLM (Ollama) — 2D Table / Array Batch Iteration Loop</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

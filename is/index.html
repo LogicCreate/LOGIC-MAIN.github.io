@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Sjónræn forritun og gervigreindarsjálfvirkni fyrir Windows</title>
+  <meta name="description" content="LogicPad er innfæddur Windows-vettvangur fyrir sjónræna forritun og gervigreindarsjálfvirkni með 221 innbyggðum hnútum, fjölvíðum fylkjum, skýja- og staðbundnum mállíkönum (LLM), Excel, WebView2, ónettengdum ljóslestri (OCR), RPA og innbyggðu Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Sjónræn forritun og gervigreindarsjálfvirkni fyrir Windows">
+  <meta property="og:description" content="LogicPad er innfæddur Windows-vettvangur fyrir sjónræna forritun og gervigreindarsjálfvirkni með 221 innbyggðum hnútum, fjölvíðum fylkjum, skýja- og staðbundnum mállíkönum (LLM), Excel, WebView2, ónettengdum ljóslestri (OCR), RPA og innbyggðu Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/is/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="is">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Sjónræn forritun og gervigreindarsjálfvirkni fyrir Windows">
+  <meta name="twitter:description" content="LogicPad er innfæddur Windows-vettvangur fyrir sjónræna forritun og gervigreindarsjálfvirkni með 221 innbyggðum hnútum, fjölvíðum fylkjum, skýja- og staðbundnum mállíkönum (LLM), Excel, WebView2, ónettengdum ljóslestri (OCR), RPA og innbyggðu Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="is";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"is","url":"https://logicpad.org/is/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad er innfæddur Windows-vettvangur fyrir sjónræna forritun og gervigreindarsjálfvirkni með 221 innbyggðum hnútum, fjölvíðum fylkjum, skýja- og staðbundnum mállíkönum (LLM), Excel, WebView2, ónettengdum ljóslestri (OCR), RPA og innbyggðu Python 3.13 + Pillow.","featureList":["Verkflæðissmiður með gervigreindarspjalli og staðbundnum LLM-líkönum","Yfirgripsmikið safn staðalhnúta í 15 flokkum","N-víð fylki og töflureitir í Excel-stíl","Sjálfstætt Python (+ Pillow) og skriftumál","WebView2 vafri, REST API og niðurhal","Hraðvirk Excel-svæðavinnsla, PDF-myndgerð og ónettengt OCR","Snjöll grannfræðileg röðun og hornrétt leiðarval","Discord, Slack, Teams, tölvupóstur og skjáborðs-RPA","Vinnuvistfræði í gluggastíl og 97 tungumál","Smíði sjálfstæðra .exe-skráa og færanlegra ZIP-pakka"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Sjáðu LogicPad í verki á 2:37 sekúndum","description":"Upplifðu raunverulega skref-fyrir-skref verkflæðissmíði – allt frá sjónrænni hnútaleit, AI Chat-gerð og 0 ms rauntímakeyrslu yfir í Excel-líkt 2D-töflunet, sjálfgræðandi RPA og útflutning í staka .exe-skrá.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/is/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"is"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 hnútar · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Sýnishorn</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Byrjendur og handbók</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Niðurhal á .lpf sýnidæmum (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Eiginleikar</a>
+        <a href="#features" id="nav-features">Eiginleikar</a>
+        <a href="#download" id="nav-download">Sækja</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Íslenska</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">IS</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Innfæddur Windows-vettvangur fyrir sjónræna forritun og gervigreindarsjálfvirkni, hannaður með skýrleika, áreiðanleika og hraða að leiðarljósi. Smíðaðu verkflæði áreynslulaust með 221 innbyggðum staðalhnútum, fjölvíðum fylkjum, skýja- og staðbundnum mállíkönum, Excel, WebView2, ónettengdum ljóslestri (OCR), skjáborðs-RPA og sjálfstæðu Python 3.13 keyrsluumhverfi.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Sækja í Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Lesa byrjendaleiðarvísinn og heildarhandbókina</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Horfa á 2:37 sek. vörukynningu</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Prófaðu alla eiginleika ókeypis í 15 daga, þar á meðal gervigreindarspjall, RPA og EXE útflutning</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Innbyggðir staðalhnútar (15 flokkar)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Tagbundin fylki og töflureitir í Excel-stíl</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Innbyggt með Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Viðmótstungumál · Ljóst og dökkt þema</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 sekúndna hagnýt vörukynning</span>
+    <h2 id="vid-h2">Sjáðu LogicPad í verki á 2:37 sekúndum</h2>
+    <p id="vid-p">Upplifðu raunverulega skref-fyrir-skref verkflæðissmíði – allt frá sjónrænni hnútaleit, AI Chat-gerð og 0 ms rauntímakeyrslu yfir í Excel-líkt 2D-töflunet, sjálfgræðandi RPA og útflutning í staka .exe-skrá.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Sjónrænir hnútar</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. Gervigreindaraðstoð</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms rauntímakeyrsla</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D-töflunet</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Taka upp RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Byggja .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Hljóð Á</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Spila aftur</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Sjónrænir hnútar</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Leitaðu að &#x27;csv&#x27; í hnútaskoðaranum vinstra megin og slepptu stöðluðum hnútum á netið – tengdu Lesa CSV → Ef-greining → Skrifa Excel-svæði sjónrænt.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Hreint vinnusvæði í ljósu og dökku þema</h2>
+    <p id="sc-p">Direct2D vigurteikning í hárri upplausn (High-DPI) heldur flóknum hnútamyndum, fylkjatöflum og útskýringum gervigreindar skörpum á því viðmótstungumáli sem þú velur.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. Gervigreindarsmiður flæðirita</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Tvívítt fylkjanet í Excel-stíl</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Skýjagervigreind og staðbundin LLM-líkön</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Vefur, Excel og Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Sjónrænir miðlunarritlar</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/is_1.webp?v=126" alt="LogicPad | Sjónræn forritun og gervigreindarsjálfvirkni fyrir Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Dökkt þema — Smíðaðu og útskýrðu fjölþrepa verkflæði með greiningum og lykkjum sjálfvirkt í gegnum gervigreindarspjall á eðlilegu máli.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Safn 1.050 hagnýtra skrifstofu- og rekstrarverkferla (15 flokkar × 70 uppskriftir)</span>
+      <h2>1.058 hagnýt sýnidæmi um verkferla (8 grunnnámskeið + 1.050 rekstrarverkferlar á 15 sviðum)</h2>
+      <p>Skoðaðu 1.050 tilbúna verkferla á 15 viðskiptasviðum — Excel-skýrslur, tvívíðar CSV-töflur, skráa-/ZIP-/PDF-umsjón, Regex-texthreinsun, vafraumsvif, REST API, tilkynningar í Slack/Teams/Discord/tölvupóst, skapandi gervigreind og staðbundin LLM-líkön, skjáborðs-RPA og sjálfstæð .exe-verkfæri — ásamt 8 grunnæfingum. Smelltu á „Opna ítarlega leiðsögn“ til að sjá viðskiptatilvik, skref-fyrir-skref útskýringu á hverjum hnút, breytutöflu og aðlögunarráð, og sæktu .lpf-skrána með einum smelli.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel og töflureiknar</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 skrifstofuuppskriftir fyrir mánaðarsölu, ógreidda reikninga, öryggisbirgðir, fjárhagsfrávik og VBA-fjölva.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV og 2D töflugreining</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 gagnauppskriftir fyrir POS-sölulista, fjarlægingu tvítekninga, stafatöflur, bankauppgjör og tvívíð fylki.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Skrár, ZIP og PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 umsjónaruppskriftir fyrir dagleg ZIP-afrit, afhendingarprófun, PDF-reikningsúttekt, annálaskipti og samningasafn.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Texthreinsun og Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 textauppskriftir fyrir útdrátt netfanga og símanúmera, núllfyllingu, persónuverndarhulun, URL-söfnun og villugreiningu.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Vafrasjálfvirkni</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2-uppskriftir fyrir vefgáttar-KPI, verðvöktun, gengi gjaldmiðla, XPath-bið, JS DOM-fyrirspurnir og skjáskot.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API og JSON-ský</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 samþættingaruppskriftir fyrir birgðafyrirspurnir, Webhook POST, hreiðrað JSON og sjálfvirkt HTTP-niðurhal.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Tölvupóst- og spjallboð</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tilkynningauppskriftir fyrir morgun-KPI, SLA-viðvaranir og næturkeyrsluskýrslur í Slack, Teams, Discord, LINE og SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Skapandi AI og staðbundið LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 gervigreindaruppskriftir fyrir fundargerðir, viðhorfsgreiningu, DeepL-þýðingu, staðbundna Ollama NDA-rýni og SQL-skoðun.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Skjáborðs-RPA og viðmót</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows-RPA-uppskriftir fyrir ERP-skráningu, bið eftir viðmótshlutum, flýtilykla, músardrátt og skjá-OCR án nets.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Myndvinnsla, QR og OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 miðlunaruppskriftir fyrir stærðarbreytingu vörumynda, vatnsmerki, eignamerkingar-QR og kvittana-OCR án nets.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Dagsetningar og tímasetning</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tímauppskriftir fyrir 30 daga gjalddaga, samningsáminningar, vinnustundaútreikning, tímastimpla og keyrslu kl. 09:00.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Fjármál, skattar og nákvæmni</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 nákvæmar brotareikningsuppskriftir fyrir skattarúnnun án skekkju, framlegð, vaxtavexti og núllpunkt.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT-rekstur, öryggi og umhverfi</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 kerfisuppskriftir fyrir SHA-256/512-prófun, ferlavöktun, umhverfisbreytur, klemmuspjald og TTS-raddboð.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell og C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 fjöltyngdar skriftuuppskriftir með innbyggðu Python 3.13 (með Pillow), PowerShell, C#, VB.NET, JS og CLI-skipunum.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Undirferlar, endurheimt og .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 arkitektúruppskriftir fyrir einingaskipta undirferla, sjálfviðgerð villna, staðfestingarglugga og Ctrl+Shift+B .exe-smíði.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Niðurhal á .lpf sýnidæmum (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Eiginleikar →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Opinber gögn · 8 hlutar · 20 kaflar · Alfræðirit yfir 221 hnúta</span>
+      <h2 id="gp-h2">Lærðu skref fyrir skref með byrjendaleiðarvísinum og heildarhandbókinni</h2>
+      <p id="gp-p">Allt frá fyrsta 3 mínútna verkflæðinu þínu til skýrra sjónrænna leiðbeininga um skilyrði, lykkjur, tvívíð fylki, fyrirmælasmíð fyrir gervigreind, Excel, WebView2, ónettengdan ljóslestur (OCR), skjáborðs-RPA og gagnvirks uppflettirits fyrir alla 221 hnútana.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Skref 1: Flýtistart</span><h3>Fyrsta flæðið þitt á 3 mínútum</h3><p>Settu upp LogicPad, tengdu Start → Output → End, ýttu á F5 til að keyra og náðu tökum á 6 kjarnasvæðum viðmótsins.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Skref 2: Kjarnarökfræði</span><h3>Breytur, If-greiningar, lykkjur og fylki</h3><p>Skildu villulausa ræða stærðfræði, hreina tvívíða framsetningu If-greina, gullnu reglurnar um bakörvar í lykkjum og tölfræði tvívíðra taflna á sjónrænan hátt.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Skref 3: Raunhæf sjálfvirkni</span><h3>AI Co-Pilot, Excel, vefur, OCR og RPA</h3><p>Smíðaðu hagnýtar vinnslukeðjur með gervigreind á eðlilegu máli, CSV/JSON/PDF, leifturhröðum OpenXML Excel-svæðum, jaðarflóðfyllingu, ónettengdu OCR og RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Skref 4: Alfræðirit</span><h3>Allir 221 hnútarnir, flýtivísitöflur og algengar spurningar</h3><p>Leitaðu í öllum hnútum og viðföngum í öllum 15 flokkunum ásamt flýtivísitöflum fyrir Regex/XPath/flýtilykla, keyranlegum .lpf sýnidæmum og algengum spurningum (FAQ).</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Opna byrjendaleiðarvísinn og heildarhandbókina →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Helstu möguleikar</h2>
+    <p id="ft-p">Forgangsraðaðu sjónrænum staðalhnútum fyrir læsileika og auðvelt viðhald, og gríptu til innbyggðra skriftumála hvenær sem þörf er á sérsniðnum reikniritum.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>Verkflæðissmiður með gervigreindarspjalli og staðbundnum LLM-líkönum</h3><p>Búðu til, útskýrðu og stýrðu flæðiritum með eðlilegu tungumáli. Styður OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity og staðbundna endapunkta (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 hnútar</span><h3>Yfirgripsmikið safn staðalhnúta í 15 flokkum</h3><p>Lektu heildstæð verkflæði án kóðaskrifta með 221 innbyggðum hnútum fyrir skilyrði, lykkjur, undantekningar, stærðfræði, reglulegar segðir, fylkjatölfræði, CSV, JSON, ZIP, PDF, Excel-svæði, ónettengt OCR, talgervil (TTS) og skjáborðs-RPA.</p></div><div class="feature-card"><span class="feature-tag">Gögn og fylki</span><h3>N-víð fylki og töflureitir í Excel-stíl</h3><p>Búðu til einvíða lista, tvívíðar töflur og N-víð fylki fyrir öll gagnatög með töflureiknisbreytingum, TSV-límingu, matrix[r, c] vísun, tölfræði í einum hnút, tvítekningahreinsun og hlutun.</p></div><div class="feature-card"><span class="feature-tag">Innbyggt Python 3.13</span><h3>Sjálfstætt Python (+ Pillow) og skriftumál</h3><p>Inniheldur innbyggt Python 3.13 keyrsluumhverfi með öllum 20 stöðluðu C-viðbótunum og Pillow (PIL) tilbúnu úr kassanum — auk C#, VB.NET, PowerShell, JavaScript, VBScript og Batch hnúta.</p></div><div class="feature-card"><span class="feature-tag">Vefur og API</span><h3>WebView2 vafri, REST API og niðurhal</h3><p>Sjálfvirknivæddu nútíma vefumsjónarkerfi með innbyggðum WebView2 XPath-biðum, smellum, eyðublaðafyllingu, JavaScript-keyrslu og skjámyndum, eða tengstu beint við REST API, HTTP-niðurhal og IMAP-tölvupóst.</p></div><div class="feature-card"><span class="feature-tag">Skrifstofa, PDF og OCR</span><h3>Hraðvirk Excel-svæðavinnsla, PDF-myndgerð og ónettengt OCR</h3><p>Lestu og skrifaðu heil Excel-svæði á millisekúndum jafnvel án þess að Excel sé uppsett, keyrðu VBA-fjölva, myndgerðu PDF-síður, endurlitaðu ytri myndbakgrunna (border_fill) og keyrðu ónettengt Windows OCR.</p></div><div class="feature-card"><span class="feature-tag">Uppsetning flæðirita</span><h3>Snjöll grannfræðileg röðun og hornrétt leiðarval</h3><p>Sjálfvirk tvívíð stigveldisuppsetning raðar greinum og lykkjum snyrtilega á 25px reitanet með örvum sem sneiða hjá hindrunum og TRUE/FALSE merkingum sem skarast aldrei.</p></div><div class="feature-card"><span class="feature-tag">Skilaboð og RPA</span><h3>Discord, Slack, Teams, tölvupóstur og skjáborðs-RPA</h3><p>Sendu skýrslur og viðhengi á Discord Webhooks, Teams, Slack, LINE, SMTP-tölvupóst og TTS-talgervil, eða stýrðu Windows-forritum með mús, lyklaborði, gluggum og ferlum með varaleið fyrir læstan skjá.</p></div><div class="feature-card"><span class="feature-tag">Innfalið viðmót</span><h3>Vinnuvistfræði í gluggastíl og 97 tungumál</h3><p>Smíðað með snörpum Win32 og Direct2D viðbrögðum: Ctrl+I flýtiinnsetningu hnúta, smell á merki og Tab/Shift+Tab flakki í eiginleikum, stöðvunarpunktum, Git-vænum .lpf JSON-skrám og 97 viðmótstungumálum.</p></div><div class="feature-card"><span class="feature-tag">Sjálfstæð .exe</span><h3>Smíði sjálfstæðra .exe-skráa og færanlegra ZIP-pakka</h3><p>Flyttu hvaða verkferli sem er út með Ctrl+Shift+B sem eina .exe-skrá eða færanlegan .zip-pakka fyrir Windows-tölvur án LogicPad eða Python – með innsláttareyðublaði, CLI, eigin .png/.ico-tákni, UAC, .pfx-undirritun og DPAPI-vörn.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Útgáfusaga</h2>
+      <p id="hist-p">Stöðug verkfræðiþróun með áherslu á langtímaáreiðanleika, hreina sjónræna uppbyggingu og sjálfbæra Windows-sjálfvirkni.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 staðalhnútar, N-víð fylki og sjálfstætt keyrsluumhverfi</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Prófaðu alla eiginleika ókeypis í 15 daga, þar á meðal gervigreindarspjall, RPA og EXE útflutning</li><li>v1.0.115.0: Fast O(1) minnisnotkun í löngum lykkjum og 27 punkta auðlindabestun — Fast O(1) minni með Afturkalla/Endurgera í einum smelli: endurbætt minnisstýring losar milligögn og myndir (OpenCV/Bitmap), fylki og undirferla samstundis án RAM-aukningar með þráðöruggri UI-teikningu. Fullkomin hreinsun fyrir Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP og bráðabirgðaskrár. Aukinn stöðugleiki fyrir Direct2D, WebView2, tengipanela, RPA-upptöku og klemmuspjald.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Uppfærsla í X API v2 OAuth 2.0 (PKCE með einum smelli og DPAPI endurnýjun tóka), hrein C++ SMTP/IMAP tölvupóstvél og endurbættir Teams, Slack, LINE og Discord hnútar án Python/zlib (40 MB+ minni .exe skrár), RPA Win+R upptaka og þýðing á 97 tungumálum.</li><li>v0.0.0.112: Endurbætt Direct2D háupplausnar prentvél (lagfæring á auðum síðum, sjálfvirk aðlögun að blaði, hreint prent í dökkri stillingu og Ctrl+P) — Lagað vandamál með auðar síður og ný 600-DPI ræmuprentvél: leysti villu þar sem hnútar, örvar og minnismiðar teiknuðust á skjáinn í stað prentarans með hugbúnaðar-Direct2D og StretchDIBits fyrir leysi-, blek-, PDF- og 2400x600 DPI prentara. Sjálfvirk aðlögun að síðu og skarpt svart blek einnig í dökkri stillingu: reiknar nákvæm mörk allra hnúta, athugasemda, Bézier-örva og TRUE/FALSE merkja jafnvel í neikvæðum hnitum og prentar alltaf á hvítan pappír án rúðunets eða valhandfanga. Ctrl+P flýtilykill og prentun á vali: bætt við Ctrl+P flýtilykli, stuðningi við að prenta aðeins valda hluti í Windows-prentglugganum og skráarnafni í heiti prentverks.</li><li>v0.0.0.111: Bein innsláttur talna og texta í skilyrðishnút (If), 100% spegilsamhverf örvaleið án skörunar og 1.058 dæmi + 60 sek. myndband — Bein föst gildi í Skilyrði (If): sláðu inn tölur (10, -3.5, brot eins og 1/3), strengi, samanburð við tómt, boole-gildi, dagsetningar og litakóða beint í Gildi 1 og Gildi 2 án bráðabirgðabreyta, samhliða breytuvali fyrir allar gerðir og arr[i] vísun með 100% samræmi í IDE og sjálfstæðri .exe skrá. 100% vinstri-hægri samhverf örvaleið án þess að skera hnúta: samræmdar greinar (hlið-&gt;efst), sameiningar (neðst-&gt;hlið), ytri lykkjubakaleiðir, 45° mörk og Bézier-hindranasniðganga með hreinum TRUE/FALSE merkjum. Bætt við 1.058 hagnýtum LPF v2 dæmum, 240 algengum spurningum og orðaskýringum ásamt 60 sekúndna Full-HD kynningarmyndbandi á 97 tungumálum.</li><li>v0.0.0.110: LPF v2 snið fyrir gervigreind og Git, snake_case stöðlun allra 221 hnúta, tvíátta afritun við Excel og valkostir á 97 tungumálum — LPF v2 skráarsnið og samræmd snake_case heiti á öllum 221 hnútum: fyrirsjáanleg röðun, eins línu Git-munur, fastir enskir viðfangslyklar, leynibreytur í gegnum Windows Credential Manager og sjálfvirk uppfærsla þegar eldri .lpf skrár eru opnaðar. Tvíátta afritun og líming milli fylkistöflu breyta og Excel: svæðisval og Ctrl+C / Ctrl+V milli 1D/2D töflu og Excel með sjálfvirkri stækkun raða og dálka, Ctrl+Z afturköllun, marglínureitum, varðveislu fremstu núlla og bættum 2D CSV/Excel hnútum. Fellilistavalkostir á 97 tungumálum, traustur .exe útflutningur milli glugga og lagfæring á RPA drætti: 77 valkostir í 12 hnútum birtast á 97 tungumálum, líming milli LogicPad glugga pakkar breytum og undirflæðum í sjálfstæða .exe skrá og RPA músardráttur vistar hrein töluhnit.</li><li>v0.0.0.109: Spilunarhraði vinnuflæðis í 6 þrepum, hámarkshraðavél án biðtíma (0 ms) og hraðastilling fyrir sjálfstæða .exe — Hraðaval spilunar á tækjastikunni (6 þrep og skipt á meðan keyrt er): við hlið Keyra-hnappsins er nú hægt að velja Hámark (0 ms), 4x (25 ms), 2x (50 ms), 1x Venjulegt (100 ms), 0.5x (250 ms) og 0.2x (500 ms) með tafarlausum áhrifum og sjálfvirkri vistun. Raunveruleg núll-bið (0 ms) hámarkshraðavél: Hámarksstilling fjarlægir allar tafir milli hnúta og bið eftir endurteikningu viðmóts eftir hvern hnút fyrir hámarksafköst lykkja, en heldur Tímamælis- og Biðhnútum óbreyttum. Spilunarhraði fyrir sjálfstæða .exe og aukinn stöðugleiki: .exe-hjálparinn (Ctrl+Shift+B) erfir hraða þróunarumhverfisins, vistar hann í dulkóðaða VM-skráningu með --speed= / --delay-ms= skipanalínurofum og hreinsar tilvísanir teikniflatar örugglega við Nýtt/Opna.</li><li>v0.0.0.108: Full kvörðun og tenging innbyggða vafrans, Direct2D-hröðun og samræmt viðmót — Full tenging og flipastöflun fyrir innbyggða vafrann (WebView2): styður nú skipta tengingu í 4 áttir, hnökralausa sameiningu í flipa án tvöfaldrar hauslínu ásamt losun í fljótandi glugga og endurtengingu við hlið Eiginleika, Breyta, Úttaks og Gervigreindarspjalls. Hröðun Direct2D-teiknivélarinnar: útrýmt var úthlutun pensla og textasniða í hverjum ramma, Direct2D- og DirectWrite-verksmiðjum deilt um allt forritið og öllum 20 stýringum breytugluggans safnað á eitt teikniborð fyrir um tvöfalt hraðari opnun. Blár litstigull táknmyndar í spjallhreyfingu, miðjusettar stillingar og hak í Skoða-valmynd: biðhreyfing gervigreindarspjalls notar bláan litstigul skútu-táknsins, stillingaglugginn opnast fyrir miðju innan skjámarka og hök í Skoða-valmynd haldast samstillt.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Þróuð sjálfvirkni og samþætting skýjaþjónustu</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Bætt við Excel COM sjálfvirknihnútum til að búa til vinnubækur, lesa/skrifa reiti, keyra fjölva og setja inn myndir.</li><li>Kynntir til sögunnar REST API samskiptahnútar og skýjagervigreindarhnútar (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Aukinn stuðningur við tölvupóst, Microsoft Teams, Slack og LINE tilkynningar, skipulögð JSON-verkflæði og villumeðhöndlun.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Opinber prufuútgáfa og innfædd kjarnaarkitektúr</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Bætt við High-DPI stuðningi fyrir hvern skjá, sveigjanlegum spjöldum, WebView2 vafrasjálfvirkni og skriftum á mörgum forritunarmálum.</li><li>Smíðaður Direct2D hnútastriginn, reitanetsfesting, nákvæm ræð reikningsvél og óeyðandi Afturkalla/Endurgera (Undo/Redo) ferill.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Byrjaðu að nota LogicPad</h2>
+    <p id="dl-p">Fáanlegt formlega í Microsoft Store fyrir Windows 10 og Windows 11 (x64) með sjálfvirkum uppfærslum. Skoðaðu byrjendaleiðarvísinn og keyranleg sýnidæmi til að hefjast handa.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Opna í Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Lesa byrjendaleiðarvísinn og heildarhandbókina</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Prófaðu alla eiginleika ókeypis í 15 daga, þar á meðal gervigreindarspjall, RPA og EXE útflutning</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="is" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Öll réttindi áskilin.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Heim</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Byrjendur og handbók</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Niðurhal á .lpf sýnidæmum (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Eiginleikar</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Útgáfuupplýsingar</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Persónuverndarstefna</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Ábendingar</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

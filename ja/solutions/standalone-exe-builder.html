@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自動化ワークフローを単体EXEファイル（.exe）に変換・配布 | LogicPad</title>
+  <meta name="description" content="フローチャートで組んだRPA・Excel処理・AI連携を Ctrl+Shift+B で単体実行ファイル（.exe）やポータブルZIPへ出力。LogicPadやPython未導入のWindows PCへそのまま配布可能。15日間無料試用あり。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/solutions/standalone-exe-builder.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/standalone-exe-builder.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/standalone-exe-builder.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/standalone-exe-builder.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="自動化ワークフローを単体EXEファイル（.exe）に変換・配布 | LogicPad">
+  <meta property="og:description" content="フローチャートで組んだRPA・Excel処理・AI連携を Ctrl+Shift+B で単体実行ファイル（.exe）やポータブルZIPへ出力。LogicPadやPython未導入のWindows PCへそのまま配布可能。15日間無料試用あり。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/solutions/standalone-exe-builder.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="自動化ワークフローを単体EXEファイル（.exe）に変換・配布 | LogicPad">
+  <meta name="twitter:description" content="フローチャートで組んだRPA・Excel処理・AI連携を Ctrl+Shift+B で単体実行ファイル（.exe）やポータブルZIPへ出力。LogicPadやPython未導入のWindows PCへそのまま配布可能。15日間無料試用あり。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/solutions/standalone-exe-builder.html", "en": "../../solutions/standalone-exe-builder.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"作った自動化フローやPython処理を「1ファイルの単体 .exe」にして社内PCへ配布","description":"フローチャートで組んだRPA・Excel処理・AI連携を Ctrl+Shift+B で単体実行ファイル（.exe）やポータブルZIPへ出力。LogicPadやPython未導入のWindows PCへそのまま配布可能。15日間無料試用あり。","inLanguage":"ja","url":"https://logicpad.org/ja/solutions/standalone-exe-builder.html","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"用途別活用法","item":"https://logicpad.org/ja/solutions/"},{"@type":"ListItem","position":3,"name":"単体 .exe 出力・環境構築ゼロ配布","item":"https://logicpad.org/ja/solutions/standalone-exe-builder.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"配布先のパソコンにも LogicPad や Python をインストールする必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ、不要です。単体 .exe（またはポータブルZIP）には実行に必要なランタイムが自己完結で同梱されるため、追加インストールなしで動作します。"}},{"@type":"Question","name":"社内や複数部門へ大量導入したい場合の相談窓口はありますか？","acceptedAnswer":{"@type":"Answer","text":"チームや法人での複数ライセンス導入・ご要望については、サイトのフィードバックフォームまたは contact@logicpad.org までお気軽にお問い合わせください。"}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">用途別活用法</a> <span>/</span>
+    <span>単体 .exe 出力・環境構築ゼロ配布</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">単体 .exe 出力・環境構築ゼロ配布</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>作った自動化フローやPython処理を「1ファイルの単体 .exe」にして社内PCへ配布</h1>
+    <p class="recipe-lead">「自動化ツールを作ったのに、同僚のPCにPythonやRPA実行環境を入れてもらうのが大変で広まらない」——そんな現場の壁を解消するのが LogicPad の単体実行ファイル（.exe）ビルダーです。必要な機能モジュールだけを自動抽出（ツリーシェイキング）し、他の Windows PC でダブルクリックするだけで動く業務ツールを出力できます。</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+      <a class="btn-emerald" href="../recipes/category-15-subflows-recovery-standalone-exe.html">15. サブフロー・例外復旧・単体EXE の実践レシピ70選を見る →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>主な特長と解決アプローチ</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>Ctrl+Shift+B で単体 .exe / ポータブルZIP生成</h3><p>ワークフロー内で実際に使われている機能モジュールだけを自動判別してパッケージング。通信や基本処理のみのフローなら約860KBの軽量マイクロVMコアで高速起動します。</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>非エンジニアに優しい「起動時入力フォーム」自動生成</h3><p><code class="ltr-token">in_</code> などの公開変数にチェックを入れるだけで、起動時に入力欄・ファイル選択・チェックボックスを備えたGUIフォームを自動表示し、現場担当者が迷わず使えます。</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>タスクスケジューラ＆CLIバッチ連携（--var:）</h3><p><code class="ltr-token">MyTool.exe --var:in_target_date=2026-12-25 --headless</code> のようにコマンドライン引数で変数を渡せるため、Windows タスクスケジューラでの夜間バッチ運用にもそのまま対応します。</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>APIキーを平文埋め込みしないDPAPI機密保護＆電子署名</h3><p>初回起動時プロンプト＋端末固有DPAPI暗号化保存や環境変数参照、さらに <code class="ltr-token">.pfx</code> Authenticode コード署名やカスタムアイコン設定にも対応しています。</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>この用途で活躍する代表的な標準ノード</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>ノード名 / type</th>
+            <th>カテゴリ</th>
+            <th>機能説明</th>
+            <th>主なパラメータ</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>確認ダイアログ</strong><br><span class="type-pill">dialog_confirm</span></td><td>LogicPad</td><td>はい／いいえの確認ダイアログを表示し、選択結果を真偽値変数に格納します。</td><td>タイトル, メッセージ, 出力変数</td></tr><tr><td><strong>テキスト入力</strong><br><span class="type-pill">dialog_input_text</span></td><td>LogicPad</td><td>ユーザにテキストを入力させるダイアログを表示し、入力されたテキストを変数に代入します。</td><td>メッセージ, 出力変数</td></tr><tr><td><strong>個別例外</strong><br><span class="type-pill">catch_error</span></td><td>基本</td><td>指定したノードで例外が発生した際に実行されます。</td><td>-</td></tr><tr><td><strong>デスクトップ通知</strong><br><span class="type-pill">toast_notify</span></td><td>Windows</td><td>指定されたテキストおよび画像でデスクトップ通知します。</td><td>タイトル, 本文, 画像</td></tr><tr><td><strong>サブフロー実行</strong><br><span class="type-pill">run_workflow</span></td><td>LogicPad</td><td>別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。</td><td>入力ファイルパス, 変数を引き継ぐ</td></tr><tr><td><strong>ファイル読込</strong><br><span class="type-pill">file_read</span></td><td>ファイル</td><td>指定されたパスのファイルの内容を変数に読み込みます。</td><td>入力ファイルパス, 変数</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>すぐ試せる関連サンプルワークフロー（.lpf 付き）</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="../recipes/0010-excel-monthly-sales-standalone-exe-tool.html"><span class="rel-pat-id">#0010 · 0010_excel_monthly_sales_standalone_exe_tool.lpf</span><span class="rel-pat-title">月次売上集計ブック（部門別シート） — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a><a class="rel-pat-link" href="../recipes/0470-notify-new-lead-assign-standalone-exe-tool.html"><span class="rel-pat-id">#0470 · 0470_notify_new_lead_assign_standalone_exe_tool.lpf</span><span class="rel-pat-title">Web資料請求・新規商談リード即時通知 — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a><a class="rel-pat-link" href="../recipes/0990-tool-subflow-auth-log-standalone-exe-tool.html"><span class="rel-pat-id">#0990 · 0990_tool_subflow_auth_log_standalone_exe_tool.lpf</span><span class="rel-pat-title">共通認証・監査ログ記録サブフロー呼び出し — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a><a class="rel-pat-link" href="../recipes/1050-tool-approval-gate-exe-standalone-exe-tool.html"><span class="rel-pat-id">#1050 · 1050_tool_approval_gate_exe_standalone_exe_tool.lpf</span><span class="rel-pat-title">予算稟議・承認ゲート判定ツール（.exe 用） — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>よくある質問（FAQ）</h2>
+    <div><div class="faq-item"><p class="faq-q">配布先のパソコンにも LogicPad や Python をインストールする必要はありますか？</p><p class="faq-a">いいえ、不要です。単体 .exe（またはポータブルZIP）には実行に必要なランタイムが自己完結で同梱されるため、追加インストールなしで動作します。</p></div><div class="faq-item"><p class="faq-q">社内や複数部門へ大量導入したい場合の相談窓口はありますか？</p><p class="faq-a">チームや法人での複数ライセンス導入・ご要望については、サイトのフィードバックフォームまたは contact@logicpad.org までお気軽にお問い合わせください。</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>その他の用途別ソリューション</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="rpa-desktop-automation.html"><span class="rel-pat-id">デスクトップRPA・4層自己修復UI</span><span class="rel-pat-title">画面変更や座標ズレで止まらない Windows デスクトップRPA自動化</span></a><a class="rel-pat-link current" href="standalone-exe-builder.html"><span class="rel-pat-id">単体 .exe 出力・環境構築ゼロ配布</span><span class="rel-pat-title">作った自動化フローやPython処理を「1ファイルの単体 .exe」にして社内PCへ配布</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">生成AI・ローカルLLM・5層機密保護</span><span class="rel-pat-title">ChatGPT・Claude・Gemini とローカルAI（Ollama）を自在に結ぶAI業務自動化</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel・CSV・2次元配列グリッド</span><span class="rel-pat-title">Excel集計・CSV変換・月次帳票作成を視覚的な2次元配列グリッドで高速自動化</span></a><a class="rel-pat-link" href="web-scraping-api-automation.html"><span class="rel-pat-id">内蔵ブラウザ WebView2・REST API・チャット通知</span><span class="rel-pat-title">社内Web自動操作・API連携からメール／Slack／Teams／Discord／LINE通知まで一気通貫</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">アルゴリズム学習・DX人材育成・スクリプト拡張</span><span class="rel-pat-title">処理の流れが目で見える！フローチャートで学ぶプログラミング教育＆社内DX研修</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

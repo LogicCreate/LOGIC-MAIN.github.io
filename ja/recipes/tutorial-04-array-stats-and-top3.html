@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第7章：配列集計＆TOP3ランキング（04_array_stats_and_top3.lpf）入門チュートリアル＆解説 | LogicPad</title>
+  <meta name="description" content="得点配列の平均値算出・重複除去・降順ソート・上位3件スライスを一気に行います。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/recipes/tutorial-04-array-stats-and-top3.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/tutorial-04-array-stats-and-top3.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/tutorial-04-array-stats-and-top3.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/tutorial-04-array-stats-and-top3.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="第7章：配列集計＆TOP3ランキング（04_array_stats_and_top3.lpf）入門チュートリアル＆解説 | LogicPad">
+  <meta property="og:description" content="得点配列の平均値算出・重複除去・降順ソート・上位3件スライスを一気に行います。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/recipes/tutorial-04-array-stats-and-top3.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="第7章：配列集計＆TOP3ランキング（04_array_stats_and_top3.lpf）入門チュートリアル＆解説 | LogicPad">
+  <meta name="twitter:description" content="得点配列の平均値算出・重複除去・降順ソート・上位3件スライスを一気に行います。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/tutorial-04-array-stats-and-top3.html", "en": "../../recipes/tutorial-04-array-stats-and-top3.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"第7章：配列集計＆TOP3ランキング","description":"得点配列の平均値算出・重複除去・降順ソート・上位3件スライスを一気に行います。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。"},{"@type":"HowToStep","position":2,"name":"配列集計 (array_stats)","text":"配列（または2次元表の指定列）の合計・平均・最小・最大・中央値・件数を算出します。"},{"@type":"HowToStep","position":3,"name":"配列変換（重複除去・反転・スライス） (array_transform)","text":"配列の重複削除・逆順化・部分切り出し（スライス）・1次元平坦化を行います。"},{"@type":"HowToStep","position":4,"name":"配列ソート (array_sort)","text":"配列の要素を昇順（小さい順）または降順（大きい順）に並べ替えます。"},{"@type":"HowToStep","position":5,"name":"配列変換（重複除去・反転・スライス） (array_transform)","text":"配列の重複削除・逆順化・部分切り出し（スライス）・1次元平坦化を行います。"},{"@type":"HowToStep","position":6,"name":"配列結合（文字列化） (array_join)","text":"配列のすべての要素を指定した区切り文字で連結し、1つの文字列として変数に格納します。"},{"@type":"HowToStep","position":7,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":8,"name":"終了 (end)","text":"プログラムの終了点です。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"第7章：配列集計＆TOP3ランキング","item":"https://logicpad.org/ja/recipes/tutorial-04-array-stats-and-top3.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">自動化レシピ集</a> <span>/</span>
+    <span>第7章：配列集計＆TOP3ランキング</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">基礎チュートリアル</span>
+      <span class="smp-file-code ltr-token">04_array_stats_and_top3.lpf</span>
+    </div>
+    <h1>第7章：配列集計＆TOP3ランキング</h1>
+    <p class="recipe-lead">得点配列の平均値算出・重複除去・降順ソート・上位3件スライスを一気に行います。</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-emerald" href="../../samples/04_array_stats_and_top3.lpf" download>.lpf をダウンロード</a>
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>フローチャート構成図</h2>
+    <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">何もしない</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. 何もしない</div><div class="bf-node-param ltr-token">var#1 · avg · -1</div></div><span class="bf-node-type">array_stats</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. 何もしない</div><div class="bf-node-param ltr-token">var#1 · unique · 0</div></div><span class="bf-node-type">array_transform</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. 何もしない</div><div class="bf-node-param ltr-token">var#3 · True</div></div><span class="bf-node-type">array_sort</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. 何もしない</div><div class="bf-node-param ltr-token">var#3 · slice · 0</div></div><span class="bf-node-type">array_transform</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. 何もしない</div><div class="bf-node-param ltr-token">var#3 ·  /  · var#4</div></div><span class="bf-node-type">array_join</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">7. 何もしない</div><div class="bf-node-param ltr-token">var#4 · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">何もしない</span><span class="bf-node-type">end</span></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>ステップ別ノード解説</h2>
+    <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>開始</strong><span class="type-pill">start</span></div><div class="smp-step-desc">プログラムの開始点です。</div><div class="smp-step-params"><code class="ltr-token">-</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>配列集計</strong><span class="type-pill">array_stats</span></div><div class="smp-step-desc">配列（または2次元表の指定列）の合計・平均・最小・最大・中央値・件数を算出します。</div><div class="smp-step-params"><code class="ltr-token">var#1, avg, -1, var#2</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>配列変換（重複除去・反転・スライス）</strong><span class="type-pill">array_transform</span></div><div class="smp-step-desc">配列の重複削除・逆順化・部分切り出し（スライス）・1次元平坦化を行います。</div><div class="smp-step-params"><code class="ltr-token">var#1, unique, 0, 0, var#3</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>配列ソート</strong><span class="type-pill">array_sort</span></div><div class="smp-step-desc">配列の要素を昇順（小さい順）または降順（大きい順）に並べ替えます。</div><div class="smp-step-params"><code class="ltr-token">var#3, True</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>配列変換（重複除去・反転・スライス）</strong><span class="type-pill">array_transform</span></div><div class="smp-step-desc">配列の重複削除・逆順化・部分切り出し（スライス）・1次元平坦化を行います。</div><div class="smp-step-params"><code class="ltr-token">var#3, slice, 0, 3, var#3</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>配列結合（文字列化）</strong><span class="type-pill">array_join</span></div><div class="smp-step-desc">配列のすべての要素を指定した区切り文字で連結し、1つの文字列として変数に格納します。</div><div class="smp-step-params"><code class="ltr-token">var#3,  / , var#4</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>出力</strong><span class="type-pill">output_write</span></div><div class="smp-step-desc">入力された文字列を出力します。</div><div class="smp-step-params"><code class="ltr-token">var#4, True</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 8</span><strong>終了</strong><span class="type-pill">end</span></div><div class="smp-step-desc">プログラムの終了点です。</div><div class="smp-step-params"><code class="ltr-token">-</code></div></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>全8基礎チュートリアル一覧</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="tutorial-01-hello-logicpad.html"><span class="rel-pat-id">01_hello_logicpad.lpf</span><span class="rel-pat-title">第1章：はじめての3ノード実行</span></a><a class="rel-pat-link" href="tutorial-02-if-score-judge.html"><span class="rel-pat-id">02_if_score_judge.lpf</span><span class="rel-pat-title">第5章：条件分岐と合流レイアウト</span></a><a class="rel-pat-link" href="tutorial-03-prime-numbers-loop.html"><span class="rel-pat-id">03_prime_numbers_loop.lpf</span><span class="rel-pat-title">第6章：素数判定ループのお手本</span></a><a class="rel-pat-link current" href="tutorial-04-array-stats-and-top3.html"><span class="rel-pat-id">04_array_stats_and_top3.lpf</span><span class="rel-pat-title">第7章：配列集計＆TOP3ランキング</span></a><a class="rel-pat-link" href="tutorial-05-json-build-and-query.html"><span class="rel-pat-id">05_json_build_and_query.lpf</span><span class="rel-pat-title">第12章：階層JSONの構築と抽出</span></a><a class="rel-pat-link" href="tutorial-06-regex-email-extractor.html"><span class="rel-pat-id">06_regex_email_extractor.lpf</span><span class="rel-pat-title">第10章：正規表現メール一括抽出</span></a><a class="rel-pat-link" href="tutorial-07-rpa-self-healing-form.html"><span class="rel-pat-id">07_rpa_self_healing_form.lpf</span><span class="rel-pat-title">第17章：操作記録RPA・AI 2次元表ループ</span></a><a class="rel-pat-link" href="tutorial-08-standalone-greeting-tool.html"><span class="rel-pat-id">08_standalone_greeting_tool.lpf</span><span class="rel-pat-title">第18章：単体 .exe 配布・公開入力フォーム体験</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

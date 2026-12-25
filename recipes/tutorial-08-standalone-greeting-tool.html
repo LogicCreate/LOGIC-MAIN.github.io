@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ch. 18: Standalone .exe &amp; Public Input Form (08_standalone_greeting_tool.lpf) — Step-by-Step Visual Tutorial | LogicPad</title>
+  <meta name="description" content="Ready-to-build template for Ctrl+Shift+B demonstrating exposed input form fields and CLI --var: overrides.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/tutorial-08-standalone-greeting-tool.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/tutorial-08-standalone-greeting-tool.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/tutorial-08-standalone-greeting-tool.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/tutorial-08-standalone-greeting-tool.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Ch. 18: Standalone .exe &amp; Public Input Form (08_standalone_greeting_tool.lpf) — Step-by-Step Visual Tutorial | LogicPad">
+  <meta property="og:description" content="Ready-to-build template for Ctrl+Shift+B demonstrating exposed input form fields and CLI --var: overrides.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/tutorial-08-standalone-greeting-tool.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ch. 18: Standalone .exe &amp; Public Input Form (08_standalone_greeting_tool.lpf) — Step-by-Step Visual Tutorial | LogicPad">
+  <meta name="twitter:description" content="Ready-to-build template for Ctrl+Shift+B demonstrating exposed input form fields and CLI --var: overrides.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/tutorial-08-standalone-greeting-tool.html", "en": "../recipes/tutorial-08-standalone-greeting-tool.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Ch. 18: Standalone .exe & Public Input Form","description":"Ready-to-build template for Ctrl+Shift+B demonstrating exposed input form fields and CLI --var: overrides.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program."},{"@type":"HowToStep","position":2,"name":"Output Clear (output_clear)","text":"Clears the characters in the output window."},{"@type":"HowToStep","position":3,"name":"conditional branch (if)","text":"Performs conditional branching."},{"@type":"HowToStep","position":4,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":7,"name":"conditional branch (if)","text":"Performs conditional branching."},{"@type":"HowToStep","position":8,"name":"character string conjunction (string_concat)","text":"Concatenates two input strings."},{"@type":"HowToStep","position":9,"name":"character string conjunction (string_concat)","text":"Concatenates two input strings."},{"@type":"HowToStep","position":10,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":11,"name":"Add 1 (increment)","text":"Adds 1 to the specified variable."},{"@type":"HowToStep","position":12,"name":"end (end)","text":"This is the end point of the program."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"1,058 Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"Ch. 18: Standalone .exe & Public Input Form","item":"https://logicpad.org/recipes/tutorial-08-standalone-greeting-tool.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <span>Ch. 18: Standalone .exe &amp; Public Input Form</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">Foundational Tutorial</span>
+      <span class="smp-file-code ltr-token">08_standalone_greeting_tool.lpf</span>
+    </div>
+    <h1>Ch. 18: Standalone .exe &amp; Public Input Form</h1>
+    <p class="recipe-lead">Ready-to-build template for Ctrl+Shift+B demonstrating exposed input form fields and CLI --var: overrides.</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-emerald" href="../samples/08_standalone_greeting_tool.lpf" download>Download .lpf</a>
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>Visual Flowchart Blueprint</h2>
+    <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">Nothing</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Nothing</div></div><span class="bf-node-type">output_clear</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">3. Nothing</div><div class="bf-node-param ltr-token">var#3 · = · True</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. Nothing</div><div class="bf-node-param ltr-token">var#5 · 【至急連絡】</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. Nothing</div><div class="bf-node-param ltr-token">var#5 · 【定例案内】</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. Nothing</div><div class="bf-node-param ltr-token">var#4 · 0</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">7. Nothing</div><div class="bf-node-param ltr-token">var#4 · &lt; · var#2</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">8. Nothing</div><div class="bf-node-param ltr-token">var#5 · var#1 · var#6</div></div><span class="bf-node-type">string_concat</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">9. Nothing</div><div class="bf-node-param ltr-token">var#6 ·  様：本日の自動集計処理が正常に完了しました。 · var#6</div></div><span class="bf-node-type">string_concat</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">10. Nothing</div><div class="bf-node-param ltr-token">var#6 · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">11. Nothing</div><div class="bf-node-param ltr-token">var#4</div></div><span class="bf-node-type">increment</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">Nothing</span><span class="bf-node-type">end</span></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Step-by-Step Node Breakdown</h2>
+    <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span></div><div class="smp-step-desc">This is the starting point of the program.</div><div class="smp-step-params"><code class="ltr-token">-</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Output Clear</strong><span class="type-pill">output_clear</span></div><div class="smp-step-desc">Clears the characters in the output window.</div><div class="smp-step-params"><code class="ltr-token">-</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>conditional branch</strong><span class="type-pill">if</span></div><div class="smp-step-desc">Performs conditional branching.</div><div class="smp-step-params"><code class="ltr-token">var#3, =, True</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>Assign to variable</strong><span class="type-pill">assign</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><code class="ltr-token">var#5, 【至急連絡】</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>Assign to variable</strong><span class="type-pill">assign</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><code class="ltr-token">var#5, 【定例案内】</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>Assign to variable</strong><span class="type-pill">assign</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><code class="ltr-token">var#4, 0</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>conditional branch</strong><span class="type-pill">if</span></div><div class="smp-step-desc">Performs conditional branching.</div><div class="smp-step-params"><code class="ltr-token">var#4, &lt;, var#2</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 8</span><strong>character string conjunction</strong><span class="type-pill">string_concat</span></div><div class="smp-step-desc">Concatenates two input strings.</div><div class="smp-step-params"><code class="ltr-token">var#5, var#1, var#6</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 9</span><strong>character string conjunction</strong><span class="type-pill">string_concat</span></div><div class="smp-step-desc">Concatenates two input strings.</div><div class="smp-step-params"><code class="ltr-token">var#6,  様：本日の自動集計処理が正常に完了しました。, var#6</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 10</span><strong>Output</strong><span class="type-pill">output_write</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><code class="ltr-token">var#6, True</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 11</span><strong>Add 1</strong><span class="type-pill">increment</span></div><div class="smp-step-desc">Adds 1 to the specified variable.</div><div class="smp-step-params"><code class="ltr-token">var#4</code></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 12</span><strong>end</strong><span class="type-pill">end</span></div><div class="smp-step-desc">This is the end point of the program.</div><div class="smp-step-params"><code class="ltr-token">-</code></div></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>All 8 Foundational Tutorials</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="tutorial-01-hello-logicpad.html"><span class="rel-pat-id">01_hello_logicpad.lpf</span><span class="rel-pat-title">Ch 1: Hello, LogicPad!</span></a><a class="rel-pat-link" href="tutorial-02-if-score-judge.html"><span class="rel-pat-id">02_if_score_judge.lpf</span><span class="rel-pat-title">Ch 5: Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="tutorial-03-prime-numbers-loop.html"><span class="rel-pat-id">03_prime_numbers_loop.lpf</span><span class="rel-pat-title">Ch 6: Prime Numbers Loop</span></a><a class="rel-pat-link" href="tutorial-04-array-stats-and-top3.html"><span class="rel-pat-id">04_array_stats_and_top3.lpf</span><span class="rel-pat-title">Ch 7: Array Stats &amp; Top 3 Slice</span></a><a class="rel-pat-link" href="tutorial-05-json-build-and-query.html"><span class="rel-pat-id">05_json_build_and_query.lpf</span><span class="rel-pat-title">Ch 12: Nested JSON Build &amp; Query</span></a><a class="rel-pat-link" href="tutorial-06-regex-email-extractor.html"><span class="rel-pat-id">06_regex_email_extractor.lpf</span><span class="rel-pat-title">Ch 10: Regex Batch Email Extractor</span></a><a class="rel-pat-link" href="tutorial-07-rpa-self-healing-form.html"><span class="rel-pat-id">07_rpa_self_healing_form.lpf</span><span class="rel-pat-title">Ch. 17: Action-Recording RPA &amp; AI 2D-Table Loop</span></a><a class="rel-pat-link current" href="tutorial-08-standalone-greeting-tool.html"><span class="rel-pat-id">08_standalone_greeting_tool.lpf</span><span class="rel-pat-title">Ch. 18: Standalone .exe &amp; Public Input Form</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

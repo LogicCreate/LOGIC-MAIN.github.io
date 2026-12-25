@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webブラウザ自動操作・スクレイピング・API＆Slack/Teams通知自動化 | LogicPad</title>
+  <meta name="description" content="ドッキング可能な内蔵WebView2ブラウザでの自動ログイン・XPathデータ抽出、REST API連携、純粋C++ネイティブのメール送受信・Slack・Teams・Discord・LINE・X通知を統合。15日間無料試用あり。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/solutions/web-scraping-api-automation.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/web-scraping-api-automation.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/web-scraping-api-automation.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/web-scraping-api-automation.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Webブラウザ自動操作・スクレイピング・API＆Slack/Teams通知自動化 | LogicPad">
+  <meta property="og:description" content="ドッキング可能な内蔵WebView2ブラウザでの自動ログイン・XPathデータ抽出、REST API連携、純粋C++ネイティブのメール送受信・Slack・Teams・Discord・LINE・X通知を統合。15日間無料試用あり。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/solutions/web-scraping-api-automation.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Webブラウザ自動操作・スクレイピング・API＆Slack/Teams通知自動化 | LogicPad">
+  <meta name="twitter:description" content="ドッキング可能な内蔵WebView2ブラウザでの自動ログイン・XPathデータ抽出、REST API連携、純粋C++ネイティブのメール送受信・Slack・Teams・Discord・LINE・X通知を統合。15日間無料試用あり。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/solutions/web-scraping-api-automation.html", "en": "../../solutions/web-scraping-api-automation.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"社内Web自動操作・API連携からメール／Slack／Teams／Discord／LINE通知まで一気通貫","description":"ドッキング可能な内蔵WebView2ブラウザでの自動ログイン・XPathデータ抽出、REST API連携、純粋C++ネイティブのメール送受信・Slack・Teams・Discord・LINE・X通知を統合。15日間無料試用あり。","inLanguage":"ja","url":"https://logicpad.org/ja/solutions/web-scraping-api-automation.html","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"用途別活用法","item":"https://logicpad.org/ja/solutions/"},{"@type":"ListItem","position":3,"name":"内蔵ブラウザ WebView2・REST API・チャット通知","item":"https://logicpad.org/ja/solutions/web-scraping-api-automation.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ブラウザのバージョンアップで自動操作が急に動かなくなる心配はありませんか？","acceptedAnswer":{"@type":"Answer","text":"Windows 標準の Edge WebView2 ランタイムをアプリ内に直接統合しているため、外部 WebDriver 実行ファイルのバージョン不一致エラーが発生しません。"}},{"@type":"Question","name":"Slack・Teams・メール通知を含むフローを単体 .exe にしたとき、パスワードやWebhook URLは保護されますか？","acceptedAnswer":{"@type":"Answer","text":"はい。機密パラメータの自動検出とDPAPI暗号化保護・環境変数バインドに対応しており、安全に運用PCへ配備できます。"}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">用途別活用法</a> <span>/</span>
+    <span>内蔵ブラウザ WebView2・REST API・チャット通知</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">内蔵ブラウザ WebView2・REST API・チャット通知</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>社内Web自動操作・API連携からメール／Slack／Teams／Discord／LINE通知まで一気通貫</h1>
+    <p class="recipe-lead">Web管理画面からの日次データ取得、公開APIのJSON集計、異常検知時のメール・ビジネスチャット即時通知まで、外部ドライバのバージョン不一致に悩まされない内蔵 WebView2 ブラウザと純粋ネイティブ C++ 通信エンジンで安定稼働します。</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+      <a class="btn-emerald" href="../recipes/category-05-web-browser-automation.html">05. Webブラウザ自動操作 の実践レシピ70選を見る →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>主な特長と解決アプローチ</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>ChromeDriver管理不要の内蔵WebView2ブラウザ</h3><p>画面横にドッキング表示して動きを見ながらXPathクリック・文字入力・テーブル抽出・JavaScript実行・スクリーンショット保存ができ、ブラウザ更新のたびにドライバを入れ替える手間がありません。</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>REST API・JSON階層データの直感的な構築と抽出</h3><p>HTTPリクエスト（GET/POST/PUT/カスタムヘッダ）とJSONクエリノードで、クラウドSaaSや社内APIとノーコードでデータ連携できます。</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>純粋C++ネイティブ実装の高速・軽量なメール＆主要SNS通知</h3><p>SMTPメール送信・IMAPメール受信・Microsoft Teams（Workflows Webhook / Graph両対応）・Slack・Discord・LINE Messaging API・X（OAuth 2.0 PKCE）を標準搭載。単体 <code class="ltr-token">.exe</code> 化時もPython不要で超軽量に動作します。</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>通信エラー時の自動リトライ＆例外キャッチ復旧</h3><p><code class="ltr-token">catch_error</code> / <code class="ltr-token">catch_all</code> ノードにより、一時的なネットワーク遅延やタイムアウト時も安全にリトライや管理者アラートへ分岐できます。</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>この用途で活躍する代表的な標準ノード</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>ノード名 / type</th>
+            <th>カテゴリ</th>
+            <th>機能説明</th>
+            <th>主なパラメータ</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>内部ブラウザ URL を開く</strong><br><span class="type-pill">web_open_url</span></td><td>内部ブラウザ</td><td>内部ブラウザで入力された URL を開きます。</td><td>入力</td></tr><tr><td><strong>XPath 文字列取得</strong><br><span class="type-pill">web_get_xpath_text</span></td><td>内部ブラウザ</td><td>XPath を使ってヒットしたタグの文字列を取得</td><td>XPath, 出力変数</td></tr><tr><td><strong>REST API</strong><br><span class="type-pill">http_request</span></td><td>内部ブラウザ</td><td>REST API を呼び出します。</td><td>URL, メソッド, ヘッダー, ボディ, レスポンスコード, レスポンス</td></tr><tr><td><strong>メール送信</strong><br><span class="type-pill">mail_send</span></td><td>SNS・メッセージ</td><td>指定した SMTP サーバー経由でメールを送ります。</td><td>SMTP サーバー, ユーザー名, パスワード, 送信先メールアドレス, 送信元メールアドレス, 件名, 本文</td></tr><tr><td><strong>Slack に投稿</strong><br><span class="type-pill">post_slack</span></td><td>SNS・メッセージ</td><td>指定したメッセージを Slack に投稿します。</td><td>クライアント ID, クライアント シークレット, アクセストークン, リフレッシュ トークン, チャンネル, メッセージ</td></tr><tr><td><strong>Teams チャンネルに投稿</strong><br><span class="type-pill">post_teams</span></td><td>SNS・メッセージ</td><td>指定したメッセージを Teams チャンネルに投稿します。</td><td>ディレクトリ (テナント) ID, アプリケーション (クライアント) ID, クライアント シークレット, チーム ID, チャンネル ID, 件名, メッセージ, 重要</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>すぐ試せる関連サンプルワークフロー（.lpf 付き）</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="../recipes/0281-web-portal-kpi-scrape-standard-pipeline.html"><span class="rel-pat-id">#0281 · 0281_web_portal_kpi_scrape_standard_pipeline.lpf</span><span class="rel-pat-title">社内KPIポータルサイト自動巡回・数値取得 — 標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="../recipes/0351-api-inventory-rest-standard-pipeline.html"><span class="rel-pat-id">#0351 · 0351_api_inventory_rest_standard_pipeline.lpf</span><span class="rel-pat-title">在庫照会REST API連携＆JSON在庫数抽出 — 標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="../recipes/0421-notify-morning-kpi-brief-standard-pipeline.html"><span class="rel-pat-id">#0421 · 0421_notify_morning_kpi_brief_standard_pipeline.lpf</span><span class="rel-pat-title">朝会KPI達成率サマリー自動通知 — 標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="../recipes/0467-notify-new-lead-assign-multi-rule-gate.html"><span class="rel-pat-id">#0467 · 0467_notify_new_lead_assign_multi_rule_gate.lpf</span><span class="rel-pat-title">Web資料請求・新規商談リード即時通知 — 複合ビジネスルール（論理演算AND）承認ゲート</span></a></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>よくある質問（FAQ）</h2>
+    <div><div class="faq-item"><p class="faq-q">ブラウザのバージョンアップで自動操作が急に動かなくなる心配はありませんか？</p><p class="faq-a">Windows 標準の Edge WebView2 ランタイムをアプリ内に直接統合しているため、外部 WebDriver 実行ファイルのバージョン不一致エラーが発生しません。</p></div><div class="faq-item"><p class="faq-q">Slack・Teams・メール通知を含むフローを単体 .exe にしたとき、パスワードやWebhook URLは保護されますか？</p><p class="faq-a">はい。機密パラメータの自動検出とDPAPI暗号化保護・環境変数バインドに対応しており、安全に運用PCへ配備できます。</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>その他の用途別ソリューション</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="rpa-desktop-automation.html"><span class="rel-pat-id">デスクトップRPA・4層自己修復UI</span><span class="rel-pat-title">画面変更や座標ズレで止まらない Windows デスクトップRPA自動化</span></a><a class="rel-pat-link" href="standalone-exe-builder.html"><span class="rel-pat-id">単体 .exe 出力・環境構築ゼロ配布</span><span class="rel-pat-title">作った自動化フローやPython処理を「1ファイルの単体 .exe」にして社内PCへ配布</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">生成AI・ローカルLLM・5層機密保護</span><span class="rel-pat-title">ChatGPT・Claude・Gemini とローカルAI（Ollama）を自在に結ぶAI業務自動化</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel・CSV・2次元配列グリッド</span><span class="rel-pat-title">Excel集計・CSV変換・月次帳票作成を視覚的な2次元配列グリッドで高速自動化</span></a><a class="rel-pat-link current" href="web-scraping-api-automation.html"><span class="rel-pat-id">内蔵ブラウザ WebView2・REST API・チャット通知</span><span class="rel-pat-title">社内Web自動操作・API連携からメール／Slack／Teams／Discord／LINE通知まで一気通貫</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">アルゴリズム学習・DX人材育成・スクリプト拡張</span><span class="rel-pat-title">処理の流れが目で見える！フローチャートで学ぶプログラミング教育＆社内DX研修</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

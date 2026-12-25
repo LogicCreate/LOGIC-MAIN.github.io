@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ug" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows ئۈچۈن كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل ئاپتوماتلاشتۇرۇش سۇپىسى</title>
+  <meta name="description" content="LogicPad بولسا Windows قا خاس كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل (AI) ئاپتوماتلاشتۇرۇش سۇپىسى بولۇپ، 221 ئىچكى ئۆلچەملىك تۈگۈن، كۆپ ئۆلچەملىك تىزمىلار، بۇلۇت ۋە يەرلىك LLM مودېللىرى، Excel، WebView2، توردا بولمىغان OCR، RPA ھەمدە ئىچىگە قاچىلانغان Python 3.13 + Pillow نى ئۆز ئىچىگە ئالىدۇ.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows ئۈچۈن كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل ئاپتوماتلاشتۇرۇش سۇپىسى">
+  <meta property="og:description" content="LogicPad بولسا Windows قا خاس كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل (AI) ئاپتوماتلاشتۇرۇش سۇپىسى بولۇپ، 221 ئىچكى ئۆلچەملىك تۈگۈن، كۆپ ئۆلچەملىك تىزمىلار، بۇلۇت ۋە يەرلىك LLM مودېللىرى، Excel، WebView2، توردا بولمىغان OCR، RPA ھەمدە ئىچىگە قاچىلانغان Python 3.13 + Pillow نى ئۆز ئىچىگە ئالىدۇ.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/ug/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ug">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows ئۈچۈن كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل ئاپتوماتلاشتۇرۇش سۇپىسى">
+  <meta name="twitter:description" content="LogicPad بولسا Windows قا خاس كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل (AI) ئاپتوماتلاشتۇرۇش سۇپىسى بولۇپ، 221 ئىچكى ئۆلچەملىك تۈگۈن، كۆپ ئۆلچەملىك تىزمىلار، بۇلۇت ۋە يەرلىك LLM مودېللىرى، Excel، WebView2، توردا بولمىغان OCR، RPA ھەمدە ئىچىگە قاچىلانغان Python 3.13 + Pillow نى ئۆز ئىچىگە ئالىدۇ.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="ug";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"ug","url":"https://logicpad.org/ug/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad بولسا Windows قا خاس كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل (AI) ئاپتوماتلاشتۇرۇش سۇپىسى بولۇپ، 221 ئىچكى ئۆلچەملىك تۈگۈن، كۆپ ئۆلچەملىك تىزمىلار، بۇلۇت ۋە يەرلىك LLM مودېللىرى، Excel، WebView2، توردا بولمىغان OCR، RPA ھەمدە ئىچىگە قاچىلانغان Python 3.13 + Pillow نى ئۆز ئىچىگە ئالىدۇ.","featureList":["AI پاراڭلىشىش خىزمەت ئېقىمى ياسىغۇچ ۋە يەرلىك LLM لار","15 تۈردىكى ئومۇميۈزلۈك ئۆلچەملىك تۈگۈن ئامبىرى","N-ئۆلچەملىك تىزمىلار ۋە Excel ئۇسلۇبىدىكى سېتكا","مۇستەقىل Python (+ Pillow) ۋە سىكرىپت يېزىش","WebView2 توركۆرگۈ، REST API ۋە چۈشۈرۈشلەر","تېز Excel دائىرە I/O، PDF سىزىش ۋە توردا بولمىغان OCR","ئەقلىي توپولوگىيەلىك جايلاشتۇرۇش ۋە بۇلۇڭلۇق يول باشلاش","Discord، Slack، Teams، ئېلخەت ۋە ئۈستەليۈزى RPA","سۆزلەشكۈ ئۇسلۇبىدىكى قولايلىق ۋە 97 تىل","مۇستەقىل .exe ۋە كۆچمە ZIP بوغچا ياسىغۇچ"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"LogicPad نى 2:37 سېكۇنتتا ئەمەلىي مەشغۇلاتتا كۆرۈڭ","description":"ھەقىقىي قەدەممۇقەدەم خىزمەت ئېقىمى قۇرۇشنى باشتىن كەچۈرۈڭ—كۆرۈنمە تۈگۈن ئىزدەش، AI Chat ئارقىلىق ھاسىل قىلىش ۋە 0 ms لىق نەق ئىجرا قىلىشتىن باشلاپ، Excel ئۇسلۇبىدىكى ئىككى ئۆلچەملىك جەدۋەل تورى، ئۆزىنى ئەسلىگە كەلتۈرىدىغان RPA ۋە يەككە .exe ھۆججىتىگە چىقىرىشقىچە.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/ug/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"ug"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 تۈگۈن · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">كۆرگەزمە</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">باشلاش ۋە تولۇق قوللانما</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">ئەۋرىشكە .lpf چۈشۈرۈش (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">ئىقتىدارلار</a>
+        <a href="#features" id="nav-features">ئىقتىدارلار</a>
+        <a href="#download" id="nav-download">چۈشۈرۈش</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">ئۇيغۇرچە</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">UG</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">ئېنىقلىق، ئىشەنچلىكلىك ۋە يۇقىرى سۈرئەت ئۈچۈن لايىھەلەنگەن Windows قا خاس كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل (AI) ئاپتوماتلاشتۇرۇش سۇپىسى. 221 ئىچكى ئۆلچەملىك تۈگۈن، كۆپ ئۆلچەملىك تىزمىلار، بۇلۇت ۋە يەرلىك LLM لار، Excel، WebView2، توردا بولمىغان OCR، ئۈستەليۈزى RPA ۋە مۇستەقىل Python 3.13 ئىجرا مۇھىتى ئارقىلىق خىزمەت ئېقىملىرىنى ئاسانلا قۇرۇپ چىقىڭ.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store دىن چۈشۈرۈش</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">باشلاش قوللانمىسى ۋە تولۇق دەرسلىكنى ئوقۇش</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">2:37 سېكۇنتلۇق مەھسۇلات ساياھىتىنى كۆرۈڭ</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15-day full-feature Free Trial available officially on Microsoft Store</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">ئىچكى ئۆلچەملىك تۈگۈن (15 تۈر)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">تىپلىق تىزمىلار ۋە Excel ئۇسلۇبىدىكى سېتكا</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow بىلەن بىللە قاچىلانغان + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">ئارايۈز تىلى · يورۇق ۋە قاراڭغۇ ھالەت</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 سېكۇنتلۇق ئەمەلىي مەھسۇلات ساياھىتى</span>
+    <h2 id="vid-h2">LogicPad نى 2:37 سېكۇنتتا ئەمەلىي مەشغۇلاتتا كۆرۈڭ</h2>
+    <p id="vid-p">ھەقىقىي قەدەممۇقەدەم خىزمەت ئېقىمى قۇرۇشنى باشتىن كەچۈرۈڭ—كۆرۈنمە تۈگۈن ئىزدەش، AI Chat ئارقىلىق ھاسىل قىلىش ۋە 0 ms لىق نەق ئىجرا قىلىشتىن باشلاپ، Excel ئۇسلۇبىدىكى ئىككى ئۆلچەملىك جەدۋەل تورى، ئۆزىنى ئەسلىگە كەلتۈرىدىغان RPA ۋە يەككە .exe ھۆججىتىگە چىقىرىشقىچە.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. كۆرۈنمە تۈگۈنلەر</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. سۈنئىي ئەقىل ھەمراھى</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms نەق ئىجرا</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. ئىككى ئۆلچەملىك جەدۋەل تورى</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA خاتىرىلەش</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe قۇرۇش</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">ئاۋاز ئوچۇق</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">قايتا قويۇش</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. كۆرۈنمە تۈگۈنلەر</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">سول تەرەپتىكى تۈگۈن كۆرگۈچتە &#x27;csv&#x27; نى ئىزدەڭ ھەمدە ئۆلچەملىك تۈگۈنلەرنى تورغا تاشلاڭ—csv ئوقۇش → شەرتلىك تارماق → Excel دائىرىسى يېزىشنى كۆرۈنمە ھالدا ئۇلاڭ.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">يورۇق ۋە قاراڭغۇ ھالەتتىكى پاكىز خىزمەت مۇھىتى</h2>
+    <p id="sc-p">يۇقىرى ئېنىقلىقتىكى High-DPI Direct2D ۋېكتورلۇق سىزىش تېخنىكىسى مۇرەككەپ تۈگۈن گىرافىكلىرى، تىزمە جەدۋەللىرى ۋە AI چۈشەندۈرۈشلىرىنى سىز تاللىغان ئارايۈز تىلىدا سۈزۈك كۆرسىتىدۇ.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI تەرتىپ خەرىتىسى ياسىغۇچ</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel ئۇسلۇبىدىكى 2D تىزمە سېتكىسى</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. بۇلۇت AI ۋە يەرلىك LLM لار</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. تور، Excel ۋە Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. كۆرۈنمە مېدىيا تەھرىرلىگۈچلەر</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/ug_1.webp?v=126" alt="LogicPad | Windows ئۈچۈن كۆرۈنمە پروگرامما تۈزۈش ۋە سۈنئىي ئەقىل ئاپتوماتلاشتۇرۇش سۇپىسى">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">قاراڭغۇ ھالەت — تەبىئىي تىلدىكى AI پاراڭلىشىش ئارقىلىق شەرتلىك ئاچىماق ۋە ئايلانمىلارنى ئۆز ئىچىگە ئالغان كۆپ باسقۇچلۇق خىزمەت ئېقىملىرىنى ئاپتوماتىك قۇرۇڭ ۋە چۈشەندۈرۈڭ.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1,050 ئەمەلىي ئىشخانا ۋە كەسپىي ئاپتوماتلاشتۇرۇش مۇندەرىجىسى (15 تۈر × 70 مىسال)</span>
+      <h2>1,058 ئەمەلىي خىزمەت ئېقىمى مىسالى (8 ئاساسىي دەرس + 15 كەسپىي ساھەدىكى 1,050 ئەمەلىي قوللىنىش)</h2>
+      <p>15 سودا ساھەسىدىكى بىۋاسىتە ئىجرا قىلغىلى بولىدىغان 1,050 خىزمەت ئېقىمىنى كۆرۈپ چىقىڭ — Excel جەدۋەل دوكلاتى، 2D CSV سانلىق مەلۇمات ئانالىزى، ھۆججەت/ZIP/PDF باشقۇرۇش، Regex تېكىست تازىلاش، توركۆرگۈ ئاپتوماتلاشتۇرۇش، REST API، Slack/Teams/Discord/ئېلخەت ئۇقتۇرۇشى، ھاسىلىي سۈنئىي ئەقىل ۋە يەرلىك LLM مودېللىرى، ئۈستەليۈزى RPA ھەمدە مۇستەقىل .exe قوراللىرى — شۇنداقلا 8 ئاساسىي دەرسلىك بار. «تەپسىلىي چۈشەندۈرۈشنى ئېچىش» نى چېكىپ كەسپىي مەقسەت، قەدەممۇقەدەم تۈگۈن چۈشەندۈرۈشى، ئۆزگەرگۈچىلەر جەدۋىلى ۋە ئۆزگەرتىش ماھارىتىنى كۆرۈڭ ھەمدە .lpf ھۆججىتىنى بىر چېكىپلا چۈشۈرۈڭ.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel ۋە ئېلېكتىرونلۇق جەدۋەل</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ئايلىق سېتىش جەمئىيسى، تاپشۇرۇلمىغان تالون، بىخەتەر زاپاس چېكى، خامچوت پەرقى ۋە VBA ماكرو قاتارلىق 70 ئىشخانا مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV ۋە 2D جەدۋەل ئانالىزى</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">دۇكان POS سېتىش رەت تەرتىپى، قايتىلانغان خېرىدارنى تازىلاش، كودلاش ئالماشتۇرۇش، بانكا ھېساباتى سېلىشتۇرۇش قاتارلىق 70 مىسال.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. ھۆججەت، ZIP ۋە PDF باشقۇرۇش</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">كۈندىلىك ZIP زاپاسلاش، تاپشۇرۇلغان بولاقنى تەكشۈرۈش، PDF تالون تەكشۈرۈش، خاتىرە ئايلاندۇرۇش ۋە توختام ئارخىپلاش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. تېكىست تازىلاش ۋە Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ئېلخەت ۋە تېلېفوننى تۈركۈملەپ ئايرىش، نۆل تولدۇرۇش، شەخسىي ئۇچۇرنى يوشۇرۇش، URL يىغىش ۋە خاتالىق خاتىرىسى يېشىش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. توركۆرگۈ ئاپتوماتلاشتۇرۇش</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ئىچكى KPI كۆرسەتكۈچ يىغىش، باھا كۆزىتىش، پېرېۋوت نىسبىتى، XPath كۈتۈش، JS DOM ئىجراسى ۋە ئېكران تارتىش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API ۋە JSON بىرلەشتۈرۈش</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">REST زاپاس سۈرۈشتۈرۈش، Webhook POST يوللاش، قاتلاملىق JSON قۇرۇش ۋە HTTP ھۆججەت چۈشۈرۈش قاتارلىق 70 مىسال.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. ئېلخەت ۋە گۇرۇپپا پاراڭ ئۇقتۇرۇشى</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ئەتىگەنلىك KPI خۇلاسىسى، SLA سىگنالى ۋە كېچىلىك ۋەزىپە دوكلاتىنى Slack، Teams، Discord، LINE ۋە SMTP غا يوللاش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. ھاسىلىي AI ۋە يەرلىك چوڭ مودېل</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">يىغىن خاتىرىسى خۇلاسىلەش، ھېسسىيات ئانالىزى، DeepL تەرجىمىسى، يەرلىك Ollama دا توختام تەكشۈرۈش ۋە SQL باھالاش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. ئۈستەليۈزى RPA ۋە كۆرۈنمەيۈز</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ERP زاكاز كىرگۈزۈش، UI ئېلېمېنت كۈتۈش، تېزلەتمە كۇنۇپكا، چاشقىنەك سۆرەش ۋە تورى يوق ئېكران OCR قاتارلىق 70 مىسال.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. رەسىم بىر تەرەپ قىلىش، QR ۋە OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">مال رەسىمى چوڭلۇقىنى تەڭشەش، سۇتامغا بېسىش، مۈلۈك QR كودى ياساش ۋە تالوننى تورى يوق OCR دا تونۇش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. چېسلا، مۆھلەت ۋە ۋاقىت ئورۇنلاشتۇرۇش</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">30 كۈنلۈك پۇل تۆلەش مۆھلىتى، توختام ئەسكەرتىشى، ئىش ۋاقتى ھېسابلاش، ۋاقىت تامغىسى ۋە سائەت 09:00 ۋەزىپىسى 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. مالىيە، باج ۋە ئېنىق ھېسابلاش</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">كەسىر خاتالىقى يوق 10%/8% باج ھېسابلاش، پايدا نىسبىتى، مۇرەككەپ ئۆسۈم، باھا چېكى ۋە تەڭپۇڭ نۇقتا 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. سىستېما ئاسراش ۋە بىخەتەرلىك</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">SHA-256/512 تەكشۈرۈش، ئارقا جەريان كۆزىتىش، مۇھىت ئۆزگەرگۈچىسى، چاپلاش تاختىسى تازىلاش ۋە TTS ئاۋازلىق ئەسكەرتىش 70 مىسالى.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python، PowerShell ۋە C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ئىچكى Python 3.13 (Pillow نى ئۆز ئىچىگە ئالىدۇ)، PowerShell، C#، VB.NET، JS ۋە CLI بۇيرۇقلىرىنى بىرلەشتۈرگەن 70 مىسال.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. تارماق ئېقىم، ئەسلىگە كېلىش ۋە .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ئورتاق تارماق ئېقىم، خاتالىقتىن ئۆزلۈكىدىن ئەسلىگە كېلىش، جەزملەش كۆزنىكى ۋە Ctrl+Shift+B دا .exe ياساش 70 مىسالى.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>ئەۋرىشكە .lpf چۈشۈرۈش (1,058) ←</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>ئىقتىدارلار ←</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">رەسمىي قوللانما · 8 قىسىم · 20 باب · 221 تۈگۈن قامۇسى</span>
+      <h2 id="gp-h2">باشلاش قوللانمىسى ۋە تولۇق دەرسلىك بىلەن قەدەممۇ-قەدەم ئۆگىنىڭ</h2>
+      <p id="gp-p">تۇنجى 3 مىنۇتلۇق خىزمەت ئېقىمىڭىزدىن تارتىپ شەرتلىك ھۆكۈم، ئايلانمىلار، 2D تىزمىلار، AI ئەسكەرتمە يېزىش ماھارىتى، Excel، WebView2، توردا بولمىغان OCR، ئۈستەليۈزى RPA ۋە بارلىق 221 تۈگۈننىڭ ھەرىكەتچان پايدىلىنىش قامۇسىغىچە ئېنىق كۆرۈنمە قوللانما.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1-باسقۇچ: تېز باشلاش</span><h3>3 مىنۇت ئىچىدە تۇنجى خىزمەت ئېقىمىڭىز</h3><p>LogicPad نى قاچىلاپ، Start → Output → End نى ئۇلاڭ، F5 نى بېسىپ ئىجرا قىلىڭ ۋە 6 يادرولۇق خىزمەت كۆزنىكىنى ئىگىلەڭ.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2-باسقۇچ: يادرولۇق لوگىكا</span><h3>ئۆزگەرگۈچى مىقدارلار، If ئاچىماقلىرى، ئايلانمىلار ۋە تىزمىلار</h3><p>نۆل خاتالىقلىق كەسىر سان ماتېماتىكىسى، پاكىز 2D If جايلاشتۇرۇشى، ئالتۇن ئايلانما قايتىش قائىدىسى ۋە 2D جەدۋەل ستاتىستىكىسىنى كۆرۈنمە ھالەتتە چۈشىنىڭ.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3-باسقۇچ: ئەمەلىي ئاپتوماتلاشتۇرۇش</span><h3>AI ياردەمچىسى، Excel، تور، OCR ۋە RPA</h3><p>تەبىئىي تىلدىكى AI، CSV/JSON/PDF، دەقىقە ئىچىدە ئىشلەيدىغان OpenXML Excel دائىرىلىرى، گىرۋەك رەڭ تولدۇرۇش، توردا بولمىغان OCR ۋە RPA ئارقىلىق ئەمەلىي تۇرۇبا لىنىيەلىرىنى قۇرۇڭ.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4-باسقۇچ: قامۇس</span><h3>بارلىق 221 تۈگۈن، تېز جەدۋەللەر ۋە كۆپ سورىلىدىغان سوئاللار</h3><p>بارلىق 15 تۈردىكى ھەر بىر تۈگۈن ۋە پارامېتىرنى ئىزدەڭ، ئۇنىڭدىن باشقا Regex/XPath/تېزلەتمە جەدۋەللىرى، ئىجرا قىلغىلى بولىدىغان .lpf ئەۋرىشكىلىرى ۋە FAQ نى كۆرۈڭ.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">باشلاش قوللانمىسى ۋە تولۇق دەرسلىكنى ئېچىش ←</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">ئاساسلىق ئىقتىدارلار</h2>
+    <p id="ft-p">ئوقۇشچانلىق ۋە ئاسراش قولايلىقى ئۈچۈن كۆرۈنمە ئۆلچەملىك تۈگۈنلەرنى ئالدىنقى ئورۇنغا قويۇڭ، خاس ئالگورىزىملار لازىم بولغاندا بولسا ئىچكى قولدا يېزىش (Scripting) ئىقتىدارىنى ئىشلىتىڭ.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI ياردەمچىسى</span><h3>AI پاراڭلىشىش خىزمەت ئېقىمى ياسىغۇچ ۋە يەرلىك LLM لار</h3><p>تەبىئىي تىل ئارقىلىق تەرتىپ خەرىتىلىرىنى ھاسىل قىلىڭ، چۈشەندۈرۈڭ ۋە باشقۇرۇڭ. OpenAI، Claude، Claude Code CLI، Gemini، DeepSeek، Grok، Perplexity ۋە يەرلىك نۇقتىلارنى (Ollama، LM Studio، vLLM) قوللايدۇ.</p></div><div class="feature-card"><span class="feature-tag">221 تۈگۈن</span><h3>15 تۈردىكى ئومۇميۈزلۈك ئۆلچەملىك تۈگۈن ئامبىرى</h3><p>شەرتلىك ھۆكۈم، ئايلانما، ئالاھىدە ئەھۋال، ماتېماتىكا، Regex، تىزمە ستاتىستىكىسى، CSV، JSON، ZIP، PDF، Excel دائىرىلىرى، توردا بولمىغان OCR، TTS ۋە ئۈستەليۈزى RPA ئۈچۈن 221 ئىچكى تۈگۈن بىلەن كود يازمايلا تولۇق خىزمەت ئېقىمى قۇرۇڭ.</p></div><div class="feature-card"><span class="feature-tag">سانلىق مەلۇمات ۋە تىزمىلار</span><h3>N-ئۆلچەملىك تىزمىلار ۋە Excel ئۇسلۇبىدىكى سېتكا</h3><p>جەدۋەل تەھرىرلەش، TSV چاپلاش، matrix[r, c] ئىندېكسلاش، بىر تۈگۈنلۈك ستاتىستىكا، تەكرارنى تازىلاش ۋە كېسىپ ئېلىش ئارقىلىق بارلىق سانلىق مەلۇمات تىپلىرىدا 1D تىزىملىك، 2D جەدۋەل ۋە N-D تىزمىلارنى قۇرۇڭ.</p></div><div class="feature-card"><span class="feature-tag">ئىچكى Python 3.13</span><h3>مۇستەقىل Python (+ Pillow) ۋە سىكرىپت يېزىش</h3><p>بارلىق 20 ئۆلچەملىك C كېڭەيتمىسى ۋە Pillow (PIL) تەييار قاچىلانغان ئىچكى Python 3.13 ئىجرا مۇھىتىنى ئۆز ئىچىگە ئالىدۇ — شۇنداقلا C#، VB.NET، PowerShell، JavaScript، VBScript ۋە Batch تۈگۈنلىرىمۇ بار.</p></div><div class="feature-card"><span class="feature-tag">تور ۋە API</span><h3>WebView2 توركۆرگۈ، REST API ۋە چۈشۈرۈشلەر</h3><p>ئىچكى WebView2 XPath كۈتۈش، چېكىش، جەدۋەل تولدۇرۇش، JavaScript ئىجرا قىلىش ۋە ئېكران رەسىمى تارتىش ئارقىلىق زامانىۋى تور ئەپلىرىنى ئاپتوماتلاشتۇرۇڭ ياكى بىۋاسىتە REST API، HTTP چۈشۈرۈش ۋە IMAP ئېلخەتكە ئۇلاڭ.</p></div><div class="feature-card"><span class="feature-tag">ئىشخانا، PDF ۋە OCR</span><h3>تېز Excel دائىرە I/O، PDF سىزىش ۋە توردا بولمىغان OCR</h3><p>Excel قاچىلانمىغان ھالەتتىمۇ پۈتۈن Excel دائىرىلىرىنى مىللىسېكۇنت ئىچىدە ئوقۇپ-يېزىڭ، VBA ماكرولىرىنى ئىجرا قىلىڭ، PDF بەتلىرىنى رەسىمگە ئايلاندۇرۇڭ، رەسىمنىڭ تاشقى تەگلىك رەڭگىنى ئۆزگەرتىڭ (border_fill) ۋە توردا بولمىغان Windows OCR نى ئىشلىتىڭ.</p></div><div class="feature-card"><span class="feature-tag">گىرافىك جايلاشتۇرۇش</span><h3>ئەقلىي توپولوگىيەلىك جايلاشتۇرۇش ۋە بۇلۇڭلۇق يول باشلاش</h3><p>ئاپتوماتىك 2D قاتلاملىق فورماتلاش ئىقتىدارى 25px سېتكىدا ئاچىماق ۋە ئايلانمىلارنى رەتلىك تىزىپ، توسالغۇلاردىن ئايلىنىپ ئۆتىدىغان يا ئوقلار ۋە بىر-بىرىنى توسۇۋالمايدىغان TRUE/FALSE بەلگىلىرىنى ھاسىل قىلىدۇ.</p></div><div class="feature-card"><span class="feature-tag">ئۇچۇر ۋە RPA</span><h3>Discord، Slack، Teams، ئېلخەت ۋە ئۈستەليۈزى RPA</h3><p>دوكلات ۋە قوشۇمچە ھۆججەتلەرنى Discord Webhooks، Teams، Slack، LINE، SMTP ئېلخەت ۋە TTS ئاۋازغا يەتكۈزۈڭ، ياكى قۇلۇپلانغان ئېكراندا ئىشلەش ئىقتىدارى بار مائۇس، كۇنۇپكا تاختىسى، كۆزنەك ۋە جەريان كونتروللۇقى ئارقىلىق Windows ئەپلىرىنى ئاپتوماتلاشتۇرۇڭ.</p></div><div class="feature-card"><span class="feature-tag">خاس Windows تەجرىبىسى</span><h3>سۆزلەشكۈ ئۇسلۇبىدىكى قولايلىق ۋە 97 تىل</h3><p>سۈزۈك Win32 ۋە Direct2D ئىنكاسچانلىقى بىلەن ياسالغان: Ctrl+I تېز تۈگۈن قىستۇرۇش، بەلگە چېكىش ۋە Tab/Shift+Tab خاسلىق يۆتكىلىشى، توختاش نۇقتىلىرى، Git قا ماس كېلىدىغان .lpf JSON ھۆججەتلىرى ۋە 97 ئارايۈز تىلى.</p></div><div class="feature-card"><span class="feature-tag">مۇستەقىل .exe</span><h3>مۇستەقىل .exe ۋە كۆچمە ZIP بوغچا ياسىغۇچ</h3><p>ھەرقانداق خىزمەت ئېقىمىنى Ctrl+Shift+B ئارقىلىق LogicPad ياكى Python ئورنىتىلمىغان Windows كومپيۇتېرلىرىدا بىۋاسىتە ئىشلەيدىغان بىرلا .exe ھۆججىتى ياكى كۆچمە .zip بوغچىسىغا چىقىرىڭ — كىرگۈزۈش جەدۋىلى، CLI، خاس .png/.ico سىنبەلگە، UAC، .pfx ئىمزا ۋە DPAPI قوغداش تەمىنلەنگەن.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">تارقىتىش تارىخى</h2>
+      <p id="hist-p">ئۇزۇن مۇددەتلىك ئىشەنچلىكلىك، پاكىز كۆرۈنمە قۇرۇلما ۋە مۇستەقىل Windows ئاپتوماتلاشتۇرۇشىغا مەركەزلەشكەن ئۈزلۈكسىز قۇرۇلۇش تەرەققىياتى.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 ئۆلچەملىك تۈگۈن، N-D تىزمىلار ۋە مۇستەقىل ئىجرا مۇھىتى</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: v1.0.120.0: Modern &#x27;Bento Glass&#x27; UI Overhaul, 15-Day Free Trial &amp; In-App Store Rating, Multiline Arrow Navigation &amp; Hardened Claude Code CLI — Redesigned Light and Dark workspaces around eye-friendly Bento Glass cards, category vector badges, 1-line parameter summary pills, and unified dual-ring handles. Added Up/Down arrow line navigation in multiline inputs, isolated 3-pipe async I/O for Claude Code CLI, full 86-language Store package registration, non-intrusive in-app Store rating, and a 15-day full-feature free trial.</li><li>v1.0.115.0: Constant-Memory O(1) Long-Loop Execution &amp; 27-Point Engine Resource Optimization — Overhauled execution arena management so multi-thousand-iteration loops, OpenCV/Bitmap pipelines, array updates, and sub-workflows reclaim intermediate memory immediately in place with zero RAM growth while preserving instant 1-click Undo/Redo and thread-safe UI rendering, alongside deterministic cleanup across Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP, WebView2, Docking, RPA UIA, and Clipboard.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Localized 21,728 property labels, options, and pickers across all 97 languages while keeping .lpf files 100% cross-language compatible; added automatic 5-layer local masking of API keys/tokens/passwords before AI Chat transmission, Windows StoreContext update checks, and refreshed 15-language hands-on tutorial videos.</li><li>v1.0.113.0: X API v2 OAuth 2.0 Migration, Pure Native C++ Mail &amp; Messaging Overhaul (40 MB+ Smaller EXEs) &amp; RPA Win+R Support — Migrated Post to X to 1-click PKCE OAuth 2.0 with DPAPI token rotation; rebuilt SMTP &amp; IMAP4rev1 email on pure C++ + Windows Schannel TLS with zero Python/zlib dependencies; upgraded Teams, Slack, LINE &amp; Discord nodes; and added RPA Win+R / Windows-key recording.</li><li>v0.0.0.112: يېڭىلانغان يۇقىرى ئېنىقلىقتىكى Direct2D بېسىش ماتورى (ئاق بەت چىقىش مەسىلىسىنى تۈزىتىش، بەتكە ئاپتوماتىك ماسلاشتۇرۇش، قاراڭغۇ ھالەتتىكى سۈزۈك سىياھ ۋە Ctrl+P) — قۇرۇق قەغەز بېسىلىش مەسىلىسى تۈزىتىلدى ۋە يېڭى 600-DPI بەلباغلىق بېسىش ماتورى قوشۇلدى: تۈگۈن، يا ئوق ۋە خاتىرىلەر پرىنتېر ئورنىغا ئېكرانغا سىزىلىپ قالىدىغان خاتالىق يۇمشاق دېتال Direct2D ۋە StretchDIBits ئارقىلىق لازېر، سىياھ، PDF ھەمدە 2400x600 DPI پرىنتېرلار ئۈچۈن ھەل قىلىندى. بەتكە ئاپتوماتىك سىغدۇرۇش ۋە قاراڭغۇ ھالەتتىمۇ ئاق قەغەزگە ئېنىق قارا بېسىش: مەنپىي كوئوردېناتلارنى ئۆز ئىچىگە ئالغان بارلىق تۈگۈن، ئىزاھات، بېزيې يا ئوقلىرى ۋە TRUE/FALSE بەلگىلىرىنىڭ چېگراسىنى ھېسابلاپ، كاتەكچە ۋە تاللاش بەلگىلىرىسىز بەت ئوتتۇرىسىغا باسىدۇ. Ctrl+P تېز كۇنۇپكىسى ۋە تاللانغان قىسىمنى بېسىش: Ctrl+P تېز كۇنۇپكىسى، Windows بېسىش كۆزنىكىدە تاللانغان ئوبېكتلارنىلا بېسىش ۋە بېسىش ۋەزىپىسى ماۋزۇسىدا ھۆججەت نامىنى كۆرسىتىش قوشۇلدى.</li><li>v0.0.0.111: شەرت تارمىقى (If) تۈگۈنىگە سان ۋە تېكىستنى بىۋاسىتە كىرگۈزۈش، 100% سول-ئوڭ سىممېترىك يا ئوق يۆنىلىشى ۋە 1,058 مىسال + 60 سېكۇنتلۇق سىن — شەرت (If) تۈگۈنىدە بىۋاسىتە تۇراقلىق قىممەت كىرگۈزۈش: ۋاقىتلىق ئۆزگەرگۈچى قۇرمايلا قىممەت 1 ۋە قىممەت 2 گە سانلار (10، -3.5، 1/3 كەسىر)، تېكىست، قۇرۇق سېلىشتۇرۇش، لوگىكىلىق قىممەت، چېسلا ۋە رەڭ كودىنى بىۋاسىتە يېزىڭ؛ بارلىق تىپتىكى ئۆزگەرگۈچى تاللىغۇچ ۋە arr[i] بىلەن بىللە IDE ھەمدە مۇستەقىل .exe دا 100% ئوخشاش ھېسابلىنىدۇ. 100% سول-ئوڭ ئەينەكتەك سىممېترىك ۋە تۈگۈنلەرنى كېسىپ ئۆتمەيدىغان يا ئوق يۆنىلىشى: تۆۋەنكى سول/ئوڭ تارماقلىنىش (يان-&gt;ئۈستى)، قوشۇلۇش (ئاستى-&gt;يان)، سىرتقى دەۋرىي قايتىش، 45° چېگرا ۋە بېزيې توسالغۇدىن ئايلىنىپ ئۆتۈش بىلەن پاكىز TRUE/FALSE بەلگىلىرى. 97 خىل تىلدا 1,058 ئەمەلىي LPF v2 مىسالى، 240 كۆپ سورىلىدىغان سوئال ۋە ئاتالغۇ ھەمدە 60 سېكۇنتلۇق Full-HD تونۇشتۇرۇش سىنى قوشۇلدى.</li><li>v0.0.0.110: سۈنئىي ئەقىل ۋە Git ئۈچۈن LPF v2 فورماتى، بارلىق 221 تۈگۈننىڭ snake_case ئۆلچەملىك ئاتىلىشى، Excel بىلەن ئىككى يۆنىلىشلىك كۆچۈرۈش-چاپلاش ۋە 97 خىل تىلدىكى تاللانمىلار — LPF v2 ھۆججەت فورماتى ۋە بارلىق 221 تۈگۈن ئۈچۈن snake_case ناملىرى: مۇقىم تەرتىپلەش، بىر قۇرلۇق Git پەرقى، ئۆزگەرمەس ئىنگلىزچە پارامېتىر ئاچقۇچلىرى، Windows كىملىك باشقۇرغۇچ ئارقىلىق مەخپىي ئۆزگەرگۈچىلەر ۋە كونا .lpf ھۆججەتلىرىنى ئاچقاندا ئاپتوماتىك كۆچۈرۈش. ئۆزگەرگۈچى تىزىم كاتەكچىسى بىلەن Excel ئارىسىدا ئىككى يۆنىلىشلىك كۆچۈرۈش ۋە چاپلاش: 1D/2D كاتەكچىدە دائىرە تاللاش ھەمدە Ctrl+C / Ctrl+V ئارقىلىق Excel بىلەن ئالماشتۇرۇش، قۇر ۋە ئىستونلارنى ئاپتوماتىك كېڭەيتىش، Ctrl+Z يېنىۋېلىش، كۆپ قۇرلۇق كاتەكچىلەر، باشتىكى نۆللەرنى قوغداش ۋە ياخشىلانغان 2D CSV/Excel تۈگۈنلىرى. ئېچىلما تىزىملىك تاللانمىلىرىنى 97 خىل تىلدا كۆرسىتىش، كۆزنەكلەر ئارا چاپلاپ مۇستەقىل .exe چىقىرىشنى كۈچەيتىش ۋە RPA سۆرەش تۈزىتىشى: 12 تۈگۈندىكى 77 تاللانما 97 تىلدا كۆرۈنىدۇ، LogicPad كۆزنەكلىرى ئارىسىدا چاپلىغاندا ئۆزگەرگۈچىلەر ۋە تارماق ئېقىملار .exe غا قوشۇلىدۇ ھەمدە RPA سۆرەش ساپ سانلىق كوئوردېناتلارنى ساقلايدۇ.</li><li>v0.0.0.109: خىزمەت ئېقىمى قويۇش سۈرئىتىنى 6 دەرىجىلىك باشقۇرۇش، كۈتۈشسىز (0 ms) ئەڭ يۇقىرى سۈرئەت ماتورى ۋە مۇستەقىل .exe سۈرئەت تەڭشىكى — قورال بالدىقىدىكى قويۇش سۈرئىتى تاللىغۇچ (6 دەرىجە ۋە ئىجرا جەريانىدا شۇئان ئالماشتۇرۇش): ئىجرا قىلىش كۇنۇپكىسى يېنىغا ئەڭ تېز (0 ms)، 4x (25 ms)، 2x (50 ms)، 1x نورمال (100 ms)، 0.5x (250 ms) ۋە 0.2x (500 ms) تاللىغۇچ قوشۇلدى، شۇئان كۈچكە ئىگە بولىدۇ ۋە ئاپتوماتىك ساقلىنىدۇ. ھەقىقىي نۆل كۈتۈشلۈك (0 ms) ئەڭ يۇقىرى سۈرئەتلىك ئىجرا ماتورى: ئەڭ تېز ھالەت تۈگۈنلەر ئارىسىدىكى بارلىق كېچىكىش ۋە ھەر تۈگۈندىن كېيىنكى كۆرۈنمەيۈز قايتا سىزىش كۈتۈشىنى پۈتۈنلەي يوقىتىپ، ۋاقىت ئۆلچىگۈچ ۋە كۈتۈش تۈگۈنلىرىنى ساقلاپ دەۋرىيلەرنى ئەڭ تېز ئىجرا قىلىدۇ. مۇستەقىل .exe سۈرئەت تەڭشىكى ۋە مۇقىملىقنى ئاشۇرۇش: .exe يېتەكچىسى (Ctrl+Shift+B) IDE سۈرئىتىگە ۋارىسلىق قىلىپ، شىفىرلانغان VM تىزىمىگە --speed= / --delay-ms= بۇيرۇق تاللانمىلىرى بىلەن ساقلايدۇ ھەمدە يېڭى ياكى ئېچىش ۋاقتىدا كەنۋاس پايدىلىنىشلىرىنى بىخەتەر تازىلايدۇ.</li><li>v0.0.0.108: ئىچكى توركۆرگۈنى تولۇق تۇتاشتۇرۇش، Direct2D سىزىش تېزلىتىشى ۋە بىردەك كۆرۈنمەيۈز — ئىچكى توركۆرگۈ كۆزنىكىنى (WebView2) تولۇق تۇتاشتۇرۇش ۋە بەتكۈچ بىرلەشتۈرۈش: خاسلىق، ئۆزگەرگۈچىلەر، چىقىرىش ۋە سۈنئىي ئەقىل پارىڭىغا ئوخشاشلا 4 يۆنىلىشتە بۆلۈپ تۇتاشتۇرۇش، قوش ماۋزۇسىز بەتكۈچكە بىرلەشتۈرۈش ھەمدە لەيلىمە كۆزنەك قىلىپ ئاجرىتىپ قايتا تۇتاشتۇرۇشنى قوللايدۇ. Direct2D سىزىش ماتورىنى تېزلىتىش: ھەر كاندۇكتا چوتكا ۋە تېكىست فورماتى قۇرۇش ئەمەلدىن قالدۇرۇلۇپ، Direct2D بىلەن DirectWrite زاۋۇتلىرى پۈتۈن ئەپتە ئورتاقلاشتۇرۇلدى ھەمدە ئۆزگەرگۈچى سۆزلىشىش رامكىسىدىكى 20 كونترول بىر سىزىش نىشانىغا بىرلەشتۈرۈلۈپ ئېچىلىش سۈرئىتى تەخمىنەن 2 ھەسسە ئاشتى. ئەپ سىنبەلگىسى كۆك تەدرىجىي رەڭلىك پاراڭ كارتونى، ئوتتۇرىغا توغرىلانغان تەڭشەكلەر ۋە كۆرۈنۈش تىزىملىكى بەلگىلىرى: ساقلاش كارتونى يەلكەنلىك كېمە سىنبەلگىسىنىڭ كۆك رەڭ ئۆتۈشىنى ئىشلىتىدۇ، تەڭشەكلەر كۆزنىكى ئېكراندىن چىقىپ كەتمەي ئوتتۇرىدا ئېچىلىدۇ ۋە كۆرۈنۈش تىزىملىكىدىكى توغرا بەلگىلىرى ماسلىشىدۇ.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>ئالىي ئاپتوماتلاشتۇرۇش ۋە بۇلۇت مۇلازىمىتىنى بىرلەشتۈرۈش</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>خىزمەت دەپتىرى قۇرۇش، كاتەكچە ئوقۇش/يېزىش، ماكرو ئىجرا قىلىش ۋە رەسىم قىستۇرۇش ئۈچۈن Excel COM ئاپتوماتلاشتۇرۇش تۈگۈنلىرى قوشۇلدى.</li><li>REST API ئالاقىسى ۋە بۇلۇت AI تۈگۈنلىرى (OpenAI، Claude، Gemini، Grok، DeepSeek، DeepL) تونۇشتۇرۇلدى.</li><li>ئېلخەت، Microsoft Teams، Slack، LINE ئۇقتۇرۇشلىرى، قۇرۇلمىلىق JSON خىزمەت ئېقىملىرى ۋە ئالاھىدە ئەھۋال يول باشلاش كېڭەيتىلدى.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>ئاممىۋى سىناق نۇسخىسى ۋە يادرولۇق Windows قۇرۇلمىسى</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>ھەر بىر ئېكران ئۈچۈن High-DPI قوللاش، ئەۋرىشىم يانداش تاختىلار، WebView2 توركۆرگۈ ئاپتوماتلاشتۇرۇشى ۋە كۆپ تىللىق سىكرىپت يېزىش قوشۇلدى.</li><li>Direct2D تۈگۈن خىزمەت تاختىسى، سېتكىغا تارتىش، ئېنىق كەسىر سان ماتورى ۋە بۇزغۇنچىلىقسىز يېنىۋېلىش/قايتىلاش (Undo/Redo) تارىخى قۇرۇپ چىقىلدى.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad نى ھازىرلا باشلاڭ</h2>
+    <p id="dl-p">Windows 10 ۋە Windows 11 (x64) ئۈچۈن ئاپتوماتىك يېڭىلاش ئىقتىدارى بىلەن Microsoft Store دا رەسمىي تەمىنلەندى. باشلاش ئۈچۈن باشلاش قوللانمىسى ۋە ئىجرا قىلغىلى بولىدىغان ئەۋرىشكىلەرنى كۆرۈپ چىقىڭ.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store دا ئېچىش</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">باشلاش قوللانمىسى ۋە تولۇق دەرسلىكنى ئوقۇش</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15-day full-feature Free Trial available officially on Microsoft Store</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="ug" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad تۈرى. بارلىق ھوقۇق قوغدالغان.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">باش بەت</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">باشلاش ۋە تولۇق قوللانما</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">ئەۋرىشكە .lpf چۈشۈرۈش (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">ئىقتىدارلار</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">يېڭىلاش خاتىرىسى</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">مەخپىيەتلىك سىياسىتى</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">پىكىر-تەكلىپ</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

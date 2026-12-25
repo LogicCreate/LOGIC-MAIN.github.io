@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Platforma za vizualno programiranje in avtomatizacijo z UI za Windows</title>
+  <meta name="description" content="LogicPad je izvorna platforma za Windows za vizualno programiranje in avtomatizacijo z umetno inteligenco z 221 vgrajenimi vozlišči, večdimenzionalnimi polji, oblačnimi in lokalnimi modeli LLM, Excelom, WebView2, OCR brez povezave, RPA ter vključenim Pythonom 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Platforma za vizualno programiranje in avtomatizacijo z UI za Windows">
+  <meta property="og:description" content="LogicPad je izvorna platforma za Windows za vizualno programiranje in avtomatizacijo z umetno inteligenco z 221 vgrajenimi vozlišči, večdimenzionalnimi polji, oblačnimi in lokalnimi modeli LLM, Excelom, WebView2, OCR brez povezave, RPA ter vključenim Pythonom 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/sl/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="sl">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Platforma za vizualno programiranje in avtomatizacijo z UI za Windows">
+  <meta name="twitter:description" content="LogicPad je izvorna platforma za Windows za vizualno programiranje in avtomatizacijo z umetno inteligenco z 221 vgrajenimi vozlišči, večdimenzionalnimi polji, oblačnimi in lokalnimi modeli LLM, Excelom, WebView2, OCR brez povezave, RPA ter vključenim Pythonom 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="sl";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"sl","url":"https://logicpad.org/sl/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad je izvorna platforma za Windows za vizualno programiranje in avtomatizacijo z umetno inteligenco z 221 vgrajenimi vozlišči, večdimenzionalnimi polji, oblačnimi in lokalnimi modeli LLM, Excelom, WebView2, OCR brez povezave, RPA ter vključenim Pythonom 3.13 + Pillow.","featureList":["Graditelj potekov v klepetu z UI in lokalni LLM","Celovita knjižnica standardnih vozlišč v 15 kategorijah","N-dimenzionalna polja in mreža v slogu Excela","Samozadosten Python (+ Pillow) in skriptiranje","Brskalnik WebView2, REST API in prenosi","Hiter V/I obsegov v Excelu, izris PDF in OCR brez povezave","Pametna topološka postavitev in lomljene povezave","Discord, Slack, Teams, e-pošta in namizni RPA","Pogovorna ergonomija in 97 jezikov","Graditelj samostojnih datotek .exe in prenosnih paketov ZIP"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Oglejte si LogicPad v akciji v 2:37 sekundah","description":"Izkusite pravo postopno gradnjo delovnih tokov – od vizualnega iskanja vozlišč, ustvarjanja z AI Chat in izvajanja v živo v 0 ms do tabele 2D-matrike v slogu Excel, samozdravilnega RPA in izvoza v eno datoteko .exe.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/sl/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"sl"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 vozlišč · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Predstavitev</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Začetek in vodnik</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Prenos vzorcev .lpf (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Zmožnosti</a>
+        <a href="#features" id="nav-features">Zmožnosti</a>
+        <a href="#download" id="nav-download">Prenesi</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Slovenščina</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">SL</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Izvorna platforma za Windows za vizualno programiranje in avtomatizacijo z umetno inteligenco, zasnovana za preglednost, zanesljivost in hitrost. Brez težav gradite poteke dela z 221 vgrajenimi standardnimi vozlišči, večdimenzionalnimi polji, oblačnimi in lokalnimi modeli LLM, Excelom, WebView2, OCR brez povezave, namiznim RPA in samozadostnim izvajalnim okoljem Python 3.13.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Prenesite iz trgovine Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Preberite uvod in celoten priročnik</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Oglejte si 2m 37s predstavitev</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Brezplačno preizkusite vse funkcije 15 dni, vključno z AI klepetom, RPA snemanjem in EXE izvozom</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Vgrajenih standardnih vozlišč (15 kategorij)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Tipizirana polja in mreža v slogu Excela</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Vključen s knjižnico Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Jezikov vmesnika · Svetli in temni način</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">5-sekundna praktična predstavitev izdelka</span>
+    <h2 id="vid-h2">Oglejte si LogicPad v akciji v 2:37 sekundah</h2>
+    <p id="vid-p">Izkusite pravo postopno gradnjo delovnih tokov – od vizualnega iskanja vozlišč, ustvarjanja z AI Chat in izvajanja v živo v 0 ms do tabele 2D-matrike v slogu Excel, samozdravilnega RPA in izvoza v eno datoteko .exe.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Vizualna vozlišča</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI-kopilot</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. Zagon v živo (0 ms)</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. Mreža 2D-matrike</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Posnemi RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Sestavi .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Zvok VKL.</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Ponovno predvajaj</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Vizualna vozlišča</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">V levem brskalniku vozlišč poiščite &#x27;csv&#x27; in spustite standardna vozlišča na mrežo ter vizualno povežite Preberi CSV → Pogojna veja → Zapiši obseg v Excel.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Čist delovni prostor v svetlem in temnem načinu</h2>
+    <p id="sc-p">Vektorsko izrisovanje Direct2D z visoko ločljivostjo (High-DPI) ohranja zapletene grafe vozlišč, tabele polj in razlage UI kristalno ostre v izbranem jeziku uporabniškega vmesnika.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. Graditelj diagramov z UI</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. 2D mreža polj v slogu Excela</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Oblačna UI in lokalni modeli LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Splet, Excel in Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Vizualni urejevalniki predstavnosti</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/sl_1.webp?v=126" alt="LogicPad | Platforma za vizualno programiranje in avtomatizacijo z UI za Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Temni način — Samodejno zgradite in pojasnite večstopenjske poteke dela z vejami in zankami prek klepeta z UI v naravnem jeziku.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Katalog 1.050 praktičnih pisarniških in poslovnih avtomatizacij (15 kategorij × 70 receptov)</span>
+      <h2>1.058 praktičnih vzorčnih delovnih tokov (8 osnovnih vodičev + 1.050 poslovnih scenarijev na 15 področjih)</h2>
+      <p>Raziščite 1.050 pripravljenih delovnih tokov na 15 poslovnih področjih — poročila Excel, 2D CSV tabele, upravljanje datotek/ZIP/PDF, čiščenje besedila z Regex, avtomatizacijo brskalnika, REST API, obvestila v Slack/Teams/Discord/e-pošto, generativno UI in lokalne modele LLM, namizni RPA ter samostojna orodja .exe — skupaj z 8 osnovnimi vajami. Kliknite »Odpri podroben vodnik« za poslovni namen, razlago vozlišč po korakih, tabelo spremenljivk in nasvete za prilagoditev ter prenesite datoteko .lpf z enim klikom.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel in preglednice</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 pisarniških receptov za mesečno prodajo, neplačane račune, varnostne zaloge, proračunska odstopanja in makre VBA.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV in 2D analitika tabel</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 podatkovnih receptov za lestvice POS, odstranjevanje dvojnikov, kodiranja znakov, bančno usklajevanje in 2D tabele.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Datoteke, ZIP in PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 skrbniških receptov za dnevne ZIP kopije, preverjanje dobav, revizijo PDF računov, rotacijo dnevnikov in arhiv pogodb.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Čiščenje besedila in Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 besedilnih receptov za izluščanje e-pošte in telefonov, vodilne ničle, zakrivanje podatkov, zbiranje URL-jev in analizo napak.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Avtomatizacija brskalnika</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 receptov WebView2 za zajem KPI-jev s portalov, spremljanje cen, tečaje valut, čakanje XPath, JS DOM in posnetke zaslona.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API in JSON oblak</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integracijskih receptov za poizvedbe zalog REST, pošiljanje Webhook POST, gnezdeni JSON in prenose HTTP.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. E-pošta in skupinski klepet</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 obvestilnih receptov za jutranja poročila KPI, alarme SLA in nočna poročila v Slack, Teams, Discord, LINE in SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generativna UI in lokalni LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 UI receptov za povzetke sestankov, analizo razpoloženja, prevod DeepL, pregled NDA z lokalno Ollamo in revizijo SQL.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Namizni RPA in nadzor UI</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows RPA receptov za vnos v ERP, čakanje na gradnike UI, bližnjice, vlečenje miške in zaslonski OCR brez povezave.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Slike, kode QR in OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 medijskih receptov za spreminjanje velikosti slik izdelkov, vodne žige, kode QR osnovnih sredstev in OCR računov.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Datumi, roki in urniki</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 časovnih receptov za 30-dnevno zapadlost, opomnike pogodb, obračun delovnega časa, časovne žige in zagon ob 09:00.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finance, davki in točni izračuni</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 natančnih receptov za zaokroževanje DDV brez napak plavajoče vejice, bruto maržo, obrestno obrestovanje in prag pokritja.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT delovanje in varnost</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 sistemskih receptov za preverjanje SHA-256/512, nadzor procesov, okoljske spremenljivke, odložišče in glasovna obvestila TTS.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell in C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 večjezičnih skriptnih receptov z vgrajenim Pythonom 3.13 (s Pillow), PowerShellom, C#, VB.NET, JS in orodji CLI.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Podtokovi, obnovitev in .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 arhitekturnih receptov za modularne podtokove, samopopravilo napak, potrditvena okna in gradnjo .exe s Ctrl+Shift+B.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Prenos vzorcev .lpf (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Zmožnosti →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Uradna dokumentacija · 8 delov · 20 poglavij · Enciklopedija 221 vozlišč</span>
+      <h2 id="gp-h2">Učite se korak za korakom z Vodnikom za začetek in celotnim priročnikom</h2>
+      <p id="gp-p">Od vašega prvega 3-minutnega poteka dela do jasnih vizualnih vodnikov o pogojih, zankah, 2D poljih, oblikovanju pozivov za UI, Excelu, WebView2, OCR brez povezave, namiznem RPA ter interaktivne reference vseh 221 vozlišč.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1. korak: Hitri začetek</span><h3>Vaš prvi potek dela v 3 minutah</h3><p>Namestite LogicPad, povežite Začetek → Izhod → Konec, pritisnite F5 za zagon in obvladajte 6 osnovnih podoken delovnega prostora.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2. korak: Osnovna logika</span><h3>Spremenljivke, veje If, zanke in polja</h3><p>Vizualno spoznajte racionalno matematiko brez napak zaokroževanja, čiste 2D postavitve If, zlata pravila povratnih povezav v zankah in statistiko 2D tabel.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3. korak: Prava avtomatizacija</span><h3>UI sopilot, Excel, splet, OCR in RPA</h3><p>Zgradite praktične procese z UI v naravnem jeziku, CSV/JSON/PDF, hipnimi obsegi OpenXML v Excelu, polnjenjem robov (border_fill), OCR brez povezave in RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4. korak: Enciklopedija</span><h3>Vseh 221 vozlišč, hitri pregledi in pogosta vprašanja</h3><p>Preiščite vsako vozlišče in parameter v vseh 15 kategorijah ter uporabite tabele za Regex/XPath/bližnjice, izvedljive vzorce .lpf in pogosta vprašanja.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Odprite vodnik za začetek in celoten priročnik →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Ključne zmožnosti</h2>
+    <p id="ft-p">Dajte prednost vizualnim standardnim vozliščem za berljivost in enostavno vzdrževanje, po vgrajenem skriptiranju pa posezite vedno, ko potrebujete prilagojene algoritme.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">UI sopilot</span><h3>Graditelj potekov v klepetu z UI in lokalni LLM</h3><p>Ustvarjajte, pojasnjujte in upravljajte diagrame poteka iz naravnega jezika. Podpira OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity ter lokalne strežnike (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 vozlišč</span><h3>Celovita knjižnica standardnih vozlišč v 15 kategorijah</h3><p>Ustvarite celotne poteke dela brez pisanja kode z 221 vgrajenimi vozlišči za pogoje, zanke, izjeme, matematiko, regularne izraze, statistiko polj, CSV, JSON, ZIP, PDF, obsege v Excelu, OCR brez povezave, TTS in namizni RPA.</p></div><div class="feature-card"><span class="feature-tag">Podatki in polja</span><h3>N-dimenzionalna polja in mreža v slogu Excela</h3><p>Ustvarjajte 1D sezname, 2D tabele in N-D polja vseh podatkovnih tipov z urejanjem v preglednici, lepljenjem TSV, indeksiranjem matrix[r, c], statistiko v enem vozlišču, odstranjevanjem dvojnikov in rezanjem.</p></div><div class="feature-card"><span class="feature-tag">Vgrajen Python 3.13</span><h3>Samozadosten Python (+ Pillow) in skriptiranje</h3><p>Vključuje vgrajeno izvajalno okolje Python 3.13 z vsemi 20 standardnimi razširitvami C in knjižnico Pillow (PIL) takoj po namestitvi — poleg vozlišč za C#, VB.NET, PowerShell, JavaScript, VBScript in Batch.</p></div><div class="feature-card"><span class="feature-tag">Splet in API</span><h3>Brskalnik WebView2, REST API in prenosi</h3><p>Avtomatizirajte sodobne spletne aplikacije z vgrajenim čakanjem WebView2 XPath, kliki, vnosom v obrazce, izvajanjem JavaScripta in zaslonskimi slikami ali se neposredno povežite z REST API-ji, prenosi HTTP in e-pošto IMAP.</p></div><div class="feature-card"><span class="feature-tag">Pisarna, PDF in OCR</span><h3>Hiter V/I obsegov v Excelu, izris PDF in OCR brez povezave</h3><p>Berite in zapisujte celotne obsege v Excelu v milisekundah tudi brez nameščenega Excela, zaganjajte makre VBA, izrisujte strani PDF, prebarvajte zunanja ozadja slik (border_fill) in uporabljajte lokalni Windows OCR.</p></div><div class="feature-card"><span class="feature-tag">Postavitev grafa</span><h3>Pametna topološka postavitev in lomljene povezave</h3><p>Samodejno 2D hierarhično oblikovanje lepo razporedi veje in zanke na mrežo 25px, z obvozom puščic okoli ovir in neprekrivajočimi se oznakami TRUE/FALSE.</p></div><div class="feature-card"><span class="feature-tag">Sporočanje in RPA</span><h3>Discord, Slack, Teams, e-pošta in namizni RPA</h3><p>Pošiljajte poročila in datotečne priloge prek Discord Webhooks, Teams, Slack, LINE, e-pošte SMTP in glasu TTS ali avtomatizirajte aplikacije Windows z nadzorom miške, tipkovnice, oken in procesov z rezervnim načinom za zaklenjen zaslon.</p></div><div class="feature-card"><span class="feature-tag">Izvorna izkušnja</span><h3>Pogovorna ergonomija in 97 jezikov</h3><p>Zasnovano z ostro odzivnostjo Win32 in Direct2D: hitro vstavljanje vozlišč Ctrl+I, pomikanje po lastnostih s klikom na oznako ter Tab/Shift+Tab, prekinitvene točke, datoteke JSON .lpf prijazne za Git in 97 jezikov vmesnika.</p></div><div class="feature-card"><span class="feature-tag">Samostojni .exe</span><h3>Graditelj samostojnih datotek .exe in prenosnih paketov ZIP</h3><p>Izvozite kateri koli potek dela s Ctrl+Shift+B v eno datoteko .exe ali prenosni arhiv .zip za računalnike brez nameščenega LogicPada ali Pythona – z vnosnim obrazcem, CLI, lastno ikono .png/.ico, UAC, podpisom .pfx in zaščito DPAPI.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Zgodovina izdaj</h2>
+      <p id="hist-p">Neprekinjen inženirski razvoj, usmerjen v dolgoročno zanesljivost, čisto vizualno zgradbo in samozadostno avtomatizacijo v sistemu Windows.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 standardnih vozlišč, N-D polja in samozadostno izvajalno okolje</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Brezplačno preizkusite vse funkcije 15 dni, vključno z AI klepetom, RPA snemanjem in EXE izvozom</li><li>v1.0.115.0: Konstantna poraba pomnilnika O(1) v dolgih zankah in 27-točkovna optimizacija virov — Konstanten pomnilnik O(1) z Razveljavi/Uveljavi z enim klikom: prenovljeno upravljanje pomnilnika takoj sprosti vmesne podatke in slike (OpenCV/Bitmap), tabele in podtokove brez rasti RAM-a ob nitno varnem izrisu vmesnika. Popolno sproščanje virov za Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP in začasne datoteke. Večja stabilnost za Direct2D, WebView2, sidrne plošče, snemanje RPA in odložišče.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Prehod na X API v2 OAuth 2.0 (PKCE z enim klikom in DPAPI menjava žetonov), čisti C++ SMTP/IMAP e-poštni pogon in posodobljena vozlišča Teams, Slack, LINE ter Discord brez Pythona/zlib (za 40+ MB manjše .exe datoteke), RPA snemanje Win+R in prevod v 97 jezikov.</li><li>v0.0.0.112: Prenovljen tiskalni pogon Direct2D visoke ločljivosti (odprava praznih strani, samodejno prilagajanje strani, čist izpis v temnem načinu in Ctrl+P) — Odpravljeno tiskanje praznih strani in nov pasovni pogon do 600 DPI: odpravljena je napaka, pri kateri so se vozlišča, puščice in opombe izrisovali na zaslon namesto na tiskalnik, s programskim Direct2D in StretchDIBits za laserske, brizgalne, PDF in 2400x600 DPI tiskalnike. Samodejno prilagajanje listu in oster črn tisk tudi v temnem načinu: izračuna natančne meje vseh vozlišč, komentarjev, Bézierovih puščic in oznak TRUE/FALSE tudi pri negativnih koordinatah ter vedno tiska na bel papir brez mreže in ročic izbire. Bližnjica Ctrl+P in tiskanje izbora: dodana je globalna bližnjica Ctrl+P, tiskanje izbranih predmetov v pogovornem oknu Windows in ime datoteke v opravilu tiskanja.</li><li>v0.0.0.111: Neposreden vnos števil in besedila v pogoju (If), 100-% zrcalno simetrično usmerjanje puščic brez prekrivanja ter 1.058 primerov + 60-s video — Neposredne dobesedne vrednosti v vozlišču Pogoj (If): v Vrednost 1 in Vrednost 2 neposredno vpišite števila (10, -3.5, ulomke kot 1/3), nize, primerjavo praznega niza, logične vrednosti, datume in barvne kode brez začasnih spremenljivk, ob izbirniku vseh vrst spremenljivk in indeksiranju arr[i] s 100-% ujemanjem med IDE in samostojnim .exe. 100-% levo-desno simetrično usmerjanje puščic brez sekanja vozlišč: poenotene razvejitve (stran-&gt;vrh), združitve (dno-&gt;stran), zunanji povrati zank, 45° meje in Bézierovo izogibanje oviram s čistimi oznakami TRUE/FALSE. Dodanih 1.058 praktičnih primerov LPF v2, 240 vnosov pogostih vprašanj in slovarja ter 60-sekundni Full-HD predstavitveni video v vseh 97 jezikih.</li><li>v0.0.0.110: Format LPF v2 za UI in Git, poenotenje snake_case za vseh 221 vozlišč, dvosmerno kopiranje z Excelom in možnosti v 97 jezikih — Datotečni format LPF v2 in enotna imena snake_case za vseh 221 vozlišč: deterministično razvrščanje, enovrstične razlike v Gitu, stalni angleški ključi parametrov, skrivne spremenljivke prek Upravitelja poverilnic Windows in samodejna selitev ob odpiranju obstoječih datotek .lpf. Dvosmerno kopiranje in lepljenje med mrežo tabel spremenljivk in Excelom: izbira obsega ter Ctrl+C / Ctrl+V med 1D/2D mrežo in Excelom s samodejnim širjenjem vrstic in stolpcev, razveljavitvijo Ctrl+Z, večvrstičnimi celicami, ohranjanjem vodilnih ničel in izboljšanimi 2D vozlišči CSV/Excel. Spustne možnosti v 97 jezikih, zanesljiv izvoz .exe med okni in popravek RPA vlečenja: vseh 77 možnosti v 12 vozliščih je prikazanih v 97 jezikih, lepljenje med okni LogicPada vključi spremenljivke in podtokove v samostojni .exe, RPA vlečenje pa shrani čiste številčne koordinate.</li><li>v0.0.0.109: 6-stopenjski nadzor hitrosti predvajanja poteka dela, pogon največje hitrosti brez čakanja (0 ms) in nastavitev za samostojni .exe — Izbirnik hitrosti predvajanja v orodni vrstici (6 stopenj in preklop med izvajanjem): ob gumbu Zaženi je dodan izbirnik Maks. (0 ms), 4x (25 ms), 2x (50 ms), 1x Običajno (100 ms), 0.5x (250 ms) in 0.2x (500 ms) s takojšnjim učinkom in samodejnim shranjevanjem. Pravi pogon največje hitrosti z ničelnim čakanjem (0 ms): način Maks. odpravi vse premori med vozlišči in čakanja na ponovni izris vmesnika po vsakem vozlišču za največjo prepustnost zank, ob ohranitvi izrecnih vozlišč Časovnik in Čakanje. Nastavitev hitrosti v čarovniku za samostojni .exe in večja stabilnost: čarovnik za .exe (Ctrl+Shift+B) podeduje hitrost IDE, jo shrani v šifrirani manifest VM z možnostmi CLI --speed= / --delay-ms= ter varno počisti sklice platna ob Novo/Odpri.</li><li>v0.0.0.108: Popolno sidranje vgrajenega brskalnika, pospešitev izrisa Direct2D in enotnejši vmesnik — Popolno sidranje in združevanje v zavihke za vgrajeni brskalnik (WebView2): podpira deljeno sidranje v 4 smeri, tekoče združevanje v zavihke brez dvojne glave ter odklop v plavajoče okno in ponovno sidranje ob Lastnostih, Spremenljivkah, Izhodu in klepetu z UI. Pospešitev izrisovalnega pogona Direct2D: odpravljeno je ustvarjanje čopičev in oblik besedila pri vsaki sličici, tovarni Direct2D in DirectWrite sta skupni celotni aplikaciji, vseh 20 kontrolnikov pogovornega okna spremenljivk pa je združenih na en cilj izrisa za približno 2x hitrejše odpiranje. Moder preliv ikone v animaciji klepeta z UI, sredinsko poravnane nastavitve in kljukice menija Pogled: animacija čakanja uporablja moder barvni preliv ikone jadrnice, okno Nastavitve se odpre na sredini znotraj zaslona, kljukice v meniju Pogled pa ostanejo usklajene.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Napredna avtomatizacija in povezovanje z oblačnimi storitvami</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Dodana vozlišča za avtomatizacijo Excel COM za ustvarjanje delovnih zvezkov, branje/pisanje celic, izvajanje makrov in vstavljanje slik.</li><li>Uvedena komunikacija prek REST API in oblačna vozlišča UI (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Razširjena obvestila prek e-pošte, Microsoft Teams, Slack in LINE, strukturirani poteki dela JSON in usmerjanje ob izjemah.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Javni predogled in osnovna izvorna arhitektura</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Dodana podpora High-DPI za vsak zaslon posebej, prilagodljiva sidrna podokna, avtomatizacija brskalnika WebView2 in večjezično skriptiranje.</li><li>Zgrajeno platno vozlišč Direct2D, pripenjanje na mrežo, pogon za natančna racionalna števila in neporušitvena zgodovina Razveljavi/Uveljavi.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Začnite uporabljati LogicPad</h2>
+    <p id="dl-p">Uradno na voljo v trgovini Microsoft Store za Windows 10 in Windows 11 (x64) s samodejnimi posodobitvami. Za začetek raziščite vodnik za hitri uvod in pripravljene izvedljive vzorce.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Odpri v trgovini Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Preberite uvod in celoten priročnik</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Brezplačno preizkusite vse funkcije 15 dni, vključno z AI klepetom, RPA snemanjem in EXE izvozom</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="sl" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© Projekt LogicPad. Vse pravice pridržane.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Domov</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Začetek in vodnik</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Prenos vzorcev .lpf (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Zmožnosti</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Opombe ob izdaji</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Pravilnik o zasebnosti</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Povratne informacije</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

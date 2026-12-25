@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows-д зориулсан визуал програмчлал ба хиймэл оюуны автоматжуулалтын платформ</title>
+  <meta name="description" content="LogicPad бол 221 бэлэн стандарт зангилаа, олон хэмжээст массив, үүлэн болон дотоод LLM, Excel, WebView2, офлайн OCR, RPA болон суурилуулсан Python 3.13 + Pillow бүхий Windows-ийн унаган визуал програмчлал, хиймэл оюуны автоматжуулалтын платформ юм.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows-д зориулсан визуал програмчлал ба хиймэл оюуны автоматжуулалтын платформ">
+  <meta property="og:description" content="LogicPad бол 221 бэлэн стандарт зангилаа, олон хэмжээст массив, үүлэн болон дотоод LLM, Excel, WebView2, офлайн OCR, RPA болон суурилуулсан Python 3.13 + Pillow бүхий Windows-ийн унаган визуал програмчлал, хиймэл оюуны автоматжуулалтын платформ юм.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/mn/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="mn">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows-д зориулсан визуал програмчлал ба хиймэл оюуны автоматжуулалтын платформ">
+  <meta name="twitter:description" content="LogicPad бол 221 бэлэн стандарт зангилаа, олон хэмжээст массив, үүлэн болон дотоод LLM, Excel, WebView2, офлайн OCR, RPA болон суурилуулсан Python 3.13 + Pillow бүхий Windows-ийн унаган визуал програмчлал, хиймэл оюуны автоматжуулалтын платформ юм.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="mn";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"mn","url":"https://logicpad.org/mn/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad бол 221 бэлэн стандарт зангилаа, олон хэмжээст массив, үүлэн болон дотоод LLM, Excel, WebView2, офлайн OCR, RPA болон суурилуулсан Python 3.13 + Pillow бүхий Windows-ийн унаган визуал програмчлал, хиймэл оюуны автоматжуулалтын платформ юм.","featureList":["AI Чатаар ажлын урсгал бүтээгч ба Дотоод LLM","15 ангилал бүхий иж бүрэн стандарт зангилааны сан","N-хэмжээст массив ба Excel маягийн хүснэгт","Бие даасан Python (+ Pillow) ба Скрипт","WebView2 хөтөч, REST API ба Файл таталт","Хурдан Excel муж унших/бичих, PDF дүрслэх ба Офлайн OCR","Ухаалаг топологи өрөлт ба Тэгш өнцөгт шугам","Discord, Slack, Teams, Имэйл ба Компьютерын RPA","Харилцах цонхны эвтэйхэн ажиллагаа ба 97 хэл","Бие даасан .exe болон зөөврийн ZIP багц үүсгэгч"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"LogicPad-ийн ажиллагааг 2:37 секундэд хараарай","description":"Харааны зангилаа хайх, AI Chat-аар үүсгэх, 0 ms шууд гүйцэтгэлээс эхлээд Excel маягийн 2D массивын хүснэгт, өөрийгөө сэргээдэг RPA болон нэг файлын .exe экспорт хүртэлх алхам алхмаар ажлын урсгал бүтээх бодит туршлагыг мэдрээрэй.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/mn/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"mn"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 зангилаа · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Танилцуулга</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Эхлэх заавар ба Гарын авлага</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Жишээ .lpf татах (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Боломжууд</a>
+        <a href="#features" id="nav-features">Боломжууд</a>
+        <a href="#download" id="nav-download">Татаж авах</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Монгол</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">MN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Ойлгомжтой, найдвартай, өндөр хурдтай ажиллахаар бүтээгдсэн Windows-ийн унаган визуал програмчлал ба хиймэл оюуны автоматжуулалтын платформ. 221 суурилуулсан стандарт зангилаа, олон хэмжээст массив, үүлэн ба дотоод LLM, Excel, WebView2, офлайн OCR, компьютерын RPA болон бие даасан Python 3.13 орчны тусламжтайгаар ажлын урсгалыг хялбархан бүтээгээрэй.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store-оос татаж авах</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Эхлэх заавар ба бүрэн гарын авлага унших</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">2:37 секундийн бүтээгдэхүүний танилцуулга үзэх</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">ХИ чат, RPA бичлэг, EXE экспорт зэрэг бүх боломжийг 15 хоног үнэгүй туршаарай</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Суурилуулсан стандарт зангилаа (15 ангилал)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Төрөлжсөн массив ба Excel маягийн хүснэгт</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow багтсан + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Интерфэйсийн хэл · Цайвар ба Бараан горим</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 секундийн практик бүтээгдэхүүний танилцуулга</span>
+    <h2 id="vid-h2">LogicPad-ийн ажиллагааг 2:37 секундэд хараарай</h2>
+    <p id="vid-p">Харааны зангилаа хайх, AI Chat-аар үүсгэх, 0 ms шууд гүйцэтгэлээс эхлээд Excel маягийн 2D массивын хүснэгт, өөрийгөө сэргээдэг RPA болон нэг файлын .exe экспорт хүртэлх алхам алхмаар ажлын урсгал бүтээх бодит туршлагыг мэдрээрэй.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Харааны зангилаа</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI туслах</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms шууд гүйцэтгэл</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D массивын хүснэгт</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA бичих</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe үүсгэх</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Дуу АСААХ</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Дахин тоглуулах</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Харааны зангилаа</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Зүүн талын Зангилаа хөтчөөс &#x27;csv&#x27; гэж хайгаад энгийн зангилаануудыг талбар дээр чирж тавьснаар CSV унших → Нөхцөлт салаа → Excel мужид бичих дарааллыг нүдээр харагдахуйцаар холбоорой.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Цайвар болон Бараан горим дахь цэгцтэй ажлын орчин</h2>
+    <p id="sc-p">Өндөр нягтралтай (High-DPI) Direct2D вектор дүрслэл нь нарийн төвөгтэй зангилааны граф, массивын хүснэгт болон хиймэл оюуны тайлбарыг таны сонгосон хэл дээр маш тод харуулна.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI урсгал диаграмм үүсгэгч</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel маягийн 2D массивын хүснэгт</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Үүлэн AI ба Дотоод LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Вэб, Excel ба Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Визуал медиа засварлагчид</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/mn_1.webp?v=126" alt="LogicPad | Windows-д зориулсан визуал програмчлал ба хиймэл оюуны автоматжуулалтын платформ">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Бараан горим — Энгийн ярианы хэлээр AI Чат ашиглан салаалалт, давталт бүхий олон алхамт ажлын урсгалыг автоматаар бүтээж, тайлбарлуулна.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1 050 практик оффис ба бизнесийн автоматжуулалтын каталог (15 ангилал × 70 жор)</span>
+      <h2>1 058 практик ажлын урсгалын жишээ (8 суурь хичээл + 15 бизнесийн салбарын 1 050 бодит хувилбар)</h2>
+      <p>Бизнесийн 15 чиглэлд шууд ажиллуулах боломжтой 1 050 ажлын урсгалыг судлаарай — Excel тайлан, 2D CSV хүснэгт, файл/ZIP/PDF удирдлага, Regex текст цэвэрлэгээ, веб хөтчийн автоматжуулалт, REST API, Slack/Teams/Discord/имэйл мэдэгдэл, үүсгэгч хиймэл оюун ба дотоод LLM загвар, ширээний RPA болон бие даасан .exe хэрэгслүүд — дээр нь 8 суурь хичээл багтсан. «Дэлгэрэнгүй тайлбар нээх» дээр дарж бизнесийн зорилго, зангилаа бүрийн алхамчилсан тайлбар, хувьсагчийн хүснэгт ба тохируулах зөвлөмжийг үзээд .lpf файлыг нэг товшилтоор татаж авна уу.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel ба хүснэгтэн тооцоо</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Сарын борлуулалтын нэгтгэл, төлөгдөөгүй нэхэмжлэх, агуулахын доод үлдэгдэл, төсвийн зөрүү ба VBA макроны 70 оффис жор.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV ба 2D хүснэгтийн шинжилгээ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">POS кассын эрэмбэ, давхардсан харилцагч устгах, UTF-8/Shift-JIS кодчилол, банкны хуулга тулгах ба 2D массивын 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Файл, ZIP ба PDF удирдлага</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Өдөр тутмын ZIP нөөцлөлт, нийлүүлэлт шалгах, PDF нэхэмжлэхийн аудит, лог сэлгэлт ба гэрээ архивлах 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Текст цэвэрлэгээ ба Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Имэйл ба утас бөөнөөр ялгах, тэгээр дүүргэх, хувийн мэдээлэл далдлах, URL цуглуулах ба алдааны лог задлах 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Веб хөтөч автоматжуулалт</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Порталаас KPI татах, өрсөлдөгчийн үнэ хянах, валютын ханш, XPath хүлээлт, JS DOM асуулга ба дэлгэцийн зургийн 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API ба JSON үүлэн холболт</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">REST-ээр үлдэгдэл лавлах, Webhook POST илгээх, давхарласан JSON боловсруулах ба HTTP файл татах 70 интеграцийн жор.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Имэйл ба багийн чатын мэдэгдэл</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Өглөөний KPI мэдээ, SLA дохиолол ба шөнийн багцын тайланг Slack, Teams, Discord, LINE ба SMTP рүү илгээх 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Үүсгэгч ХО ба дотоод LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Хурлын тэмдэглэл хураангуйлах, сэтгэгдлийн шинжилгээ, DeepL орчуулга, дотоод Ollama-аар NDA шалгах ба SQL хяналтын 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Ширээний RPA ба UI удирдлага</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ERP захиалга оруулах, UI элемент хүлээх, гарын товчлол, хулгана чирэх ба офлайн дэлгэцийн OCR хийх 70 Windows RPA жор.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Зураг, QR код ба OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Барааны зураг хэмжээслэх, усан тэмдэг, хөрөнгийн QR код үүсгэх/унших ба баримтыг офлайн OCR-ээр таних 70 медиа жор.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Огноо, хугацаа ба хуваарь</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Төлбөрийн +30 хоног тооцоолох, гэрээ сунгах сануулга, ээлжийн цаг бодох, цагийн тамга ба 09:00 цагийн ажлын 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Санхүү, татвар ба нарийн тооцоо</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Бутархайн алдаагүй НӨАТ тооцоолол, нийт ашгийн хувь, нийлмэл хүү, хөнгөлөлтийн хязгаар ба хугарлын цэгийн 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. МТ ашиглалт ба аюулгүй байдал</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">SHA-256/512 бүрэн бүтэн байдал, процесс хяналт, орчны хувьсагч, санах ой цэвэрлэх ба TTS дуут мэдэгдлийн 70 жор.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell ба C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Суурилуулсан Python 3.13 (Pillow хамт), PowerShell, C#, VB.NET, JS ба CLI хэрэгслийг хослуулсан 70 олон хэлний скрипт.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Дэд урсгал, сэргээлт ба .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Модульчлагдсан дэд урсгал, алдаа өөрөө засах, баталгаажуулах цонх ба Ctrl+Shift+B-ээр .exe бүтээх 70 архитектурын жор.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Жишээ .lpf татах (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Боломжууд →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Албан ёсны баримтжуулалт · 8 хэсэг · 20 бүлэг · 221 зангилааны нэвтэрхий толь</span>
+      <h2 id="gp-h2">Эхлэн суралцах заавар болон бүрэн гарын авлагаар алхам алхмаар суралцаарай</h2>
+      <p id="gp-p">Анхны 3 минутын ажлын урсгалаас эхлээд нөхцөл шалгах, давталт, 2D массив, хиймэл оюуны промпт бичих арга зүй, Excel, WebView2, офлайн OCR, ширээний RPA болон бүх 221 зангилааны интерактив лавлах хүртэл тодорхой визуал заавруудтай.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Алхам 1: Түргэн эхлэл</span><h3>3 минутын дотор анхны урсгалаа бүтээх</h3><p>LogicPad-ийг суулгаж, Эхлэл → Гаралт → Төгсгөл гэж холбоод F5 дарж ажиллуулаад ажлын орчны үндсэн 6 самбарыг эзэмшээрэй.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Алхам 2: Суурь логик</span><h3>Хувьсагч, If салаалалт, Давталт ба Массив</h3><p>Алдаагүй рационал тооны математик, цэгцтэй 2D If бүтэц, давталтын буцах сумын алтан дүрэм болон 2D хүснэгтийн статистикийг нүдээр харж ойлгоорой.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Алхам 3: Бодит автоматжуулалт</span><h3>AI туслах, Excel, Вэб, OCR ба RPA</h3><p>Энгийн хэлний хиймэл оюун, CSV/JSON/PDF, эгшин зуурын OpenXML Excel муж, хүрээний будалт (border_fill), офлайн OCR болон RPA ашиглан практик систем бүтээгээрэй.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Алхам 4: Нэвтэрхий толь</span><h3>Бүх 221 зангилаа, Түргэн санамж ба Түгээмэл асуулт</h3><p>Бүх 15 ангиллын зангилаа, параметр бүрийг хайж, Regex/XPath/Товчлуурын санамж хүснэгт, шууд ажиллах .lpf жишээнүүд болон FAQ-тай танилцаарай.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Эхлэх заавар ба Бүрэн гарын авлагыг нээх →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Үндсэн боломжууд</h2>
+    <p id="ft-p">Уншихад ойлгомжтой, засвар үйлчилгээ хийхэд хялбар байлгахын тулд визуал стандарт зангилааг тэргүүнд тавьж, тусгай алгоритм хэрэгтэй үед суурилуулсан скрипт бичих боломжийг ашиглаарай.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI туслах</span><h3>AI Чатаар ажлын урсгал бүтээгч ба Дотоод LLM</h3><p>Энгийн ярианы хэлнээс урсгал диаграмм үүсгэж, тайлбарлаж, удирдана. OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity болон дотоод серверүүдийг (Ollama, LM Studio, vLLM) дэмжинэ.</p></div><div class="feature-card"><span class="feature-tag">221 зангилаа</span><h3>15 ангилал бүхий иж бүрэн стандарт зангилааны сан</h3><p>Нөхцөл шалгах, давталт, алдаа барих, математик, regex, массивын статистик, CSV, JSON, ZIP, PDF, Excel муж, офлайн OCR, TTS болон RPA зэрэг 221 бэлэн зангилаагаар код бичилгүй бүрэн урсгал бүтээнэ.</p></div><div class="feature-card"><span class="feature-tag">Өгөгдөл ба Массив</span><h3>N-хэмжээст массив ба Excel маягийн хүснэгт</h3><p>Бүх өгөгдлийн төрлөөр 1D жагсаалт, 2D хүснэгт, N-D массив үүсгэж, хүснэгтээр засварлах, TSV буулгах, matrix[r, c] индексээр хандах, нэг зангилаагаар статистик бодох, давхардал арилгах, зүсэх үйлдэл хийнэ.</p></div><div class="feature-card"><span class="feature-tag">Суурилуулсан Python 3.13</span><h3>Бие даасан Python (+ Pillow) ба Скрипт</h3><p>Бүх 20 стандарт C өргөтгөл болон Pillow (PIL) санг бэлнээр агуулсан Python 3.13 орчинтойгоос гадна C#, VB.NET, PowerShell, JavaScript, VBScript болон Batch зангилаануудыг багтаасан.</p></div><div class="feature-card"><span class="feature-tag">Вэб ба API</span><h3>WebView2 хөтөч, REST API ба Файл таталт</h3><p>Суурилуулсан WebView2 XPath хүлээлт, товшилт, маягт бөглөх, JavaScript ажиллуулах, дэлгэцийн зураг авахаар орчин үеийн вэб аппуудыг автоматжуулж, REST API, HTTP таталт болон IMAP имэйлтэй шууд холбогдоно.</p></div><div class="feature-card"><span class="feature-tag">Оффис, PDF ба OCR</span><h3>Хурдан Excel муж унших/бичих, PDF дүрслэх ба Офлайн OCR</h3><p>Excel суулгаагүй компьютер дээр ч Excel-ийн мужийг миллисекундэд уншиж бичих, VBA макро ажиллуулах, PDF хуудсыг зураг болгох, зургийн гадна дэвсгэрийг будах (border_fill), офлайн Windows OCR ажиллуулах боломжтой.</p></div><div class="feature-card"><span class="feature-tag">Граф өрөлт</span><h3>Ухаалаг топологи өрөлт ба Тэгш өнцөгт шугам</h3><p>Автомат 2D шаталсан өрөлт нь салаалалт болон давталтыг 25px торон дээр цэгцтэй байрлуулж, саадыг тойрсон сум болон давхцахгүй TRUE/FALSE шошгыг үүсгэнэ.</p></div><div class="feature-card"><span class="feature-tag">Мессеж ба RPA</span><h3>Discord, Slack, Teams, Имэйл ба Компьютерын RPA</h3><p>Тайлан, хавсралт файлыг Discord Webhook, Teams, Slack, LINE, SMTP имэйл болон TTS дуу хоолойгоор илгээх эсвэл түгжээтэй дэлгэцийн нөөц горимтой хулгана, гар, цонх, процесс удирдлагаар Windows аппуудыг автоматжуулна.</p></div><div class="feature-card"><span class="feature-tag">Унаган UX</span><h3>Харилцах цонхны эвтэйхэн ажиллагаа ба 97 хэл</h3><p>Win32 ба Direct2D-ийн хурц, хурдан ажиллагаа: Ctrl+I түргэн зангилаа оруулах, шошго дээр дарж эсвэл Tab/Shift+Tab товчоор талбар шилжих, зогсоох цэг, Git-д ээлтэй .lpf JSON файл болон 97 хэлний интерфэйс.</p></div><div class="feature-card"><span class="feature-tag">Бие даасан .exe</span><h3>Бие даасан .exe болон зөөврийн ZIP багц үүсгэгч</h3><p>Аливаа ажлын урсгалыг Ctrl+Shift+B ашиглан LogicPad болон Python суулгаагүй Windows компьютер дээр шууд ажиллах ганц .exe файл эсвэл зөөврийн .zip болгон гаргаарай – оролтын маягт, CLI, .png/.ico дүрс, UAC, .pfx гарын үсэг, DPAPI хамгаалалттай.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Хөгжүүлэлтийн түүх</h2>
+      <p id="hist-p">Урт хугацааны найдвартай ажиллагаа, цэвэр визуал бүтэц, бие даасан Windows автоматжуулалтад чиглэсэн тасралтгүй инженерчлэл.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 стандарт зангилаа, N-D массив ба Бие даасан ажиллах орчин</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: ХИ чат, RPA бичлэг, EXE экспорт зэрэг бүх боломжийг 15 хоног үнэгүй туршаарай</li><li>v1.0.115.0: Урт давталтад тогтмол O(1) санах ой ашиглалт ба 27 цэгийн нөөцийн оновчлол — 1 товшилтоор Буцаах/Дахин хийх бүхий тогтмол O(1) санах ой: шинэчилсэн санах ойн удирдлага нь олон мянган давталт, OpenCV/Bitmap зураг боловсруулалт, массив болон дэд урсгалын завсрын өгөгдлийг даруй чөлөөлж RAM өсөлтийг тэглэнэ. Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP болон түр файлуудын нөөцийг бүрэн чөлөөлөв. Direct2D, WebView2, залгагддаг самбар, RPA бичлэг болон санах самбарын тогтвортой байдлыг сайжруулав.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: X API v2 OAuth 2.0 шинэчлэлт (1 товшилтоор PKCE ба DPAPI токен сэлгэлт), Python/zlib хамааралгүй цэвэр C++ SMTP/IMAP имэйл болон Teams, Slack, LINE, Discord зангилааны шинэчлэлт (бие даасан .exe 40 МБ+ жижиг), RPA Win+R бичлэг ба 97 хэлний бүрэн орчуулга.</li><li>v0.0.0.112: Шинэчлэгдсэн өндөр нягтралтай Direct2D хэвлэх хөдөлгүүр (хоосон хуудас хэвлэгдэх алдааг зассан, хуудсанд автоматаар тааруулах, харанхуй горимын цэвэр хэвлэл ба Ctrl+P) — Хоосон цаас хэвлэгдэх алдааг засаж, шинэ 600-DPI зурвасан хэвлэх хөдөлгүүр нэвтрүүллээ: зангилаа, сум, тэмдэглэлүүд хэвлэгчийн оронд дэлгэц рүү зурагддаг байсныг програм хангамжийн Direct2D болон StretchDIBits-ээр лазер, бэхэн, PDF болон 2400x600 DPI хэвлэгчид тохируулан шийдвэрлэв. Хуудсанд автоматаар багтаан голлуулах ба харанхуй горимд ч цагаан цаасан дээр тод хараар хэвлэх: сөрөг координат зэрэг бүх зангилаа, тайлбар, Безье сум болон TRUE/FALSE шошгын хүрээг тооцоолж тор болон сонголтын бариулгүйгээр цэвэрхэн хэвлэнэ. Ctrl+P товчны хослол ба сонгосон хэсгийг хэвлэх: Ctrl+P товчлуур, Windows хэвлэх цонхонд зөвхөн сонгосон объектуудыг хэвлэх болон хэвлэх ажлын нэрэнд файлын нэрийг харуулах боломж нэмэгдлээ.</li><li>v0.0.0.111: Нөхцөл салаалах (If) зангилаанд тоо ба текстийг шууд оруулах, 100% зүүн-баруун тэгш хэмтэй сумны чиглүүлэлт ба 1,058 жишээ + 60 сек видео — Нөхцөл (If) зангилаанд тогтмол утгыг шууд оруулах: түр хувьсагч үүсгэлгүйгээр Утга 1 ба Утга 2 талбарт тоо (10, -3.5, 1/3 бутархай), тэмдэгт мөр, хоосон харьцуулалт, үнэн/худал, огноо, өнгөний кодыг шууд бичих боломжтой бөгөөд бүх төрлийн хувьсагч сонгогч ба arr[i] индекслэлттэй хамт IDE болон бие даасан .exe-д 100% ижил үнэлэгдэнэ. 100% зүүн-баруун толин тэгш хэмтэй, зангилаа дайрахгүй сумны замчлал: доод зүүн/баруун салаалалт (хажуу-&gt;дээд), нийлэлт (доод-&gt;хажуу), гадна давталтын буцалт, 45° хязгаар ба Безье саад тойролт болон давхцахгүй TRUE/FALSE шошго. 97 хэлээр 1,058 практик LPF v2 жишээ, 240 Түгээмэл асуулт ба нэр томьёо, 60 секундийн Full-HD танилцуулга видео нэмэгдлээ.</li><li>v0.0.0.110: ХИ болон Git-д зориулсан LPF v2 формат, бүх 221 зангилааны snake_case стандартчилал, Excel-тэй хоёр талт хуулж буулгах ба 97 хэлний сонголтууд — LPF v2 файлын формат ба бүх 221 зангилааны snake_case нэршил: тогтмол эрэмбэлэлт, нэг мөрийн Git ялгаа, өөрчлөгдөшгүй англи параметрийн түлхүүр, Windows Credential Manager-тэй холбогдсон нууц хувьсагч болон хуучин .lpf файлыг нээхэд автоматаар шилжүүлнэ. Хувьсагчийн хүснэгт болон Excel хооронд хоёр талт хуулж буулгах: 1D/2D хүснэгтэд муж сонгон Ctrl+C / Ctrl+V-ээр Excel-тэй солилцох, мөр/баганыг автоматаар тэлэх, Ctrl+Z буцаах, олон мөрт нүд, эхний тэгүүдийг хадгалах болон сайжруулсан 2D CSV/Excel зангилаанууд. Унадаг цэсний сонголтуудыг 97 хэлээр орчуулах, цонх хооронд хуулж бие даасан .exe үүсгэх ба RPA чирэлтийн засвар: 12 зангилааны 77 сонголт 97 хэлээр харагдаж, LogicPad цонх хооронд буулгахад хувьсагч ба дэд урсгалууд .exe-д багтаж, RPA чирэлт цэвэр тоон координат хадгална.</li><li>v0.0.0.109: Ажлын урсгалын тоглуулах хурдны 6 шатлал, хүлээлтгүй (0 ms) дээд хурдны хөдөлгүүр ба бие даасан .exe хурдны тохиргоо — Багажны мөр дэх тоглуулах хурд сонгогч (6 горим ба ажиллах үед шууд солих): Ажиллуулах товчны хажууд Дээд хурд (0 ms), 4x (25 ms), 2x (50 ms), 1x Ердийн (100 ms), 0.5x (250 ms) болон 0.2x (500 ms) сонгогч нэмэгдэж, ажиллаж байх үед ч шууд үйлчлэн автоматаар хадгалагдана. Жинхэнэ тэг хүлээлттэй (0 ms) дээд хурдны гүйцэтгэлийн хөдөлгүүр: Дээд хурд горим нь зангилаа хоорондын бүх саатал болон зангилаа бүрийн дараах UI дахин зурах хүлээлтийг бүрэн арилгаж, Хугацаа хэмжигч ба Хүлээх зангилааг хэвээр хадгалан давталтыг хамгийн өндөр хурдаар гүйцэтгэнэ. Бие даасан .exe тоглуулах хурдны тохиргоо ба тогтвортой байдлын сайжруулалт: .exe үүсгэгч (Ctrl+Shift+B) нь IDE-ийн хурдыг өвлөн авч, шифрлэгдсэн VM манифестэд --speed= / --delay-ms= коммандын мөрийн сонголттойгоор хадгалдаг болсон бөгөөд Шинэ/Нээх үед зотонгийн лавлагааг аюулгүй цэвэрлэнэ.</li><li>v0.0.0.108: Суурилуулсан хөтчийг бүрэн бэхлэх горим, Direct2D дүрслэлийн хурдасгал ба нэгдмэл интерфэйс — Суурилуулсан хөтчийн цонхыг (WebView2) бүрэн бэхлэх ба таб болгон нэгтгэх: Шинж чанар, Хувьсагч, Гаралт болон Хиймэл оюуны чаттай адил 4 чиглэлд хуваан бэхлэх, давхар толгойгүйгээр таб болгон нэгтгэх, хөвөгч цонхоор салгах ба буцаан бэхлэх боломжтой боллоо. Direct2D дүрслэх хөдөлгүүрийн хурдасгал: кадр бүрт багс болон бичвэрийн хэлбэр үүсгэхийг зогсоож, Direct2D ба DirectWrite үйлдвэрүүдийг апп даяар хуваалцан, хувьсагчийн цонхны бүх 20 удирдлагыг нэг дүрслэх бай руу нэгтгэснээр нээгдэх хурд ойролцоогоор 2 дахин нэмэгдлээ. Аппын дүрсний цэнхэр уусалттай чатын хөдөлгөөн, голлуулсан тохиргоо ба Харах цэсний тэмдэглэгээ: чатын хүлээлгийн хөдөлгөөн дарвуулт завины дүрсний цэнхэр уусалтыг ашиглаж, Тохиргооны цонх дэлгэцээс халилгүй төвд нээгдэн, Харах цэсний чагтууд зөв ижилсдэг боллоо.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Дэвшилтэт автоматжуулалт ба Үүлэн үйлчилгээний интеграц</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Ажлын ном үүсгэх, нүд унших/бичих, макро ажиллуулах болон зураг оруулах Excel COM автоматжуулалтын зангилаануудыг нэмэв.</li><li>REST API харилцаа холбоо болон үүлэн AI зангилаануудыг (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL) нэвтрүүлэв.</li><li>Имэйл, Microsoft Teams, Slack, LINE мэдэгдэл, бүтэцлэгдсэн JSON урсгал болон алдааны чиглүүлэлтийг өргөжүүлэв.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Олон нийтийн туршилтын хувилбар ба Суурь унаган архитектур</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Дэлгэц тус бүрийн High-DPI дэмжлэг, уян хатан бэхлэгддэг самбарууд, WebView2 хөтчийн автоматжуулалт болон олон хэлний скриптийг нэмэв.</li><li>Direct2D зангилааны ажлын талбар, торон наалт, нарийвчлалтай рационал тооны хөдөлгүүр болон эвдрэлгүй Буцаах/Дахин хийх (Undo/Redo) түүхийг бүтээв.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad-ийг яг одоо эхлүүлээрэй</h2>
+    <p id="dl-p">Windows 10 болон Windows 11 (x64) үйлдлийн системд автомат шинэчлэлттэйгээр Microsoft Store дээр албан ёсоор байршсан. Эхлэн суралцах гарын авлага болон шууд ажиллах жишээнүүдтэй танилцаж эхлээрэй.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store дээр нээх</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Эхлэх заавар ба бүрэн гарын авлага унших</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">ХИ чат, RPA бичлэг, EXE экспорт зэрэг бүх боломжийг 15 хоног үнэгүй туршаарай</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="mn" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Бүх эрх хуулиар хамгаалагдсан.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Нүүр хуудас</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Эхлэх заавар ба Гарын авлага</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Жишээ .lpf татах (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Боломжууд</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Хувилбарын тэмдэглэл</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Нууцлалын бодлого</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Санал хүсэлт</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

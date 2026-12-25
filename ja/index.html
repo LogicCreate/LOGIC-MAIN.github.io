@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows 向けビジュアルプログラミング＆AI自動化プラットフォーム</title>
+  <meta name="description" content="LogicPad は全221種の標準ノード、多次元配列、クラウド＆ローカルLLM、組込 Python 3.13 + Pillow、Excel・Web・OCR・デスクトップRPAを統合した Windows ネイティブ自動化環境です。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows 向けビジュアルプログラミング＆AI自動化プラットフォーム">
+  <meta property="og:description" content="LogicPad は全221種の標準ノード、多次元配列、クラウド＆ローカルLLM、組込 Python 3.13 + Pillow、Excel・Web・OCR・デスクトップRPAを統合した Windows ネイティブ自動化環境です。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/ja/">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows 向けビジュアルプログラミング＆AI自動化プラットフォーム">
+  <meta name="twitter:description" content="LogicPad は全221種の標準ノード、多次元配列、クラウド＆ローカルLLM、組込 Python 3.13 + Pillow、Excel・Web・OCR・デスクトップRPAを統合した Windows ネイティブ自動化環境です。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="ja";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"ja","url":"https://logicpad.org/ja/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/assets/showcase_ja_1.png?v=126","description":"LogicPad は全221種の標準ノード、多次元配列、クラウド＆ローカルLLM、組込 Python 3.13 + Pillow、Excel・Web・OCR・デスクトップRPAを統合した Windows ネイティブ自動化環境です。","featureList":["AI チャットによる自動構築＆ローカルLLM対応","全15カテゴリ・221種の豊富な標準ノード群","多次元配列変数＆Excelライクなグリッド編集","組込 Python 3.13（Pillow 同梱）＆多彩なスクリプト","内蔵 WebView2 ブラウザ＆REST API・ダウンロード","高速 Excel 範囲処理・PDF画像化・オフラインOCR","2D階層自動整列＆障害物回避エルボー矢印","Discord・Slack・Teams・メール＆デスクトップRPA","快適なキーボード操作＆97言語ネイティブUI","単体実行ファイル（.exe）＆ポータブルZIP作成"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"実際の画面で最初から最後まで見る LogicPad の使い方","description":"1つの売上集計フローを白紙から完成させる全工程を省略なしで収録。変数と2次元配列の準備、ノード検索からのドラッグ配置・ダブルクリック配置、矢印キー選択移動、標準1xと最速0ms実行の比較、AIチャットによるフロー拡張、操作記録RPA、単体.exe出力まで連続で体験できます。","thumbnailUrl":["https://logicpad.org/assets/video/poster_ja.webp?v=126","https://logicpad.org/assets/showcase_ja_1.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_ja.mp4?v=126","embedUrl":"https://logicpad.org/ja/#tour","inLanguage":"ja"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"ja"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">画面紹介</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="#features" id="nav-features">主な機能</a>
+        <a href="#download" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">明快さ・信頼性・高い制御性を備えた Windows ネイティブのビジュアルプログラミング＆AI自動化プラットフォーム。全221種の標準ノード、多次元配列、クラウド／ローカルAI連携、Excel・Web・オフラインOCR・RPA、組込 Python 3.13 実行環境をひとつに統合しています。</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store から入手</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">入門ガイド・公式解説書を読む</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">フル操作解説動画（2分37秒）を見る</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">組込標準ノード（全15カテゴリ）</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">多次元配列・Excel風グリッド</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow 標準同梱 ＋ C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">対応言語・ライト／ダーク対応</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">実機操作録画 · ゼロから作る実践チュートリアル（2分37秒）</span>
+    <h2 id="vid-h2">実際の画面で最初から最後まで見る LogicPad の使い方</h2>
+    <p id="vid-p">1つの売上集計フローを白紙から完成させる全工程を省略なしで収録。変数と2次元配列の準備、ノード検索からのドラッグ配置・ダブルクリック配置、矢印キー選択移動、標準1xと最速0ms実行の比較、AIチャットによるフロー拡張、操作記録RPA、単体.exe出力まで連続で体験できます。</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. 変数と2次元配列グリッドの準備</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. ノード検索・ドラッグ配置・矢印接続・プロパティ設定</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 標準スピード（1x）実行トレースと最速（0ms）再生</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. AIチャット（Ctrl+Space）による既存フロー自動拡張</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. 操作記録RPA（Ctrl+Shift+R）のプレビューと組み込み</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. 単体実行ファイル（.exe）ビルド（Ctrl+Shift+B）</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="ja"
+        src="../assets/video/logicpad_promo_ja.mp4?v=126"
+        poster="../assets/video/poster_ja.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="ja" src="../assets/video/captions/captions_ja.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">音声をON</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">最初から再生</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. 変数と2次元配列グリッドの準備</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">セルを直接クリックして数値を編集したり、Excelの表データを Ctrl+C / Ctrl+V でそのまま貼り付けられます。</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">ライト／ダーク両対応の洗練されたワークスペース</h2>
+    <p id="sc-p">高DPI対応の Direct2D ベクター描画により、複雑なフローチャートや配列グリッド、AI解説も選択言語のUIで常に鮮明に表示します。</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI フロー自動構築</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. 多次元配列グリッド</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. クラウドAI＆ローカルLLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web・Excel・Python連携</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. 色・日時・画像エディタ</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/ja-jp_1.webp?v=126" alt="LogicPad | Windows 向けビジュアルプログラミング＆AI自動化プラットフォーム">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">ダークモード — AIチャットとの自然言語の対話から、分岐やループを含むワークフローを自動構築しステップ順に解説します。</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">実務自動化ソリューション ＆ 全15分野・1,058サンプルレシピ集</span>
+      <h2>やりたい業務からすぐ見つかる！用途別活用法と1,058の自動化レシピ</h2>
+      <p>デスクトップ操作記録（RPA）、Excel・CSV集計、Web・API連携、クラウド＆ローカルAI（Ollama）、単体 .exe ツール配布まで、実務ですぐ使える設計図と .lpf サンプルを分野別に公開しています。</p>
+    </div>
+
+    <div class="solutions-grid">
+      <a class="solution-card" href="../ja/solutions/rpa-desktop-automation.html"><div><span class="solution-eyebrow">デスクトップRPA・4層自己修復UI</span><h3>画面変更や座標ズレで止まらない Windows デスクトップRPA自動化</h3><p>マウス・キーボード操作を1クリックでフローチャート化。UI Automation・アンカー画像認識・オフラインOCRを組み合わせた4層自己修復RPAで、座標ズレに強い業務自動化をノーコードで実現。15日間無料試用あり。</p></div><span class="solution-link-arrow">詳しく見る →</span></a><a class="solution-card" href="../ja/solutions/standalone-exe-builder.html"><div><span class="solution-eyebrow">単体 .exe 出力・環境構築ゼロ配布</span><h3>作った自動化フローやPython処理を「1ファイルの単体 .exe」にして社内PCへ配布</h3><p>フローチャートで組んだRPA・Excel処理・AI連携を Ctrl+Shift+B で単体実行ファイル（.exe）やポータブルZIPへ出力。LogicPadやPython未導入のWindows PCへそのまま配布可能。15日間無料試用あり。</p></div><span class="solution-link-arrow">詳しく見る →</span></a><a class="solution-card" href="../ja/solutions/ai-workflow-local-llm.html"><div><span class="solution-eyebrow">生成AI・ローカルLLM・5層機密保護</span><h3>ChatGPT・Claude・Gemini とローカルAI（Ollama）を自在に結ぶAI業務自動化</h3><p>自然言語でフローを自動構築する内蔵AIチャット（5層機密マスク保護付き）と、ChatGPT・Claude・Gemini・Ollama等のクラウド＆ローカルAIノードで定型業務を高度化。15日間無料試用あり。</p></div><span class="solution-link-arrow">詳しく見る →</span></a><a class="solution-card" href="../ja/solutions/excel-csv-2d-array-automation.html"><div><span class="solution-eyebrow">Excel・CSV・2次元配列グリッド</span><h3>Excel集計・CSV変換・月次帳票作成を視覚的な2次元配列グリッドで高速自動化</h3><p>Excelセル範囲と2次元配列の一括読み書き、CSV文字コード変換（Shift-JIS/UTF-8）、Excelと双方向コピペできる視覚グリッドで毎日の集計・帳票作成をノーコード自動化。15日間無料試用あり。</p></div><span class="solution-link-arrow">詳しく見る →</span></a><a class="solution-card" href="../ja/solutions/web-scraping-api-automation.html"><div><span class="solution-eyebrow">内蔵ブラウザ WebView2・REST API・チャット通知</span><h3>社内Web自動操作・API連携からメール／Slack／Teams／Discord／LINE通知まで一気通貫</h3><p>ドッキング可能な内蔵WebView2ブラウザでの自動ログイン・XPathデータ抽出、REST API連携、純粋C++ネイティブのメール送受信・Slack・Teams・Discord・LINE・X通知を統合。15日間無料試用あり。</p></div><span class="solution-link-arrow">詳しく見る →</span></a><a class="solution-card" href="../ja/solutions/visual-programming-education.html"><div><span class="solution-eyebrow">アルゴリズム学習・DX人材育成・スクリプト拡張</span><h3>処理の流れが目で見える！フローチャートで学ぶプログラミング教育＆社内DX研修</h3><p>条件分岐・ループ・配列・アルゴリズムの動きを6段階スピードで可視化実行。ノーコードからPython 3.13・C#・PowerShellまで段階的に学べるWindows向けビジュアル開発環境。15日間無料試用あり。</p></div><span class="solution-link-arrow">詳しく見る →</span></a>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../ja/recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel・表計算業務</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">月次売上集計、請求・売掛管理、在庫チェック、予実対比、マクロ連携など、日々のExcel定型実務を自動化する70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV・2次元データ集計</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">POS売上ランキング、顧客名簿の重複除去、文字コード変換、銀行明細照合など、2次元テーブルを高速処理する70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. ファイル・ZIP・PDF管理</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">日次フォルダのZIP圧縮バックアップ、納品ファイル検証、請求書PDF読取、ログローテーションを自動化する70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. 文字列整形・正規表現</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">メール・電話番号の一括抽出、伝票番号ゼロ埋め、個人情報マスキング、ログ解析を行うテキスト加工70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Webブラウザ自動操作</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">社内ポータル巡回、競合価格調査、為替確認、XPath待機入力、JavaScript抽出、証跡キャプチャを行う70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API・JSON連携</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">Web APIからの在庫・受注データ取得、階層JSONの構築・抽出、HTTPダウンロードとステータス判定を行う70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. メール・チャット自動通知</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">朝会KPI速報、障害アラート、夜間バッチ完了報告をSlack・Teams・Discord・LINE・メールへ届ける70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. 生成AI・翻訳・ローカルLLM</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">議事録要約、アンケート感情分析、海外メール翻訳（DeepL）、社内文書のローカルLLM要約を行うAI活用70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. デスクトップRPA・UI操作</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">基幹システムへの連続転記、UI要素の有効化待機、ショートカット送信、画面OCR監視を行うRPA 70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. 画像加工・QR・オフラインOCR</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">商品画像の一括リサイズ、透かし文字描画、管理QRコード生成・読取、スキャン帳票OCRを行う70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. 日時計算・期限・定時実行</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">支払期日30日後算出、契約更新アラート、勤務時間計算、タイムスタンプ命名、定刻待機バッチの70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. 財務会計・税計算・数値統計</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">任意精度有理数による誤差ゼロの消費税10%/8%精算、粗利率・損益分岐点、上限クランプ価格計算の70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. システム運用・監査・環境管理</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">SHA-256改ざん検査、常駐プロセス監視、環境変数切替、クリップボード整形、音声・トースト通知の70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python・PowerShell・C#連携</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">組込Python 3.13（Pillow同梱）、PowerShell、C#、VB.NET、バッチを組み合わせる多言語スクリプト70レシピです。</p></a><a class="cat-hub-card" href="../ja/recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. サブフロー・例外復旧・単体EXE</span><span class="cat-hub-count ltr-token">70選</span></div><p class="cat-hub-desc">共通サブフロー呼び出し、エラー自己修復、確認ダイアログ、Ctrl+Shift+B 単体 .exe 配布用ツールの70レシピです。</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../ja/recipes/" data-recipes-link>実務自動化レシピ 1,058選をすべて見る →</a>
+      <a class="btn-secondary" href="../ja/solutions/" data-solutions-link>用途別ソリューション一覧を見る</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">公式ドキュメント・全8部／全20章＋全221ノード辞典</span>
+      <h2 id="gp-h2">初心者でもゼロから迷わず学べる「入門ガイド＆完全解説書」</h2>
+      <p id="gp-p">最初の3分で動く入門ハンズオンから、つまずきやすい条件分岐・ループの図解、AIプロンプト術、Excel・Web・画像OCR・デスクトップRPAの実践レシピ、全221ノード完全リファレンスまで体系的に公開しています。</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">ステップ1：超入門</span><h3>3分で動く最初のフロー</h3><p>インストールから「開始→出力→終了」の配置・接続・F5実行、画面6大ペインの使い方までやさしく体験します。</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">ステップ2：基礎習得</span><h3>変数・条件分岐・ループ・配列</h3><p>誤差ゼロの有理数計算、ひし形If分岐、失敗しないループ戻りエッジの鉄則、2次元テーブル集計を図解で習得します。</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">ステップ3：実務自動化</span><h3>AI生成・Excel・Web・OCR・RPA</h3><p>自然言語からのフロー生成、CSV/JSON/PDF、Excel高速範囲読み書き、外周背景塗替、オフラインOCR、RPAを実践します。</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">ステップ4：完全辞典</span><h3>全221ノード辞典・早見表・FAQ</h3><p>全15カテゴリ・221ノードの引数仕様を検索できる対話型リファレンス、正規表現・XPath早見表、FAQ・用語集を収録。</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">入門ページ・完全解説書を開く →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">主な機能</h2>
+    <p id="ft-p">見通しの良い標準ノードを中心に構築し、高度な処理が必要な場面では組込スクリプトとも自在に連携できます。</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>AI チャットによる自動構築＆ローカルLLM対応</h3><p>自然言語の対話からフローチャートの自動生成・解説・実行操作が可能。OpenAI、Claude / Claude Code CLI、Gemini、DeepSeek、Grok、Perplexity に加え、Ollama / LM Studio 等のローカルAIにも対応しています。</p></div><div class="feature-card"><span class="feature-tag">221 Nodes</span><h3>全15カテゴリ・221種の豊富な標準ノード群</h3><p>条件分岐・ループ・例外処理・数学・正規表現・配列統計・CSV・JSON・ZIP・PDF・Excel範囲一括I/O・ローカルOCR・TTS・RPA制御まで標準ノードだけで完結します。</p></div><div class="feature-card"><span class="feature-tag">Data &amp; Arrays</span><h3>多次元配列変数＆Excelライクなグリッド編集</h3><p>数値・文字列・真偽値・日時・色・画像・バイナリの全型で1次元〜多次元配列に対応。グリッド直接編集、TSV貼り付け、matrix[r, c] 添字参照、配列統計・重複除去・スライスを備えています。</p></div><div class="feature-card"><span class="feature-tag">Built-In Python 3.13</span><h3>組込 Python 3.13（Pillow 同梱）＆多彩なスクリプト</h3><p>標準C拡張一式と画像処理ライブラリ Pillow (PIL) を同梱した Python 3.13 を内蔵し、事前環境構築不要で即実行可能。C#、VB.NET、PowerShell、JavaScript、バッチ実行にも対応しています。</p></div><div class="feature-card"><span class="feature-tag">Web &amp; API</span><h3>内蔵 WebView2 ブラウザ＆REST API・ダウンロード</h3><p>WebView2 内蔵ブラウザでの XPath 出現待機・クリック・文字入力・JavaScript評価・画面キャプチャや、REST API・直接ファイルダウンロード・IMAPメール受信を行えます。</p></div><div class="feature-card"><span class="feature-tag">Office, PDF &amp; OCR</span><h3>高速 Excel 範囲処理・PDF画像化・オフラインOCR</h3><p>Excel未導入PCでも高速動作するシート範囲一括読み書き＆VBAマクロ連携に加え、PDFページ描画、外周連結塗りつぶし（border_fill）、Windows標準オフラインOCRを搭載しています。</p></div><div class="feature-card"><span class="feature-tag">Graph Layout</span><h3>2D階層自動整列＆障害物回避エルボー矢印</h3><p>ループや条件分岐を含むフローをグリッド上に美しく配置する2D階層自動整列と、障害物を滑らかに迂回する矢印ルーティングを搭載しています。</p></div><div class="feature-card"><span class="feature-tag">Messaging &amp; RPA</span><h3>Discord・Slack・Teams・メール＆デスクトップRPA</h3><p>添付ファイル対応の Discord Webhook、Teams、Slack、LINE、メール送受信、音声読み上げ（TTS）に加え、ロック画面フォールバック対応のマウス・キー送信・ウィンドウ・プロセス制御を提供します。</p></div><div class="feature-card"><span class="feature-tag">Native UX</span><h3>快適なキーボード操作＆97言語ネイティブUI</h3><p>Ctrl+I クイック挿入、プロパティでのラベルクリック＆Tab/Shift+Tab 移動、ブレークポイント・ステップ実行、.lpf テキストGit管理、97言語UIを備えています。</p></div><div class="feature-card"><span class="feature-tag">Standalone .exe</span><h3>単体実行ファイル（.exe）＆ポータブルZIP作成</h3><p>作ったワークフローを Ctrl+Shift+B で1ファイルの .exe または展開ゼロのポータブル .zip へ変換し、LogicPad や Python が入っていない別の Windows PC でそのまま実行可能。公開入力フォーム、CLI（--var:）、トレイ常駐、.png/.ico アイコン、UAC昇格、.pfx 電子署名、DPAPI機密保護を搭載。</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">リリース履歴</h2>
+      <p id="hist-p">長期にわたり安心して利用できる安定性と、直感的な操作性を継続的に磨き続けています。</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221標準ノード体制・多次元配列・自己完結型ランタイムへの進化</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: アイコン統一モダンUI「Bento Glass」全面刷新・15日間無料試用版＆アプリ内評価対応・複数行エディタ行移動・Claude Code CLI安定化 — 目に優しい低彩度ライト／ダークの Bento Glass ワークスペース、カテゴリ別ベクターアイコン＆1行要約ピル付きノード、二重リング選択ハンドルへ全面刷新。プロパティ複数行入力欄の上下矢印キー行移動、Claude Code CLI の非同期3パイプ分離＆JSON抽出堅牢化、全86 Store言語パッケージ対応、アプリ内評価ポップアップおよび15日間の全機能無料試用版に対応しました。</li><li>v1.0.115.0: 長時間ループ実行時のメモリ一定化（O(1)化）＆全27箇所のリソース解放最適化 — 数千〜数万回のループ・画像処理（OpenCV / Bitmap）・配列更新・サブフロー呼び出しで中間データをその場で即時解放してメモリ増加をゼロに抑えつつ、実行結果全体の1クリック「元に戻す／やり直し」とマルチスレッドUI描画安全性を両立。Excel COM・Python例外時オブジェクト・JScript/VBScript・Schannel TLS・WinHTTP・WebView2・ドッキング・RPA UI要素探索・クリップボードのリソース解放を全面強化しました。</li><li>v1.0.114.0: 全97言語プロパティパレット完全ローカライズ・AIチャット5層機密保護・Microsoft Storeネイティブ更新確認 — 全ノードのプロパティ・選択肢・ピッカー（計21,728項目）を全97言語へ対応（.lpf保存形式は全言語共通を維持）。AIチャット送信前にAPIキー・トークン・パスワードを端末内で自動マスクし応答時にローカル復元する5層保護機構と、StoreContext APIによる更新確認、実機1x速度・ライブRPA収録の15言語操作解説動画を公開しました。</li><li>v1.0.113.0: X API v2 OAuth 2.0 全面移行・メール＆SNS全6通信ノードの純粋ネイティブC++刷新（単体EXE最大40MB軽量化）・RPA Win+R 記録対応 — X投稿ノードを1クリックPKCE認証＆DPAPI自動トークン更新の OAuth 2.0 へ全面移行。メール送受信（SMTP/IMAP4rev1）をWindows標準 Schannel TLS の純粋C++エンジンへ刷新して Python / zlib 依存を撤廃し、Teams Workflows Webhook＆Graph OAuth2、Slack、LINE、Discord の最新API対応と RPA の Win+R 記録・最速再生を追加しました。</li><li>v0.0.0.112: Direct2D 高解像度印刷エンジンの刷新（白紙出力の修正・自動用紙フィット・ダークモード紙面最適化＆Ctrl+P対応） — 白紙印刷となる不具合の修正＆最大600DPIバンド印刷エンジン：印刷時にノード・矢印・コメント付箋がプリンター用描画先へ出力されず白紙になっていた問題を修正し、専用 Direct2D ソフトウェア水平バンド描画と StretchDIBits 転送によりレーザー・インクジェット・PDFプリンターや非正方解像度（2400x600 DPI等）でも鮮明に印刷できます。全要素の自動用紙フィット中央配置＆ダークモード紙面最適化：負座標や大規模複数列フローでも全ノード・コメント・ベジェ矢印・TRUE/FALSEラベルが余白付きで1ページ中央へ美しく収まり、ダークモード中も常に白紙＋黒インク＋淡黄付箋で出力（グリッド・選択枠・接続点・ブレークポイントは自動非表示）します。Ctrl+P ショートカット＆選択範囲のみ印刷に対応：Ctrl+P キーボードショートカットを追加し、オブジェクト選択時の「選択した部分」印刷およびスプーラージョブ名へのファイル名反映に対応しました。</li><li>v0.0.0.111: 条件分岐（If）への数値・文字列リテラル直接入力対応、左右完全対称・非干渉の矢印ルーティング刷新、1,058サンプル＆60秒解説動画の拡充 — 条件分岐（If）ノードの数値・文字列リテラル直接入力対応：値1・値2に 10、-3.5、分数 1/3 等の数値や文字列、空欄比較、真偽値、日時、色コードを一時変数なしで直接入力でき、全変数型対応の変数ピッカーや arr[i] 添字指定と併用して IDE 実行と単体 .exe（Micro-VM）で 100% 同一に評価されます。左右完全対称かつ他ノードと重ならない自然な矢印ルーティング：右下・左下への分岐展開（横→上）、左右からの下段合流（下→横）、外周ループ戻り、45° 境界、同行ノード間アーチ迂回を完全左右対称に統一し、ベジェ曲線の障害物回避・ノード輪郭追従矢先・TRUE/FALSE ラベル非干渉を強化しました。全97言語の公式ガイドに 1,058 実践サンプル・240項目 FAQ＆用語集・60秒操作動画を追加：公式サイトに 21 業務分野 1,058 種の LPF v2 サンプル、120項目の FAQ（AIチャット送信情報・DPAPI保護含む）＋120項目の用語集、および60秒フルHDチャプター付き操作解説動画を追加しました。</li><li>v0.0.0.110: LPF v2（AI・Git・長期互換ファイル形式）＆全221ノード標準名統一・配列とExcelの双方向コピペ・全97言語選択肢ローカライズ — LPF v2 ファイル形式＆全221ノードの snake_case 標準名統一（旧 .lpf 自動移行対応）：AI生成やGitでの1行単位diff・長期互換に最適化した LPF v2（決定的ソート、英語パラメータキー、機密変数の環境変数／Windows資格情報マネージャー連携）を導入し、全221ノードのJSON型名を明確な snake_case へ統一しました。変数ダイアログと Excel の双方向コピー＆ペースト＆2次元配列強化：変数ダイアログの1D/2D配列グリッドで範囲選択・Ctrl+C / Ctrl+V による Excel との双方向コピー＆ペースト（自動行列拡張・Ctrl+Z 元に戻す・先頭ゼロ文字列保護）に対応し、CSV / Excel 2次元入出力のファイル参照と検索性を強化しました。全97言語プロパティ選択肢ローカライズ・複数起動間コピペ単体EXE出力強化・RPAドラッグ座標修正：UI要素待機等の全12ノード・77種の選択肢を全97言語表示に対応し、複数起動した LogicPad 間での貼り付けから単体 .exe を出力する際の参照変数・相対サブフロー自動同梱および RPA ドラッグ数値座標記録を改善しました。</li><li>v0.0.0.109: ワークフロー再生スピード6段階切替・待ち時間ゼロ（0ms）最速実行エンジン＆単体EXEスピード設定対応 — ツールバー再生スピード切替プルダウン（6段階・実行中リアルタイム変更）：「実行（▶）」ボタン右隣にスピード選択ピルを追加し、最速（0 ms）・4x（25 ms）・2x（50 ms）・1x 標準（100 ms）・0.5x（250 ms）・0.2x（500 ms）の6段階を実行中も含め即座に切替・自動保存できるようになりました。待ち時間ゼロ（0ms）の「最速」実行エンジン：「最速」選択時はノード間のステップ待機およびノードごとのUI同期再描画待ちを完全にゼロ（0 ms）とし、タイマー等の明示的な待機ノードを維持したままループや大量データ処理を最高速で実行します。単体実行ファイル（.exe）再生スピード設定＆UI安定性向上：単体EXE作成ウィザード（Ctrl+Shift+B）に再生スピード設定（IDE設定の引き継ぎ・暗号化マニフェスト保存・--speed= / --delay-ms= 引数上書き対応）を追加し、新規作成時のキャンバス参照クリアによる安定性向上を行いました。</li><li>v0.0.0.108: 内部ブラウザのフルドッキング対応・Direct2D描画エンジン高速化＆UI統一感の強化 — 内部ブラウザウィンドウ（WebView2）のフルドッキング対応：プロパティ・変数一覧・出力・AIチャットと同様に上下左右4方向の分割ドッキング、中央ドロップによるシームレスなタブ結合（二重ヘッダー自動非表示）、およびフローティング切り離しと再ドッキングに対応しました。Direct2D描画エンジンの全面高速化：各パネルのフレームごとのブラシ・テキストフォーマット再生成を廃止してファクトリを全体共有化し、変数ダイアログ内の全20ボタン・チェックボックスを親の単一レンダーターゲットへ統合して起動速度を約2倍に高速化しました。AIチャット待機アニメーション・設定ダイアログ中央配置・表示メニュー改善：AIチャット待機アニメーションをアプリアイコンのブルー系グラデーションへ統一し、設定ダイアログのメインウィンドウ中央表示（画面端見切れ防止）と「表示 → プロパティ／内部ブラウザ」のチェックマーク同期に対応しました。</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>高度な業務自動化と外部サービス連携</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Excel COM 自動化ノード群（ブック作成・セル読み書き・マクロ実行・画像挿入）を追加。</li><li>REST API 通信および主要クラウドAIサービス（OpenAI、Claude、Gemini、Grok、DeepSeek、DeepL）ノードを搭載。</li><li>メール送信、Microsoft Teams、Slack、LINE などのメッセージ連携と例外分岐・デバッグ機能を強化。</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>パブリックプレビューとコア基盤の確立</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>マルチモニター高DPI対応、ドッキングパネル、WebView2 ブラウザ自動操作、多言語スクリプト実行基盤を整備。</li><li>Direct2D ノードキャンバス、グリッド吸着、多倍長有理数エンジン、非破壊世代管理 Undo/Redo を構築。</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad をはじめる</h2>
+    <p id="dl-p">Windows 10 / Windows 11 (x64) 向けに Microsoft Store にて公式配信しています。まずは入門ガイドと付属サンプルから体験してください。</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store を開く</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">入門ガイド・公式解説書を読む</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="ja" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">ホーム</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">入門・完全解説書</a>
+      <a href="../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">プライバシーポリシー</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Release Media Assets Bundle Packaging: 2D Table / Array Batch Iteration Loop — Windows Automation Recipe #0193 | LogicPad</title>
+  <meta name="description" content="[03. File, ZIP &amp; PDF Ops] Automate Release Media Assets Bundle Packaging using the 2D Table / Array Batch Iteration Loop pattern in LogicPad (#0193, 8 nodes: Assign to variable, Get Array Size, conditional branch, Create Folder, Output, Add 1). Downloadable .lpf workflow, parameters, AI prompt &amp; sta">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/0193-file-design-assets-table-loop-scan.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0193-file-design-assets-table-loop-scan.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0193-file-design-assets-table-loop-scan.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0193-file-design-assets-table-loop-scan.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Release Media Assets Bundle Packaging: 2D Table / Array Batch Iteration Loop — Windows Automation Recipe #0193 | LogicPad">
+  <meta property="og:description" content="[03. File, ZIP &amp; PDF Ops] Automate Release Media Assets Bundle Packaging using the 2D Table / Array Batch Iteration Loop pattern in LogicPad (#0193, 8 nodes: Assign to variable, Get Array Size, conditional branch, Create Folder, Output, Add 1). Downloadable .lpf workflow, parameters, AI prompt &amp; sta">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/0193-file-design-assets-table-loop-scan.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Release Media Assets Bundle Packaging: 2D Table / Array Batch Iteration Loop — Windows Automation Recipe #0193 | LogicPad">
+  <meta name="twitter:description" content="[03. File, ZIP &amp; PDF Ops] Automate Release Media Assets Bundle Packaging using the 2D Table / Array Batch Iteration Loop pattern in LogicPad (#0193, 8 nodes: Assign to variable, Get Array Size, conditional branch, Create Folder, Output, Add 1). Downloadable .lpf workflow, parameters, AI prompt &amp; sta">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0193-file-design-assets-table-loop-scan.html", "en": "../recipes/0193-file-design-assets-table-loop-scan.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Release Media Assets Bundle Packaging — 2D Table / Array Batch Iteration Loop","description":"Measures array length dynamically with array_size, initializes $loop_idx = 0, and iterates across every record with increment and a back-edge to the if loop header.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":3,"name":"Get Array Size (array_size)","text":"Gets the element count, row count, or column count of an array (list / table) and stores it in a variable."},{"@type":"HowToStep","position":4,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":5,"name":"Create Folder (folder_create)","text":"Creates a folder with the entered name"},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"Add 1 (increment)","text":"Adds 1 to the specified variable."},{"@type":"HowToStep","position":8,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"03. File, ZIP & PDF Ops","item":"https://logicpad.org/recipes/category-03-file-zip-pdf-ops.html"},{"@type":"ListItem","position":4,"name":"#0193 Release Media Assets Bundle Packaging","item":"https://logicpad.org/recipes/0193-file-design-assets-table-loop-scan.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-03-file-zip-pdf-ops.html">03. File, ZIP &amp; PDF Ops</a> <span>/</span>
+    <span class="ltr-token">#0193</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0193</span>
+        <a class="smp-cat-badge" href="category-03-file-zip-pdf-ops.html" style="text-decoration:none;">03. File, ZIP &amp; PDF Ops</a>
+        <span class="smp-lvl-badge smp-lvl-2">Intermediate</span>
+        <span class="smp-nodecnt-badge">8 nodes</span>
+        <span class="smp-file-code ltr-token">0193_file_design_assets_table_loop_scan.lpf</span>
+      </div>
+      <h1>Release Media Assets Bundle Packaging — 2D Table / Array Batch Iteration Loop</h1>
+      <p class="recipe-lead"><strong>03. File, ZIP &amp; PDF Ops · Release Media Assets Bundle Packaging</strong> — 70 admin recipes for daily ZIP backups, delivery verification, invoice PDF inspection, log rotation, and contract archiving.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">Measures array length dynamically with <code class="ltr-token">array_size</code>, initializes <code class="ltr-token">$loop_idx = 0</code>, and iterates across every record with <code class="ltr-token">increment</code> and a back-edge to the <code class="ltr-token">if</code> loop header.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/0193_file_design_assets_table_loop_scan.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Assign to variable</div><div class="bf-node-param ltr-token">$loop_idx · 0</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. Get Array Size</div><div class="bf-node-param ltr-token">$found_files · 0 · $loop_limit</div></div><span class="bf-node-type">array_size</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">4. conditional branch</div><div class="bf-node-param ltr-token">$loop_idx · &lt; · $loop_limit</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. Create Folder</div><div class="bf-node-param ltr-token">C:\Creative\ReleaseAssets</div></div><span class="bf-node-type">folder_create</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. Output</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">7. Add 1</div><div class="bf-node-param ltr-token">$loop_idx</div></div><span class="bf-node-type">increment</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Assign to variable</strong><span class="type-pill">assign</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>variable name:</strong> <code class="ltr-token">$loop_idx</code></span><span class="smp-param-kv"><strong>value:</strong> <code class="ltr-token">0</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>Get Array Size</strong><span class="type-pill">array_size</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Gets the element count, row count, or column count of an array (list / table) and stores it in a variable.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Array Variable:</strong> <code class="ltr-token">$found_files</code></span><span class="smp-param-kv"><strong>Target (0:Total, 1:Rows, 2:Columns):</strong> <code class="ltr-token">0</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$loop_limit</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>conditional branch</strong><span class="type-pill">if</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column).</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Value 1:</strong> <code class="ltr-token">$loop_idx</code></span><span class="smp-param-kv"><strong>Operator (=/!=/&lt;/&lt;=/&gt;...):</strong> <code class="ltr-token">&lt;</code></span><span class="smp-param-kv"><strong>Value2:</strong> <code class="ltr-token">$loop_limit</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>Create Folder</strong><span class="type-pill">folder_create</span><span class="smp-step-cat">Files</span></div><div class="smp-step-desc">Creates a folder with the entered name</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>folder path:</strong> <code class="ltr-token">C:\Creative\ReleaseAssets</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>Add 1</strong><span class="type-pill">increment</span><span class="smp-step-cat">Math</span></div><div class="smp-step-desc">Adds 1 to the specified variable.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Input/Output Variables:</strong> <code class="ltr-token">$loop_idx</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 8</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_target_dir</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>C:\Creative\ReleaseAssets</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$found_files</code></td><td><span class="type-pill">string[1]</span></td><td class="ltr-token"><code>[&quot;C:\\Creative\\ReleaseAssets\\brand_guide.pdf&quot;]</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>4194304</code></td><td>Computed numeric metric (stores row count, total amount, text length, or HTTP status code).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1024</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>[MEDIA_PKG] Archive Ready</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr><tr><td class="ltr-token"><code>$loop_idx</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>0</code></td><td>Loop counter / upper-bound variable controlling record-by-record batch iteration.</td></tr><tr><td class="ltr-token"><code>$loop_limit</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>3</code></td><td>Loop counter / upper-bound variable controlling record-by-record batch iteration.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;2D Table / Array Batch Iteration Loop&#x27; workflow for &#x27;Release Media Assets Bundle Packaging&#x27;.
+Recommended nodes: Assign to variable, Get Array Size, conditional branch, Create Folder, Output, Add 1.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">Whether your table has 5 rows or 50,000 rows, this loop scales automatically. Switch toolbar playback speed to &#x27;Max (0 ms)&#x27; for zero inter-node delay during large batch loops.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">file_design_assets_table_loop_scan.exe --var:in_target_dir=&quot;C:\Creative\ReleaseAssets&quot;</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Release Media Assets Bundle Packaging</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0191-file-design-assets-standard-pipeline.html"><span class="rel-pat-id">#0191 · 7 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="0192-file-design-assets-threshold-branch.html"><span class="rel-pat-id">#0192 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link current" href="0193-file-design-assets-table-loop-scan.html"><span class="rel-pat-id">#0193 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link" href="0194-file-design-assets-error-self-heal.html"><span class="rel-pat-id">#0194 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="0195-file-design-assets-stats-and-export.html"><span class="rel-pat-id">#0195 · 7 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="0196-file-design-assets-timestamped-audit.html"><span class="rel-pat-id">#0196 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="0197-file-design-assets-multi-rule-gate.html"><span class="rel-pat-id">#0197 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link" href="0198-file-design-assets-interactive-confirm.html"><span class="rel-pat-id">#0198 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="0199-file-design-assets-subflow-modular.html"><span class="rel-pat-id">#0199 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="0200-file-design-assets-standalone-exe-tool.html"><span class="rel-pat-id">#0200 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0192-file-design-assets-threshold-branch.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#0192 Release Media Assets Bundle Packaging — Threshold Conditional Branch &amp; Merge</span>
+      </a>
+      <a class="pn-card" href="0194-file-design-assets-error-self-heal.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#0194 Release Media Assets Bundle Packaging — Self-Healing Local Error Recovery (catch_error)</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

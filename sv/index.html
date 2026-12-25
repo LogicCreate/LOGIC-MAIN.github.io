@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Plattform för visuell programmering och AI-automatisering för Windows</title>
+  <meta name="description" content="LogicPad är en Windows-anpassad plattform för visuell programmering och AI-automatisering med 221 inbyggda noder, flerdimensionella arrayer, molnbaserade och lokala LLM-modeller, Excel, WebView2, offline-OCR, RPA samt inbäddad Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Plattform för visuell programmering och AI-automatisering för Windows">
+  <meta property="og:description" content="LogicPad är en Windows-anpassad plattform för visuell programmering och AI-automatisering med 221 inbyggda noder, flerdimensionella arrayer, molnbaserade och lokala LLM-modeller, Excel, WebView2, offline-OCR, RPA samt inbäddad Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/sv/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="sv">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Plattform för visuell programmering och AI-automatisering för Windows">
+  <meta name="twitter:description" content="LogicPad är en Windows-anpassad plattform för visuell programmering och AI-automatisering med 221 inbyggda noder, flerdimensionella arrayer, molnbaserade och lokala LLM-modeller, Excel, WebView2, offline-OCR, RPA samt inbäddad Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="sv";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"sv","url":"https://logicpad.org/sv/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad är en Windows-anpassad plattform för visuell programmering och AI-automatisering med 221 inbyggda noder, flerdimensionella arrayer, molnbaserade och lokala LLM-modeller, Excel, WebView2, offline-OCR, RPA samt inbäddad Python 3.13 + Pillow.","featureList":["Arbetsflödesbyggare med AI-chatt & lokala LLM:er","Omfattande bibliotek med standardnoder i 15 kategorier","N-dimensionella arrayer & rutnät i Excel-stil","Fristående Python (+ Pillow) & skriptstöd","WebView2-webbläsare, REST API & nedladdningar","Snabb Excel-områdes-I/O, PDF-rendering & offline-OCR","Smart topologisk layout & vinkeldragna pilar","Discord, Slack, Teams, e-post & skrivbords-RPA","Ergonomi i dialogstil & 97 språk","Fristående .exe- & portabel ZIP-paketbyggare"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Se LogicPad i aktion på 2:37 sekunder","description":"Upplev verkligt arbetsflödesbyggande steg för steg — från visuell nodsökning, AI Chat-generering och 0 ms livekörning till det Excel-liknande 2D-matrisrutnätet, självläkande RPA och export till en enda .exe-fil.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/sv/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"sv"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 noder · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Översikt</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Kom igång &amp; guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1 058 Recept</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Lösningar</a>
+        <a href="#features" id="nav-features">Funktioner</a>
+        <a href="#download" id="nav-download">Ladda ner</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Svenska</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">SV</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">En inbyggd Windows-plattform för visuell programmering och AI-automatisering, utvecklad för tydlighet, driftsäkerhet och hastighet. Bygg arbetsflöden enkelt med 221 inbyggda standardnoder, flerdimensionella arrayer, molnbaserade och lokala LLM-modeller, Excel, WebView2, offline-OCR, skrivbords-RPA och en fristående Python 3.13-körmiljö.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Hämta från Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Läs Kom igång &amp; hela guiden</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Se 2m 37s produktvisning</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15 dagars kostnadsfri provperiod med alla funktioner i Microsoft Store</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Inbyggda standardnoder (15 kategorier)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Typade arrayer &amp; rutnät i Excel-stil</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Inkluderar Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Gränssnittsspråk · Ljust &amp; mörkt läge</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 sekunders praktisk produktvisning</span>
+    <h2 id="vid-h2">Se LogicPad i aktion på 2:37 sekunder</h2>
+    <p id="vid-p">Upplev verkligt arbetsflödesbyggande steg för steg — från visuell nodsökning, AI Chat-generering och 0 ms livekörning till det Excel-liknande 2D-matrisrutnätet, självläkande RPA och export till en enda .exe-fil.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Visuella noder</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI-assistent</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms livekörning</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D-matrisrutnät</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Spela in RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Bygg .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Ljud PÅ</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Spela igen</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Visuella noder</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Sök efter &#x27;csv&#x27; i den vänstra nodbläddraren och släpp standardnoder på rutnätet — koppla visuellt ihop Läs CSV → Villkorsgren → Skriv Excel-intervall.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Ren arbetsyta i både ljust och mörkt läge</h2>
+    <p id="sc-p">Direct2D-vektorrendering med hög DPI håller komplexa nodgrafer, arraytabeller och AI-förklaringar knivskarpa på ditt valda gränssnittsspråk.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI-flödesschemabyggare</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. 2D-arrayrutnät i Excel-stil</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Moln-AI &amp; lokala LLM:er</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Webb, Excel &amp; Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Visuella medieredigerare</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/sv_1.webp?v=126" alt="LogicPad | Plattform för visuell programmering och AI-automatisering för Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Mörkt läge — Bygg och förklara arbetsflöden i flera steg med förgreningar och loopar automatiskt via AI-chatt på naturligt språk.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Katalog med 1 050 praktiska affärs- och kontorsflöden (15 kategorier × 70 recept)</span>
+      <h2>1 058 praktiska exempelarbetsflöden (8 grundguider + 1 050 verkliga affärsrecept inom 15 områden)</h2>
+      <p>Utforska 1 050 körklara arbetsflöden inom 15 affärsområden — Excel-rapporter, 2D CSV-tabeller, fil-/ZIP-/PDF-hantering, Regex-tvätt, webbläsarautomatisering, REST API, aviseringar till Slack/Teams/Discord/e-post, generativ AI och lokala LLM-modeller, skrivbords-RPA samt fristående .exe-verktyg — plus 8 grundläggande kapitelövningar. Klicka på ”Öppna detaljerad guide” för att se affärsscenario, steg-för-steg-genomgång av varje nod, variabeltabell och anpassningstips, och ladda ned .lpf-filen med ett klick.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel &amp; kalkylblad</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 kontorsrecept för månadsförsäljning, obetalda fakturor, säkerhetslager, budgetavvikelser och VBA-makron.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV &amp; 2D-tabellanalys</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 datarecept för POS-topplistor, dubblettrensning, teckenkodning, bankavstämning och 2D-tabeller.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Filer, ZIP &amp; PDF-hantering</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 administrationsrecept för daglig ZIP-backup, leveranskontroll, PDF-fakturaaudit, loggrotation och avtalsarkiv.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Texttvätt &amp; Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 textrecept för e-post-/telefonextraktion, nollutfyllnad, maskering av personuppgifter, URL-insamling och logganalys.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Webbläsarautomatisering</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2-recept för portal-KPI:er, prisbevakning, valutakurser, XPath-väntan, JS DOM-utvärdering och skärmbilder.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API &amp; JSON-moln</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integrationsrecept för lagersaldo via REST, Webhook POST, nästlad JSON-hantering och automatiska HTTP-nedladdningar.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. E-post &amp; chattaviseringar</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 aviseringsrecept för morgon-KPI:er, SLA-larm och nattkörningsrapporter till Slack, Teams, Discord, LINE och SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generativ AI &amp; lokala LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 AI-recept för mötessammanfattningar, sentimentanalys, DeepL-översättning, lokal Ollama NDA-granskning och SQL-översyn.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Skrivbords-RPA &amp; UI-styrning</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows-RPA-recept för ERP-inmatning, UI-elementväntan, kortkommandon, musdragning och offline skärm-OCR.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Bild, QR-kod &amp; OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 medierecept för omskalning av produktfoton, vattenstämplar, inventarie-QR-koder och offline kvitto-OCR.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Datum, frister &amp; scheman</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tidsrecept för 30 dagars förfallodatum, avtalspåminnelser, arbetstidsberäkning, tidsstämplar och 09:00-körningar.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Ekonomi, moms &amp; exakt matte</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 exakta beräkningsrecept för momsavrundning utan flyttalsfel, bruttomarginal, ränta-på-ränta och nollpunktsvolym.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT-drift, säkerhet &amp; miljö</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 systemrecept för SHA-256/512-kontroll, processövervakning, miljövariabler, urklippstvätt och TTS-röstlarm.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell och C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 flerspråkiga skriptrecept som kombinerar inbyggd Python 3.13 (med Pillow), PowerShell, C#, VB.NET, JS och CLI-verktyg.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Underflöden, återhämtning &amp; .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 arkitekturrecept för modulära underflöden, självläkande felhantering, bekräftelsedialoger och Ctrl+Shift+B .exe-verktyg.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1 058 Recept →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Lösningar →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Officiell dokumentation · 8 delar · 20 kapitel · Uppslagsverk för 221 noder</span>
+      <h2 id="gp-h2">Lär dig steg för steg med Kom igång-guiden &amp; den kompletta handboken</h2>
+      <p id="gp-p">Från ditt allra första arbetsflöde på 3 minuter till tydliga visuella guider om villkor, loopar, 2D-arrayer, AI-promptteknik, Excel, WebView2, offline-OCR, skrivbords-RPA samt ett interaktivt uppslagsverk för alla 221 noder.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Steg 1: Snabbstart</span><h3>Ditt första flöde på 3 minuter</h3><p>Installera LogicPad, koppla ihop Start → Utdata → Slut, tryck på F5 för att köra och bemästra de 6 centrala panelerna i arbetsytan.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Steg 2: Grundlogik</span><h3>Variabler, If-grenar, loopar &amp; arrayer</h3><p>Förstå felfri rationell matematik, rena 2D-layouter för If, gyllene regler för loopåterkoppling och 2D-tabellstatistik visuellt.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Steg 3: Verklig automatisering</span><h3>AI-copilot, Excel, webb, OCR &amp; RPA</h3><p>Bygg praktiska flöden med AI på naturligt språk, CSV/JSON/PDF, blixtsnabba OpenXML Excel-områden, kantfyllning, offline-OCR och RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Steg 4: Uppslagsverk</span><h3>Alla 221 noder, lathundar &amp; FAQ</h3><p>Sök bland alla noder och parametrar i samtliga 15 kategorier, plus lathundar för Regex/XPath/kortkommandon, körbara .lpf-exempel och vanliga frågor.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Öppna Kom igång &amp; komplett handbok →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Viktiga funktioner</h2>
+    <p id="ft-p">Prioritera visuella standardnoder för läsbarhet och enkelt underhåll, och växla till inbyggda skript när skräddarsydda algoritmer behövs.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI-copilot</span><h3>Arbetsflödesbyggare med AI-chatt &amp; lokala LLM:er</h3><p>Generera, förklara och styr flödesscheman med naturligt språk. Stöder OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity och lokala slutpunkter (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 noder</span><h3>Omfattande bibliotek med standardnoder i 15 kategorier</h3><p>Skapa kompletta arbetsflöden helt utan kod med 221 inbyggda noder för villkor, loopar, undantag, matematik, regex, arraystatistik, CSV, JSON, ZIP, PDF, Excel-områden, offline-OCR, TTS och skrivbords-RPA.</p></div><div class="feature-card"><span class="feature-tag">Data &amp; arrayer</span><h3>N-dimensionella arrayer &amp; rutnät i Excel-stil</h3><p>Skapa 1D-listor, 2D-tabeller och N-D-arrayer för alla datatyper med kalkylbladsredigering, TSV-inklistring, indexering med matrix[r, c], statistik i en enda nod, dubblettborttagning och utsnitt.</p></div><div class="feature-card"><span class="feature-tag">Inbyggd Python 3.13</span><h3>Fristående Python (+ Pillow) &amp; skriptstöd</h3><p>Innehåller en inbäddad Python 3.13-körmiljö med alla 20 standardiserade C-tillägg och Pillow (PIL) direkt ur kartongen — plus noder för C#, VB.NET, PowerShell, JavaScript, VBScript och Batch.</p></div><div class="feature-card"><span class="feature-tag">Webb &amp; API</span><h3>WebView2-webbläsare, REST API &amp; nedladdningar</h3><p>Automatisera moderna webbappar med inbyggda WebView2 XPath-väntelägen, klick, formulärinmatning, JavaScript-körning och skärmbilder, eller anslut direkt till REST API:er, HTTP-nedladdningar och IMAP-e-post.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF &amp; OCR</span><h3>Snabb Excel-områdes-I/O, PDF-rendering &amp; offline-OCR</h3><p>Läs och skriv hela Excel-områden på millisekunder även utan Excel installerat, kör VBA-makron, rendera PDF-sidor, färga om yttre bildbakgrunder (border_fill) och kör offline-OCR i Windows.</p></div><div class="feature-card"><span class="feature-tag">Graflayout</span><h3>Smart topologisk layout &amp; vinkeldragna pilar</h3><p>Automatisk hierarkisk 2D-formatering placerar förgreningar och loopar prydligt på ett 25px-rutnät, med pilvägar som rundar hinder och icke-överlappande TRUE/FALSE-etiketter.</p></div><div class="feature-card"><span class="feature-tag">Meddelanden &amp; RPA</span><h3>Discord, Slack, Teams, e-post &amp; skrivbords-RPA</h3><p>Leverera rapporter och filbilagor till Discord Webhooks, Teams, Slack, LINE, SMTP-e-post och TTS-röst, eller automatisera Windows-program via styrning av mus, tangentbord, fönster och processer med reservläge vid låst skärm.</p></div><div class="feature-card"><span class="feature-tag">Inbyggd UX</span><h3>Ergonomi i dialogstil &amp; 97 språk</h3><p>Konstruerad med rapp respons i Win32 &amp; Direct2D: Ctrl+I för snabbinfogning av noder, etikettklick och Tab/Shift+Tab-navigering i egenskaper, brytpunkter, Git-vänliga .lpf-filer i JSON och 97 gränssnittsspråk.</p></div><div class="feature-card"><span class="feature-tag">Fristående .exe</span><h3>Fristående .exe- &amp; portabel ZIP-paketbyggare</h3><p>Exportera valfritt arbetsflöde med Ctrl+Shift+B som en enda .exe-fil eller portabel .zip som körs på Windows-datorer utan LogicPad eller Python installerat – med inmatningsformulär, CLI, egen .png/.ico-ikon, UAC, .pfx-signering och DPAPI-skydd.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Versionshistorik</h2>
+      <p id="hist-p">Kontinuerlig utveckling med fokus på långsiktig driftsäkerhet, tydlig visuell struktur och fristående Windows-automatisering.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 standardnoder, N-D-arrayer &amp; fristående körmiljö</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Modernt &#x27;Bento Glass&#x27;-gränssnitt, 15 dagars kostnadsfri provperiod &amp; betyg i appen, ↑/↓-radnavigering i flerradsfält samt stöd för 86 språk i Microsoft Store.</li><li>v1.0.115.0: Konstant O(1)-minnesanvändning i långa loopar &amp; 27-punkters resursoptimering — Konstant O(1)-minne med 1-klicks Ångra/Gör om: Omarbetad minneshantering frigör mellanliggande data och bilder (OpenCV/Bitmap), arrayer och underflöden direkt utan RAM-ökning med bibehållen trådsäker UI-rendering. Komplett resursstädning för Excel COM, Python, ActiveScript, Schannel TLS-buffertar, WinHTTP och temporära filer. Förbättrad stabilitet för Direct2D, WebView2, dockningspaneler, RPA-inspelning och urklipp.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Migrering till X API v2 OAuth 2.0 (1-klicks PKCE och DPAPI-tokenrotation), ren C++ SMTP/IMAP-e-post samt uppdaterade Teams-, Slack-, LINE- och Discord-noder utan Python/zlib (40 MB+ mindre fristående .exe-filer), RPA-inspelning av Win+R och full översättning på 97 språk.</li><li>v0.0.0.112: Förnyad högupplöst Direct2D-utskriftsmotor (åtgärd för tomma sidor, automatisk sidpassning, skarpt papperstryck i mörkt läge och Ctrl+P) — Åtgärdad utskrift av tomma sidor och ny 600-DPI bandutskriftsmotor: löste felet där noder, pilar och anteckningar ritades till skärmmålet i stället för skrivaren, med mjukvarubaserad Direct2D-rastrering och StretchDIBits för laser-, bläckstråle-, PDF- och 2400x600 DPI-skrivare. Automatisk anpassning till sidan och skarpt svart bläck även i mörkt läge: beräknar exakta gränser för alla noder, kommentarer, Bézier-pilar och TRUE/FALSE-etiketter inklusive negativa koordinater och skriver alltid ut på vitt papper utan rutnät eller markeringshandtag. Kortkommando Ctrl+P och utskrift av markering: lade till kortkommandot Ctrl+P, stöd för Markering i Windows utskriftsdialog samt filnamn i utskriftsjobbets titel.</li><li>v0.0.0.111: Direkt inmatning av tal och text i villkorsnoden (If), 100 % spegelsymmetrisk pilruttning utan överlapp samt 1 058 exempel + 60s video — Direkta literalvärden i Villkor (If): skriv tal (10, -3.5, bråk som 1/3), strängar, tom-jämförelser, booleska värden, datum och färgkoder direkt i Värde 1 och Värde 2 utan temporära variabler, parallellt med variabelväljaren för alla typer och arr[i]-indexering med 100 % identisk utvärdering i IDE och fristående .exe. 100 % vänster-höger-symmetrisk pilruttning utan att korsa noder: enhetliga förgreningar (sida-&gt;topp), sammanfogningar (botten-&gt;sida), yttre loopreturer, 45°-gränser och Bézier-hinderundvikning med kollisionsfria TRUE/FALSE-etiketter. 1 058 praktiska LPF v2-exempel, 240 FAQ- och ordlistepunkter samt en 60-sekunders Full-HD-genomgångsvideo på alla 97 språk.</li><li>v0.0.0.110: LPF v2-format för AI och Git, snake_case-standardisering av alla 221 noder, dubbelriktad kopiering med Excel och alternativ på 97 språk — Filformatet LPF v2 och enhetliga snake_case-namn på alla 221 noder: deterministisk sortering, enradiga Git-diffar, fasta engelska parameternycklar, hemliga variabler via Windows Autentiseringshanteraren samt automatisk migrering när befintliga .lpf-filer öppnas. Dubbelriktad kopiera och klistra in mellan variabelmatrisen och Excel: områdesmarkering och Ctrl+C / Ctrl+V mellan 1D/2D-rutnätet och Excel med automatisk utökning av rader och kolumner, ångra med Ctrl+Z, flerradsceller, bevarande av inledande nollor och förbättrade 2D CSV/Excel-noder. Listrutealternativ på 97 språk, robust .exe-export mellan fönster och RPA-dragkorrigering: alla 77 alternativ i 12 noder visas på 97 språk, inklistring mellan LogicPad-fönster paketerar variabler och underflöden i fristående .exe, och RPA-musdrag sparar rena sifferkoordinater.</li><li>v0.0.0.109: Uppspelningshastighet i 6 steg för arbetsflöden, maxhastighetsmotor utan väntetid (0 ms) och hastighetsval för fristående .exe — Hastighetsväljare i verktygsfältet (6 nivåer och byte under körning): direkt till höger om Kör kan du nu välja Max (0 ms), 4x (25 ms), 2x (50 ms), 1x Normal (100 ms), 0.5x (250 ms) och 0.2x (500 ms) med omedelbar verkan och automatisk lagring. Äkta noll-väntetidsmotor (0 ms) vid maxhastighet: Max-läget tar bort alla stegpauser mellan noder och synkrona UI-omritningsstopp per nod för maximal loopprestanda, medan uttryckliga Timer- och Vänta-noder bevaras. Uppspelningshastighet i guiden för fristående .exe och ökad stabilitet: .exe-guiden (Ctrl+Shift+B) ärver IDE-hastigheten, sparar den i det krypterade Micro-VM-manifestet med CLI-flaggorna --speed= / --delay-ms= och rensar tillfälliga arbetsytereferenser säkert vid Nytt/Öppna.</li><li>v0.0.0.108: Full dockning för inbyggd webbläsare, snabbare Direct2D-rendering och sammanhållen design — Full dockning och flikstapling för den inbyggda webbläsaren (WebView2): stöder nu delad dockning i 4 riktningar, sömlös sammanslagning i flikar utan dubbla rubrikrader samt frigöring till flytande fönster och återdockning bredvid Egenskaper, Variabler, Utdata och AI-chatt. Accelererad Direct2D-renderingsmotor: tog bort pensel- och textformatallokeringar per bildruta, delade Direct2D- och DirectWrite-fabriker i hela appen och samlade variabeldialogens samtliga 20 kontroller på ett gemensamt rendermål för cirka 2x snabbare öppning. Blå ikongradient i AI-chatt, centrerade inställningar och synkroniserade bockar i Visa-menyn: vänteanimationen i AI-chatten använder segelbåtsikonens blå färgskala, inställningsdialogen centreras inom skärmens arbetsyta och bockarna i Visa-menyn hålls synkroniserade.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Avancerad automatisering &amp; molntjänstintegration</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Lade till Excel COM-automatiseringsnoder för skapande av arbetsböcker, läsning/skrivning av celler, makrokörning och bildinfogning.</li><li>Introducerade REST API-kommunikation och moln-AI-noder (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Utökade aviseringar via e-post, Microsoft Teams, Slack och LINE, strukturerade JSON-arbetsflöden samt undantagshantering.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Offentlig förhandsversion &amp; inbyggd kärnarkitektur</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Lade till stöd för hög DPI per bildskärm, flexibla dockningspaneler, WebView2-webbläsarautomatisering och skriptstöd för flera språk.</li><li>Byggde Direct2D-nodarbetsytan, rutnätsfästning, motorn för exakta rationella tal samt oförstörande historik för Ångra/Gör om.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Kom igång med LogicPad</h2>
+    <p id="dl-p">Officiellt tillgänglig på Microsoft Store för Windows 10 och Windows 11 (x64) med automatiska uppdateringar. Utforska Kom igång-guiden och de körbara exemplen för att börja.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Öppna i Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Läs Kom igång &amp; hela guiden</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15 dagars kostnadsfri provperiod med alla funktioner i Microsoft Store</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="sv" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Med ensamrätt.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Hem</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Kom igång &amp; guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1 058 Recept</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Lösningar</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Versionsinformation</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Integritetspolicy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

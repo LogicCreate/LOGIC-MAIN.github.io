@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batch Email Regex Extractor Tool (.exe Ready): Self-Healing Local Error Recovery (catch_error) — Windows Automation Recipe #1024 | LogicPad</title>
+  <meta name="description" content="[15. Subflows, Recovery &amp; .exe] Automate Batch Email Regex Extractor Tool (.exe Ready) using the Self-Healing Local Error Recovery (catch_error) pattern in LogicPad (#1024, 7 nodes: Logical Operation, individual exception, Run Sub-Workflow, Assign to variable, Output). Downloadable .lpf workflow, pa">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/1024-tool-email-extract-exe-error-self-heal.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/1024-tool-email-extract-exe-error-self-heal.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/1024-tool-email-extract-exe-error-self-heal.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/1024-tool-email-extract-exe-error-self-heal.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Batch Email Regex Extractor Tool (.exe Ready): Self-Healing Local Error Recovery (catch_error) — Windows Automation Recipe #1024 | LogicPad">
+  <meta property="og:description" content="[15. Subflows, Recovery &amp; .exe] Automate Batch Email Regex Extractor Tool (.exe Ready) using the Self-Healing Local Error Recovery (catch_error) pattern in LogicPad (#1024, 7 nodes: Logical Operation, individual exception, Run Sub-Workflow, Assign to variable, Output). Downloadable .lpf workflow, pa">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/1024-tool-email-extract-exe-error-self-heal.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch Email Regex Extractor Tool (.exe Ready): Self-Healing Local Error Recovery (catch_error) — Windows Automation Recipe #1024 | LogicPad">
+  <meta name="twitter:description" content="[15. Subflows, Recovery &amp; .exe] Automate Batch Email Regex Extractor Tool (.exe Ready) using the Self-Healing Local Error Recovery (catch_error) pattern in LogicPad (#1024, 7 nodes: Logical Operation, individual exception, Run Sub-Workflow, Assign to variable, Output). Downloadable .lpf workflow, pa">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/1024-tool-email-extract-exe-error-self-heal.html", "en": "../recipes/1024-tool-email-extract-exe-error-self-heal.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Batch Email Regex Extractor Tool (.exe Ready) — Self-Healing Local Error Recovery (catch_error)","description":"Attaches a local catch_error exception edge to the primary external operation so transient file locks or network timeouts automatically route to a safe fallback value instead of halting.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Logical Operation (logic_op)","text":"Performs boolean logic (AND, OR, NOT, XOR, NAND, NOR) and stores the result."},{"@type":"HowToStep","position":3,"name":"individual exception (catch_error)","text":"Executed when an exception occurs at the specified node. Local self-healing handler triggered automatically if the monitored node encounters a runtime error."},{"@type":"HowToStep","position":4,"name":"Run Sub-Workflow (run_workflow)","text":"Calls and executes another LogicPad workflow (.lpf) file as a subroutine."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"15. Subflows, Recovery & .exe","item":"https://logicpad.org/recipes/category-15-subflows-recovery-standalone-exe.html"},{"@type":"ListItem","position":4,"name":"#1024 Batch Email Regex Extractor Tool (.exe Ready)","item":"https://logicpad.org/recipes/1024-tool-email-extract-exe-error-self-heal.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-15-subflows-recovery-standalone-exe.html">15. Subflows, Recovery &amp; .exe</a> <span>/</span>
+    <span class="ltr-token">#1024</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#1024</span>
+        <a class="smp-cat-badge" href="category-15-subflows-recovery-standalone-exe.html" style="text-decoration:none;">15. Subflows, Recovery &amp; .exe</a>
+        <span class="smp-lvl-badge smp-lvl-3">Advanced</span>
+        <span class="smp-nodecnt-badge">7 nodes</span>
+        <span class="smp-file-code ltr-token">1024_tool_email_extract_exe_error_self_heal.lpf</span>
+      </div>
+      <h1>Batch Email Regex Extractor Tool (.exe Ready) — Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</h1>
+      <p class="recipe-lead"><strong>15. Subflows, Recovery &amp; .exe · Batch Email Regex Extractor Tool (.exe Ready)</strong> — 70 architecture recipes for modular subflows, error self-healing, confirmation gates, and Ctrl+Shift+B standalone .exe tools.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">Attaches a local <code class="ltr-token">catch_error</code> exception edge to the primary external operation so transient file locks or network timeouts automatically route to a safe fallback value instead of halting.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/1024_tool_email_extract_exe_error_self_heal.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Logical Operation</div><div class="bf-node-param ltr-token">and · $in_unique_only · True</div></div><span class="bf-node-type">logic_op</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-error"><div class="bf-node-main"><div class="bf-node-title">3. individual exception</div></div><span class="bf-node-type">catch_error</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. Run Sub-Workflow</div><div class="bf-node-param ltr-token">06_regex_email_extractor.lpf · True</div></div><span class="bf-node-type">run_workflow</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. Assign to variable</div><div class="bf-node-param ltr-token">$out_summary · [TOOL_REGEX] Fallback recovery appli...</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. Output</div><div class="bf-node-param ltr-token">$out_summary · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Logical Operation</strong><span class="type-pill">logic_op</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">Performs boolean logic (AND, OR, NOT, XOR, NAND, NOR) and stores the result.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Action Mode (and/or/not/xor/nand...):</strong> <code class="ltr-token">and</code></span><span class="smp-param-kv"><strong>Value 1:</strong> <code class="ltr-token">$in_unique_only</code></span><span class="smp-param-kv"><strong>Value 2:</strong> <code class="ltr-token">True</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$in_unique_only</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>individual exception</strong><span class="type-pill">catch_error</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">Executed when an exception occurs at the specified node. Local self-healing handler triggered automatically if the monitored node encounters a runtime error.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>Run Sub-Workflow</strong><span class="type-pill">run_workflow</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Calls and executes another LogicPad workflow (.lpf) file as a subroutine.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input file path:</strong> <code class="ltr-token">06_regex_email_extractor.lpf</code></span><span class="smp-param-kv"><strong>Share Variables:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>Assign to variable</strong><span class="type-pill">assign</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>variable name:</strong> <code class="ltr-token">$out_summary</code></span><span class="smp-param-kv"><strong>value:</strong> <code class="ltr-token">[TOOL_REGEX] Fallback recovery appli...</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$out_summary</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_source_text</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>contact: info@logicpad.org</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$work_items</code></td><td><span class="type-pill">string[2]</span></td><td class="ltr-token"><code>[&quot;contact: info@logicpad.org&quot;, &quot;TOOL_REGEX&quot;]</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$in_limit_rows</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>50</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$out_summary</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$in_unique_only</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;Self-Healing Local Error Recovery (`catch_error`)&#x27; workflow for &#x27;Batch Email Regex Extractor Tool (.exe Ready)&#x27;.
+Recommended nodes: Logical Operation, individual exception, Run Sub-Workflow, Assign to variable, Output.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">In real unattended operations, temporary I/O hiccups happen. Extend the <code class="ltr-token">catch_error</code> lane with a <code class="ltr-token">wait_seconds</code> retry or chat alert to build rock-solid self-healing automation.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">tool_email_extract_exe_error_self_heal.exe --var:in_source_text=&quot;contact: info@logicpad.org&quot; --var:in_limit_rows=50 --var:in_unique_only=True</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Batch Email Regex Extractor Tool (.exe Ready)</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="1021-tool-email-extract-exe-standard-pipeline.html"><span class="rel-pat-id">#1021 · 7 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="1022-tool-email-extract-exe-threshold-branch.html"><span class="rel-pat-id">#1022 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="1023-tool-email-extract-exe-table-loop-scan.html"><span class="rel-pat-id">#1023 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link current" href="1024-tool-email-extract-exe-error-self-heal.html"><span class="rel-pat-id">#1024 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="1025-tool-email-extract-exe-stats-and-export.html"><span class="rel-pat-id">#1025 · 7 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="1026-tool-email-extract-exe-timestamped-audit.html"><span class="rel-pat-id">#1026 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="1027-tool-email-extract-exe-multi-rule-gate.html"><span class="rel-pat-id">#1027 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link" href="1028-tool-email-extract-exe-interactive-confirm.html"><span class="rel-pat-id">#1028 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="1029-tool-email-extract-exe-subflow-modular.html"><span class="rel-pat-id">#1029 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="1030-tool-email-extract-exe-standalone-exe-tool.html"><span class="rel-pat-id">#1030 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="1023-tool-email-extract-exe-table-loop-scan.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#1023 Batch Email Regex Extractor Tool (.exe Ready) — 2D Table / Array Batch Iteration Loop</span>
+      </a>
+      <a class="pn-card" href="1025-tool-email-extract-exe-stats-and-export.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#1025 Batch Email Regex Extractor Tool (.exe Ready) — Data Transformation &amp; Secondary Export</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

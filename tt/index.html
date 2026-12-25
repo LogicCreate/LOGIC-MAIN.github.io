@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="tt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows өчен визуаль программалаштыру һәм ЯИ нигезендә автоматлаштыру платформасы</title>
+  <meta name="description" content="LogicPad — Windows өчен туган визуаль программалаштыру һәм ЯИ ярдәмендә автоматлаштыру платформасы: 221 урнаштырылган төен, күп үлчәмле массивлар, болытлы һәм локаль LLM модельләре, Excel, WebView2, офлайн OCR, RPA һәм урнаштырылган Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows өчен визуаль программалаштыру һәм ЯИ нигезендә автоматлаштыру платформасы">
+  <meta property="og:description" content="LogicPad — Windows өчен туган визуаль программалаштыру һәм ЯИ ярдәмендә автоматлаштыру платформасы: 221 урнаштырылган төен, күп үлчәмле массивлар, болытлы һәм локаль LLM модельләре, Excel, WebView2, офлайн OCR, RPA һәм урнаштырылган Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/tt/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="tt">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows өчен визуаль программалаштыру һәм ЯИ нигезендә автоматлаштыру платформасы">
+  <meta name="twitter:description" content="LogicPad — Windows өчен туган визуаль программалаштыру һәм ЯИ ярдәмендә автоматлаштыру платформасы: 221 урнаштырылган төен, күп үлчәмле массивлар, болытлы һәм локаль LLM модельләре, Excel, WebView2, офлайн OCR, RPA һәм урнаштырылган Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="tt";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"tt","url":"https://logicpad.org/tt/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad — Windows өчен туган визуаль программалаштыру һәм ЯИ ярдәмендә автоматлаштыру платформасы: 221 урнаштырылган төен, күп үлчәмле массивлар, болытлы һәм локаль LLM модельләре, Excel, WebView2, офлайн OCR, RPA һәм урнаштырылган Python 3.13 + Pillow.","featureList":["ЯИ-чат эш агымы төзүчесе һәм локаль LLM","15 категорияле тулы стандарт төеннәр китапханәсе","N-үлчәмле массивлар һәм Excel стилендәге таблица","Автоном Python (+ Pillow) һәм скриптлар","WebView2 браузеры, REST API һәм йөкләмәләр","Тиз Excel диапазоннары, PDF сурәтләү һәм офлайн OCR","Акыллы топологик тезү һәм почмаклы маршрутлар","Discord, Slack, Teams, Почта һәм өстәл RPA","Диалог стилендәге эргономика һәм 97 тел","Мөстәкыйль .exe һәм күчмә ZIP пакет җыючы"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"LogicPad-ны 2:37 секунд эчендә эштә күрегез","description":"Визуаль төеннәр эзләүдән, AI Chat генерациясеннән һәм 0 ms турыдан-туры башкарудан алып Excel стилендәге 2D массив челтәренә, үз-үзен торгыза торган RPA-га һәм бер файллы .exe экспортына кадәр чын адым-адым эш процессын төзүне татып карагыз.","thumbnailUrl":["https://logicpad.org/assets/video/poster_ru.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_ru.mp4?v=126","embedUrl":"https://logicpad.org/tt/#tour","inLanguage":"ru"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"tt"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 төен · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Күренеш</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Башлангыч кулланма</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Үрнәк .lpf йөкләмәләре (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Мөмкинлекләр</a>
+        <a href="#features" id="nav-features">Мөмкинлекләр</a>
+        <a href="#download" id="nav-download">Йөкләп алу</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Татарча</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">TT</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Ачыклык, ышанычлылык һәм тизлек өчен махсус эшләнгән Windows өчен визуаль программалаштыру һәм ЯИ нигезендә автоматлаштыру платформасы. 221 урнаштырылган стандарт төен, күп үлчәмле массивлар, болытлы һәм локаль LLM модельләре, Excel, WebView2, офлайн OCR, өстәл RPA кораллары һәм автоном Python 3.13 мохите ярдәмендә эш агымнарын җиңел төзегез.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store аша алу</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Башлангыч кулланманы һәм тулы белешмәлекне уку</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">2:37 секундлык продукт турын карау</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">ЯИ чаты, RPA яздыру һәм EXE экспортын кертеп барлык мөмкинлекләрне 15 көн бушлай сынагыз</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Урнаштырылган стандарт төен (15 категория)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Типлаштырылган массивлар һәм Excel стилендәге челтәр</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow белән бергә + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Интерфейс теле · Якты һәм караңгы режимнар</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 секундлык гамәли продукт туры</span>
+    <h2 id="vid-h2">LogicPad-ны 2:37 секунд эчендә эштә күрегез</h2>
+    <p id="vid-p">Визуаль төеннәр эзләүдән, AI Chat генерациясеннән һәм 0 ms турыдан-туры башкарудан алып Excel стилендәге 2D массив челтәренә, үз-үзен торгыза торган RPA-га һәм бер файллы .exe экспортына кадәр чын адым-адым эш процессын төзүне татып карагыз.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Визуаль төеннәр</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI ярдәмче</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms туры эшләтеп җибәрү</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D массив челтәре</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA яздыру</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe җыю</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="ru"
+        src="../assets/video/logicpad_promo_ru.mp4?v=126"
+        poster="../assets/video/poster_ru.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="ru" src="../assets/video/captions/captions_ru.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Тавыш КАБЫЗЫЛГАН</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Кабатлау</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Визуаль төеннәр</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Сул яктагы Node Browser-да &#x27;csv&#x27; эзләгез һәм стандарт төеннәрне челтәргә ташлагыз — Read CSV → If Branch → Write Excel Range чылбырын визуаль рәвештә тоташтырыгыз.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Якты һәм караңгы режимнарда чиста эш мәйданы</h2>
+    <p id="sc-p">Югары төгәллекле High-DPI Direct2D векторлы сурәтләү катлаулы төен схемаларын, массив таблицаларын һәм ЯИ аңлатмаларын сез сайлаган телдә үтә ачык күрсәтә.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. ЯИ блок-схема төзүчесе</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel стилендәге 2D массив челтәре</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Болытлы ЯИ һәм локаль LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Веб, Excel һәм Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Визуаль медиа мөхәррирләре</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/tt_1.webp?v=126" alt="LogicPad | Windows өчен визуаль программалаштыру һәм ЯИ нигезендә автоматлаштыру платформасы">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Караңгы режим — Табигый телдәге ЯИ-чат аша тармаклар һәм цикллар булган күп адымлы эш агымнарын автоматик рәвештә төзегез һәм аңлатыгыз.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1 050 гамәли офис һәм бизнес автоматлаштыру каталогы (15 төркем × 70 рецепт)</span>
+      <h2>1 058 гамәли эш агымы үрнәге (8 төп дәрес + 15 бизнес өлкәсендә 1 050 реаль сценарий)</h2>
+      <p>15 эшлекле юнәлештә эшләтеп җибәрергә әзер 1 050 эш агымын өйрәнегез — Excel хисаплары, 2D CSV таблицалары, файл/ZIP/PDF идарәсе, Regex текст чистарту, веб-браузерны автоматлаштыру, REST API, Slack/Teams/Discord/эл. почта белдерүләре, генератив ЯИ һәм локаль LLM модельләре, эш өстәле RPA һәм мөстәкыйль .exe кораллары — шулай ук 8 төп дәрес. Бизнес максатын, һәр төеннең адымлап аңлатмасын, үзгәрүчәннәр таблицасын һәм көйләү киңәшләрен күрү өчен «Тулы кулланманы ачу» төймәсенә басыгыз һәм .lpf файлын бер чиртүдә йөкләп алыгыз.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel һәм электрон таблицалар</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Айлык сату йомгаклары, түләнмәгән счетлар, складтагы минималь калдык, бюджет тайпылышы һәм VBA макрослары өчен 70 рецепт.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV һәм 2D таблица аналитикасы</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">POS касса рейтингы, кабатланган клиентларны бетерү, UTF-8/Shift-JIS кодлау, банк өземтәсен чагыштыру һәм 2D массивларның 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Файллар, ZIP һәм PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Көндәлек ZIP резерв күчермәсе, китерүләрне тикшерү, PDF счетлар аудиты, логлар әйләнеше һәм килешүләр архивы өчен 70 рецепт.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Текст чистарту һәм Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Эл. почта һәм телефоннарны күпләп алу, нульләр өстәү, шәхси мәгълүматны яшерү, URL җыю һәм хата журналларын тикшерүнең 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Браузерны автоматлаштыру</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Порталлардан KPI җыю, бәяләрне күзәтү, валюта курсы, XPath көтү, JS DOM сораулары һәм скриншотлар өчен 70 WebView2 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API һәм JSON болыты</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">REST аша калдык сорау, Webhook POST җибәрү, эчке JSON эшкәртү һәм HTTP аша файл йөкләүнең 70 интеграция рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Почта һәм чат белдерүләре</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Иртәнге KPI йомгагын, SLA сигналын һәм төнге пакет хисабын Slack, Teams, Discord, LINE һәм SMTP аша җибәрүче 70 рецепт.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Генератив ЯИ һәм локаль LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Киңәшмә беркетмәсен кыскарту, фикер тонын анализлау, DeepL тәрҗемәсе, локаль Ollama аша NDA тикшерү һәм SQL күзәтүенең 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Эш өстәле RPA һәм UI идарәсе</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ERP системасына заказ кертү, UI элементын көтү, кайнар төймәләр, тычкан белән өстерәү һәм экран OCR өчен 70 Windows RPA рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Рәсемнәр, QR код һәм OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Товар фотосын үлчәмләү, су тамгасы, инвентарь QR кодын ясау/уку һәм сканерланган чекларны офлайн OCR укуның 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Даталар, сроклар һәм расписание</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Түләү вакытын +30 көнгә исәпләү, килешүне озайту искәртмәсе, смена вакыты, вакыт штампы һәм 09:00 сәгатьтә эшләтүнең 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Финанс, салым һәм төгәл исәп</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Төгәл вакланмаларда хатасыз НДС исәпләү, тулай маржа, катлаулы процент, ташлама чиге һәм зыянсызлык ноктасының 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. ИТ эксплуатация һәм иминлек</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">SHA-256/512 бөтенлеген тикшерү, процессларны күзәтү, мохит үзгәрүчәннәре, алмашу буферы һәм TTS тавышлы хәбәрнең 70 рецепты.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell һәм C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Урнаштырылган Python 3.13 (Pillow белән), PowerShell, C#, VB.NET, JS һәм CLI коралларын берләштергән 70 күптелле сценарий.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Ярдәмче агымнар, торгызу, .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">Модульле ярдәмче агымнар, хатаны үз-үзен торгызу, раслау тәрәзәсе һәм Ctrl+Shift+B аша .exe җыю өчен 70 архитектура рецепты.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Үрнәк .lpf йөкләмәләре (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Мөмкинлекләр →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Рәсми документация · 8 кисәк · 20 бүлек · 221 төен энциклопедиясе</span>
+      <h2 id="gp-h2">Башлангыч кулланма һәм тулы белешмәлек белән адымлап өйрәнегез</h2>
+      <p id="gp-p">3 минутлык беренче эш агымыннан башлап шартлы тармаклар, цикллар, 2D массивлар, ЯИ сорауларын төзү, Excel, WebView2, офлайн OCR, өстәл RPA буенча ачык визуаль кулланмаларга һәм барлык 221 төеннең интерактив белешмәсенә кадәр.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1-нче адым: Тиз старт</span><h3>3 минут эчендә беренче эш агымыгыз</h3><p>LogicPad программасын урнаштырыгыз, Start → Output → End төеннәрен тоташтырыгыз, эшләтү өчен F5 басыгыз һәм эш мәйданының 6 төп панелен үзләштерегез.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2-нче адым: Төп логика</span><h3>Үзгәрүчәннәр, If тармаклары, цикллар һәм массивлар</h3><p>Хатасыз рациональ математиканы, пөхтә 2D If схемаларын, циклның кире ук алтын кагыйдәләрен һәм 2D таблица статистикасын визуаль рәвештә аңлагыз.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3-нче адым: Чын автоматлаштыру</span><h3>ЯИ ярдәмчесе, Excel, Веб, OCR һәм RPA</h3><p>Табигый телдәге ЯИ, CSV/JSON/PDF, мизгел эчендә эшләүче OpenXML Excel диапазоннары, чик буйлап буяу (border_fill), офлайн OCR һәм RPA белән гамәли процесслар төзегез.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4-нче адым: Энциклопедия</span><h3>Барлык 221 төен, шпаргалкалар һәм FAQ</h3><p>Барлык 15 категориядәге һәр төенне һәм параметрны эзләгез, шулай ук Regex/XPath/төймәләр шпаргалкаларын, эшләтеп була торган .lpf үрнәкләрен һәм еш бирелә торган сорауларны кулланыгыз.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Башлангыч кулланманы һәм тулы белешмәлекне ачу →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Төп мөмкинлекләр</h2>
+    <p id="ft-p">Уку җиңеллеге һәм хезмәт күрсәтү уңайлылыгы өчен визуаль стандарт төеннәргә өстенлек бирегез, ә махсус алгоритмнар кирәк булганда урнаштырылган скриптларга күчегез.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>ЯИ-чат эш агымы төзүчесе һәм локаль LLM</h3><p>Табигый телдән блок-схемалар төзегез, аңлатыгыз һәм идарә итегез. OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity һәм локаль серверларны (Ollama, LM Studio, vLLM) хуплый.</p></div><div class="feature-card"><span class="feature-tag">221 төен</span><h3>15 категорияле тулы стандарт төеннәр китапханәсе</h3><p>Шартлар, цикллар, искәрмәләр, математика, регуляр гыйбарәләр, массив статистикасы, CSV, JSON, ZIP, PDF, Excel диапазоннары, офлайн OCR, TTS һәм өстәл RPA өчен 221 урнаштырылган төен ярдәмендә код язмыйча тулы эш агымнары башкарыгыз.</p></div><div class="feature-card"><span class="feature-tag">Мәгълүмат һәм массивлар</span><h3>N-үлчәмле массивлар һәм Excel стилендәге таблица</h3><p>Электрон таблицада үзгәртү, TSV кую, matrix[r, c] индексациясе, бер төендә статистика исәпләү, кабатлануларны бетерү һәм кисемтәләр алу белән барлык мәгълүмат типлары өчен 1D исемлекләр, 2D таблицалар һәм N-D массивлар төзегез.</p></div><div class="feature-card"><span class="feature-tag">Урнаштырылган Python 3.13</span><h3>Автоном Python (+ Pillow) һәм скриптлар</h3><p>Барлык 20 стандарт C-киңәйтмәсе һәм Pillow (PIL) алдан урнаштырылган Python 3.13 мохитен, шулай ук C#, VB.NET, PowerShell, JavaScript, VBScript һәм Batch төеннәрен үз эченә ала.</p></div><div class="feature-card"><span class="feature-tag">Веб һәм API</span><h3>WebView2 браузеры, REST API һәм йөкләмәләр</h3><p>Урнаштырылган WebView2 XPath көтүләре, чиртүләр, форма тутыру, JavaScript башкару һәм скриншотлар ярдәмендә заманча веб-кушымталарны автоматлаштырыгыз яки турыдан-туры REST API, HTTP йөкләмәләре һәм IMAP почтасына тоташыгыз.</p></div><div class="feature-card"><span class="feature-tag">Офис, PDF һәм OCR</span><h3>Тиз Excel диапазоннары, PDF сурәтләү һәм офлайн OCR</h3><p>Excel урнаштырылмаган булса да, тулы Excel диапазоннарын миллисекундлар эчендә укыгыз һәм языгыз, VBA макросларын эшләтегез, PDF битләрен рәсемгә әйләндерегез, рәсемнең тышкы фонын үзгәртегез (border_fill) һәм офлайн Windows OCR кулланыгыз.</p></div><div class="feature-card"><span class="feature-tag">Граф макеты</span><h3>Акыллы топологик тезү һәм почмаклы маршрутлар</h3><p>Автоматик 2D иерархик форматлау тармакларны һәм циклларны 25px челтәренә пөхтә итеп урнаштыра, киртәләрне урап узучы уклар һәм бер-берсен капламый торган TRUE/FALSE тамгалары ясый.</p></div><div class="feature-card"><span class="feature-tag">Хәбәрләр һәм RPA</span><h3>Discord, Slack, Teams, Почта һәм өстәл RPA</h3><p>Хисапларны һәм беркетелгән файлларны Discord Webhooks, Teams, Slack, LINE, SMTP почтасы һәм TTS тавышы аша җибәрегез яки экран бикләнгән очракта да эшләүче тычкан, клавиатура, тәрәзә һәм процесслар белән идарә итү аша Windows кушымталарын автоматлаштырыгыз.</p></div><div class="feature-card"><span class="feature-tag">Туган UX</span><h3>Диалог стилендәге эргономика һәм 97 тел</h3><p>Win32 һәм Direct2D җитезлеге белән эшләнгән: Ctrl+I белән төенне тиз өстәү, тамгага чиртү һәм Tab/Shift+Tab белән үзлекләр буйлап күчү, тукталыш нокталары, Git өчен җайлы .lpf JSON файллары һәм 97 интерфейс теле.</p></div><div class="feature-card"><span class="feature-tag">Мөстәкыйль .exe</span><h3>Мөстәкыйль .exe һәм күчмә ZIP пакет җыючы</h3><p>Теләсә нинди эш агымын Ctrl+Shift+B ярдәмендә LogicPad яки Python урнаштырылмаган Windows компьютерларында турыдан-туры эшли торган бер .exe файлы яисә күчмә .zip буларак экспортлагыз – кертү формасы, CLI, .png/.ico тамгачыгы, UAC, .pfx имзасы һәм DPAPI саклавы белән.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Чыгарылышлар тарихы</h2>
+      <p id="hist-p">Озак вакытлы ышанычлылыкка, чиста визуаль структурага һәм автоном Windows автоматлаштыруына юнәлтелгән өзлексез инженерлык үсеше.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 стандарт төен, N-D массивлар һәм автоном башкару мохите</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: ЯИ чаты, RPA яздыру һәм EXE экспортын кертеп барлык мөмкинлекләрне 15 көн бушлай сынагыз</li><li>v1.0.115.0: Озын циклларда даими O(1) хәтер куллану һәм 27 юнәлештә ресурсларны оптимальләштерү — 1 чиртү белән Баш тарту һәм даими O(1) хәтер: яңартылган хәтер белән идарә итү меңләгән циклда, OpenCV/Bitmap сурәт эшкәртүдә, массивларда арадаш мәгълүматны шунда ук бушатып, RAM артуын булдырмый. Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP һәм вакытлы файллар ресурсларын тулысынча чистарту. Direct2D, WebView2, тоташучы панельләр, RPA яздыру һәм алмашу буферы тотрыклылыгы арттырылды.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: X API v2 OAuth 2.0 күчеше (1 чиртү белән PKCE һәм DPAPI токен әйләнеше), Python/zlib бәйлелегеннән башка саф C++ SMTP/IMAP почтасы һәм яңартылган Teams, Slack, LINE, Discord төеннәре (мөстәкыйль .exe 40 МБ+ кечерәк), RPA Win+R яздыруы һәм 97 телдә тулы тәрҗемә.</li><li>v0.0.0.112: Яңартылган югары ачыклыклы Direct2D бастыру моторы (буш битләр хатасын төзәтү, биткә автоматик сыйдыру, караңгы режимда чиста басма һәм Ctrl+P) — Буш кәгазь чыгу хатасы төзәтелде һәм яңа 600-DPI тасмалы бастыру моторы: төеннәр, уклар һәм искәрмәләр принтер урынына экранга ясалу сәбәпле чыккан хата программалы Direct2D һәм StretchDIBits ярдәмендә лазер, каралы, PDF һәм 2400x600 DPI принтерлар өчен бетерелде. Биткә автоматик туры китерү һәм караңгы режимда да ак кәгазьдә ачык кара басма: тискәре координаталарны кертеп барлык төеннәр, аңлатмалар, Безье уклары һәм TRUE/FALSE тамгалары чикләрен исәпләп, челтәрсез һәм сайлау тоткаларысыз уртага бастыра. Ctrl+P кыска юлы һәм сайланган өлешне бастыру: глобаль Ctrl+P төймәләре, Windows бастыру тәрәзәсендә сайланган объектларны гына бастыру һәм бирем исемендә файл атамасы өстәлде.</li><li>v0.0.0.111: Шарт тармагында (If) саннар һәм текстны турыдан-туры кертү, 100% сул-уң симметрияле ук юнәлтүе һәм 1 058 үрнәк + 60 сек видео — Шарт (If) төенендә туры мәгънәләр кертү: вакытлы үзгәрүчәннәрсез Кыйммәт 1 һәм Кыйммәт 2 кырларына саннарны (10, -3.5, 1/3 вакланмасы), юлларны, буш чагыштыруны, логик кыйммәтләрне, даталарны һәм төс кодларын турыдан-туры языгыз; барлык типтагы үзгәрүчән сайлагычы һәм arr[i] белән бергә IDE һәм мөстәкыйль .exe эчендә 100% бердәй исәпләнә. 100% сул-уң көзгедәй симметрияле һәм төеннәрне кисеп үтми торган ук маршрутизациясе: аскы сул/уң тармаклану (ян-&gt;өс), кушылу (ас-&gt;ян), тышкы цикл кайтуы, 45° чикләр һәм Безье киртәләрне әйләнеп узуы белән чиста TRUE/FALSE тамгалары. 97 телдә 1 058 гамәли LPF v2 үрнәге, 240 ЕБС һәм сүзлек маддәсе һәм 60 секундлык Full-HD аңлатма видеосы өстәлде.</li><li>v0.0.0.110: ЯИ һәм Git өчен LPF v2 форматы, барлык 221 төенне snake_case стандартына китерү, Excel белән ике яклы күчерү һәм 97 телдә сайлаулар — LPF v2 файл форматы һәм 221 төен өчен бердәм snake_case исемнәре: детерминистик тәртипләү, бер юллык Git аермалары, даими инглиз параметр ачкычлары, Windows исәп язмалары идарәчесе аша яшерен үзгәрүчәннәр һәм иске .lpf файлларны ачканда автоматик күчерү. Үзгәрүчән массивлар челтәре белән Excel арасында ике яклы күчерү һәм кую: 1D/2D челтәрдә диапазон сайлау һәм Ctrl+C / Ctrl+V аша Excel белән алмашу, юллар һәм баганаларны автоматик киңәйтү, Ctrl+Z кире кайтару, күп юллы күзәнәкләр, башлангыч нульләрне саклау һәм яхшыртылган 2D CSV/Excel төеннәре. Ачылмалы исемлекләрне 97 телгә тәрҗемә итү, тәрәзәләр арасында ышанычлы .exe экспорты һәм RPA өстерәвен төзәтү: 12 төендәге 77 вариант 97 телдә күрсәтелә, LogicPad тәрәзәләре арасында кую үзгәрүчәннәрне һәм эчке агымнарны мөстәкыйль .exe файлына туплый, ә RPA өстерәве чиста санлы координаталарны саклый.</li><li>v0.0.0.109: Эш агымын уйнату тизлегенең 6 баскычы, көтүсез (0 ms) иң югары тизлек моторы һәм мөстәкыйль .exe тизлек көйләве — Кораллар панелендә уйнату тизлеген сайлагыч (6 режим һәм эш вакытында күчерү): Эшләтү төймәсе янына Иң югары (0 ms), 4x (25 ms), 2x (50 ms), 1x Гадәти (100 ms), 0.5x (250 ms) һәм 0.2x (500 ms) сайлагычы өстәлде, ул эш вакытында да шунда ук кулланыла һәм автоматик саклана. Чын нуль көтүле (0 ms) иң югары тизлек моторы: Иң югары режимы төеннәр арасындагы барлык тоткарлыкларны һәм һәр төеннән соң интерфейсны яңадан ясау көтүен тулысынча бетереп, Таймер һәм Көтү төеннәрен саклап циклларны иң зур тизлектә башкара. Мөстәкыйль .exe уйнату тизлеге һәм тотрыклылыкны арттыру: .exe остасына (Ctrl+Shift+B) IDE тизлеген мирас итеп алучы, шифрланган VM манифестына саклаучы һәм --speed= / --delay-ms= CLI параметрларын хуплаучы тизлек сайлау өстәлде, Яңа/Ачу вакытында киндер сылтамалары куркынычсыз чистартыла.</li><li>v0.0.0.108: Урнаштырылган браузерны тулысынча беркетү, Direct2D тизләнеше һәм бердәм интерфейс — Урнаштырылган браузер тәрәзәсен (WebView2) тулысынча беркетү һәм вкладкаларга берләштерү: Үзлекләр, Үзгәрүчәннәр, Чыгару һәм ЯИ чаты белән беррәттән 4 юнәлештә бүлеп беркетү, икеләтә башлыксыз вкладкаларга кушу, йөзмә тәрәзә итеп аеру һәм кире беркетү мөмкинлеге өстәлде. Direct2D сурәтләү моторын тизләтү: һәр кадрда пумала һәм текст форматы ясау бетерелде, Direct2D белән DirectWrite фабрикалары кушымта күләмендә уртаклаштырылды һәм үзгәрүчәннәр тәрәзәсендәге барлык 20 идарә элементы бер рендер максатына берләштерелеп, ачылу тизлеге якынча 2 тапкыр артты. Кушымта тамгасының зәңгәр градиентлы чат анимациясе, үзәкләштерелгән көйләүләр һәм Күренеш менюсы билгеләре: көтү анимациясе җилкәнле көймә тамгасының зәңгәр төсләрен куллана, Көйләүләр тәрәзәсе экран читеннән чыкмыйча үзәктә ачыла һәм Күренеш менюсы тамгалары төгәл синхронлаша.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Киңәйтелгән автоматлаштыру һәм болыт хезмәтләре интеграциясе</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Китаплар булдыру, күзәнәкләрне уку/язу, макрослар эшләтү һәм рәсемнәр өстәү өчен Excel COM автоматлаштыру төеннәре өстәлде.</li><li>REST API элемтәсе һәм болытлы ЯИ төеннәре (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL) кертелде.</li><li>Электрон почта, Microsoft Teams, Slack, LINE белдерүләре, структуралаштырылган JSON эш агымнары һәм искәрмәләрне юнәлтү киңәйтелде.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Ачык алдан карау һәм төп туган архитектура</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Һәр монитор өчен аерым High-DPI ярдәме, сыгылмалы беркетелмә панельләр, WebView2 браузерын автоматлаштыру һәм күптелле скриптлар өстәлде.</li><li>Direct2D төен киндере, челтәргә тартылу, төгәл рациональ саннар механизмы һәм җимерелми торган Баш тарту/Кабатлау (Undo/Redo) тарихы төзелде.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad белән эшне башлагыз</h2>
+    <p id="dl-p">Автоматик яңартулар белән Windows 10 һәм Windows 11 (x64) өчен рәсми рәвештә Microsoft Store кибетендә тәкъдим ителә. Башлау өчен Башлангыч кулланма һәм эшләтеп була торган үрнәкләр белән танышыгыз.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store кибетендә ачу</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Башлангыч кулланманы һәм тулы белешмәлекне уку</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">ЯИ чаты, RPA яздыру һәм EXE экспортын кертеп барлык мөмкинлекләрне 15 көн бушлай сынагыз</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="tt" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Барлык хокуклар сакланган.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Баш бит</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Башлангыч кулланма</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Үрнәк .lpf йөкләмәләре (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Мөмкинлекләр</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Чыгарылыш искәрмәләре</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Хосусыйлык сәясәте</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Кире элемтә</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

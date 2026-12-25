@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="be">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows</title>
+  <meta name="description" content="LogicPad — натыўная платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows: 221 убудаваных вузлоў, шматмерныя масівы, воблачныя і лакальныя LLM, Excel, WebView2, афлайн-OCR, RPA і ўбудаваны Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows">
+  <meta property="og:description" content="LogicPad — натыўная платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows: 221 убудаваных вузлоў, шматмерныя масівы, воблачныя і лакальныя LLM, Excel, WebView2, афлайн-OCR, RPA і ўбудаваны Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/be/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="be">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows">
+  <meta name="twitter:description" content="LogicPad — натыўная платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows: 221 убудаваных вузлоў, шматмерныя масівы, воблачныя і лакальныя LLM, Excel, WebView2, афлайн-OCR, RPA і ўбудаваны Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="be";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"be","url":"https://logicpad.org/be/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad — натыўная платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows: 221 убудаваных вузлоў, шматмерныя масівы, воблачныя і лакальныя LLM, Excel, WebView2, афлайн-OCR, RPA і ўбудаваны Python 3.13 + Pillow.","featureList":["ШІ-чат для стварэння сцэнарыяў і лакальныя LLM","Вычарпальная стандартная бібліятэка ў 15 катэгорыях","N-мерныя масівы і табліца ў стылі Excel","Аўтаномны Python (+ Pillow) і скрыпты","Браўзер WebView2, REST API і спампоўкі","Хуткія дыяпазоны Excel, рэндэрынг PDF і афлайн-OCR","Разумная тапалагічная аўтакампаноўка і маршрутызацыя стрэлак","Discord, Slack, Teams, пошта і настольны RPA","Дыялогавая эрганоміка і 97 моў","Генератар аўтаномных .exe і партатыўных ZIP-пакетаў"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Убачце LogicPad у дзеянні за 2:37 секунд","description":"Паспрабуйце пакрокавае стварэнне працоўных працэсаў — ад візуальнага пошуку вузлоў, генерацыі праз AI Chat і імгненнага выканання за 0 ms да двухмернай табліцы ў стылі Excel, самааднаўляльнай аўтаматызацыі RPA і экспарту ў адзін файл .exe.","thumbnailUrl":["https://logicpad.org/assets/video/poster_ru.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_ru.mp4?v=126","embedUrl":"https://logicpad.org/be/#tour","inLanguage":"ru"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"be"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 вузлоў · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Агляд</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Хуткі старт і дапаможнік</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Спампаваць прыклады .lpf (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Магчымасці</a>
+        <a href="#features" id="nav-features">Магчымасці</a>
+        <a href="#download" id="nav-download">Спампаваць</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Беларуская</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">BE</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Натыўная платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows, створаная для нагляднасці, надзейнасці і хуткасці. Лёгка будуйце працоўныя працэсы з дапамогай 221 стандартных вузлоў, шматмерных масіваў, воблачных і лакальных LLM, Excel, WebView2, афлайн-OCR, настольнага RPA і аўтаномнага асяроддзя Python 3.13.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Атрымаць у Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Чытаць хуткі старт і поўны дапаможнік</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Глядзець 5-секундны агляд прадукту</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15 дзён бясплатнай пробнай версіі з усімі функцыямі: ШІ-чат, запіс RPA і экспарт у EXE</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Убудаваных стандартных вузлоў (15 катэгорый)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Тыпізаваныя масівы і табліца ў стылі Excel</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Убудаваны разам з Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Моў інтэрфейсу · Светлая і цёмная тэмы</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">5-секундны практычны агляд прадукту</span>
+    <h2 id="vid-h2">Убачце LogicPad у дзеянні за 2:37 секунд</h2>
+    <p id="vid-p">Паспрабуйце пакрокавае стварэнне працоўных працэсаў — ад візуальнага пошуку вузлоў, генерацыі праз AI Chat і імгненнага выканання за 0 ms да двухмернай табліцы ў стылі Excel, самааднаўляльнай аўтаматызацыі RPA і экспарту ў адзін файл .exe.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Візуальныя вузлы</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. ШІ-памочнік</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. Запуск за 0 ms</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2Д-табліца масіваў</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Запіс RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Зборка .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="ru"
+        src="../assets/video/logicpad_promo_ru.mp4?v=126"
+        poster="../assets/video/poster_ru.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="ru" src="../assets/video/captions/captions_ru.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Гук УКЛ</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Паўтарыць</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Візуальныя вузлы</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Увядзіце &#x27;csv&#x27; у левым Аглядальніку вузлоў і перацягніце стандартныя вузлы на сетку — візуальна злучаючы Чытанне csv → Умоўнае галінаванне → Запіс дыяпазону ў Excel.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Чыстая працоўная прастора ў светлай і цёмнай тэмах</h2>
+    <p id="sc-p">Вектарнае адмалёўванне Direct2D з падтрымкай High-DPI захоўвае бездакорную выразнасць складаных графаў вузлоў, табліц масіваў і тлумачэнняў ШІ на выбранай мове інтэрфейсу.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. ШІ-канструктар блок-схем</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. 2D-табліца масіваў у стылі Excel</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Воблачны ШІ і лакальныя LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Вэб, Excel і Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Візуальныя медыярэдактары</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/be_1.webp?v=126" alt="LogicPad | Платформа візуальнага праграмавання і ШІ-аўтаматызацыі для Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Цёмная тэма — Аўтаматычна стварайце і тлумачце шматкрокавыя сцэнарыі з разгалінаваннямі і цыкламі натуральнай мовай праз ШІ-чат.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Каталог з 1 050 практычных бізнес-працэсаў (15 катэгорый × 70 рэцэптаў)</span>
+      <h2>1 058 практычных прыкладаў працоўных працэсаў (8 базавых урокаў + 1 050 бізнес-сцэнарыяў у 15 сферах)</h2>
+      <p>Даследуйце 1 050 гатовых да запуску працоўных працэсаў у 15 дзелавых галінах — справаздачы Excel, 2D-табліцы CSV, кіраванне файламі/ZIP/PDF, ачыстка тэксту Regex, вэб-аўтаматызацыя, REST API, апавяшчэнні ў Slack/Teams/Discord/пошту, генератыўны ШІ і лакальныя LLM, настольны RPA і аўтаномныя .exe-інструменты — плюс 8 базавых урокаў. Націсніце «Адкрыць падрабязны разбор», каб вывучыць бізнес-мэту, пакрокавае апісанне вузлоў, табліцу зменных і парады па наладцы, а затым спампуйце .lpf у адзін клік.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel і электронныя табліцы</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 офісных рэцэптаў: месячныя продажы, неаплачаныя рахункі, крытычныя рэшткі склада, план-факт бюджэту і макрасы VBA.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV і 2D-аналітыка</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 рэцэптаў даных: рэйтынгі POS-кас, выдаленне дубляў, кадыроўкі UTF-8/Shift-JIS, зверка банкаўскіх выпісак і 2D-масівы.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Файлы, ZIP і PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 рэцэптаў адміністравання: штодзённыя ZIP-копіі, праверка паставак, аўдыт PDF-рахункаў, ратацыя логаў і архіў дагавораў.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Ачыстка тэксту і Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 тэкставых рэцэптаў: выманне пошты і тэлефонаў, дапаўненне нулямі, маскіраванне даных, збор спасылак і разбор памылак.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Браўзер і вэб-скрапінг</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 рэцэптаў WebView2: збор KPI з парталаў, маніторынг цэн, курсы валют, чаканне XPath, выкананне JS DOM і скрыншоты.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API і JSON</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 інтэграцыйных рэцэптаў: запыты рэшткаў праз REST, адпраўка Webhook POST, укладзены JSON і спампоўванне па HTTP.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Пошта і чат-апавяшчэнні</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 рэцэптаў апавяшчэнняў: ранішнія зводкі KPI, алерты SLA і справаздачы начных пакетаў у Slack, Teams, Discord, LINE і SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Генератыўны ШІ і LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ШІ-рэцэптаў: вынікі нарад, аналіз танальнасці водгукаў, пераклад DeepL, праверка NDA праз лакальны Ollama і аўдыт SQL.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Настольны RPA і UI</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 рэцэптаў RPA Windows: увод заказаў у ERP, чаканне элементаў UI, гарачыя клавішы, перацягванне мышшу і экранны OCR.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Выявы, QR-коды і OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 медыя-рэцэптаў: пакетнае маштабаванне фота, вадзяныя знакі, інвентарныя QR-коды і афлайн-OCR сканаваных чэкаў.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Даты, тэрміны і расклад</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 рэцэптаў часу: тэрмін аплаты +30 дзён, напамін пра падаўжэнне дагавора, улік змен, штампы часу і запуск а 09:00.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Фінансы, падаткі і разлікі</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 дакладных рэцэптаў: разлік ПДВ на дакладных дробах без хібнасці, маржа, складаны працэнт, межы зніжак і пункт бясстратнасці.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. ІТ-эксплуатацыя і абарона</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 сістэмных рэцэптаў: праверка SHA-256/512, кантроль працэсаў, зменныя асяроддзя, буфер абмену і галасавыя TTS-апавяшчэнні.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell і C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 шматмоўных сцэнарыяў з убудаваным Python 3.13 (з Pillow), PowerShell, C#, VB.NET, JS і інструментамі CLI.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Падпрацэсы, аднаўленне і .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 архітэктурных рэцэптаў: модульныя падпрацэсы, самааднаўленне памылак, дыялог пацвярджэння і зборка .exe па Ctrl+Shift+B.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Спампаваць прыклады .lpf (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Магчымасці →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Афіцыйная дакументацыя · 8 частак · 20 раздзелаў · Энцыклапедыя з 221 вузлоў</span>
+      <h2 id="gp-h2">Вучыцеся крок за крокам з дапаможнікам для пачаткоўцаў і поўным даведнікам</h2>
+      <p id="gp-p">Ад першага сцэнарыя за 3 хвіліны да наглядных схем па ўмовах, цыклах, 2D-масівах, складанні запытаў да ШІ, Excel, WebView2, афлайн-OCR, настольным RPA і інтэрактыўнага даведніка па ўсіх 221 вузлах.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Крок 1: Хуткі старт</span><h3>Першы сцэнарый за 3 хвіліны</h3><p>Усталюйце LogicPad, злучыце Пачатак → Вывад → Канец, націсніце F5 для запуску і асвойце 6 асноўных панэляў.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Крок 2: Базавая логіка</span><h3>Зменныя, разгалінаванні If, цыклы і масівы</h3><p>Наглядна зразумейце дакладныя рацыянальныя вылічэнні без памылак акруглення, чыстую 2D-кампаноўку If, залатыя правілы цыклаў і статыстыку 2D-табліц.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Крок 3: Практычная аўтаматызацыя</span><h3>ШІ-памочнік, Excel, вэб, OCR і RPA</h3><p>Будуйце рэальныя канвееры з дапамогай ШІ натуральнай мовай, CSV/JSON/PDF, імгненных дыяпазонаў OpenXML Excel, заліўкі меж, афлайн-OCR і RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Крок 4: Энцыклапедыя</span><h3>Усе 221 вузлоў, шпаргалкі і FAQ</h3><p>Шукайце любы вузел і параметр у 15 катэгорыях, карыстайцеся шпаргалкамі па Regex/XPath/клавішах, гатовымі прыкладамі .lpf і адказамі на частыя пытанні.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Адкрыць хуткі старт і поўны дапаможнік →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Ключавыя магчымасці</h2>
+    <p id="ft-p">Аддавайце перавагу наглядным стандартным вузлам для зразумеласці і лёгкай падтрымкі, а пры патрэбе ўласных алгарытмаў падключайце ўбудаваныя скрыпты.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">ШІ-памочнік</span><h3>ШІ-чат для стварэння сцэнарыяў і лакальныя LLM</h3><p>Генеруйце, тлумачце і кіруйце блок-схемамі натуральнай мовай. Падтрымліваюцца OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity і лакальныя серверы (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 вузлоў</span><h3>Вычарпальная стандартная бібліятэка ў 15 катэгорыях</h3><p>Рэалізуйце паўнавартасныя працэсы без кода дзякуючы 221 убудаваным вузлам для ўмоў, цыклаў, выключэнняў, матэматыкі, рэгулярных выразаў, статыстыкі масіваў, CSV, JSON, ZIP, PDF, дыяпазонаў Excel, афлайн-OCR, TTS і RPA.</p></div><div class="feature-card"><span class="feature-tag">Даныя і масівы</span><h3>N-мерныя масівы і табліца ў стылі Excel</h3><p>Стварайце 1D-спісы, 2D-табліцы і N-мерныя масівы ўсіх тыпаў даных з таблічным рэдагаваннем, устаўкай TSV, індэксацыяй matrix[r, c], статыстыкай у адзін вузел, выдаленнем дублікатаў і зрэзамі.</p></div><div class="feature-card"><span class="feature-tag">Убудаваны Python 3.13</span><h3>Аўтаномны Python (+ Pillow) і скрыпты</h3><p>Уключае ўбудаванае асяроддзе выканання Python 3.13 з усімі 20 стандартнымі C-пашырэннямі і бібліятэкай Pillow (PIL) «з каробкі», а таксама вузлы C#, VB.NET, PowerShell, JavaScript, VBScript і Batch.</p></div><div class="feature-card"><span class="feature-tag">Вэб і API</span><h3>Браўзер WebView2, REST API і спампоўкі</h3><p>Аўтаматызуйце сучасныя вэб-праграмы праз убудаваны WebView2 (чаканне XPath, клікі, увод у формы, выкананне JavaScript і здымкі экрана) або працуйце наўпрост з REST API, HTTP-спампоўкамі і поштай IMAP.</p></div><div class="feature-card"><span class="feature-tag">Офіс, PDF і OCR</span><h3>Хуткія дыяпазоны Excel, рэндэрынг PDF і афлайн-OCR</h3><p>Счытвайце і запісвайце цэлыя дыяпазоны Excel за мілісекунды нават без усталяванага Excel, запускайце макрасы VBA, рэндэрце старонкі PDF, перафарбоўвайце знешні фон (border_fill) і распазнавайце тэкст афлайн праз Windows OCR.</p></div><div class="feature-card"><span class="feature-tag">Укладка графа</span><h3>Разумная тапалагічная аўтакампаноўка і маршрутызацыя стрэлак</h3><p>Аўтаматычнае 2D-фарматаванне выраўноўвае разгалінаванні і цыклы па сетцы 25 пікселяў з абходам перашкод стрэлкамі і выразнымі подпісамі TRUE/FALSE без накладання.</p></div><div class="feature-card"><span class="feature-tag">Месенджары і RPA</span><h3>Discord, Slack, Teams, пошта і настольны RPA</h3><p>Адпраўляйце справаздачы і ўкладанні ў вэбхукі Discord, Teams, Slack, LINE, па пошце SMTP і голасам TTS або аўтаматызуйце праграмы Windows праз мыш, клавіятуру, вокны і працэсы з падтрымкай заблакіраванага экрана.</p></div><div class="feature-card"><span class="feature-tag">Натыўны UX</span><h3>Дыялогавая эрганоміка і 97 моў</h3><p>Імгненны водгук на базе Win32 і Direct2D: хуткая ўстаўка вузлоў па Ctrl+I, пераход паміж палямі ўласцівасцей клікам па подпісе і Tab/Shift+Tab, кропкі супынку, зручныя для Git JSON-файлы .lpf і 97 моў інтэрфейсу.</p></div><div class="feature-card"><span class="feature-tag">Аўтаномны .exe</span><h3>Генератар аўтаномных .exe і партатыўных ZIP-пакетаў</h3><p>Экспартуйце любы працэс праз Ctrl+Shift+B у адзін файл .exe або партатыўны архіў .zip для ПК без усталяваных LogicPad і Python — з формай уводу, CLI, уласным значком .png/.ico, UAC, подпісам .pfx і абаронай DPAPI.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Гісторыя выпускаў</h2>
+      <p id="hist-p">Пастаяннае ўдасканаленне з фокусам на доўгатэрміновай надзейнасці, чыстай візуальнай структуры і цалкам аўтаномнай аўтаматызацыі ў Windows.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 стандартных вузлоў, N-мерныя масівы і аўтаномнае асяроддзе выканання</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: 15 дзён бясплатнай пробнай версіі з усімі функцыямі: ШІ-чат, запіс RPA і экспарт у EXE</li><li>v1.0.115.0: Пастаяннае спажыванне памяці O(1) у доўгіх цыклах і аптымізацыя рэсурсаў па 27 пунктах — Пастаянная памяць O(1) з адменай у 1 клік: абноўленае кіраванне памяццю імгненна вызваляе прамежкавыя даныя і выявы (OpenCV/Bitmap), масівы і падпрацэсы без росту АЗП з патокабяспечнай адмалёўкай інтэрфейсу. Поўнае вызваленне рэсурсаў Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP і часовых файлаў. Павышана стабільнасць Direct2D, WebView2, стыкоўных панэляў, запісу RPA і буфера абмену.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Пераход на X API v2 OAuth 2.0 (PKCE у 1 клік і DPAPI-ратацыя токенаў), чысты C++-рухавік SMTP/IMAP і абноўленыя вузлы Teams, Slack, LINE і Discord без Python/zlib (аўтаномныя .exe меншыя на 40+ МБ), запіс RPA Win+R і поўны пераклад на 97 моў.</li><li>v0.0.0.112: Абноўлены рухавік друку Direct2D высокага разрознення (выпраўленне пустых старонак, аўтаматычнае ўпісванне ў аркуш, чысты друк у цёмным рэжыме і Ctrl+P) — Выпраўлены друк пустых старонак і новы палосны друк да 600 DPI: ліквідавана памылка малявання вузлоў, стрэлак і нататак на экран замест прынтара дзякуючы праграмнай растэрызацыі Direct2D і StretchDIBits для лазерных, струменевых, PDF і 2400x600 DPI прынтараў. Аўтаматычнае ўпісванне ў старонку і выразны чорны друк нават у цёмнай тэме: дакладны разлік межаў усіх вузлоў, каментарыяў, стрэлак Без&#x27;е і пазнак TRUE/FALSE уключна з адмоўнымі каардынатамі без сеткі і маркераў вылучэння. Спалучэнне Ctrl+P і друк вылучанага: дададзена гарачая клавіша Ctrl+P, друк вылучаных аб&#x27;ектаў у дыялогу Windows і назва файла ў загалоўку задання друку.</li><li>v0.0.0.111: Прамы ўвод лікаў і радкоў ва ўмоўным вузле (If), 100% люстрана-сіметрычная трасіроўка стрэлак без накладанняў і 1 058 прыкладаў + 60-с відэа — Прамыя літарныя значэнні ў вузле Умова (If): уводзьце лікі (10, -3.5, дробы 1/3), тэкст, праверку пустога радка, лагічныя значэнні, даты і колеры непасрэдна ў Значэнне 1 і Значэнне 2 без часовых зменных разам з выбарам усіх тыпаў зменных і arr[i] са 100% супадзеннем у IDE і аўтаномным .exe. 100% лева-права сіметрычная маршрутызацыя стрэлак без перасячэння вузлоў: адзіныя адгалінаванні (бок-&gt;верх), зліцці (ніз-&gt;бок), знешнія вяртанні цыклаў, вуглы 45° і абыход перашкод па крывых Без&#x27;е з чыстымі пазнакамі TRUE/FALSE. Дададзены 1 058 практычных прыкладаў LPF v2, 240 пунктаў FAQ і гласарыя і 60-секунднае Full-HD відэакіраўніцтва на 97 мовах.</li><li>v0.0.0.110: Фармат LPF v2 для ШІ і Git, стандартызацыя snake_case для ўсіх 221 вузлоў, двухбаковае капіраванне з Excel і параметры на 97 мовах — Файлавы фармат LPF v2 і адзіныя snake_case-імёны для 221 вузла: дэтэрмінаванае сартаванне, аднарадковыя Git-розніцы, нязменныя англійскія ключы параметраў, сакрэтныя зменныя праз Дыспетчар уліковых даных Windows і аўтаматычная міграцыя існуючых .lpf пры адкрыцці. Двухбаковае капіраванне і ўстаўка паміж сеткай масіваў і Excel: выбар дыяпазону і Ctrl+C / Ctrl+V паміж 1D/2D-сеткай і Excel з аўтаматычным пашырэннем радкоў і слупкоў, адменай Ctrl+Z, шматрадковымі ячэйкамі, захаваннем пачатковых нулёў і палепшанымі 2D-вузламі CSV/Excel. Лакалізацыя выпадальных спісаў на 97 моў, надзейны экспарт .exe паміж вокнамі і выпраўленне RPA-перацягвання: 77 варыянтаў у 12 вузлах адлюстроўваюцца на 97 мовах, устаўка паміж вокнамі LogicPad аўтаматычна ўключае зменныя і падплыні ў .exe, а запіс перацягвання RPA захоўвае чыстыя лікавыя каардынаты.</li><li>v0.0.0.109: 6-узроўневае кіраванне хуткасцю прайгравання, рухавік максімальнай хуткасці без чакання (0 ms) і налада хуткасці аўтаномных .exe — Выбар хуткасці прайгравання на панэлі інструментаў (6 рэжымаў і пераключэнне падчас выканання): побач з кнопкай Запусціць дададзены пераключальнік Макс. (0 ms), 4x (25 ms), 2x (50 ms), 1x Стандартная (100 ms), 0.5x (250 ms) і 0.2x (500 ms) з імгненным дзеяннем і аўтазахаваннем. Рухавік максімальнай хуткасці з нулявым чаканнем (0 ms): рэжым Макс. цалкам прыбірае затрымкі паміж вузламі і чаканне перамалёўкі UI пасля кожнага вузла для максімальнай хуткасці цыклаў пры захаванні яўных вузлоў таймера і чакання. Налада хуткасці ў майстры стварэння аўтаномных .exe і павышэнне стабільнасці: майстар .exe (Ctrl+Shift+B) успадкоўвае хуткасць IDE, захоўвае яе ў зашыфраваным маніфесце VM з падтрымкай параметраў --speed= / --delay-ms= і бяспечна ачышчае спасылкі палатна пры стварэнні новага файла.</li><li>v0.0.0.108: Поўная стыкоўка ўбудаванага браўзера, паскарэнне Direct2D і адзіны стыль інтэрфейсу — Поўная стыкоўка і аб&#x27;яднанне ва ўкладкі для ўбудаванага браўзера (WebView2): падтрымліваецца раздзельная стыкоўка ў 4 напрамках, бясшвовае аб&#x27;яднанне ва ўкладкі без падвойнага загалоўка, а таксама адлучэнне ў плаваючае акно і паўторная стыкоўка нароўні з іншымі панэлямі. Паскарэнне рухавіка Direct2D: ліквідавана пакадравае стварэнне пэндзляў і тэкставых фарматаў, абагулены фабрыкі Direct2D і DirectWrite, а ўсе 20 элементаў кіравання ў акне зменных аб&#x27;яднаны на адзінай паверхні рэндэрынгу для прыкладна ўдвая хутчэйшага адкрыцця. Сіні градыент значка ў чаце ШІ, цэнтраванае акно налад і галачкі ў меню Выгляд: анімацыя чакання чата ШІ выкарыстоўвае сінюю палітру значка праграмы, акно налад адкрываецца па цэнтры ў межах манітора, а пазнакі ў меню Выгляд сінхранізуюцца дакладна.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Пашыраная аўтаматызацыя і інтэграцыя воблачных сэрвісаў</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Дададзены вузлы COM-аўтаматызацыі Excel для стварэння кніг, чытання/запісу ячэек, выканання макрасаў і ўстаўкі выяў.</li><li>Рэалізавана ўзаемадзеянне з REST API і воблачныя вузлы ШІ (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Пашыраны апавяшчэнні па электроннай пошце, Microsoft Teams, Slack і LINE, структураваныя сцэнарыі JSON і маршрутызацыя выключэнняў.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Публічны папярэдні прагляд і базавая натыўная архітэктура</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Дададзена падтрымка High-DPI для кожнага манітора, гнуткія стыкаваныя панэлі, аўтаматызацыя браўзера WebView2 і шматмоўныя скрыпты.</li><li>Пабудавана палатно вузлоў Direct2D, прывязка да сеткі, рухавік дакладных рацыянальных лікаў і неразбуральная гісторыя адмены/паўтору (Undo/Redo).</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Пачніце працу з LogicPad</h2>
+    <p id="dl-p">Афіцыйна даступна ў Microsoft Store для Windows 10 і Windows 11 (x64) з аўтаматычнымі абнаўленнямі. Азнаёмцеся з дапаможнікам для пачаткоўцаў і гатовымі прыкладамі, каб лёгка пачаць.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Адкрыць у Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Чытаць хуткі старт і поўны дапаможнік</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15 дзён бясплатнай пробнай версіі з усімі функцыямі: ШІ-чат, запіс RPA і экспарт у EXE</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="be" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© Праект LogicPad. Усе правы абаронены.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Галоўная</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Хуткі старт і дапаможнік</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Спампаваць прыклады .lpf (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Магчымасці</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Заўвагі да выпуску</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Палітыка прыватнасці</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Зваротная сувязь</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

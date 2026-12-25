@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>基幹アプリRPA実行ランチャー（.exe 用）（実行日時スタンプ付与＆監査ログ追記）の自動化レシピ #1036 | LogicPad</title>
+  <meta name="description" content="【15. サブフロー・例外復旧・単体EXE】基幹アプリRPA実行ランチャー（.exe 用）を「実行日時スタンプ付与＆監査ログ追記」で自動化するLogicPad実践レシピ（#1036・全9ノード：現在日時取得, 日時フォーマット変換, 論理演算, 文字列連結, 文字列連結, ファイル追記, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="基幹アプリRPA実行ランチャー（.exe 用）（実行日時スタンプ付与＆監査ログ追記）の自動化レシピ #1036 | LogicPad">
+  <meta property="og:description" content="【15. サブフロー・例外復旧・単体EXE】基幹アプリRPA実行ランチャー（.exe 用）を「実行日時スタンプ付与＆監査ログ追記」で自動化するLogicPad実践レシピ（#1036・全9ノード：現在日時取得, 日時フォーマット変換, 論理演算, 文字列連結, 文字列連結, ファイル追記, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="基幹アプリRPA実行ランチャー（.exe 用）（実行日時スタンプ付与＆監査ログ追記）の自動化レシピ #1036 | LogicPad">
+  <meta name="twitter:description" content="【15. サブフロー・例外復旧・単体EXE】基幹アプリRPA実行ランチャー（.exe 用）を「実行日時スタンプ付与＆監査ログ追記」で自動化するLogicPad実践レシピ（#1036・全9ノード：現在日時取得, 日時フォーマット変換, 論理演算, 文字列連結, 文字列連結, ファイル追記, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html", "en": "../../recipes/1036-tool-rpa-runner-exe-timestamped-audit.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"基幹アプリRPA実行ランチャー（.exe 用） — 実行日時スタンプ付与＆監査ログ追記","description":"date_now と date_format で実行時刻（yyyy-MM-dd HH:mm:ss）を生成し、処理結果とともに監査ログファイルへ file_append で1行ずつ履歴を積み上げる運用向け構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"現在日時取得 (date_now)","text":"現在日時を取得します。"},{"@type":"HowToStep","position":3,"name":"日時フォーマット変換 (date_format)","text":"日時変数を指定書式の文字列に変換、または文字列からの解析・年月日要素の抽出を行います。"},{"@type":"HowToStep","position":4,"name":"論理演算 (logic_op)","text":"真偽値の論理演算（AND / OR / NOT / XOR / NAND / NOR）を行い結果を変数に格納します。"},{"@type":"HowToStep","position":5,"name":"文字列連結 (string_concat)","text":"入力された 2 つの文字列を連結します。"},{"@type":"HowToStep","position":6,"name":"文字列連結 (string_concat)","text":"入力された 2 つの文字列を連結します。"},{"@type":"HowToStep","position":7,"name":"ファイル追記 (file_append)","text":"指定ファイルの末尾にテキストを追記します（ログ出力等に最適）。"},{"@type":"HowToStep","position":8,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"15. サブフロー・例外復旧・単体EXE","item":"https://logicpad.org/ja/recipes/category-15-subflows-recovery-standalone-exe.html"},{"@type":"ListItem","position":4,"name":"#1036 基幹アプリRPA実行ランチャー（.exe 用）","item":"https://logicpad.org/ja/recipes/1036-tool-rpa-runner-exe-timestamped-audit.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">自動化レシピ集</a> <span>/</span>
+    <a href="category-15-subflows-recovery-standalone-exe.html">15. サブフロー・例外復旧・単体EXE</a> <span>/</span>
+    <span class="ltr-token">#1036</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#1036</span>
+        <a class="smp-cat-badge" href="category-15-subflows-recovery-standalone-exe.html" style="text-decoration:none;">15. サブフロー・例外復旧・単体EXE</a>
+        <span class="smp-lvl-badge smp-lvl-2">中級・実務</span>
+        <span class="smp-nodecnt-badge">9 ノード</span>
+        <span class="smp-file-code ltr-token">1036_tool_rpa_runner_exe_timestamped_audit.lpf</span>
+      </div>
+      <h1>基幹アプリRPA実行ランチャー（.exe 用） — 実行日時スタンプ付与＆監査ログ追記</h1>
+      <p class="recipe-lead"><strong>15. サブフロー・例外復旧・単体EXE · 基幹アプリRPA実行ランチャー（.exe 用）</strong> — 共通サブフロー呼び出し、エラー自己修復、確認ダイアログ、Ctrl+Shift+B 単体 .exe 配布用ツールの70レシピです。</p>
+      <p class="recipe-lead" style="margin-top:-8px;"><code class="ltr-token">date_now</code> と <code class="ltr-token">date_format</code> で実行時刻（<code class="ltr-token">yyyy-MM-dd HH:mm:ss</code>）を生成し、処理結果とともに監査ログファイルへ <code class="ltr-token">file_append</code> で1行ずつ履歴を積み上げる運用向け構成です。</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../../samples/1036_tool_rpa_runner_exe_timestamped_audit.lpf" download>.lpf をダウンロード</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>視覚フローチャート設計図</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">開始</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. 現在日時取得</div><div class="bf-node-param ltr-token">$run_timestamp</div></div><span class="bf-node-type">date_now</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. 日時フォーマット変換</div><div class="bf-node-param ltr-token">format · $run_timestamp · yyyy-MM-dd HH:mm:ss</div></div><span class="bf-node-type">date_format</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. 論理演算</div><div class="bf-node-param ltr-token">and · $in_capture_on_err · True</div></div><span class="bf-node-type">logic_op</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. 文字列連結</div><div class="bf-node-param ltr-token">[TOOL_RPA]  · $in_window_title · $out_summary</div></div><span class="bf-node-type">string_concat</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. 文字列連結</div><div class="bf-node-param ltr-token">$run_timestamp ·  [TOOL_RPA] OK · $out_summary</div></div><span class="bf-node-type">string_concat</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">7. ファイル追記</div><div class="bf-node-param ltr-token">C:\Logs\tool_audit.log · $out_summary · True</div></div><span class="bf-node-type">file_append</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">8. 出力</div><div class="bf-node-param ltr-token">$out_summary · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">終了</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>② ステップ順の詳しい処理フロー解説</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 1</span><strong>開始</strong><span class="type-pill">start</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 2</span><strong>現在日時取得</strong><span class="type-pill">date_now</span><span class="smp-step-cat">時間</span></div><div class="smp-step-desc">現在日時を取得します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$run_timestamp</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 3</span><strong>日時フォーマット変換</strong><span class="type-pill">date_format</span><span class="smp-step-cat">時間</span></div><div class="smp-step-desc">日時変数を指定書式の文字列に変換、または文字列からの解析・年月日要素の抽出を行います。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>動作モード (format/parse/year/month/day...):</strong> <code class="ltr-token">format</code></span><span class="smp-param-kv"><strong>入力:</strong> <code class="ltr-token">$run_timestamp</code></span><span class="smp-param-kv"><strong>書式:</strong> <code class="ltr-token">yyyy-MM-dd HH:mm:ss</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$run_timestamp</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 4</span><strong>論理演算</strong><span class="type-pill">logic_op</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">真偽値の論理演算（AND / OR / NOT / XOR / NAND / NOR）を行い結果を変数に格納します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>動作モード (and/or/not/xor/nand...):</strong> <code class="ltr-token">and</code></span><span class="smp-param-kv"><strong>値 1:</strong> <code class="ltr-token">$in_capture_on_err</code></span><span class="smp-param-kv"><strong>値 2:</strong> <code class="ltr-token">True</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$in_capture_on_err</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 5</span><strong>文字列連結</strong><span class="type-pill">string_concat</span><span class="smp-step-cat">文字列</span></div><div class="smp-step-desc">入力された 2 つの文字列を連結します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>値1:</strong> <code class="ltr-token">[TOOL_RPA] </code></span><span class="smp-param-kv"><strong>値2:</strong> <code class="ltr-token">$in_window_title</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$out_summary</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 6</span><strong>文字列連結</strong><span class="type-pill">string_concat</span><span class="smp-step-cat">文字列</span></div><div class="smp-step-desc">入力された 2 つの文字列を連結します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>値1:</strong> <code class="ltr-token">$run_timestamp</code></span><span class="smp-param-kv"><strong>値2:</strong> <code class="ltr-token"> [TOOL_RPA] OK</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$out_summary</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 7</span><strong>ファイル追記</strong><span class="type-pill">file_append</span><span class="smp-step-cat">ファイル</span></div><div class="smp-step-desc">指定ファイルの末尾にテキストを追記します（ログ出力等に最適）。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>出力ファイルパス:</strong> <code class="ltr-token">C:\Logs\tool_audit.log</code></span><span class="smp-param-kv"><strong>入力:</strong> <code class="ltr-token">$out_summary</code></span><span class="smp-param-kv"><strong>改行を追加:</strong> <code class="ltr-token">True</code></span><span class="smp-param-kv"><strong>文字コード (utf-8/shift_jis/utf-16):</strong> <code class="ltr-token">utf-8</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 8</span><strong>出力</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">入力された文字列を出力します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>入力:</strong> <code class="ltr-token">$out_summary</code></span><span class="smp-param-kv"><strong>末尾に改行を付加する:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 9</span><strong>終了</strong><span class="type-pill">end</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>③ 使用する変数・データ型・初期値と役割</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>変数名</th>
+              <th>データ型 / 配列形状</th>
+              <th>初期サンプル値</th>
+              <th>役割とカスタマイズ箇所</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_window_title</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>基幹受注システム</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$work_items</code></td><td><span class="type-pill">string[2]</span></td><td class="ltr-token"><code>[&quot;基幹受注システム&quot;, &quot;TOOL_RPA&quot;]</code></td><td>配列・2次元テーブル変数（変数ダイアログのグリッド上で Excel と Ctrl+C / Ctrl+V 双方向コピー＆ペーストが可能）</td></tr><tr><td class="ltr-token"><code>$in_timeout_sec</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>10</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>判定しきい値変数（条件分岐ノードで処理実行／スキップを切り替える基準値）</td></tr><tr><td class="ltr-token"><code>$out_summary</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>出力・結果格納変数（整形済みテキスト、抽出データ、画像、最終ログメッセージを格納）</td></tr><tr><td class="ltr-token"><code>$in_capture_on_err</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$run_timestamp</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>出力・結果格納変数（整形済みテキスト、抽出データ、画像、最終ログメッセージを格納）</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ 内蔵AIチャット（Ctrl+Space）用カスタマイズプロンプト</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">LogicPad の AI チャット欄にそのまま貼り付けて、自社のファイルパスや通知先へ自在にアレンジできます。</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">「基幹アプリRPA実行ランチャー（.exe 用）」の業務自動化フロー（実行日時スタンプ付与＆監査ログ追記）を作成してください。
+使用ノードの目安: 現在日時取得, 日時フォーマット変換, 論理演算, 文字列連結, 文字列連結, ファイル追記, 出力。
+入力変数は単体 .exe 出力時の公開フォームに対応できるよう in_ プレフィックスで定義し、完了時に結果サマリを出力ウィンドウへ表示してください。</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ コピーしました">プロンプトをコピー</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>実務運用のコツ ＆ 単体 .exe バッチ実行例（Ctrl+Shift+B）</h2>
+      <p style="margin:0 0 10px;color:#374151;">「いつ・どのデータを処理して成功したか」の証跡がUTF-8テキストログとして自動蓄積されるため、経理締め処理や情シス監査の定期ジョブとしてそのまま活用できます。</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">tool_rpa_runner_exe_timestamped_audit.exe --var:in_window_title=基幹受注システム --var:in_timeout_sec=10 --var:in_capture_on_err=True</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ コピーしました">CLIコマンド例をコピー</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>「基幹アプリRPA実行ランチャー（.exe 用）」の関連実装パターン比較（全10種）</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="1031-tool-rpa-runner-exe-standard-pipeline.html"><span class="rel-pat-id">#1031 · 7 nodes</span><span class="rel-pat-title">標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="1032-tool-rpa-runner-exe-threshold-branch.html"><span class="rel-pat-id">#1032 · 8 nodes</span><span class="rel-pat-title">しきい値判定・条件分岐＆合流フロー</span></a><a class="rel-pat-link" href="1033-tool-rpa-runner-exe-table-loop-scan.html"><span class="rel-pat-id">#1033 · 8 nodes</span><span class="rel-pat-title">配列・2次元テーブル全件反復ループ</span></a><a class="rel-pat-link" href="1034-tool-rpa-runner-exe-error-self-heal.html"><span class="rel-pat-id">#1034 · 7 nodes</span><span class="rel-pat-title">エラー捕捉・自己修復フォールバック構成</span></a><a class="rel-pat-link" href="1035-tool-rpa-runner-exe-stats-and-export.html"><span class="rel-pat-id">#1035 · 7 nodes</span><span class="rel-pat-title">データ変換・集計＆別形式エクスポート</span></a><a class="rel-pat-link current" href="1036-tool-rpa-runner-exe-timestamped-audit.html"><span class="rel-pat-id">#1036 · 9 nodes</span><span class="rel-pat-title">実行日時スタンプ付与＆監査ログ追記</span></a><a class="rel-pat-link" href="1037-tool-rpa-runner-exe-multi-rule-gate.html"><span class="rel-pat-id">#1037 · 8 nodes</span><span class="rel-pat-title">複合ビジネスルール（論理演算AND）承認ゲート</span></a><a class="rel-pat-link" href="1038-tool-rpa-runner-exe-interactive-confirm.html"><span class="rel-pat-id">#1038 · 7 nodes</span><span class="rel-pat-title">担当者確認ダイアログ付き安全実行フロー</span></a><a class="rel-pat-link" href="1039-tool-rpa-runner-exe-subflow-modular.html"><span class="rel-pat-id">#1039 · 9 nodes</span><span class="rel-pat-title">汎用例外ハンドラ＋共通サブフロー分割設計</span></a><a class="rel-pat-link" href="1040-tool-rpa-runner-exe-standalone-exe-tool.html"><span class="rel-pat-id">#1040 · 9 nodes</span><span class="rel-pat-title">単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="1035-tool-rpa-runner-exe-stats-and-export.html">
+        <span class="pn-label">← 前のレシピ</span>
+        <span class="pn-title">#1035 基幹アプリRPA実行ランチャー（.exe 用） — データ変換・集計＆別形式エクスポート</span>
+      </a>
+      <a class="pn-card" href="1037-tool-rpa-runner-exe-multi-rule-gate.html" style="text-align:right;">
+        <span class="pn-label">次のレシピ →</span>
+        <span class="pn-title">#1037 基幹アプリRPA実行ランチャー（.exe 用） — 複合ビジネスルール（論理演算AND）承認ゲート</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | ونڈوز کے لیے بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم</title>
+  <meta name="description" content="LogicPad ونڈوز کا ایک مقامی بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم ہے جس میں 221 بلٹ اِن نوڈز، کثیر الجہتی ارے (Arrays)، کلاؤڈ اور مقامی LLMs، Excel، WebView2، آف لائن OCR، RPA اور بلٹ اِن Python 3.13 + Pillow شامل ہیں۔">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | ونڈوز کے لیے بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم">
+  <meta property="og:description" content="LogicPad ونڈوز کا ایک مقامی بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم ہے جس میں 221 بلٹ اِن نوڈز، کثیر الجہتی ارے (Arrays)، کلاؤڈ اور مقامی LLMs، Excel، WebView2، آف لائن OCR، RPA اور بلٹ اِن Python 3.13 + Pillow شامل ہیں۔">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/ur/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ur">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | ونڈوز کے لیے بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم">
+  <meta name="twitter:description" content="LogicPad ونڈوز کا ایک مقامی بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم ہے جس میں 221 بلٹ اِن نوڈز، کثیر الجہتی ارے (Arrays)، کلاؤڈ اور مقامی LLMs، Excel، WebView2، آف لائن OCR، RPA اور بلٹ اِن Python 3.13 + Pillow شامل ہیں۔">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="ur";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"ur","url":"https://logicpad.org/ur/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad ونڈوز کا ایک مقامی بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم ہے جس میں 221 بلٹ اِن نوڈز، کثیر الجہتی ارے (Arrays)، کلاؤڈ اور مقامی LLMs، Excel، WebView2، آف لائن OCR، RPA اور بلٹ اِن Python 3.13 + Pillow شامل ہیں۔","featureList":["اے آئی چیٹ ورک فلو بلڈر اور مقامی LLMs","15 زمروں پر مشتمل جامع معیاری نوڈ لائبریری","کثیر الجہتی (N-D) ارے اور Excel طرز کا گرڈ","خود کفیل Python (+ Pillow) اور اسکرپٹنگ","WebView2 براؤزر، REST API اور ڈاؤن لوڈز","تیز رفتار Excel رینج I/O، PDF رینڈرنگ اور آف لائن OCR","ذہین ٹوپولوجیکل لے آؤٹ اور زاویہ دار راستہ سازی","Discord، Slack، Teams، ای میل اور ڈیسک ٹاپ RPA","ڈائیلاگ طرز کی سہولت اور 97 زبانیں","اسٹینڈ الون .exe اور پورٹیبل ZIP پیکج بلڈر"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"LogicPad کو 2:37 سیکنڈ میں کام کرتے دیکھیں","description":"قدم بہ قدم حقیقی ورک فلو بنانے کا تجربہ کریں—بصری نوڈ تلاش، AI Chat سے تخلیق اور 0 ms لائیو عملدرآمد سے لے کر Excel طرز کی دو جہتی ارے گرڈ، خود مرمت کرنے والے RPA اور سنگل فائل .exe برآمد تک۔","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/ur/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"ur"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 نوڈز · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">جھلکیاں</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">آغازِ کار اور گائیڈ</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 نمونے</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">حل</a>
+        <a href="#features" id="nav-features">خصوصیات</a>
+        <a href="#download" id="nav-download">ڈاؤن لوڈ</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">اردو</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">UR</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">ونڈوز کے لیے خاص طور پر تیار کردہ بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم، جو وضاحت، پائیداری اور تیز رفتاری کے لیے بنایا گیا ہے۔ 221 بلٹ اِن معیاری نوڈز، کثیر الجہتی ارے، کلاؤڈ اور مقامی LLMs، Excel، WebView2، آف لائن OCR، ڈیسک ٹاپ RPA اور خود کفیل Python 3.13 رن ٹائم کی مدد سے بآسانی ورک فلو تیار کریں۔</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store سے حاصل کریں</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">آغازِ کار اور مکمل گائیڈ پڑھیں</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">2:37 سیکنڈ کا پروڈکٹ ٹور دیکھیں</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Microsoft Store پر تمام فیچرز کے ساتھ 15 دن کا مفت ٹرائل دستیاب ہے</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">بلٹ اِن معیاری نوڈز (15 زمرے)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">ٹائپ شدہ ارے اور Excel طرز کا گرڈ</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow کے ہمراہ + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">یو آئی زبانیں · لائٹ اور ڈارک موڈز</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 سیکنڈ کا عملی پروڈکٹ ٹور</span>
+    <h2 id="vid-h2">LogicPad کو 2:37 سیکنڈ میں کام کرتے دیکھیں</h2>
+    <p id="vid-p">قدم بہ قدم حقیقی ورک فلو بنانے کا تجربہ کریں—بصری نوڈ تلاش، AI Chat سے تخلیق اور 0 ms لائیو عملدرآمد سے لے کر Excel طرز کی دو جہتی ارے گرڈ، خود مرمت کرنے والے RPA اور سنگل فائل .exe برآمد تک۔</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. بصری نوڈز</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. مصنوعی ذہانت معاون</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms لائیو رن</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. دو جہتی ارے گرڈ</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA ریکارڈ کریں</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe بنائیں</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">آواز چالو</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">دوبارہ چلائیں</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. بصری نوڈز</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">بائیں جانب نوڈ براؤزر میں &#x27;csv&#x27; تلاش کریں اور معیاری نوڈز کو گرڈ پر ڈراپ کریں—بصری طور پر csv پڑھیں ← شرطی شاخ ← Excel رینج لکھیں کو جوڑیں۔</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">لائٹ اور ڈارک موڈز میں صاف ستھرا ورک اسپیس</h2>
+    <p id="sc-p">ہائی ڈی پی آئی Direct2D ویکٹر رینڈرنگ پیچیدہ نوڈ گرافس، ارے جدولوں اور اے آئی کی وضاحتوں کو آپ کی منتخب کردہ زبان میں نہایت واضح اور صاف رکھتی ہے۔</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. اے آئی فلو چارٹ بلڈر</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel طرز کا 2D ارے گرڈ</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. کلاؤڈ اے آئی اور مقامی LLMs</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. ویب، Excel اور Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. بصری میڈیا ایڈیٹرز</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/ur_1.webp?v=126" alt="LogicPad | ونڈوز کے لیے بصری پروگرامنگ اور اے آئی آٹومیشن پلیٹ فارم">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">ڈارک موڈ — فطری زبان میں اے آئی چیٹ کے ذریعے شاخوں اور لوپس پر مشتمل کثیر المراحل ورک فلو خودکار طور پر بنائیں اور سمجھیں۔</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1,050 عملی دفتری اور کاروباری آٹومیشن کیٹلاگ (15 زمرے × 70 نسخے)</span>
+      <h2>1,058 عملی نمونہ ورک فلوز (8 بنیادی اسباق + 15 کاروباری شعبوں میں 1,050 حقیقی منظرنامے)</h2>
+      <p>15 کاروباری شعبوں میں چلانے کے لیے تیار 1,050 ورک فلوز دریافت کریں — جن میں Excel رپورٹس، 2D CSV جدولیں، فائل/ZIP/PDF نظم، Regex متن کی صفائی، ویب براؤزر آٹومیشن، REST API، Slack/Teams/Discord/ای میل الرٹس، تخلیقی AI اور مقامی LLM ماڈلز، ڈیسک ٹاپ RPA اور خود مختار .exe ٹولز شامل ہیں — نیز 8 بنیادی اسباق۔ کسی بھی کارڈ پر «تفصیلی رہنمائی کھولیں» پر کلک کر کے کاروباری مقصد، مرحلہ وار نوڈ کی وضاحت، متغیرات کا جدول اور حسبِ ضرورت بنانے کے نکات دیکھیں، اور ایک کلک میں .lpf فائل ڈاؤن لوڈ کریں۔</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel اور اسپریڈشیٹ امور</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ماہانہ فروخت کے خلاصے، واجب الادا انوائسز، کم از کم اسٹاک، بجٹ موازنے اور VBA میکروز کے 70 دفتری نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV اور 2D جدول تجزیہ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">POS فروخت کی درجہ بندی، مکرر ریکارڈ ہٹانے، کریکٹر انکوڈنگ، بینک اسٹیٹمنٹ مطابقت اور 2D جدولوں کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. فائل، ZIP اور PDF نظم</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">روزانہ ZIP بیک اپ، ترسیل کی تصدیق، PDF انوائس آڈٹ، لاگ گردش اور معاہدوں کے محفوظ ریکارڈ کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. متن کی صفائی اور Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ای میل اور فون نمبروں کے اجتماعی استخراج، صفر کی بھرائی، ذاتی معلومات چھپانے، URL جمع کرنے اور ایرر لاگز کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. ویب براؤزر آٹومیشن</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">پورٹل KPI حصول، حریفوں کی قیمتوں کی نگرانی، شرح مبادلہ، XPath انتظار، JS DOM اور اسکرین شاٹس کے 70 WebView2 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API اور JSON کلاؤڈ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">REST اسٹاک استفسار، Webhook POST ترسیل، تہہ در تہہ JSON اور خودکار HTTP فائل ڈاؤن لوڈ کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. ای میل اور ٹیم چیٹ اطلاعات</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">صبح کی KPI بریفنگ، SLA الرٹس اور رات کے بیچ کی رپورٹس Slack، Teams، Discord، LINE اور SMTP پر بھیجنے کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. تخلیقی AI اور مقامی LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">میٹنگ کے خلاصے، تاثرات کے تجزیے، DeepL ترجمے، مقامی Ollama سے رازداری معاہدے کے جائزے اور SQL آڈٹ کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. ڈیسک ٹاپ RPA اور UI کنٹرول</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ERP آرڈر اندراج، UI عناصر کے انتظار، شارٹ کٹ کلیدوں، ماؤس ڈریگ اور آف لائن اسکرین OCR کے 70 Windows RPA نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. تصویر، QR کوڈ اور OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">مصنوعات کی تصاویر کے سائز کی تبدیلی، واٹر مارک، اثاثہ جات کے QR کوڈز اور رسیدوں کی آف لائن OCR کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. تاریخ، میعاد اور شیڈولنگ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">30 دن بعد ادائیگی کی تاریخ، معاہدے کی تجدید کے الرٹ، شفٹ اوقات کے حساب، ٹائم اسٹیمپ اور صبح 09:00 کے کاموں کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. مالیات، ٹیکس اور درست حساب</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">اعشاری غلطی کے بغیر 10%/8% ٹیکس حساب، مجموعی منافع، مرکب منافع، قیمت کی حد بندی اور بریک ایون کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. آئی ٹی آپریشنز اور سیکیورٹی</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">SHA-256/512 سالمیت کی جانچ، پس منظر پراسیس نگرانی، ماحولیاتی متغیرات، کلپ بورڈ صفائی اور TTS آواز کے 70 نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python، PowerShell اور C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">بلٹ اِن Python 3.13 (مع Pillow)، PowerShell، C#، VB.NET، JS اور CLI کمانڈز کو یکجا کرنے والے 70 کثیر لسانی نسخے۔</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. ذیلی ورک فلو، بحالی اور .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ماڈیولر ذیلی ورک فلوز، خرابی کی خودکار بحالی، تصدیقی ڈائیلاگ اور Ctrl+Shift+B سے .exe بنانے کے 70 معمارانہ نسخے۔</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1,058 نمونے ←</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>حل ←</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">سرکاری دستاویزات · 8 حصے · 20 ابواب · 221 نوڈز کا انسائیکلوپیڈیا</span>
+      <h2 id="gp-h2">آغازِ کار گائیڈ اور مکمل کتابچے کے ساتھ قدم بہ قدم سیکھیں</h2>
+      <p id="gp-p">آپ کے پہلے 3 منٹ کے ورک فلو سے لے کر شرطیہ شاخوں، لوپس، 2D ارے، اے آئی پرامپٹ سازی، Excel، WebView2، آف لائن OCR، ڈیسک ٹاپ RPA کی واضح بصری رہنمائی اور تمام 221 نوڈز کے انٹرایکٹو حوالے تک۔</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">مرحلہ 1: فوری آغاز</span><h3>صرف 3 منٹ میں آپ کا پہلا فلو</h3><p>LogicPad انسٹال کریں، Start → Output → End کو جوڑیں، چلانے کے لیے F5 دبائیں اور ورک اسپیس کے 6 بنیادی پینلز پر عبور حاصل کریں۔</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">مرحلہ 2: بنیادی منطق</span><h3>متغیرات، If شاخیں، لوپس اور ارے</h3><p>بغیر غلطی کے ناطق (Rational) حساب، صاف ستھری 2D If ترتیب، لوپ کی واپسی کے سنہری اصول اور 2D جدول کے اعداد و شمار کو بصری طور پر سمجھیں۔</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">مرحلہ 3: عملی آٹومیشن</span><h3>اے آئی کو پائلٹ، Excel، ویب، OCR اور RPA</h3><p>فطری زبان کی اے آئی، CSV/JSON/PDF، تیز رفتار OpenXML Excel رینجز، بارڈر فلڈ فِل، آف لائن OCR اور RPA سے عملی پائپ لائنز تیار کریں۔</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">مرحلہ 4: انسائیکلوپیڈیا</span><h3>تمام 221 نوڈز، چیٹ شیٹس اور عمومی سوالات</h3><p>تمام 15 زمروں میں ہر نوڈ اور پیرامیٹر تلاش کریں، نیز Regex/XPath/شارٹ کٹ چیٹ شیٹس، قابلِ اجراء .lpf نمونے اور عمومی سوالات دیکھیں۔</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">آغازِ کار اور مکمل گائیڈ بک کھولیں ←</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">نمایاں صلاحیتیں</h2>
+    <p id="ft-p">پڑھنے اور برقرار رکھنے میں آسانی کے لیے بصری معیاری نوڈز کو ترجیح دیں، اور جہاں مخصوص الگورتھم درکار ہوں وہاں بلٹ اِن اسکرپٹنگ استعمال کریں۔</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>اے آئی چیٹ ورک فلو بلڈر اور مقامی LLMs</h3><p>عام فطری زبان سے فلو چارٹس بنائیں، ان کی وضاحت حاصل کریں اور کنٹرول کریں۔ OpenAI، Claude، Claude Code CLI، Gemini، DeepSeek، Grok، Perplexity اور مقامی سرورز (Ollama، LM Studio، vLLM) کے لیے معاونت۔</p></div><div class="feature-card"><span class="feature-tag">221 نوڈز</span><h3>15 زمروں پر مشتمل جامع معیاری نوڈ لائبریری</h3><p>شرطوں، لوپس، استثنیٰ (Exceptions)، ریاضی، Regex، ارے کے اعداد و شمار، CSV، JSON، ZIP، PDF، Excel رینجز، آف لائن OCR، TTS اور ڈیسک ٹاپ RPA کے لیے 221 بلٹ اِن نوڈز کی مدد سے بغیر کوڈ لکھے مکمل ورک فلو بنائیں۔</p></div><div class="feature-card"><span class="feature-tag">ڈیٹا اور ارے</span><h3>کثیر الجہتی (N-D) ارے اور Excel طرز کا گرڈ</h3><p>اسپریڈ شیٹ ایڈیٹنگ، TSV پیسٹ، matrix[r, c] انڈیکسنگ، ایک نوڈ سے اعداد و شمار، نقل ختم کرنے (Deduplication) اور سلائسنگ کے ساتھ تمام ڈیٹا اقسام میں 1D فہرستیں، 2D جدول اور N-D ارے بنائیں۔</p></div><div class="feature-card"><span class="feature-tag">بلٹ اِن Python 3.13</span><h3>خود کفیل Python (+ Pillow) اور اسکرپٹنگ</h3><p>اس میں تمام 20 معیاری C ایکسٹینشنز اور Pillow (PIL) کے ساتھ ایمبیڈڈ Python 3.13 رن ٹائم پہلے سے شامل ہے—مزید برآں C#، VB.NET، PowerShell، JavaScript، VBScript اور Batch نوڈز بھی موجود ہیں۔</p></div><div class="feature-card"><span class="feature-tag">ویب اور API</span><h3>WebView2 براؤزر، REST API اور ڈاؤن لوڈز</h3><p>بلٹ اِن WebView2 XPath انتظار، کلکس، فارم ان پٹ، JavaScript کے اجراء اور اسکرین شاٹس کے ذریعے جدید ویب ایپس کو خودکار بنائیں، یا براہِ راست REST APIs، HTTP ڈاؤن لوڈز اور IMAP ای میل سے جڑیں۔</p></div><div class="feature-card"><span class="feature-tag">آفس، PDF اور OCR</span><h3>تیز رفتار Excel رینج I/O، PDF رینڈرنگ اور آف لائن OCR</h3><p>Excel انسٹال ہوئے بغیر بھی ملی سیکنڈز میں مکمل Excel رینجز پڑھیں اور لکھیں، VBA میکروز چلائیں، PDF صفحات رینڈر کریں، تصویر کے بیرونی پس منظر کا رنگ بدلیں (border_fill) اور آف لائن ونڈوز OCR چلائیں۔</p></div><div class="feature-card"><span class="feature-tag">گراف ترتیب</span><h3>ذہین ٹوپولوجیکل لے آؤٹ اور زاویہ دار راستہ سازی</h3><p>خودکار 2D درجہ بند فارمیٹنگ شاخوں اور لوپس کو 25px گرڈ پر صفائی سے ترتیب دیتی ہے، رکاوٹوں سے بچتے ہوئے تیر بناتی ہے اور TRUE/FALSE لیبلز کو ایک دوسرے پر چڑھنے نہیں دیتی۔</p></div><div class="feature-card"><span class="feature-tag">پیغام رسانی اور RPA</span><h3>Discord، Slack، Teams، ای میل اور ڈیسک ٹاپ RPA</h3><p>رپورٹس اور منسلک فائلیں Discord Webhooks، Teams، Slack، LINE، SMTP ای میل اور TTS آواز کے ذریعے بھیجیں، یا لاک اسکرین کے متبادل کے ساتھ ماؤس، کی بورڈ، ونڈو اور پراسیس کنٹرول کے ذریعے ونڈوز ایپس چلائیں۔</p></div><div class="feature-card"><span class="feature-tag">مقامی تجربہ (UX)</span><h3>ڈائیلاگ طرز کی سہولت اور 97 زبانیں</h3><p>تیز رفتار Win32 اور Direct2D پر مبنی ڈیزائن: Ctrl+I سے فوری نوڈ کا اندراج، لیبل کلک اور Tab/Shift+Tab سے پراپرٹی نیویگیشن، بریک پوائنٹس، Git کے لیے موزوں .lpf JSON فائلیں اور 97 یو آئی زبانیں۔</p></div><div class="feature-card"><span class="feature-tag">خودمختار .exe</span><h3>اسٹینڈ الون .exe اور پورٹیبل ZIP پیکج بلڈر</h3><p>کسی بھی ورک فلو کو Ctrl+Shift+B کے ذریعے ایک واحد .exe فائل یا پورٹیبل .zip پیکج میں ایکسپورٹ کریں جو بغیر LogicPad یا Python انسٹال کیے دوسرے ونڈوز کمپیوٹرز پر چلتا ہے — ان پٹ فارم، CLI، کسٹم .png/.ico آئیکن، UAC، .pfx دستخط اور DPAPI تحفظ کے ساتھ۔</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">اجراء کی تاریخ</h2>
+      <p id="hist-p">طویل مدتی پائیداری، صاف بصری ساخت اور ونڈوز کی خود کفیل آٹومیشن پر مرکوز مسلسل انجینئرنگ۔</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 معیاری نوڈز، N-D ارے اور خود کفیل رن ٹائم</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: جدید &#x27;Bento Glass&#x27; انٹرفیس، 15 دن کا مکمل مفت ٹرائل اور ایپ کے اندر درجہ بندی، ملٹی لائن فیلڈز میں اوپر/نیچے کلیدی حرکت اور 86 اسٹور زبانوں کی سپورٹ۔</li><li>v1.0.115.0: طویل لوپس میں مستقل O(1) میموری استعمال اور انجن کے 27 حصوں میں وسائل کی بہتری — ون کلک Undo/Redo کے ساتھ مستقل O(1) میموری: نیا ایگزیکیوشن میموری سسٹم ہزاروں لوپس، OpenCV/Bitmap تصاویر، ایرے اپ ڈیٹس اور ذیلی ورک فلوز کا درمیانی ڈیٹا فوری آزاد کرتا ہے جس سے RAM میں اضافہ نہیں ہوتا اور ملٹی تھریڈ UI محفوظ رہتا ہے۔ Excel COM، Python، ActiveScript، Schannel TLS، WinHTTP اور عارضی فائلوں کے تمام وسائل کی مکمل صفائی۔ Direct2D، WebView2، ڈوکنگ پینلز، RPA ریکارڈنگ اور کلپ بورڈ کے استحکام میں اضافہ۔</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: X API v2 OAuth 2.0 پر منتقلی (1-کلک PKCE اور DPAPI ٹوکن روٹیشن)، Python/zlib کے بغیر خالص C++ SMTP/IMAP ای میل اور Teams، Slack، LINE اور Discord نوڈز کی جدید کاری (40 MB+ چھوٹی اسٹینڈ الون .exe)، نیز RPA میں Win+R ریکارڈنگ اور تمام 97 زبانوں میں مکمل ترجمہ۔</li><li>v0.0.0.112: ہائی ریزولیوشن Direct2D پرنٹنگ انجن کی تجدید (خالی صفحے کی درستگی، صفحے پر خودکار فٹ، ڈارک موڈ میں صاف سیاہ روشنائی اور Ctrl+P) — خالی کاغذ نکلنے کے مسئلے کا حل اور نیا 600-DPI بینڈڈ پرنٹ انجن: نوڈز، تیر اور نوٹس پرنٹر کے بجائے اسکرین ٹارگٹ پر بننے کی خرابی کو سافٹ ویئر Direct2D اور StretchDIBits کے ذریعے لیزر، انک جیٹ، PDF اور 2400x600 DPI پرنٹرز کے لیے درست کر دیا گیا۔ صفحے پر خودکار فٹ اور ڈارک موڈ میں بھی سفید کاغذ پر شفاف سیاہ پرنٹ: منفی نقاط سمیت تمام نوڈز، تبصروں، بیزیئر تیروں اور TRUE/FALSE لیبلز کی حدود کا حساب لگا کر گرڈ اور سلیکشن ہینڈلز کے بغیر صفحے کے وسط میں صاف پرنٹ کرتا ہے۔ Ctrl+P شارٹ کٹ اور منتخب حصے کی پرنٹنگ: فائل مینو کے مطابق Ctrl+P شارٹ کٹ، Windows پرنٹ ڈائیلاگ میں منتخب اشیاء کی پرنٹنگ اور پرنٹ جاب کے عنوان میں فائل کا نام شامل کیا گیا۔</li><li>v0.0.0.111: شرطی شاخ (If) نوڈ میں اعداد اور متن کا براہِ راست اندراج، 100% بائیں دائیں متوازی تیر روٹنگ اور 1,058 مثالیں + 60 سیکنڈ ویڈیو — شرطی (If) نوڈ میں براہِ راست اقدار کا اندراج: عارضی متغیر بنائے بغیر قدر 1 اور قدر 2 میں اعداد (10، -3.5، کسر جیسے 1/3)، متن، خالی موازنہ، بولین، تاریخ اور رنگ کوڈ براہِ راست درج کریں؛ تمام اقسام کے متغیر منتخب کنندہ اور arr[i] انڈیکسنگ کے ساتھ IDE اور خودمختار .exe میں 100% یکساں نتیجہ۔ 100% بائیں دائیں آئینہ دار متوازی اور نوڈز سے نہ ٹکرانے والی تیر روٹنگ: نچلی بائیں/دائیں شاخیں (پہلو-&gt;اوپر)، ملاپ (نیچے-&gt;پہلو)، بیرونی لوپ واپسی، 45° زاویے اور بیزیئر رکاوٹ سے بچاؤ کے ساتھ صاف TRUE/FALSE لیبلز۔ تمام 97 زبانوں میں 1,058 عملی LPF v2 مثالیں، 240 عمومی سوالات و اصطلاحات اور 60 سیکنڈ کی Full-HD رہنما ویڈیو شامل کی گئی۔</li><li>v0.0.0.110: مصنوعی ذہانت اور Git کے لیے LPF v2 فارمیٹ، تمام 221 نوڈز کی snake_case معیاری نامزدگی، Excel کے ساتھ دوطرفہ کاپی پیسٹ اور 97 زبانوں میں اختیارات — LPF v2 فائل فارمیٹ اور تمام 221 نوڈز کے یکساں snake_case نام: متعین ترتیب، ایک سطر والے Git فرق، مستقل انگریزی پیرامیٹر کلیدیں، Windows Credential Manager سے منسلک خفیہ متغیرات اور پرانی .lpf فائلیں کھولنے پر خودکار منتقلی۔ متغیر ایرے گرڈ اور Excel کے درمیان دوطرفہ کاپی اور پیسٹ: 1D/2D گرڈ میں رینج کا انتخاب اور Ctrl+C / Ctrl+V کے ذریعے Excel سے تبادلہ، قطاروں اور کالموں میں خودکار توسیع، Ctrl+Z واپسی، کثیر سطری خانے، ابتدائی صفر کا تحفظ اور بہتر CSV/Excel 2D نوڈز۔ 97 زبانوں میں ڈراپ ڈاؤن اختیارات، متعدد ونڈوز کے درمیان پیسٹ سے خودمختار .exe تیاری اور RPA ڈریگ درستگی: 12 نوڈز کے 77 اختیارات 97 زبانوں میں نظر آتے ہیں، LogicPad ونڈوز کے درمیان پیسٹ کرنے سے متغیرات اور ذیلی فلو خودکار طور پر .exe میں شامل ہوتے ہیں اور RPA ڈریگ خالص عددی نقاط محفوظ کرتا ہے۔</li><li>v0.0.0.109: ورک فلو پلے بیک رفتار کے 6 درجات، صفر انتظار (0 ms) تیز ترین انجن اور خودمختار .exe رفتار کی ترتیب — ٹول بار میں پلے بیک رفتار کا انتخاب (6 درجات اور چلتے ہوئے فوری تبدیلی): رن بٹن کے ساتھ تیز ترین (0 ms)، 4x (25 ms)، 2x (50 ms)، 1x معیاری (100 ms)، 0.5x (250 ms) اور 0.2x (500 ms) کا انتخاب شامل کیا گیا ہے جو دورانِ عمل بھی فوراً نافذ ہوتا ہے اور خودکار محفوظ رہتا ہے۔ حقیقی صفر انتظار (0 ms) تیز ترین ایگزیکیوشن انجن: تیز ترین موڈ منتخب کرنے پر نوڈز کے درمیان تمام وقفے اور ہر نوڈ کے بعد انٹرفیس کی دوبارہ ڈرائنگ کا انتظار مکمل ختم ہو جاتا ہے، جس سے ٹائمر اور انتظار کے نوڈز برقرار رکھتے ہوئے لوپس انتہائی تیزی سے چلتے ہیں۔ خودمختار .exe پلے بیک رفتار کی ترتیب اور بہتر استحکام: .exe وزرڈ (Ctrl+Shift+B) میں IDE رفتار کی وراثت، خفیہ کردہ VM مینیفیسٹ میں محفوظگی اور --speed= / --delay-ms= کمانڈ لائن اختیارات شامل کیے گئے ہیں اور نئی فائل پر کینوس حوالہ جات محفوظ طریقے سے صاف ہوتے ہیں۔</li><li>v0.0.0.108: اندرونی براؤزر کے لیے مکمل ڈاکنگ، Direct2D رینڈرنگ کی تیز رفتاری اور ہم آہنگ انٹرفیس — اندرونی براؤزر ونڈو (WebView2) کے لیے مکمل ڈاکنگ اور ٹیب یکجائی: خصوصیات، ویری ایبل لسٹ، آؤٹ پٹ اور اے آئی چیٹ کی طرح اب چاروں سمتوں میں تقسیم شدہ ڈاکنگ، دوہرے ہیڈر کے بغیر ہموار ٹیب انضمام، اور فلوٹنگ ونڈو کے طور پر الگ کر کے دوبارہ ڈاک کرنے کی سہولت شامل کر دی گئی ہے۔ Direct2D رینڈرنگ انجن میں نمایاں تیزی: ہر فریم میں برش اور ٹیکسٹ فارمیٹ بنانے کا عمل ختم کر کے Direct2D اور DirectWrite فیکٹریوں کو پوری ایپ میں مشترک کیا گیا اور ویری ایبل ڈائیلاگ کے تمام 20 بٹن اور چیک باکسز کو ایک ہی پیرنٹ رینڈر ٹارگٹ پر یکجا کر کے کھلنے کی رفتار تقریباً دوگنی کر دی گئی۔ ایپ آئیکن کے نیلے گریڈینٹ والا اے آئی چیٹ اینیمیشن، درمیان میں سیٹنگز ڈائیلاگ اور ویو مینو چیک مارک مطابقت: چیٹ کا انتظار اینیمیشن بادبانی کشتی کے آئیکن کے نیلے رنگوں سے ہم آہنگ کیا گیا، سیٹنگز ونڈو اسکرین سے کٹے بغیر مرکزی ونڈو کے وسط میں کھلتی ہے اور ویو مینو کے نشانات درست طور پر سنک ہوتے ہیں۔</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>جدید آٹومیشن اور کلاؤڈ سروسز کا انضمام</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>ورک بک بنانے، سیل پڑھنے/لکھنے، میکرو چلانے اور تصویر لگانے کے لیے Excel COM آٹومیشن نوڈز شامل کیے گئے۔</li><li>REST API رابطہ اور کلاؤڈ اے آئی نوڈز (OpenAI، Claude، Gemini، Grok، DeepSeek، DeepL) متعارف کرائے گئے۔</li><li>ای میل، Microsoft Teams، Slack، LINE اطلاعات، منظم JSON ورک فلوز اور استثنیٰ (Exception) کی راستہ سازی کو وسعت دی گئی۔</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>عوامی پیش نظارہ اور بنیادی مقامی آرکیٹیکچر</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>ہر مانیٹر کے لیے الگ High-DPI معاونت، لچکدار ڈاکنگ پینلز، WebView2 براؤزر آٹومیشن اور کثیر لسانی اسکرپٹنگ شامل کی گئی۔</li><li>Direct2D نوڈ کینوس، گرڈ اسنیپنگ، بالکل درست ناطق (Rational) نمبر انجن اور غیر تخریبی Undo/Redo ہسٹری تیار کی گئی۔</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad کے ساتھ آغاز کریں</h2>
+    <p id="dl-p">ونڈوز 10 اور ونڈوز 11 (x64) کے لیے خودکار اپ ڈیٹس کے ساتھ Microsoft Store پر باضابطہ طور پر دستیاب ہے۔ شروع کرنے کے لیے آغازِ کار گائیڈ اور قابلِ اجراء نمونے دیکھیں۔</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store میں کھولیں</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">آغازِ کار اور مکمل گائیڈ پڑھیں</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Microsoft Store پر تمام فیچرز کے ساتھ 15 دن کا مفت ٹرائل دستیاب ہے</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="ur" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad پروجیکٹ۔ جملہ حقوق محفوظ ہیں۔</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">صفحۂ اول</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">آغازِ کار اور گائیڈ</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 نمونے</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">حل</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">ریلیز نوٹس</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">رازداری کی پالیسی</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">رائے دیں</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

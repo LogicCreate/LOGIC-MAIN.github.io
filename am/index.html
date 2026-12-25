@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ</title>
+  <meta name="description" content="LogicPad 221 አብሮገነብ መደበኛ ኖዶች፣ ባለብዙ ልኬት ድርድሮች (Arrays)፣ የደመና እና የውስጥ LLMs፣ Excel፣ WebView2፣ ከመስመር ውጭ የሚሰራ OCR፣ RPA እና አብሮገነብ Python 3.13 + Pillow ያካተተ የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ ነው።">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ">
+  <meta property="og:description" content="LogicPad 221 አብሮገነብ መደበኛ ኖዶች፣ ባለብዙ ልኬት ድርድሮች (Arrays)፣ የደመና እና የውስጥ LLMs፣ Excel፣ WebView2፣ ከመስመር ውጭ የሚሰራ OCR፣ RPA እና አብሮገነብ Python 3.13 + Pillow ያካተተ የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ ነው።">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/am/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="am">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ">
+  <meta name="twitter:description" content="LogicPad 221 አብሮገነብ መደበኛ ኖዶች፣ ባለብዙ ልኬት ድርድሮች (Arrays)፣ የደመና እና የውስጥ LLMs፣ Excel፣ WebView2፣ ከመስመር ውጭ የሚሰራ OCR፣ RPA እና አብሮገነብ Python 3.13 + Pillow ያካተተ የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ ነው።">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="am";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"am","url":"https://logicpad.org/am/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad 221 አብሮገነብ መደበኛ ኖዶች፣ ባለብዙ ልኬት ድርድሮች (Arrays)፣ የደመና እና የውስጥ LLMs፣ Excel፣ WebView2፣ ከመስመር ውጭ የሚሰራ OCR፣ RPA እና አብሮገነብ Python 3.13 + Pillow ያካተተ የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ ነው።","featureList":["የAI ውይይት የሥራ ፍሰት ገንቢ እና የውስጥ LLMs","ሁሉን አቀፍ ባለ 15-ምድብ መደበኛ የኖድ ቤተ-መጽሐፍት","ባለ N-ልኬት ድርድሮች እና የExcel-ዓይነት ሰንጠረዥ","ራሱን የቻለ Python (+ Pillow) እና ስክሪፕቲንግ","WebView2 አሳሽ፣ REST API እና ማውረዶች","ፈጣን የExcel ክልል ግብዓት/ውጤት፣ የPDF ምስል ማሳያ እና ከመስመር ውጭ OCR","ብልህ ቶፖሎጂካል አቀማመጥ እና እንቅፋት-አልባ መስመሮች","Discord፣ Slack፣ Teams፣ ኢሜይል እና የዴስክቶፕ RPA","ምቹ የንግግር ሳጥን አሰራር እና 97 ቋንቋዎች","ራሱን የቻለ .exe እና ተንቀሳቃሽ ZIP ጥቅል ገንቢ"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"LogicPad በ60 ሰከንድ ውስጥ በተግባር ሲሰራ ይመልከቱ","description":"እውነተኛ የደረጃ-በደረጃ የስራ ፍሰት ግንባታን ይለማመዱ—ከምስላዊ የኖድ ፍለጋ፣ በAI Chat ከመፍጠር እና 0 ms የቀጥታ አፈጻጸም እስከ Excel-መሰል ባለ 2-ገጽታ ሰንጠረዥ፣ ራሱን የሚያድስ RPA እና በአንድ ፋይል .exe መላክ ድረስ።","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/am/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"am"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 ኖዶች · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">ማሳያ</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">አጀማመር እና መመሪያ</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">የናሙና .lpf ማውረዶች (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">ባህሪያት</a>
+        <a href="#features" id="nav-features">ባህሪያት</a>
+        <a href="#download" id="nav-download">አውርድ</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">አማርኛ</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">AM</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">ለግልጽነት፣ ለአስተማማኝነት እና ለፍጥነት ተብሎ የተነደፈ የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ። በ221 አብሮገነብ መደበኛ ኖዶች፣ ባለብዙ ልኬት ድርድሮች፣ የደመና እና የውስጥ LLMs፣ Excel፣ WebView2፣ ከመስመር ውጭ OCR፣ የዴስክቶፕ RPA እና ራሱን የቻለ የPython 3.13 ማስፈጸሚያ በመጠቀም የሥራ ፍሰቶችን ያለ ምንም ልፋት ይገንቡ።</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">ከMicrosoft Store ያግኙት</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">የመጀመሪያ እና ሙሉ መመሪያውን ያንብቡ</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">የ60 ሰከንድ የምርት ጉብኝትን ይመልከቱ</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">የAI ውይይት፣ RPA ቀረጻ እና EXE ማውጣትን ጨምሮ ሁሉንም ባህሪያት ለ15 ቀናት በነጻ ይሞክሩ</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">አብሮገነብ መደበኛ ኖዶች (15 ምድቦች)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">የተወሰነ ዓይነት ያላቸው ድርድሮች እና የExcel-ዓይነት ሰንጠረዥ</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">ከPillow + C# / PS / JS ጋር አብሮ የመጣ</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">የUI ቋንቋዎች · ብሩህ እና ጨለማ ሁነታዎች</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">የ60 ሰከንድ በተግባር የሚታይ የምርት ጉብኝት</span>
+    <h2 id="vid-h2">LogicPad በ60 ሰከንድ ውስጥ በተግባር ሲሰራ ይመልከቱ</h2>
+    <p id="vid-p">እውነተኛ የደረጃ-በደረጃ የስራ ፍሰት ግንባታን ይለማመዱ—ከምስላዊ የኖድ ፍለጋ፣ በAI Chat ከመፍጠር እና 0 ms የቀጥታ አፈጻጸም እስከ Excel-መሰል ባለ 2-ገጽታ ሰንጠረዥ፣ ራሱን የሚያድስ RPA እና በአንድ ፋይል .exe መላክ ድረስ።</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. ምስላዊ ኖዶች</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. የአርቴፊሻል ኢንተለጀንስ ረዳት</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms የቀጥታ አፈጻጸም</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. ባለ 2-ገጽታ ሰንጠረዥ</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA መቅረጽ</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe መገንባት</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">ድምፅ ክፍት</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">እንደገና አጫውት</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. ምስላዊ ኖዶች</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">በግራ በኩል ባለው የኖድ አሳሽ ውስጥ &#x27;csv&#x27; ን ይፈልጉ እና መደበኛ ኖዶችን ወደ ሰንጠረዡ ይጣሉ—csv አንብብ → ከሆነ ቅርንጫፍ → የExcel ክልል ጻፍ በምስላዊ መንገድ ያገናኙ።</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">በብሩህ እና በጨለማ ሁነታዎች ንጹህ የሥራ ቦታ</h2>
+    <p id="sc-p">ከፍተኛ ጥራት ያለው (High-DPI) የDirect2D ቬክተር ምስል አቀራረብ ውስብስብ የኖድ ግራፎችን፣ የድርድር ሰንጠረዦችን እና የAI ማብራሪያዎችን በመረጡት የUI ቋንቋ ጥርት አድርጎ ያሳያል።</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. የAI ፍሰት ቻርት ገንቢ</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. የExcel-ዓይነት 2D ድርድር ሰንጠረዥ</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. የደመና AI እና የውስጥ LLMs</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. ድር፣ Excel እና Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. ምስላዊ የሚዲያ አርታኢዎች</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/am_1.webp?v=126" alt="LogicPad | የWindows ምስላዊ ፕሮግራሚንግ እና የAI አውቶሜሽን መድረክ">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">ጨለማ ሁነታ — በተፈጥሮ ቋንቋ የAI ውይይት (AI Chat) አማካኝነት ቅርንጫፎች እና ዑደቶች ያሏቸውን ባለብዙ ደረጃ የሥራ ፍሰቶች በራስ-ሰር ይገንቡ እና ያብራሩ።</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">የ1,050 ተግባራዊ የቢሮ እና የንግድ አውቶሜሽን ካታሎግ (15 ምድቦች × 70 አሰራሮች)</span>
+      <h2>1,058 ተግባራዊ የስራ ፍሰት ናሙናዎች (8 መሰረታዊ ትምህርቶች + በ15 የንግድ መስኮች 1,050 እውነተኛ አሰራሮች)</h2>
+      <p>በ15 የንግድ መስኮች ወዲያውኑ ለማስኬድ ዝግጁ የሆኑ 1,050 የስራ ፍሰቶችን ይመርምሩ — የExcel ሪፖርቶች፣ ባለ ሁለት አቅጣጫ CSV ሰንጠረዦች፣ የፋይል/ZIP/PDF አስተዳደር፣ በRegex ጽሁፍ ማጽዳት፣ የድር አሳሽ አውቶሜሽን፣ REST API፣ የSlack/Teams/Discord/ኢሜይል ማሳወቂያዎች፣ አመንጪ AI እና የአካባቢ LLM ሞዴሎች፣ የዴስክቶፕ RPA እንዲሁም ራሳቸውን የቻሉ .exe መሳሪያዎች — ከ8 መሰረታዊ ትምህርቶች ጋር። የንግድ አላማውን፣ የእያንዳንዱን መስቀለኛ ነጥብ ደረጃ በደረጃ ማብራሪያ፣ የተለዋዋጮች ሰንጠረዥ እና የማስተካከያ ምክሮችን ለማየት «ዝርዝር መመሪያ ክፈት» የሚለውን ይጫኑ እና የ.lpf ፋይሉን በአንድ ጠቅታ ያውርዱ።</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel እና የስሌት ሉሆች</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ለወርሃዊ ሽያጭ ማጠቃለያ፣ ላልተከፈሉ ደረሰኞች፣ ለዝቅተኛ ክምችት ፍተሻ፣ ለበጀት ልዩነት እና ለVBA ማክሮዎች 70 የቢሮ አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. የCSV እና 2D ሰንጠረዥ ትንተና</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ለPOS የሽያጭ ደረጃ፣ ተደጋጋሚ ደንበኞችን ለማስወገድ፣ ኮዲንግ ለመቀየር፣ የባንክ መግለጫ ለማስታረቅ እና ለ2D ሰንጠረዦች 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. ፋይል፣ ZIP እና PDF አስተዳደር</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ለዕለታዊ ZIP መጠባበቂያ፣ ለርክክብ ማረጋገጫ፣ ለPDF ደረሰኝ ኦዲት፣ ለሎግ ሽክርክር እና ለውል ማህደር 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. የጽሁፍ ማጽዳት እና Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ኢሜይል/ስልክ በብዛት ለማውጣት፣ ዜሮ ለመሙላት፣ የግል መረጃ ለመሸፈን፣ URL ለመሰብሰብ እና የስህተት ሎግ ለመተንተን 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. የድር አሳሽ አውቶሜሽን</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ከፖርታል KPI ለመሰብሰብ፣ ዋጋ ለመከታተል፣ የምንዛሪ ተመን፣ የXPath ጥበቃ፣ JS DOM እና የስክሪን ፎቶ ለማንሳት 70 WebView2 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API እና JSON ክላውድ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">በREST ክምችት ለመጠየቅ፣ Webhook POST ለመላክ፣ የተደራረበ JSON ለማቀናበር እና በHTTP ፋይል ለማውረድ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. የኢሜይል እና የቡድን ውይይት ማሳወቂያ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">የጠዋት KPI ማጠቃለያ፣ የSLA ማንቂያ እና የሌሊት ሪፖርቶችን ወደ Slack, Teams, Discord, LINE እና SMTP የሚልኩ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. አመንጪ AI እና የአካባቢ LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">የስብሰባ ቃለ ጉባኤ ለማጠቃለል፣ ስሜት ለመተንተን፣ በDeepL ለመተርጎም፣ በአካባቢ Ollama ውል ለመፈተሽ እና ለSQL ግምገማ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. የዴስክቶፕ RPA እና የUI ቁጥጥር</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">በERP ትዕዛዝ ለማስገባት፣ የUI ክፍል ለመጠበቅ፣ አቋራጭ ቁልፎች፣ አይጥ ለመጎተት እና ከመስመር ውጭ ስክሪን OCR ለማንበብ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. ምስል፣ የQR ኮድ እና OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">የምርት ፎቶ መጠን ለመቀየር፣ የውሃ ምልክት፣ የንብረት QR ኮድ ለመፍጠር/ለማንበብ እና ደረሰኝ በOCR ለማንበብ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. ቀን፣ የክፍያ ጊዜ እና መርሃ ግብር</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">የ30 ቀን የክፍያ ቀን ለማስላት፣ የውል እድሳት ማንቂያ፣ የፈረቃ ሰዓት ስሌት፣ የጊዜ ማህተም እና የጠዋት 09:00 ስራዎች 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. ፋይናንስ፣ ታክስ እና ትክክለኛ ሂሳብ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ያለ ስህተት የ10%/8% ታክስ ስሌት፣ ጥቅል ትርፍ ምጣኔ፣ የተደራረበ ወለድ፣ የዋጋ ገደብ እና የወጪ መሸፈኛ ነጥብ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. የIT አሰራር፣ ደህንነት እና አካባቢ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ለSHA-256/512 ኦዲት፣ የጀርባ ሂደት ክትትል፣ የአካባቢ ተለዋዋጮች፣ ክሊፕቦርድ ማጽዳት እና የTTS ድምጽ ማሳወቂያ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell እና C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">አብሮ የተሰራ Python 3.13 (ከPillow ጋር)፣ PowerShell፣ C#፣ VB.NET፣ JS እና CLI መሳሪያዎችን የሚያጣምሩ 70 አሰራሮች።</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. ንዑስ ፍሰት፣ ማገገሚያ እና .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ለሞጁላር ንዑስ ፍሰቶች፣ ከስህተት ራስን ለማዳን፣ ለማረጋገጫ መስኮቶች እና በCtrl+Shift+B የ.exe መሳሪያ ለመስራት 70 አሰራሮች።</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>የናሙና .lpf ማውረዶች (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>ባህሪያት →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">ይፋዊ ሰነድ · 8 ክፍሎች · 20 ምዕራፎች · የ221-ኖድ ኢንሳይክሎፒዲያ</span>
+      <h2 id="gp-h2">በመጀመሪያ መመሪያው እና በተሟላው የእጅ መጽሐፍ ደረጃ በደረጃ ይማሩ</h2>
+      <p id="gp-p">ከመጀመሪያው የ3-ደቂቃ የሥራ ፍሰትዎ ጀምሮ ስለ ሁኔታዊ ቅርንጫፎች፣ ዑደቶች፣ 2D ድርድሮች፣ የAI ትዕዛዝ አጻጻፍ፣ Excel፣ WebView2፣ ከመስመር ውጭ OCR፣ የዴስክቶፕ RPA እና ለሁሉም 221 ኖዶች በይነተገናኝ ማጣቀሻ ግልጽ ምስላዊ መመሪያዎችን ያግኙ።</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">ደረጃ 1፦ ፈጣን ጅምር</span><h3>የመጀመሪያው የሥራ ፍሰትዎ በ3 ደቂቃ ውስጥ</h3><p>LogicPadን ይጫኑ፣ Start → Output → End ያገናኙ፣ ለማስኬድ F5 ይጫኑ እና 6ቱን ዋና የሥራ ቦታ ክፍሎች ይቆጣጠሩ።</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">ደረጃ 2፦ መሠረታዊ አመክንዮ</span><h3>ተለዋዋጮች፣ የIf ቅርንጫፎች፣ ዑደቶች እና ድርድሮች</h3><p>ስህተት-አልባ የክፍልፋይ ሂሳብን፣ ንጹህ የ2D If አቀማመጦችን፣ ወርቃማ የዑደት መመለሻ ህጎችን እና የ2D ሰንጠረዥ ስታቲስቲክስን በምስል ይረዱ።</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">ደረጃ 3፦ ተግባራዊ አውቶሜሽን</span><h3>AI Co-Pilot፣ Excel፣ ድር፣ OCR እና RPA</h3><p>በተፈጥሮ ቋንቋ AI፣ CSV/JSON/PDF፣ ፈጣን የOpenXML Excel ክልሎች፣ የጠረፍ ቀለም መሙያ (border flood-fill)፣ ከመስመር ውጭ OCR እና RPA ተግባራዊ የሥራ መስመሮችን ይገንቡ።</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">ደረጃ 4፦ ኢንሳይክሎፒዲያ</span><h3>ሁሉም 221 ኖዶች፣ አጭር ማጣቀሻዎች እና FAQ</h3><p>በሁሉም 15 ምድቦች ውስጥ እያንዳንዱን ኖድ እና ግብዓት ይፈልጉ፤ በተጨማሪም የRegex/XPath/አቋራጭ ሰንጠረዦችን፣ ሊሰሩ የሚችሉ የ.lpf ናሙናዎችን እና ተደጋጋሚ ጥያቄዎችን ያግኙ።</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">የመጀመሪያ እና ሙሉ መመሪያ መጽሐፉን ይክፈቱ →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">ዋና ዋና ችሎታዎች</h2>
+    <p id="ft-p">ለተነባቢነት እና ለቀላል ጥገና ለምስላዊ መደበኛ ኖዶች ቅድሚያ ይስጡ፤ ልዩ ስልተ-ቀመሮች በሚያስፈልጉበት ጊዜ ደግሞ ወደ አብሮገነብ ስክሪፕት ይግቡ።</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>የAI ውይይት የሥራ ፍሰት ገንቢ እና የውስጥ LLMs</h3><p>ከተፈጥሮ ቋንቋ የፍሰት ቻርቶችን ያመንጩ፣ ያብራሩ እና ይቆጣጠሩ። OpenAI፣ Claude፣ Claude Code CLI፣ Gemini፣ DeepSeek፣ Grok፣ Perplexity እና የውስጥ አገልጋዮችን (Ollama፣ LM Studio፣ vLLM) ይደግፋል።</p></div><div class="feature-card"><span class="feature-tag">221 ኖዶች</span><h3>ሁሉን አቀፍ ባለ 15-ምድብ መደበኛ የኖድ ቤተ-መጽሐፍት</h3><p>ለሁኔታዊ ቅርንጫፎች፣ ዑደቶች፣ የስህተት አያያዝ፣ ሂሳብ፣ regex፣ የድርድር ስታቲስቲክስ፣ CSV፣ JSON፣ ZIP፣ PDF፣ የExcel ክልሎች፣ ከመስመር ውጭ OCR፣ TTS እና የዴስክቶፕ RPA የተዘጋጁ 221 አብሮገነብ ኖዶችን በመጠቀም ያለ ኮድ የተሟሉ የሥራ ፍሰቶችን ያከናውኑ።</p></div><div class="feature-card"><span class="feature-tag">ውሂብ እና ድርድሮች</span><h3>ባለ N-ልኬት ድርድሮች እና የExcel-ዓይነት ሰንጠረዥ</h3><p>በሁሉም የውሂብ ዓይነቶች ባለ 1D ዝርዝሮችን፣ 2D ሰንጠረዦችን እና N-D ድርድሮችን ከስፕሬድሺት አርትዖት፣ TSV መለጠፍ፣ matrix[r, c] ጠቋሚ፣ የአንድ-ኖድ ስታቲስቲክስ፣ ድግግሞሽ ማስወገድ እና መቁረጥ ጋር ይፍጠሩ።</p></div><div class="feature-card"><span class="feature-tag">አብሮገነብ Python 3.13</span><h3>ራሱን የቻለ Python (+ Pillow) እና ስክሪፕቲንግ</h3><p>ሁሉንም 20 መደበኛ የC ቅጥያዎች እና Pillow (PIL) አስቀድሞ ያካተተ የPython 3.13 ማስፈጸሚያ በውስጡ ይዟል—ከC#፣ VB.NET፣ PowerShell፣ JavaScript፣ VBScript እና Batch ኖዶች ጋር።</p></div><div class="feature-card"><span class="feature-tag">ድር እና API</span><h3>WebView2 አሳሽ፣ REST API እና ማውረዶች</h3><p>አብሮገነብ የWebView2 XPath ጥበቃዎችን፣ ጠቅታዎችን፣ የቅጽ ግብዓትን፣ የJavaScript ግምገማን እና የቅጽበታዊ ገጽ እይታዎችን በመጠቀም ዘመናዊ የድር መተግበሪያዎችን በራስ-ሰር ያስሩ፤ ወይም በቀጥታ ከREST APIs፣ HTTP ማውረዶች እና IMAP ኢሜይል ጋር ይገናኙ።</p></div><div class="feature-card"><span class="feature-tag">Office፣ PDF እና OCR</span><h3>ፈጣን የExcel ክልል ግብዓት/ውጤት፣ የPDF ምስል ማሳያ እና ከመስመር ውጭ OCR</h3><p>Excel ሳይጫን እንኳ ሙሉ የExcel ክልሎችን በሚሊሰከንዶች ውስጥ ያንብቡ እና ይጻፉ፣ የVBA ማክሮዎችን ያስኪዱ፣ የPDF ገጾችን ወደ ምስል ይቀይሩ፣ የውጭ ምስል ዳራዎችን ቀለም ይቀይሩ (border_fill) እና ከመስመር ውጭ የWindows OCR ያስኪዱ።</p></div><div class="feature-card"><span class="feature-tag">የግራፍ አቀማመጥ</span><h3>ብልህ ቶፖሎጂካል አቀማመጥ እና እንቅፋት-አልባ መስመሮች</h3><p>ራስ-ሰር የ2D ተዋረዳዊ ቅርጸት ቅርንጫፎችን እና ዑደቶችን በ25px ፍርግርግ ላይ በንጽህና ያደራጃል፤ እንቅፋቶችን የሚዞሩ ቀስቶችን እና የማይደራረቡ የTRUE/FALSE መለያዎችንም ያካትታል።</p></div><div class="feature-card"><span class="feature-tag">መልዕክት እና RPA</span><h3>Discord፣ Slack፣ Teams፣ ኢሜይል እና የዴስክቶፕ RPA</h3><p>ሪፖርቶችን እና የፋይል አባሪዎችን ወደ Discord Webhooks፣ Teams፣ Slack፣ LINE፣ SMTP ኢሜይል እና የTTS ድምጽ ያድርሱ፤ ወይም የWindows መተግበሪያዎችን በመዳፊት፣ በቁልፍ ሰሌዳ፣ በመስኮት እና በሂደት ቁጥጥር (ማያ ገጹ ሲቆለፍም በሚሰራ አማራጭ ጭምር) ያስተዳድሩ።</p></div><div class="feature-card"><span class="feature-tag">ተፈጥሯዊ UX</span><h3>ምቹ የንግግር ሳጥን አሰራር እና 97 ቋንቋዎች</h3><p>በፈጣን Win32 እና Direct2D ምላሽ ሰጪነት የተገነባ፦ በCtrl+I ፈጣን ኖድ ማስገባት፣ መለያን በመጫን እና በTab/Shift+Tab ባህሪያትን ማሰስ፣ የማቆሚያ ነጥቦች፣ ለGit ምቹ የሆኑ የ.lpf JSON ፋይሎች እና 97 የUI ቋንቋዎች።</p></div><div class="feature-card"><span class="feature-tag">ራሱን የቻለ .exe</span><h3>ራሱን የቻለ .exe እና ተንቀሳቃሽ ZIP ጥቅል ገንቢ</h3><p>ማንኛውንም የሥራ ፍሰት በCtrl+Shift+B ወደ አንድ ነጠላ .exe ፋይል ወይም ተንቀሳቃሽ .zip ይላኩ፤ LogicPad ወይም Python ባልተጫነባቸው የWindows ኮምፒውተሮች ላይ በቀጥታ ይሠራል — ከግብዓት ቅጽ፣ CLI፣ .png/.ico አዶ፣ UAC፣ .pfx ፊርማ እና DPAPI ጥበቃ ጋር።</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">የስሪት ታሪክ</h2>
+      <p id="hist-p">በረጅም ጊዜ አስተማማኝነት፣ በንጹህ ምስላዊ አወቃቀር እና ራሱን በቻለ የWindows አውቶሜሽን ላይ ያተኮረ ቀጣይነት ያለው ምህንድስና።</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 መደበኛ ኖዶች፣ ባለ N-D ድርድሮች እና ራሱን የቻለ ማስፈጸሚያ</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: የAI ውይይት፣ RPA ቀረጻ እና EXE ማውጣትን ጨምሮ ሁሉንም ባህሪያት ለ15 ቀናት በነጻ ይሞክሩ</li><li>v1.0.115.0: በረጅም ዙሮች ውስጥ ቋሚ O(1) የማህደረ ትውስታ አጠቃቀም እና በ27 ነጥቦች የሀብት ማሻሻያ — ቋሚ O(1) ማህደረ ትውስታ ከ1-ጠቅታ መመለስ/መድገም ጋር፦ አዲሱ የማህደረ ትውስታ አስተዳደር በሺዎች በሚቆጠሩ ዙሮች፣ OpenCV/Bitmap ምስሎች፣ ድርድሮች እና ንዑስ ፍሰቶች ውስጥ መካከለኛ ውሂብን ወዲያውኑ ያጸዳል፣ RAM ሳይጨምር ደህንነቱ የተጠበቀ UI ያቀርባል። በExcel COM፣ Python፣ ActiveScript፣ Schannel TLS፣ WinHTTP እና ጊዜያዊ ፋይሎች ላይ ሙሉ የሀብት ማጽዳት። ለDirect2D፣ WebView2፣ ተጣባቂ ፓነሎች፣ RPA ቀረጻ እና ቅንጥብ ሰሌዳ የተሻሻለ መረጋጋት።</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: ወደ X API v2 OAuth 2.0 ሽግግር (PKCE እና DPAPI ቶክን ማሽከርከር)፣ 6ቱም የኢሜይል (SMTP/IMAP) እና የመልዕክት ኖዶች (Teams Webhook/Graph፣ Slack፣ LINE፣ Discord) ያለ Python/zlib በንጹህ C++ ተሻሽለዋል (ከ40 MB+ ያነሰ .exe)፣ እንዲሁም የRPA Win+R ቀረጻ እና የ97 ቋንቋዎች ትርጉም ተካቷል።</li><li>v0.0.0.112: የተሻሻለ ከፍተኛ ጥራት ያለው Direct2D የህትመት ሞተር (የባዶ ገጽ ህትመት ማስተካከያ፣ ለገጽ በራስ-ሰር ማስማማት፣ በጨለማ ሁነታ ጥርት ያለ ቀለም እና Ctrl+P) — ባዶ ወረቀት የሚወጣበት ችግር ተፈትቷል እና አዲስ የ600-DPI ህትመት ሞተር፦ ኖዶች፣ ቀስቶችና ማስታወሻዎች ወደ ማተሚያው ሳይሆን ወደ ማያ ገጹ ይሳሉ የነበረው ችግር ተስተካክሎ በDirect2D እና StretchDIBits ለሌዘር፣ ቀለም፣ PDF እና 2400x600 DPI ማተሚያዎች ጥርት ያለ ህትመት ይሰጣል። በወረቀት ላይ በራስ-ሰር ማስማማት እና በጨለማ ሁነታም ጥቁር ቀለም በነጭ ወረቀት፦ በአሉታዊ ኮኦርዲኔቶች የሚገኙትንም ጨምሮ የሁሉንም ኖዶች፣ አስተያየቶች፣ የBezier ቀስቶችና የTRUE/FALSE ምልክቶች ድንበር በማስላት ያለ መረብና ያለ መምረጫ ምልክቶች በንጹህ ወረቀት ላይ ያትማል። የCtrl+P አቋራጭ እና የተመረጡትን ብቻ ማተም፦ የCtrl+P የቁልፍ አቋራጭ፣ በWindows የህትመት መስኮት የተመረጡትን ብቻ የማተም አማራጭ እና የፋይል ስም በህትመት ስራ ርዕስ ላይ ተካትቷል።</li><li>v0.0.0.111: በቅድመ-ሁኔታ (If) ኖድ ውስጥ ቁጥሮችንና ጽሑፎችን በቀጥታ ማስገባት፣ 100% ግራና ቀኝ የተመጣጠነ የቀስት መስመር እና 1,058 ምሳሌዎች + የ60 ሰከንድ ቪዲዮ — በቅድመ-ሁኔታ (If) ኖድ ውስጥ ቀጥተኛ የቁጥርና የጽሑፍ እሴቶች፦ ጊዜያዊ ተለዋዋጭ ሳይፈጥሩ በእሴት 1 እና እሴት 2 ውስጥ ቁጥሮችን (10፣ -3.5፣ ክፍልፋይ 1/3)፣ ጽሑፎችን፣ ባዶ ንጽጽርን፣ እውነት/ሐሰትን፣ ቀናትንና የቀለም ኮዶችን በቀጥታ ያስገቡ፤ ከሁሉም ዓይነት ተለዋዋጭ መምረጫና arr[i] ጋር በIDE እና በነጻ .exe ውስጥ 100% ተመሳሳይ ውጤት ይሰጣል። 100% ግራና ቀኝ የተመጣጠነ እና ከሌሎች ኖዶች ጋር የማይደራረብ የቀስት መስመር፦ ወደ ግራና ቀኝ ቅርንጫፍ መውጣት (ጎን-&gt;ላይ)፣ መዋሃድ (ታች-&gt;ጎን)፣ የውጭ ዙር መመለሻ፣ የ45 ዲግሪ ማዕዘንና የBezier እንቅፋት ማለፊያ ከንጹህ TRUE/FALSE ምልክቶች ጋር። በ97 ቋንቋዎች 1,058 ተግባራዊ የLPF v2 ምሳሌዎች፣ 240 የተደጋጋሚ ጥያቄዎችና የቃላት መፍቻ እንዲሁም የ60 ሰከንድ Full-HD የማብራሪያ ቪዲዮ ተጨምረዋል።</li><li>v0.0.0.110: ለAI እና Git የተዘጋጀ LPF v2 ቅርጸት፣ የሁሉም 221 ኖዶች snake_case ስያሜ፣ ከExcel ጋር የሁለት አቅጣጫ ቅጂ እና በ97 ቋንቋዎች የተተረጎሙ ምርጫዎች — የLPF v2 የፋይል ቅርጸት እና ለሁሉም 221 ኖዶች የsnake_case መደበኛ ስያሜ፦ ወጥ ቅደም ተከተል፣ የአንድ መስመር Git ልዩነት፣ ቋሚ የእንግሊዝኛ ግቤት ቁልፎች፣ ከWindows Credential Manager ጋር የተያያዙ ምስጢራዊ ተለዋዋጮች እና ነባር .lpf ፋይሎችን ሲከፍቱ ራስ-ሰር ሽግግር ተካትቷል። በተለዋዋጭ ድርድር ሰንጠረዥ እና በExcel መካከል የሁለት አቅጣጫ ቅጂ እና መለጠፍ፦ በ1D/2D ሰንጠረዥ ውስጥ ክልል መምረጥ እና Ctrl+C / Ctrl+V በመጠቀም ከExcel ጋር መለዋወጥ፣ ራስ-ሰር ረድፍና አምድ ማስፋት፣ Ctrl+Z መመለስ፣ የመጀመሪያ ዜሮዎችን መጠበቅ እና የተሻሻሉ የCSV/Excel 2D ኖዶች። በ97 ቋንቋዎች የተተረጎሙ ተቆልቋይ ምርጫዎች፣ በብዙ መስኮቶች መካከል የ.exe ውጤት ማጠናከሪያ እና የRPA መጎተት ማስተካከያ፦ በ12 ኖዶች ውስጥ ያሉ 77 ምርጫዎች በ97 ቋንቋዎች ይታያሉ፣ በLogicPad መስኮቶች መካከል ሲለጠፍ ተለዋዋጮችና ንዑስ ፍሰቶች ወደ .exe ይካተታሉ፣ የRPA መጎተትም ንጹህ የቁጥር መጋጠሚያዎችን ያስቀምጣል።</li><li>v0.0.0.109: ባለ 6 ደረጃ የስራ ፍሰት ማጫወቻ ፍጥነት መቆጣጠሪያ፣ ያለ ጥበቃ (0 ms) ከፍተኛ ፍጥነት ሞተር እና የነጠላ .exe ፍጥነት ማስተካከያ — የመሳሪያ አሞሌ የማጫወቻ ፍጥነት መምረጫ (6 ደረጃዎች እና በስራ ላይ ወዲያውኑ መቀየር)፦ ከማስኬጃ ቁልፉ ጎን ከፍተኛ (0 ms)፣ 4x (25 ms)፣ 2x (50 ms)፣ 1x መደበኛ (100 ms)፣ 0.5x (250 ms) እና 0.2x (500 ms) መምረጫ ተጨምሯል፤ በስራ ላይም ወዲያውኑ ይቀየራል እንዲሁም በራስ-ሰር ይቀመጣል። ሙሉ በሙሉ ጥበቃ የሌለው (0 ms) የከፍተኛ ፍጥነት ማስኬጃ ሞተር፦ ከፍተኛ ፍጥነት ሲመረጥ በኖዶች መካከል ያለውን መዘግየት እና የUI ዳግም መሳል ጥበቃን ሙሉ በሙሉ በማስቀረት የሰዓት ቆጣሪ ኖዶችን ሳይነካ ሉፖችን በከፍተኛ ፍጥነት ያስኬዳል። የነጠላ .exe ማጫወቻ ፍጥነት ማስተካከያ እና የመረጋጋት ማሻሻያ፦ በነጠላ .exe መገንቢያ (Ctrl+Shift+B) ውስጥ የIDE ፍጥነትን የሚወርስ የፍጥነት መምረጫ ከኢንክሪፕትድ VM ማኒፌስት እና --speed= / --delay-ms= ትዕዛዞች ጋር ተጨምሯል፤ አዲስ ሲከፈትም የሸራ ማጣቀሻዎችን በአስተማማኝ ሁኔታ ያጸዳል።</li><li>v0.0.0.108: ለውስጣዊ ማሰሻ ሙሉ መሰካት፣ የDirect2D ስዕል ማፋጠን እና የተዋሃደ የገጽታ ማሻሻያ — ለውስጣዊ ማሰሻ (WebView2) ሙሉ መሰካት እና የትር ውህደት፦ ከባህሪያት፣ ተለዋዋጮች፣ ውጤት እና AI ውይይት ጎን ለጎን በ4 አቅጣጫዎች ተከፍሎ መሰካትን፣ ያለ ድርብ አርዕስት በትር መደራረብን እንዲሁም ተንሳፋፊ መስኮት ሆኖ መለየትና እንደገና መሰካትን ይደግፋል። የDirect2D ስዕል ሞተር ማፋጠን፦ በየፍሬሙ ብሩሽ እና የጽሁፍ ቅርጸት መፍጠርን በማስቀረት፣ የDirect2D እና DirectWrite ፋብሪካዎችን በጋራ በመጠቀም እና የተለዋዋጭ መገናኛውን 20 መቆጣጠሪያዎች በአንድ የወላጅ መሳያ ላይ በማዋሃድ የመክፈቻ ፍጥነትን በእጥፍ አሳድጓል። የአዶ ሰማያዊ ቅልመት የውይይት እንቅስቃሴ፣ መሃል ላይ የሚከፈት ማስተካከያ እና የእይታ ሜኑ ምልክት፦ የAI ውይይት መጠበቂያ እንቅስቃሴ የጀልባ አዶውን ሰማያዊ ቅልመት ይጠቀማል፣ የማስተካከያ መስኮት ከስክሪን ሳይወጣ በዋናው መስኮት መሃል ይከፈታል እንዲሁም የእይታ ሜኑ ምልክቶች በትክክል ይሰምራሉ።</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>የላቀ አውቶሜሽን እና የደመና አገልግሎት ውህደት</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>የሥራ ደብተር ለመፍጠር፣ ሴል ለማንበብ/ለመጻፍ፣ ማክሮ ለማስኬድ እና ምስል ለማስገባት የExcel COM አውቶሜሽን ኖዶች ተጨምረዋል።</li><li>የREST API ግንኙነት እና የደመና AI ኖዶች (OpenAI፣ Claude፣ Gemini፣ Grok፣ DeepSeek፣ DeepL) ተዋውቀዋል።</li><li>የኢሜይል፣ Microsoft Teams፣ Slack፣ LINE ማሳወቂያዎች፣ የተዋቀሩ የJSON የሥራ ፍሰቶች እና የስህተት መስመር ማዞሪያዎች ተስፋፍተዋል።</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>የሕዝብ ቅድመ-እይታ እና ዋና ተፈጥሯዊ ስነ-ህንጻ</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>ለእያንዳንዱ ማያ ገጽ የHigh-DPI ድጋፍ፣ ተለዋዋጭ ተሰኪ ፓነሎች፣ የWebView2 አሳሽ አውቶሜሽን እና ባለብዙ ቋንቋ ስክሪፕቲንግ ተጨምሯል።</li><li>የDirect2D ኖድ ሸራ፣ የፍርግርግ ማስተካከያ (grid snapping)፣ ትክክለኛ የክፍልፋይ ቁጥር ሞተር እና ውሂብ የማያጠፋ የመቀልበስ/መድገም (Undo/Redo) ታሪክ ተገንብቷል።</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">በLogicPad ይጀምሩ</h2>
+    <p id="dl-p">ለWindows 10 እና Windows 11 (x64) ከራስ-ሰር ዝመናዎች ጋር በMicrosoft Store ላይ በይፋ ይገኛል። ለመጀመር የመጀመሪያ መመሪያውን እና ሊሰሩ የሚችሉ ናሙናዎችን ያስሱ።</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">በMicrosoft Store ውስጥ ይክፈቱ</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">የመጀመሪያ እና ሙሉ መመሪያውን ያንብቡ</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">የAI ውይይት፣ RPA ቀረጻ እና EXE ማውጣትን ጨምሮ ሁሉንም ባህሪያት ለ15 ቀናት በነጻ ይሞክሩ</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="am" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© የLogicPad ፕሮጀክት። መብቱ በህግ የተጠበቀ ነው።</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">መነሻ</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">አጀማመር እና መመሪያ</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">የናሙና .lpf ማውረዶች (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">ባህሪያት</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">የስሪት ማስታወሻዎች</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">የግላዊነት ፖሊሲ</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">አስተያየት</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

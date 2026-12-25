@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Center Console Case Memo Logger: Data Transformation &amp; Secondary Export — Windows Automation Recipe #0605 | LogicPad</title>
+  <meta name="description" content="[09. Desktop RPA &amp; UI Control] Automate Contact Center Console Case Memo Logger using the Data Transformation &amp; Secondary Export pattern in LogicPad (#0605, 9 nodes: Window Control, UI Element Wait, UI Element Set Text, UI Element Click, UI Element Get Attribute, Mouse Click, Output). Downloadable .">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/0605-rpa-crm-call-memo-stats-and-export.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0605-rpa-crm-call-memo-stats-and-export.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0605-rpa-crm-call-memo-stats-and-export.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0605-rpa-crm-call-memo-stats-and-export.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Contact Center Console Case Memo Logger: Data Transformation &amp; Secondary Export — Windows Automation Recipe #0605 | LogicPad">
+  <meta property="og:description" content="[09. Desktop RPA &amp; UI Control] Automate Contact Center Console Case Memo Logger using the Data Transformation &amp; Secondary Export pattern in LogicPad (#0605, 9 nodes: Window Control, UI Element Wait, UI Element Set Text, UI Element Click, UI Element Get Attribute, Mouse Click, Output). Downloadable .">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/0605-rpa-crm-call-memo-stats-and-export.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Center Console Case Memo Logger: Data Transformation &amp; Secondary Export — Windows Automation Recipe #0605 | LogicPad">
+  <meta name="twitter:description" content="[09. Desktop RPA &amp; UI Control] Automate Contact Center Console Case Memo Logger using the Data Transformation &amp; Secondary Export pattern in LogicPad (#0605, 9 nodes: Window Control, UI Element Wait, UI Element Set Text, UI Element Click, UI Element Get Attribute, Mouse Click, Output). Downloadable .">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0605-rpa-crm-call-memo-stats-and-export.html", "en": "../recipes/0605-rpa-crm-call-memo-stats-and-export.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Contact Center Console Case Memo Logger — Data Transformation & Secondary Export","description":"Enriches the primary data pipeline with an additional transformation, sort, OCR/QR pass, or secondary format export for ready-to-share business deliverables.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Window Control (window_control)","text":"Activates, maximizes, minimizes, moves/resizes, closes, or gets bounds of a target window."},{"@type":"HowToStep","position":3,"name":"UI Element Wait (ui_wait)","text":"Waits until a target UI element appears, disappears, becomes enabled, or contains expected text."},{"@type":"HowToStep","position":4,"name":"UI Element Set Text (ui_set_value)","text":"Enters text or DPAPI-protected secret into a UI input field via UI Automation ValuePattern or IME-safe Unicode input."},{"@type":"HowToStep","position":5,"name":"UI Element Click (ui_click)","text":"Clicks, double-clicks, toggles, or background-invokes a desktop UI element via Windows UI Automation with 4-layer self-healing fallback."},{"@type":"HowToStep","position":6,"name":"UI Element Get Attribute (ui_get_value)","text":"Reads text, value, enabled/checked state, or bounding rectangle from a desktop UI element into a variable."},{"@type":"HowToStep","position":7,"name":"Mouse Click (mouse_click)","text":"Clicks, double-clicks, presses, releases, or scrolls the mouse at the specified coordinates (or current position)."},{"@type":"HowToStep","position":8,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":9,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"09. Desktop RPA & UI Control","item":"https://logicpad.org/recipes/category-09-desktop-rpa-ui-control.html"},{"@type":"ListItem","position":4,"name":"#0605 Contact Center Console Case Memo Logger","item":"https://logicpad.org/recipes/0605-rpa-crm-call-memo-stats-and-export.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-09-desktop-rpa-ui-control.html">09. Desktop RPA &amp; UI Control</a> <span>/</span>
+    <span class="ltr-token">#0605</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0605</span>
+        <a class="smp-cat-badge" href="category-09-desktop-rpa-ui-control.html" style="text-decoration:none;">09. Desktop RPA &amp; UI Control</a>
+        <span class="smp-lvl-badge smp-lvl-2">Intermediate</span>
+        <span class="smp-nodecnt-badge">9 nodes</span>
+        <span class="smp-file-code ltr-token">0605_rpa_crm_call_memo_stats_and_export.lpf</span>
+      </div>
+      <h1>Contact Center Console Case Memo Logger — Data Transformation &amp; Secondary Export</h1>
+      <p class="recipe-lead"><strong>09. Desktop RPA &amp; UI Control · Contact Center Console Case Memo Logger</strong> — 70 Windows RPA recipes for ERP order entry, UI element waits, hotkeys, mouse drags, and offline screen OCR inspection.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">Enriches the primary data pipeline with an additional transformation, sort, OCR/QR pass, or secondary format export for ready-to-share business deliverables.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/0605_rpa_crm_call_memo_stats_and_export.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Window Control</div><div class="bf-node-param ltr-token">顧客応対コンソール · activate · 0</div></div><span class="bf-node-type">window_control</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. UI Element Wait</div><div class="bf-node-param ltr-token">wnd=顧客応対コンソール;aid=txtMemo · enabled · 10</div></div><span class="bf-node-type">ui_wait</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. UI Element Set Text</div><div class="bf-node-param ltr-token">wnd=顧客応対コンソール;aid=txtMemo · $in_entry_value · auto_value_or_ime</div></div><span class="bf-node-type">ui_set_value</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. UI Element Click</div><div class="bf-node-param ltr-token">wnd=顧客応対コンソール;aid=btnComplete · click · 10</div></div><span class="bf-node-type">ui_click</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. UI Element Get Attribute</div><div class="bf-node-param ltr-token">wnd=顧客応対コンソール;aid=lblCase · text_or_value · 10</div></div><span class="bf-node-type">ui_get_value</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">7. Mouse Click</div><div class="bf-node-param ltr-token">400 · 300 · left</div></div><span class="bf-node-type">mouse_click</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">8. Output</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Window Control</strong><span class="type-pill">window_control</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Activates, maximizes, minimizes, moves/resizes, closes, or gets bounds of a target window.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Target Window:</strong> <code class="ltr-token">顧客応対コンソール</code></span><span class="smp-param-kv"><strong>Action Mode (activate/maximize/minimize/restore/move_resize...):</strong> <code class="ltr-token">activate</code></span><span class="smp-param-kv"><strong>X coordinate:</strong> <code class="ltr-token">0</code></span><span class="smp-param-kv"><strong>Y-coordinate:</strong> <code class="ltr-token">0</code></span><span class="smp-param-kv"><strong>width:</strong> <code class="ltr-token">1280</code></span><span class="smp-param-kv"><strong>height:</strong> <code class="ltr-token">800</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$ok_flag</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>UI Element Wait</strong><span class="type-pill">ui_wait</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Waits until a target UI element appears, disappears, becomes enabled, or contains expected text.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>UI Selector:</strong> <code class="ltr-token">wnd=顧客応対コンソール;aid=txtMemo</code></span><span class="smp-param-kv"><strong>Wait Condition (appear/disappear/enabled/text_contains):</strong> <code class="ltr-token">enabled</code></span><span class="smp-param-kv"><strong>Timeout (sec):</strong> <code class="ltr-token">10</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$ok_flag</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>UI Element Set Text</strong><span class="type-pill">ui_set_value</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Enters text or DPAPI-protected secret into a UI input field via UI Automation ValuePattern or IME-safe Unicode input.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>UI Selector:</strong> <code class="ltr-token">wnd=顧客応対コンソール;aid=txtMemo</code></span><span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$in_entry_value</code></span><span class="smp-param-kv"><strong>Action Mode (auto_value_or_ime/background_value/clear_and_type/append_type):</strong> <code class="ltr-token">auto_value_or_ime</code></span><span class="smp-param-kv"><strong>Timeout (sec):</strong> <code class="ltr-token">10</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>UI Element Click</strong><span class="type-pill">ui_click</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Clicks, double-clicks, toggles, or background-invokes a desktop UI element via Windows UI Automation with 4-layer self-healing fallback.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>UI Selector:</strong> <code class="ltr-token">wnd=顧客応対コンソール;aid=btnComplete</code></span><span class="smp-param-kv"><strong>Action Mode (click/doubleclick/rightclick/invoke_bg/toggle):</strong> <code class="ltr-token">click</code></span><span class="smp-param-kv"><strong>Timeout (sec):</strong> <code class="ltr-token">10</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>UI Element Get Attribute</strong><span class="type-pill">ui_get_value</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Reads text, value, enabled/checked state, or bounding rectangle from a desktop UI element into a variable.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>UI Selector:</strong> <code class="ltr-token">wnd=顧客応対コンソール;aid=lblCase</code></span><span class="smp-param-kv"><strong>Attribute (text_or_value/name/is_enabled/is_checked/is_offscreen...):</strong> <code class="ltr-token">text_or_value</code></span><span class="smp-param-kv"><strong>Timeout (sec):</strong> <code class="ltr-token">10</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$status_msg</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>Mouse Click</strong><span class="type-pill">mouse_click</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Clicks, double-clicks, presses, releases, or scrolls the mouse at the specified coordinates (or current position).</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>X coordinate:</strong> <code class="ltr-token">400</code></span><span class="smp-param-kv"><strong>Y-coordinate:</strong> <code class="ltr-token">300</code></span><span class="smp-param-kv"><strong>Mouse Button (left/right/middle):</strong> <code class="ltr-token">left</code></span><span class="smp-param-kv"><strong>Action Mode (click/doubleclick/down/up/wheel):</strong> <code class="ltr-token">click</code></span><span class="smp-param-kv"><strong>Wheel Delta:</strong> <code class="ltr-token">0</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 8</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 9</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_entry_value</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>CASE-7741</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$rpa_batch_2d</code></td><td><span class="type-pill">string[2x2]</span></td><td class="ltr-token"><code>[[&quot;CASE-7741&quot;, &quot;OK&quot;], [&quot;CASE-7741-B&quot;, &quot;OK&quot;]]</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>Computed numeric metric (stores row count, total amount, text length, or HTTP status code).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr><tr><td class="ltr-token"><code>$snap_img</code></td><td><span class="type-pill">image</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;Data Transformation &amp; Secondary Export&#x27; workflow for &#x27;Contact Center Console Case Memo Logger&#x27;.
+Recommended nodes: Window Control, UI Element Wait, UI Element Set Text, UI Element Click, UI Element Get Attribute, Mouse Click, Output.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">Open the Variable Dialog to inspect 1D/2D array contents in the visual grid—you can copy and paste tables directly to and from Microsoft Excel with <code class="ltr-token">Ctrl+C</code> and <code class="ltr-token">Ctrl+V</code>.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">rpa_crm_call_memo_stats_and_export.exe --var:in_entry_value=CASE-7741</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Contact Center Console Case Memo Logger</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0601-rpa-crm-call-memo-standard-pipeline.html"><span class="rel-pat-id">#0601 · 9 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="0602-rpa-crm-call-memo-threshold-branch.html"><span class="rel-pat-id">#0602 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="0603-rpa-crm-call-memo-table-loop-scan.html"><span class="rel-pat-id">#0603 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link" href="0604-rpa-crm-call-memo-error-self-heal.html"><span class="rel-pat-id">#0604 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link current" href="0605-rpa-crm-call-memo-stats-and-export.html"><span class="rel-pat-id">#0605 · 9 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="0606-rpa-crm-call-memo-timestamped-audit.html"><span class="rel-pat-id">#0606 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="0607-rpa-crm-call-memo-multi-rule-gate.html"><span class="rel-pat-id">#0607 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link" href="0608-rpa-crm-call-memo-interactive-confirm.html"><span class="rel-pat-id">#0608 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="0609-rpa-crm-call-memo-subflow-modular.html"><span class="rel-pat-id">#0609 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="0610-rpa-crm-call-memo-standalone-exe-tool.html"><span class="rel-pat-id">#0610 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0604-rpa-crm-call-memo-error-self-heal.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#0604 Contact Center Console Case Memo Logger — Self-Healing Local Error Recovery (catch_error)</span>
+      </a>
+      <a class="pn-card" href="0606-rpa-crm-call-memo-timestamped-audit.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#0606 Contact Center Console Case Memo Logger — Timestamped Audit Trail &amp; Log Append</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows용 비주얼 프로그래밍 및 AI 자동화 플랫폼</title>
+  <meta name="description" content="LogicPad는 221종의 기본 내장 노드, 다차원 배열, 클라우드 및 로컬 LLM, Excel, WebView2, 오프라인 OCR, 데스크톱 RPA, 자체 내장 Python 3.13 + Pillow를 하나로 통합한 Windows 네이티브 비주얼 프로그래밍 및 AI 자동화 플랫폼입니다.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows용 비주얼 프로그래밍 및 AI 자동화 플랫폼">
+  <meta property="og:description" content="LogicPad는 221종의 기본 내장 노드, 다차원 배열, 클라우드 및 로컬 LLM, Excel, WebView2, 오프라인 OCR, 데스크톱 RPA, 자체 내장 Python 3.13 + Pillow를 하나로 통합한 Windows 네이티브 비주얼 프로그래밍 및 AI 자동화 플랫폼입니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/ko/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows용 비주얼 프로그래밍 및 AI 자동화 플랫폼">
+  <meta name="twitter:description" content="LogicPad는 221종의 기본 내장 노드, 다차원 배열, 클라우드 및 로컬 LLM, Excel, WebView2, 오프라인 OCR, 데스크톱 RPA, 자체 내장 Python 3.13 + Pillow를 하나로 통합한 Windows 네이티브 비주얼 프로그래밍 및 AI 자동화 플랫폼입니다.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="ko";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"ko","url":"https://logicpad.org/ko/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad는 221종의 기본 내장 노드, 다차원 배열, 클라우드 및 로컬 LLM, Excel, WebView2, 오프라인 OCR, 데스크톱 RPA, 자체 내장 Python 3.13 + Pillow를 하나로 통합한 Windows 네이티브 비주얼 프로그래밍 및 AI 자동화 플랫폼입니다.","featureList":["AI 채팅 워크플로 빌더 & 로컬 LLM 지원","15개 카테고리를 아우르는 풍부한 표준 노드 라이브러리","N차원 배열 변수 & Excel 스타일 그리드 편집기","설치 불필요 자체 내장 Python(+ Pillow) & 다중 스크립트","내장 WebView2 브라우저, REST API & 파일 다운로드","초고속 Excel 범위 입출력, PDF 렌더링 & 오프라인 OCR","2D 위상 자동 정렬 & 장애물 회피 직각 화살표","Discord, Slack, Teams, 이메일 & 데스크톱 RPA","대화상자급 키보드 조작성 & 97개 언어 UI","단일 실행 파일(.exe) 및 포터블 ZIP 패키저"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"실제 앱 화면으로 처음부터 완성하는 LogicPad 사용법","description":"새 캔버스에서 하나의 매출 리포트 플로우를 완성하기까지 생략 없이 연속 시연합니다. 변수·2차원 배열 편집, 노드 검색 및 드래그·더블 클릭 배치, 방향키 선택 이동, 1x 및 0ms 초고속 실행, AI 채팅 확장, RPA 결합, 단독 .exe 빌드를 확인하세요.","thumbnailUrl":["https://logicpad.org/assets/video/poster_ko.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_ko.mp4?v=126","embedUrl":"https://logicpad.org/ko/#tour","inLanguage":"ko"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"ko"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 개 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">화면 미리보기</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">입문 가이드 및 해설서</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 자동화 레시피</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">활용 솔루션</a>
+        <a href="#features" id="nav-features">주요 기능</a>
+        <a href="#download" id="nav-download">다운로드</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">한국어</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">KO</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">명확성, 높은 신뢰성, 압도적인 속도를 위해 설계된 Windows 네이티브 비주얼 프로그래밍 및 AI 자동화 플랫폼입니다. 221종의 기본 표준 노드, 다차원 배열, 클라우드 및 로컬 LLM, Excel, WebView2, 오프라인 OCR, 데스크톱 RPA, 별도 설치가 필요 없는 내장 Python 3.13 런타임으로 어떤 업무 자동화 워크플로든 손쉽게 구축하세요.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store에서 다운로드</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">입문 가이드 및 전체 해설서 읽기</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">2분 37초 전체 실습 영상 보기</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Microsoft Store 공식 15일 전체 기능 무료 체험 제공</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">내장 표준 노드 (총 15개 카테고리)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">타입 지정 다차원 배열 및 Excel형 그리드</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow 기본 탑재 + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">UI 지원 언어 · 라이트 &amp; 다크 모드</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">실제 화면 연속 녹화 · 처음부터 끝까지 만드는 실습 튜토리얼 (2:37)</span>
+    <h2 id="vid-h2">실제 앱 화면으로 처음부터 완성하는 LogicPad 사용법</h2>
+    <p id="vid-p">새 캔버스에서 하나의 매출 리포트 플로우를 완성하기까지 생략 없이 연속 시연합니다. 변수·2차원 배열 편집, 노드 검색 및 드래그·더블 클릭 배치, 방향키 선택 이동, 1x 및 0ms 초고속 실행, AI 채팅 확장, RPA 결합, 단독 .exe 빌드를 확인하세요.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. 변수 생성 및 Excel 호환 2차원 배열 그리드 편집</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. 노드 검색·드래그 배치·포트 화살표 연결·속성 입력</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 표준 속도(1x) 실행 추적 및 최고 속도(0ms) 즉시 실행</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. AI 채팅(Ctrl+Space)으로 작업 중인 플로우 자동 확장</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. 작업 기록 RPA(Ctrl+Shift+R) 미리보기 및 플로우 결합</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. 단독 실행 파일(.exe) 빌드 및 배포 준비(Ctrl+Shift+B)</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="ko"
+        src="../assets/video/logicpad_promo_ko.mp4?v=126"
+        poster="../assets/video/poster_ko.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="ko" src="../assets/video/captions/captions_ko.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">소리 켜기</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">처음부터 재생</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. 변수 생성 및 Excel 호환 2차원 배열 그리드 편집</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">셀을 클릭해 값을 직접 수정하거나 Ctrl+C / Ctrl+V로 Excel 표 데이터를 양방향 복사·붙여넣기합니다.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">라이트 및 다크 모드를 모두 지원하는 쾌적한 작업 공간</h2>
+    <p id="sc-p">고해상도 DPI 대응 Direct2D 벡터 렌더링으로 복잡한 노드 그래프, 배열 테이블, AI 단계별 설명까지 선택한 언어의 UI로 언제나 선명하게 표시합니다.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI 순서도 자동 구축</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel 스타일 2차원 배열 그리드</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. 클라우드 AI &amp; 로컬 LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel &amp; Python 연동</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. 비주얼 미디어 편집기</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/ko_1.webp?v=126" alt="LogicPad | Windows용 비주얼 프로그래밍 및 AI 자동화 플랫폼">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">다크 모드 — 자연어 AI 채팅을 통해 조건 분기와 루프가 포함된 다단계 워크플로를 자동으로 생성하고 단계별로 알기 쉽게 설명합니다.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">실무·업무 자동화 샘플 카탈로그 1,050선 (15개 분야 × 각 70개 레시피)</span>
+      <h2>실무 직결 샘플 워크플로 1,058선 (기초 8선 + 15대 업무 분야 1,050선 상세 해설 및 .lpf)</h2>
+      <p>일상적인 Excel·CSV 집계, 파일·ZIP·PDF 관리, 정규식 텍스트 정제, 웹 크롤링, REST API 연동, 메신저 알림, 생성형 AI·로컬 LLM, 데스크톱 RPA, 단독 .exe 배포 도구까지 현업에서 즉시 활용 가능한 1,050개 실무 샘플과 8개 기초 튜토리얼을 수록했습니다. 각 카드의 &#x27;상세 해설 보기&#x27;를 클릭하면 업무 시나리오, 단계별 노드 해설, 변수 표, 실무 응용 팁을 확인하고 실행 가능한 .lpf 파일을 바로 다운로드할 수 있습니다.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel·스프레드시트 업무</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">월간 매출 집계, 미수금 대장, 안전재고 점검, 예산 대비 실적 분석, 매크로 실행 등 70개 Excel 자동화 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV·2차원 테이블 분석</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">매장 POS 매출 순위, 고객 리드 중복 제거, 인코딩 변환, 은행 입금 대사 등 70개 2차원 데이터 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. 파일·ZIP·PDF 문서 관리</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">일일 보고서 ZIP 백업, 납품 압축파일 검증, 청구서 PDF 읽기, 로그 순환, 계약서 보관 등 70개 파일 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. 문자열 정제·정규표현식</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">이메일·전화번호 일괄 추출, 주문번호 0 채우기, 개인정보 마스킹, 에러 로그 파싱 등 70개 텍스트 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. 웹 브라우저 자동 조작</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">사내 포털 수집, 경쟁사 가격 모니터링, 환율 조회, XPath 대기 입력, JS 실행, 웹 캡처 등 70개 웹 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API·JSON 클라우드</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">재고 REST 조회, 주문 Webhook 전송, 중첩 JSON 파싱·생성, HTTP 파일 다운로드 등 70개 API 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. 이메일·팀 메신저 알림</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">아침 KPI 브리핑, SLA 장애 알림, 야간 배치 보고서를 Slack·Teams·Discord·LINE·메일로 보내는 70개 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. 생성형 AI·번역·로컬 LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">회의록 요약, 설문 감성 분석, DeepL 무역 메일 번역, 로컬 Ollama 기밀 계약서 검토 등 70개 AI 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. 데스크톱 RPA·UI 자동화</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">기간계 ERP 전표 입력, UI 요소 활성화 대기, 단축키 전송, 마우스 드래그, 화면 OCR 감시 등 70개 RPA 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. 이미지 가공·QR·오프라인 OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">상품 사진 일괄 리사이즈, 워터마크 각인, 자산 QR 코드 생성·해독, 영수증 오프라인 OCR 등 70개 이미지 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. 날짜 계산·기한·정시 스케줄</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">결제 기한 30일 후 산출, 계약 갱신 알림, 근무시간 계산, 타임스탬프 파일명, 오전 9시 정각 실행 등 70개 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. 재무회계·세금·정밀 수학</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">임의 정밀도 유리수 기반 10%/8% 부가세 절사, 매출총이익률, 복리 시뮬레이션, 손익분기점 등 70개 연산 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. 시스템 운영·보안 감사·환경</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">SHA-256 무결성 검증, 상주 프로세스 감시, 환경변수 설정, 클립보드 정제, TTS 음성 안내 등 70개 운영 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python·PowerShell·C# 연동</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">내장 Python 3.13(Pillow 포함), PowerShell, C#, VB.NET, 배치 스크립트를 결합한 70개 다중 언어 레시피입니다.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. 서브플로·예외 복구·단독 EXE</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">공통 서브플로 호출, 에러 자가 복구, 확인 대화상자, Ctrl+Shift+B 단독 .exe 배포 도구의 70개 아키텍처 레시피입니다.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1,058 자동화 레시피 →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>활용 솔루션 →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">공식 문서 · 총 8부 · 전 20장 · 221종 노드 백과사전</span>
+      <h2 id="gp-h2">『입문 가이드 및 완전 해설서』로 기초부터 차근차근 마스터하세요</h2>
+      <p id="gp-p">첫 3분 만에 완성하는 첫 워크플로부터 조건 분기, 반복문, 2차원 배열의 명쾌한 도해, AI 프롬프트 작성법, Excel, WebView2, 오프라인 OCR, 데스크톱 RPA 실무 레시피, 그리고 221종 전체 노드 대화형 사전까지 체계적으로 수록했습니다.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1단계: 빠른 시작</span><h3>3분 만에 만드는 첫 번째 플로</h3><p>LogicPad를 설치하고 &#x27;시작 → 출력 → 종료&#x27;를 연결한 뒤 F5를 눌러 실행하며 6대 핵심 작업 패널을 익힙니다.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2단계: 핵심 로직</span><h3>변수, If 조건 분기, 루프 &amp; 배열</h3><p>오차 없는 유리수 연산, 깔끔한 2차원 If 배치, 실패 없는 루프 복귀선 황금 법칙, 2차원 표 집계를 그림으로 쉽게 이해합니다.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3단계: 실무 자동화</span><h3>AI 코파일럿, Excel, Web, OCR &amp; RPA</h3><p>자연어 AI 생성, CSV/JSON/PDF, 밀리초 단위 OpenXML Excel 범위 입출력, 외곽 배경 채우기, 오프라인 OCR, 데스크톱 RPA를 실전에 적용합니다.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4단계: 완벽 백과사전</span><h3>221종 노드 사전, 치트 시트 &amp; FAQ</h3><p>15개 카테고리의 모든 노드와 매개변수를 즉시 검색하고 정규식/XPath/단축키 요약표, 실행 가능한 .lpf 예제, 문제 해결 FAQ를 확인하세요.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">입문 가이드 및 전체 해설서 열기 →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">주요 기능</h2>
+    <p id="ft-p">가독성과 유지보수성이 뛰어난 시각적 표준 노드를 중심으로 구성하고, 맞춤형 알고리즘이 필요할 때는 내장 스크립트로 언제든 확장할 수 있습니다.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>AI 채팅 워크플로 빌더 &amp; 로컬 LLM 지원</h3><p>자연어 대화만으로 순서도를 자동 생성·설명·제어합니다. OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity는 물론 로컬 엔드포인트(Ollama, LM Studio, vLLM)까지 완벽 지원합니다.</p></div><div class="feature-card"><span class="feature-tag">221종 표준 노드</span><h3>15개 카테고리를 아우르는 풍부한 표준 노드 라이브러리</h3><p>코딩 없이 조건 분기, 반복문, 예외 처리, 수학, 정규 표현식, 배열 통계, CSV, JSON, ZIP, PDF, Excel 범위 입출력, 오프라인 OCR, TTS 음성, 데스크톱 RPA까지 표준 노드만으로 완성합니다.</p></div><div class="feature-card"><span class="feature-tag">데이터 &amp; 다차원 배열</span><h3>N차원 배열 변수 &amp; Excel 스타일 그리드 편집기</h3><p>모든 데이터 타입에서 1차원 리스트, 2차원 표, 다차원 배열을 지원하며 스프레드시트 직접 편집, TSV 붙여넣기, matrix[r, c] 인덱싱, 단일 노드 통계, 중복 제거 및 슬라이싱을 제공합니다.</p></div><div class="feature-card"><span class="feature-tag">내장 Python 3.13</span><h3>설치 불필요 자체 내장 Python(+ Pillow) &amp; 다중 스크립트</h3><p>표준 C 확장 모듈 20종 전체와 이미지 처리 라이브러리 Pillow(PIL)가 기본 번들된 Python 3.13 런타임을 내장했으며, C#, VB.NET, PowerShell, JavaScript, VBScript, 배치 실행 노드도 함께 제공합니다.</p></div><div class="feature-card"><span class="feature-tag">Web &amp; API</span><h3>내장 WebView2 브라우저, REST API &amp; 파일 다운로드</h3><p>내장 WebView2 브라우저의 XPath 대기, 클릭, 폼 입력, JavaScript 실행, 웹 스크린샷으로 최신 웹 앱을 자동화하거나 REST API, HTTP 다운로드, IMAP 이메일 수신에 직접 연결할 수 있습니다.</p></div><div class="feature-card"><span class="feature-tag">오피스, PDF &amp; OCR</span><h3>초고속 Excel 범위 입출력, PDF 렌더링 &amp; 오프라인 OCR</h3><p>Excel이 설치되지 않은 PC에서도 수 밀리초 만에 시트 범위 전체를 읽고 쓰며, VBA 매크로 실행, PDF 페이지 이미지 변환, 외곽 배경색 변경(border_fill), Windows 기본 오프라인 OCR을 지원합니다.</p></div><div class="feature-card"><span class="feature-tag">스마트 그래프 레이아웃</span><h3>2D 위상 자동 정렬 &amp; 장애물 회피 직각 화살표</h3><p>자동 2D 계층 레이아웃이 분기와 루프를 25px 그리드 위에 깔끔하게 배치하며, 노드를 자연스럽게 우회하는 엘보 라우팅과 겹치지 않는 TRUE/FALSE 라벨을 제공합니다.</p></div><div class="feature-card"><span class="feature-tag">메시징 &amp; RPA</span><h3>Discord, Slack, Teams, 이메일 &amp; 데스크톱 RPA</h3><p>보고서와 첨부 파일을 Discord Webhook, Teams, Slack, LINE, SMTP 이메일 및 TTS 음성으로 전달하거나, 잠금 화면 폴백을 지원하는 마우스·키보드·창·프로세스 제어로 Windows 앱을 자동화합니다.</p></div><div class="feature-card"><span class="feature-tag">네이티브 UX</span><h3>대화상자급 키보드 조작성 &amp; 97개 언어 UI</h3><p>쾌적한 Win32 및 Direct2D 반응성: Ctrl+I 빠른 노드 삽입, 라벨 클릭 포커스 및 Tab/Shift+Tab 속성 이동, 중단점 디버깅, Git 버전 관리에 최적화된 .lpf JSON 파일, 97개 언어 UI를 갖추었습니다.</p></div><div class="feature-card"><span class="feature-tag">독립 .exe 배포</span><h3>단일 실행 파일(.exe) 및 포터블 ZIP 패키저</h3><p>Ctrl+Shift+B 한 번으로 워크플로를 단일 .exe 실행 파일이나 임시 압축 해제 없는 포터블 .zip으로 내보내어 LogicPad나 Python이 설치되지 않은 다른 Windows PC에서도 즉시 실행할 수 있습니다 – 자동 입력 폼, CLI(--var:), 시스템 트레이 상주, .png/.ico 아이콘, UAC 관리자 권한, .pfx 서명 및 DPAPI 기밀 보호 지원.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">릴리스 히스토리</h2>
+      <p id="hist-p">장기적인 안정성, 명쾌한 시각적 구조, 별도 환경 구축이 필요 없는 Windows 자동화를 위해 지속적으로 발전하고 있습니다.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221종 표준 노드 체계, 다차원 배열 및 자체 완결형 런타임</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: 모던 &#x27;Bento Glass&#x27; UI 전면 개편, 15일 무료 체험 및 앱 내 평가 지원, 여러 줄 화살표 행 이동 및 Claude Code CLI 안정화 — 눈이 편안한 라이트/다크 Bento Glass 워크스페이스와 카테고리 벡터 배지 노드로 전면 개편하고, 여러 줄 입력란 ↑/↓ 행 이동, Claude Code CLI 비동기 파이프 분리, 86개 스토어 언어 지원 및 15일 전체 기능 무료 체험을 추가했습니다.</li><li>v1.0.115.0: 장시간 루프 실행 시 메모리 일정화(O(1)) 및 엔진 27개 영역 리소스 해제 최적화 — 장시간·대규모 루프 메모리 일정화(O(1)) 및 원클릭 실행 취소 유지: 수천~수만 회 루프, OpenCV/이미지 처리, 배열 갱신 및 서브 워크플로 호출 시 중간 데이터를 즉시 해제하여 메모리 증가를 제로화하면서 원클릭 실행 취소/다시 실행과 멀티스레드 UI 렌더링 안전성을 동시에 구현했습니다. Excel COM, Python, ActiveScript 및 TLS 통신 리소스 완전 해제: Excel 자동화 COM 참조, Python 예외 발생 시 객체 해제 및 표준 출력 복원, Schannel TLS 핸드셰이크 버퍼, WinHTTP 핸들 및 임시 파일 누수를 전면 해소했습니다. Direct2D UI, WebView2, 도킹, RPA 및 클립보드 안정성 강화: AI 채팅·내장 브라우저 콜백 수명 주기, 플로팅 패널 분리·재도킹 정리, RPA UI 요소 해제 및 클립보드 전송 신뢰성을 강화했습니다.</li><li>v1.0.114.0: 97개 전 언어 속성 팔레트 완전 현지화, AI 채팅 5단계 기밀 보호 및 Microsoft Store 네이티브 업데이트 확인 — 속성 팔레트 및 팝업 97개 언어 현지화: 모든 노드 속성·선택지·색상/날짜/변수 선택기(총 21,728개 항목) 번역과 DirectWrite 자동 맞춤 렌더링을 적용하고 .lpf 파일의 언어 간 100% 호환성을 유지했습니다. AI 채팅 5단계 시크릿 마스킹 및 전송 정보 투명화: API 키·토큰·비밀번호를 전송 전 로컬 플레이스홀더로 자동 치환하고 복원합니다. 내부/스토어 버전 통합(1.0.114.0), StoreContext 기반 업데이트 확인, 15개 언어 실습 튜토리얼 영상(실제 1x 실행 속도 및 실시간 RPA 화면 녹화) 개편.</li><li>v1.0.113.0: X API v2 OAuth 2.0 전면 전환, 메일·메신저 6개 통신 노드 순수 네이티브 C++ 개편(단독 EXE 40MB+ 경량화) 및 RPA Win+R 기록 지원 — X 게시 노드의 X API v2 OAuth 2.0 전환: 원클릭 PKCE 브라우저 인증과 일회용 리프레시 토큰의 Windows DPAPI 암호화 자동 회전, DATA_IMAGE 메모리 이미지·GIF 업로드 및 답글 URL ID 자동 추출을 지원합니다. 메일 송수신(SMTP / IMAP4rev1) 순수 네이티브 C++ 재구축: Windows Schannel TLS 1.2/1.3 기반으로 Python 및 zlib1.dll 의존성을 완전 제거하여 메일 수신을 포함한 단독 .exe 크기를 40MB 이상 줄였으며, XOAUTH2, 다중 수신자, 읽음 상태를 바꾸지 않고 대용량 첨부파일을 건너뛰는 IMAP 부분 수신을 지원합니다. Teams·Slack·LINE·Discord 최신 API 최적화 및 EXE 시크릿 보호: Teams Workflows Webhook(Adaptive Card v1.4) 및 Graph 위임 OAuth2, Slack Webhook / xoxb- 봇 토큰 단독 사용 / OAuth v2 회전, LINE 다중 행·Multicast·5000자 자동 분할, Discord 메모리 이미지 직접 첨부·2000자 자동 분할 및 단독 .exe 암호화 보호를 추가했습니다. RPA Win+R 및 Windows 키 단축키 기록·최고속 재생 지원과 전 97개 언어 번역을 완비했습니다.</li><li>v0.0.0.112: Direct2D 고해상도 인쇄 엔진 전면 개편 (백지 출력 수정, 용지 자동 맞춤, 다크 모드 지면 최적화 및 Ctrl+P 지원) — 백지 인쇄 문제 수정 및 최대 600DPI 밴드 인쇄 엔진 도입: 인쇄 시 노드·화살표·주석 메모가 프린터 렌더 타깃으로 출력되지 않아 백지가 나오던 문제를 해결하고, 전용 Direct2D 소프트웨어 밴드 렌더링과 StretchDIBits 전송으로 레이저·잉크젯·PDF 및 2400x600 DPI 프린터에서도 선명하게 출력합니다. 전체 요소 자동 용지 맞춤·중앙 배치 및 다크 모드 배색 최적화: 음수 좌표나 대형 다열 플로도 모든 노드·메모·베지어 화살표·TRUE/FALSE 라벨을 여백과 함께 한 페이지 중앙에 자동 배치하며, 다크 모드에서도 항상 흰 바탕과 검은 잉크·연노랑 메모지로 깔끔하게 인쇄(격자·선택 핸들·중단점 자동 숨김)합니다. Ctrl+P 단축키 및 선택 영역 인쇄 지원: Ctrl+P 인쇄 단축키를 등록하고 개체 선택 시 인쇄 대화상자의 선택 영역 부분 인쇄 및 파일명 인쇄 작업 제목을 지원합니다.</li><li>v0.0.0.111: 조건 분기(If) 숫자·문자열 리터럴 직접 입력 지원, 100% 좌우 대칭·비겹침 화살표 라우팅 개선, 1,058개 샘플 및 60초 조작 해설 영상 확충 — 조건 분기(If) 노드 숫자·문자열 리터럴 직접 입력 지원: 임시 변수 없이 값 1·값 2에 숫자(10, -3.5, 분수 1/3 등), 문자열, 빈 문자열 비교, 불리언, 날짜, 색상 코드를 직접 입력할 수 있으며, 전 타입 변수 피커 및 arr[i] 배열 인덱싱과 병행하여 IDE와 단독 .exe(Micro-VM)에서 100% 동일하게 평가됩니다. 100% 좌우 거울 대칭 및 노드 겹침 없는 화살표 연결 라우팅: 좌하단·우하단 분기 전개(측면→상단), 좌우 합류(하단→측면), 외곽 루프 복귀, 45° 경계 및 같은 행 장애물 아치 우회를 좌우 대칭으로 통일하고 베지어 곡선 충돌 회피, 노드 윤곽 밀착 화살촉 분산, TRUE/FALSE 라벨 비간섭을 강화했습니다. 전 97개 언어 공식 가이드 1,058개 실무 샘플, 240개 FAQ·용어집 및 60초 조작 영상 추가: 공식 사이트에 21개 업무 분야 1,058종 LPF v2 샘플, 120문항 FAQ(AI 채팅 전송 데이터·DPAPI 포함) + 120개 초보자 용어집, 60초 Full-HD 챕터형 조작 영상을 추가했습니다.</li><li>v0.0.0.110: LPF v2(AI·Git·장기 호환 형식) 및 전 221개 노드 snake_case 표준화, 변수 배열-Excel 양방향 복사·붙여넣기, 97개 언어 옵션 현지화 — LPF v2 파일 형식 도입 및 전 221개 노드 snake_case 표준 명명 통일(기존 .lpf 자동 마이그레이션): 결정론적 정렬, 1줄 단위 Git diff, 불변 영어 파라미터 키, Windows 자격 증명 관리자 연동 기밀 변수를 갖춘 LPF v2를 도입하고 221개 모든 노드의 JSON type 이름을 명확한 snake_case로 표준화했습니다. 변수 대화상자 배열 그리드와 Excel 간 양방향 복사·붙여넣기 및 2차원 테이블 강화: 1D/2D 배열 그리드에서 범위 선택 및 Ctrl+C / Ctrl+V로 Excel과 양방향 TSV 복사·붙여넣기(자동 행·열 확장, Ctrl+Z 실행 취소, 다중 행 셀 및 선행 0 문자열 보호)를 지원하며 CSV/Excel 2차원 입출력 파일 탐색과 검색을 강화했습니다. 전 97개 언어 드롭다운 옵션 현지화, 다중 실행 간 복사·붙여넣기 단독 .exe 빌드 강화 및 RPA 드래그 좌표 수정: 12개 노드·77종 드롭다운 선택지를 97개 언어로 표시하고, 여러 LogicPad 창 간 붙여넣기 후 단독 .exe 출력 시 참조 변수·상대 서브플로 자동 번들링 및 RPA 마우스 드래그 순수 숫자 좌표 저장을 개선했습니다.</li><li>v0.0.0.109: 워크플로 6단계 재생 속도 제어, 대기 시간 제로(0ms) 최고속 실행 엔진 및 단독 EXE 속도 설정 — 툴바 재생 속도 드롭다운 선택기(6단계 프리셋·실행 중 실시간 변경): 실행 버튼 오른쪽에 속도 선택 필을 추가하여 최고 속도(0 ms), 4x(25 ms), 2x(50 ms), 1x 표준(100 ms), 0.5x(250 ms), 0.2x(500 ms) 6단계를 실행 중에도 즉시 전환하고 자동 저장합니다. 대기 시간 제로(0 ms) 최고 속도 실행 엔진: 최고 속도 선택 시 노드 간 단계 대기 및 노드별 UI 동기 다시 그리기 지연을 완전히 제거(0 ms)하여 타이머 등 명시적 대기 노드는 유지한 채 반복문과 대량 데이터 처리를 최고 속도로 실행합니다. 단독 실행 파일(.exe) 재생 속도 설정 및 안정성 강화: 단독 EXE 빌드 마법사(Ctrl+Shift+B)에 재생 속도 설정(IDE 속도 상속, 암호화 매니페스트 및 VM·서브플로 반영, --speed= / --delay-ms= CLI 재정의)을 추가하고 새 작업 시 캔버스 참조 정리 안정성을 개선했습니다.</li><li>v0.0.0.108: 내장 브라우저 전체 도킹 지원, Direct2D 렌더링 엔진 가속 및 UI 통일성 강화 — 내장 브라우저 창(WebView2) 전체 도킹 및 탭 병합 지원: 속성, 변수 목록, 출력, AI 채팅 패널과 동일하게 상하좌우 4방향 분할 도킹, 중앙 드롭 일체형 탭 병합(이중 헤더 자동 숨김), 플로팅 분리 및 재도킹을 지원합니다. Direct2D 렌더링 엔진 전면 가속: 모든 패널의 프레임당 브러시·텍스트 포맷 재생성을 제거하고 Direct2D 및 DirectWrite 팩토리를 전역 공유하며, 변수 대화 상자의 컨트롤 20개를 부모 단일 렌더 타깃으로 통합해 실행 속도를 약 2배 높였습니다. AI 채팅 대기 애니메이션 블루 그라데이션·설정 창 중앙 배치·보기 메뉴 체크 동기화: AI 채팅 대기 애니메이션에 앱 아이콘 블루 그라데이션을 적용하고 설정 창을 메인 창 중앙(화면 잘림 방지)에 표시하며 보기 메뉴의 속성·브라우저 체크 표시를 동기화했습니다.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>고급 업무 자동화 및 클라우드 서비스 연동</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>통합 문서 생성, 셀 읽기/쓰기, 매크로 실행, 이미지 삽입을 위한 Excel COM 자동화 노드군 추가.</li><li>REST API 통신 및 주요 클라우드 AI 노드(OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL) 도입.</li><li>이메일, Microsoft Teams, Slack, LINE 알림, 구조화된 JSON 워크플로 및 예외 분기 라우팅 강화.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>퍼블릭 프리뷰 및 코어 네이티브 아키텍처 구축</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>모니터별 고해상도 DPI 지원, 유연한 도킹 패널, WebView2 브라우저 자동화 및 다중 언어 스크립팅 엔진 탑재.</li><li>Direct2D 노드 캔버스, 그리드 스냅, 정밀 유리수 연산 엔진, 비파괴 실행 취소/다시 실행(Undo/Redo) 히스토리 구축.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad 시작하기</h2>
+    <p id="dl-p">Windows 10 및 Windows 11(x64)용으로 Microsoft Store에서 공식 배포되며 자동 업데이트를 지원합니다. 입문 가이드와 실행 가능한 샘플 파일로 지금 바로 시작해 보세요.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store에서 열기</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">입문 가이드 및 전체 해설서 읽기</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Microsoft Store 공식 15일 전체 기능 무료 체험 제공</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="ko" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">홈</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">입문 가이드 및 해설서</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 자동화 레시피</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">활용 솔루션</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">릴리스 노트</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">개인정보 처리방침</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">피드백</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

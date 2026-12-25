@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python statistics Mean &amp; Median Calculator: Standard Straight-Through Pipeline — Windows Automation Recipe #0921 | LogicPad</title>
+  <meta name="description" content="[14. Python, PowerShell &amp; C#] Automate Python statistics Mean &amp; Median Calculator using the Standard Straight-Through Pipeline pattern in LogicPad (#0921, 6 nodes: Output Clear, Python Execution, PowerShell Execution, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone .exe CLI g">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/0921-script-py-csv-quartiles-standard-pipeline.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0921-script-py-csv-quartiles-standard-pipeline.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0921-script-py-csv-quartiles-standard-pipeline.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0921-script-py-csv-quartiles-standard-pipeline.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Python statistics Mean &amp; Median Calculator: Standard Straight-Through Pipeline — Windows Automation Recipe #0921 | LogicPad">
+  <meta property="og:description" content="[14. Python, PowerShell &amp; C#] Automate Python statistics Mean &amp; Median Calculator using the Standard Straight-Through Pipeline pattern in LogicPad (#0921, 6 nodes: Output Clear, Python Execution, PowerShell Execution, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone .exe CLI g">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/0921-script-py-csv-quartiles-standard-pipeline.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Python statistics Mean &amp; Median Calculator: Standard Straight-Through Pipeline — Windows Automation Recipe #0921 | LogicPad">
+  <meta name="twitter:description" content="[14. Python, PowerShell &amp; C#] Automate Python statistics Mean &amp; Median Calculator using the Standard Straight-Through Pipeline pattern in LogicPad (#0921, 6 nodes: Output Clear, Python Execution, PowerShell Execution, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone .exe CLI g">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0921-script-py-csv-quartiles-standard-pipeline.html", "en": "../recipes/0921-script-py-csv-quartiles-standard-pipeline.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Python statistics Mean & Median Calculator — Standard Straight-Through Pipeline","description":"A clean, linear end-to-end automation pipeline from input acquisition through processing to output—ideal for replacing repetitive daily manual tasks with a single F5 run.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Output Clear (output_clear)","text":"Clears the characters in the output window."},{"@type":"HowToStep","position":3,"name":"Python Execution (run_python)","text":"Executes the input Python code."},{"@type":"HowToStep","position":4,"name":"PowerShell Execution (run_powershell)","text":"Executes the entered PowerShell code."},{"@type":"HowToStep","position":5,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":6,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"14. Python, PowerShell & C#","item":"https://logicpad.org/recipes/category-14-python-powershell-csharp.html"},{"@type":"ListItem","position":4,"name":"#0921 Python statistics Mean & Median Calculator","item":"https://logicpad.org/recipes/0921-script-py-csv-quartiles-standard-pipeline.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-14-python-powershell-csharp.html">14. Python, PowerShell &amp; C#</a> <span>/</span>
+    <span class="ltr-token">#0921</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0921</span>
+        <a class="smp-cat-badge" href="category-14-python-powershell-csharp.html" style="text-decoration:none;">14. Python, PowerShell &amp; C#</a>
+        <span class="smp-lvl-badge smp-lvl-1">Beginner</span>
+        <span class="smp-nodecnt-badge">6 nodes</span>
+        <span class="smp-file-code ltr-token">0921_script_py_csv_quartiles_standard_pipeline.lpf</span>
+      </div>
+      <h1>Python statistics Mean &amp; Median Calculator — Standard Straight-Through Pipeline</h1>
+      <p class="recipe-lead"><strong>14. Python, PowerShell &amp; C# · Python statistics Mean &amp; Median Calculator</strong> — 70 polyglot scripting recipes combining embedded Python 3.13 (with Pillow), PowerShell, C#, VB.NET, JS, and CLI tools.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">A clean, linear end-to-end automation pipeline from input acquisition through processing to output—ideal for replacing repetitive daily manual tasks with a single F5 run.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/0921_script_py_csv_quartiles_standard_pipeline.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Output Clear</div></div><span class="bf-node-type">output_clear</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. Python Execution</div><div class="bf-node-param ltr-token">import statistics
+vals = [72, 85, 91...</div></div><span class="bf-node-type">run_python</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. PowerShell Execution</div><div class="bf-node-param ltr-token">Get-Process | Select-Object -First 3... · $metric_val</div></div><span class="bf-node-type">run_powershell</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. Output</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Output Clear</strong><span class="type-pill">output_clear</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Clears the characters in the output window.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>Python Execution</strong><span class="type-pill">run_python</span><span class="smp-step-cat">Scripting</span></div><div class="smp-step-desc">Executes the input Python code.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Python Code:</strong> <code class="ltr-token">import statistics
+vals = [72, 85, 91...</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>PowerShell Execution</strong><span class="type-pill">run_powershell</span><span class="smp-step-cat">Scripting</span></div><div class="smp-step-desc">Executes the entered PowerShell code.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>PowerShell Code:</strong> <code class="ltr-token">Get-Process | Select-Object -First 3...</code></span><span class="smp-param-kv"><strong>exit code:</strong> <code class="ltr-token">$metric_val</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_script_tag</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>SCR_PYSTAT</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$steps_arr</code></td><td><span class="type-pill">string[3]</span></td><td class="ltr-token"><code>[&quot;python&quot;, &quot;powershell&quot;, &quot;csharp&quot;]</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>0</code></td><td>Computed numeric metric (stores row count, total amount, text length, or HTTP status code).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>0</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>[SCR_PYSTAT] Polyglot OK</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;Standard Straight-Through Pipeline&#x27; workflow for &#x27;Python statistics Mean &amp; Median Calculator&#x27;.
+Recommended nodes: Output Clear, Python Execution, PowerShell Execution, Output.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">Start by updating the <code class="ltr-token">in_</code> variable to point to your own file, folder, or URL. Use &#x27;1x Normal&#x27; or &#x27;0.5x&#x27; playback speed on the toolbar while testing to watch each node highlight step by step.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">script_py_csv_quartiles_standard_pipeline.exe --var:in_script_tag=SCR_PYSTAT</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Python statistics Mean &amp; Median Calculator</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link current" href="0921-script-py-csv-quartiles-standard-pipeline.html"><span class="rel-pat-id">#0921 · 6 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="0922-script-py-csv-quartiles-threshold-branch.html"><span class="rel-pat-id">#0922 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="0923-script-py-csv-quartiles-table-loop-scan.html"><span class="rel-pat-id">#0923 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link" href="0924-script-py-csv-quartiles-error-self-heal.html"><span class="rel-pat-id">#0924 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="0925-script-py-csv-quartiles-stats-and-export.html"><span class="rel-pat-id">#0925 · 6 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="0926-script-py-csv-quartiles-timestamped-audit.html"><span class="rel-pat-id">#0926 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="0927-script-py-csv-quartiles-multi-rule-gate.html"><span class="rel-pat-id">#0927 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link" href="0928-script-py-csv-quartiles-interactive-confirm.html"><span class="rel-pat-id">#0928 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="0929-script-py-csv-quartiles-subflow-modular.html"><span class="rel-pat-id">#0929 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="0930-script-py-csv-quartiles-standalone-exe-tool.html"><span class="rel-pat-id">#0930 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0920-script-py-json-pivot-standalone-exe-tool.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#0920 Embedded Python 3.13 Regional Sales JSON Pivot — Standalone .exe Public Form &amp; Dry-Run Tool</span>
+      </a>
+      <a class="pn-card" href="0922-script-py-csv-quartiles-threshold-branch.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#0922 Python statistics Mean &amp; Median Calculator — Threshold Conditional Branch &amp; Merge</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

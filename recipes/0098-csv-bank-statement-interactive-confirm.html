@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Deposit Statement Reconciliation CSV: Operator Confirmation Dialog Guard — Windows Automation Recipe #0098 | LogicPad</title>
+  <meta name="description" content="[02. CSV &amp; 2D Table Analytics] Automate Bank Deposit Statement Reconciliation CSV using the Operator Confirmation Dialog Guard pattern in LogicPad (#0098, 7 nodes: Confirm Dialog, conditional branch, Sort Array, Assign to variable, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standal">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/0098-csv-bank-statement-interactive-confirm.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0098-csv-bank-statement-interactive-confirm.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0098-csv-bank-statement-interactive-confirm.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0098-csv-bank-statement-interactive-confirm.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Bank Deposit Statement Reconciliation CSV: Operator Confirmation Dialog Guard — Windows Automation Recipe #0098 | LogicPad">
+  <meta property="og:description" content="[02. CSV &amp; 2D Table Analytics] Automate Bank Deposit Statement Reconciliation CSV using the Operator Confirmation Dialog Guard pattern in LogicPad (#0098, 7 nodes: Confirm Dialog, conditional branch, Sort Array, Assign to variable, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standal">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/0098-csv-bank-statement-interactive-confirm.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bank Deposit Statement Reconciliation CSV: Operator Confirmation Dialog Guard — Windows Automation Recipe #0098 | LogicPad">
+  <meta name="twitter:description" content="[02. CSV &amp; 2D Table Analytics] Automate Bank Deposit Statement Reconciliation CSV using the Operator Confirmation Dialog Guard pattern in LogicPad (#0098, 7 nodes: Confirm Dialog, conditional branch, Sort Array, Assign to variable, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standal">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0098-csv-bank-statement-interactive-confirm.html", "en": "../recipes/0098-csv-bank-statement-interactive-confirm.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Bank Deposit Statement Reconciliation CSV — Operator Confirmation Dialog Guard","description":"Prompts the user with a native dialog_confirm Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Confirm Dialog (dialog_confirm)","text":"Displays a Yes/No confirmation dialog and stores the user's choice in a boolean variable."},{"@type":"HowToStep","position":3,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":4,"name":"Sort Array (array_sort)","text":"Sorts the elements of an array in ascending or descending order."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"02. CSV & 2D Table Analytics","item":"https://logicpad.org/recipes/category-02-csv-2d-table-analytics.html"},{"@type":"ListItem","position":4,"name":"#0098 Bank Deposit Statement Reconciliation CSV","item":"https://logicpad.org/recipes/0098-csv-bank-statement-interactive-confirm.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-02-csv-2d-table-analytics.html">02. CSV &amp; 2D Table Analytics</a> <span>/</span>
+    <span class="ltr-token">#0098</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0098</span>
+        <a class="smp-cat-badge" href="category-02-csv-2d-table-analytics.html" style="text-decoration:none;">02. CSV &amp; 2D Table Analytics</a>
+        <span class="smp-lvl-badge smp-lvl-1">Beginner</span>
+        <span class="smp-nodecnt-badge">7 nodes</span>
+        <span class="smp-file-code ltr-token">0098_csv_bank_statement_interactive_confirm.lpf</span>
+      </div>
+      <h1>Bank Deposit Statement Reconciliation CSV — Operator Confirmation Dialog Guard</h1>
+      <p class="recipe-lead"><strong>02. CSV &amp; 2D Table Analytics · Bank Deposit Statement Reconciliation CSV</strong> — 70 data recipes for POS rankings, lead deduplication, Shift-JIS/UTF-8 conversion, bank reconciliation, and 2D table transforms.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">Prompts the user with a native <code class="ltr-token">dialog_confirm</code> Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/0098_csv_bank_statement_interactive_confirm.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Confirm Dialog</div><div class="bf-node-param ltr-token">FIN_BANK Execution · Run bank_statement automation now? · $user_confirmed</div></div><span class="bf-node-type">dialog_confirm</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">3. conditional branch</div><div class="bf-node-param ltr-token">$user_confirmed · = · True</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. Sort Array</div><div class="bf-node-param ltr-token">$table_2d · True</div></div><span class="bf-node-type">array_sort</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. Assign to variable</div><div class="bf-node-param ltr-token">$status_msg · [FIN_BANK] Cancelled by operator</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. Output</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Confirm Dialog</strong><span class="type-pill">dialog_confirm</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Displays a Yes/No confirmation dialog and stores the user&#x27;s choice in a boolean variable.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Title:</strong> <code class="ltr-token">FIN_BANK Execution</code></span><span class="smp-param-kv"><strong>Message:</strong> <code class="ltr-token">Run bank_statement automation now?</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$user_confirmed</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>conditional branch</strong><span class="type-pill">if</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column).</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Value 1:</strong> <code class="ltr-token">$user_confirmed</code></span><span class="smp-param-kv"><strong>Operator (=/!=/&lt;/&lt;=/&gt;...):</strong> <code class="ltr-token">=</code></span><span class="smp-param-kv"><strong>Value2:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>Sort Array</strong><span class="type-pill">array_sort</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Sorts the elements of an array in ascending or descending order.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Array Variable:</strong> <code class="ltr-token">$table_2d</code></span><span class="smp-param-kv"><strong>Descending Order:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>Assign to variable</strong><span class="type-pill">assign</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>variable name:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>value:</strong> <code class="ltr-token">[FIN_BANK] Cancelled by operator</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_csv_path</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>C:\Data\bank_deposit_history.csv</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$table_2d</code></td><td><span class="type-pill">string[4x2]</span></td><td class="ltr-token"><code>[[&quot;Date&quot;, &quot;Deposit&quot;], [&quot;2026-12-01&quot;, &quot;125000&quot;], </code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>4</code></td><td>Computed numeric metric (stores row count, total amount, text length, or HTTP status code).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>[FIN_BANK] CSV Loaded</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr><tr><td class="ltr-token"><code>$flat_tags</code></td><td><span class="type-pill">string[3]</span></td><td class="ltr-token"><code>[&quot;A&quot;, &quot;B&quot;, &quot;C&quot;]</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$user_confirmed</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;Operator Confirmation Dialog Guard&#x27; workflow for &#x27;Bank Deposit Statement Reconciliation CSV&#x27;.
+Recommended nodes: Confirm Dialog, conditional branch, Sort Array, Assign to variable, Output.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">Perfect for semi-automated desktop tools where a human operator wants a final sanity check before overwriting files, sending emails, or committing ERP entries.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">csv_bank_statement_interactive_confirm.exe --var:in_csv_path=&quot;C:\Data\bank_deposit_history.csv&quot;</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Bank Deposit Statement Reconciliation CSV</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0091-csv-bank-statement-standard-pipeline.html"><span class="rel-pat-id">#0091 · 7 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="0092-csv-bank-statement-threshold-branch.html"><span class="rel-pat-id">#0092 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="0093-csv-bank-statement-table-loop-scan.html"><span class="rel-pat-id">#0093 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link" href="0094-csv-bank-statement-error-self-heal.html"><span class="rel-pat-id">#0094 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="0095-csv-bank-statement-stats-and-export.html"><span class="rel-pat-id">#0095 · 7 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="0096-csv-bank-statement-timestamped-audit.html"><span class="rel-pat-id">#0096 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="0097-csv-bank-statement-multi-rule-gate.html"><span class="rel-pat-id">#0097 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link current" href="0098-csv-bank-statement-interactive-confirm.html"><span class="rel-pat-id">#0098 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="0099-csv-bank-statement-subflow-modular.html"><span class="rel-pat-id">#0099 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="0100-csv-bank-statement-standalone-exe-tool.html"><span class="rel-pat-id">#0100 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0097-csv-bank-statement-multi-rule-gate.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#0097 Bank Deposit Statement Reconciliation CSV — Multi-Condition Business Rule Gate (logic_op)</span>
+      </a>
+      <a class="pn-card" href="0099-csv-bank-statement-subflow-modular.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#0099 Bank Deposit Statement Reconciliation CSV — Global catch_all Supervision &amp; Modular Subflow</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

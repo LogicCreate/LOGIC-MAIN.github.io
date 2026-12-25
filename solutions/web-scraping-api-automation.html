@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Browser Automation, Scraping, REST API &amp; Team Chat Alerts | LogicPad</title>
+  <meta name="description" content="Automate modern JavaScript web apps with a dockable built-in WebView2 browser, query REST/JSON APIs, and send native C++ alerts via Email, Teams, Slack, Discord, LINE, and X. Try free for 15 days.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/solutions/web-scraping-api-automation.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/web-scraping-api-automation.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/web-scraping-api-automation.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/web-scraping-api-automation.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Web Browser Automation, Scraping, REST API &amp; Team Chat Alerts | LogicPad">
+  <meta property="og:description" content="Automate modern JavaScript web apps with a dockable built-in WebView2 browser, query REST/JSON APIs, and send native C++ alerts via Email, Teams, Slack, Discord, LINE, and X. Try free for 15 days.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/solutions/web-scraping-api-automation.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Web Browser Automation, Scraping, REST API &amp; Team Chat Alerts | LogicPad">
+  <meta name="twitter:description" content="Automate modern JavaScript web apps with a dockable built-in WebView2 browser, query REST/JSON APIs, and send native C++ alerts via Email, Teams, Slack, Discord, LINE, and X. Try free for 15 days.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/solutions/web-scraping-api-automation.html", "en": "../solutions/web-scraping-api-automation.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Automate Web Portals, REST APIs & Instant Team Alerts (Email, Slack, Teams, Discord, LINE)","description":"Automate modern JavaScript web apps with a dockable built-in WebView2 browser, query REST/JSON APIs, and send native C++ alerts via Email, Teams, Slack, Discord, LINE, and X. Try free for 15 days.","inLanguage":"en","url":"https://logicpad.org/solutions/web-scraping-api-automation.html","image":"https://logicpad.org/screenshot.png?v=126","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Solutions","item":"https://logicpad.org/solutions/"},{"@type":"ListItem","position":3,"name":"Built-In WebView2 · REST APIs · Native Messaging","item":"https://logicpad.org/solutions/web-scraping-api-automation.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to download or update ChromeDriver / Selenium?","acceptedAnswer":{"@type":"Answer","text":"No. LogicPad uses the native Windows Edge WebView2 engine directly, eliminating external WebDriver version mismatches."}},{"@type":"Question","name":"Are Webhook URLs and mail passwords protected when exporting a standalone .exe?","acceptedAnswer":{"@type":"Answer","text":"Yes. The static analyzer automatically detects secret parameters and protects them via Windows DPAPI or target-machine environment variables."}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">Solutions</a> <span>/</span>
+    <span>Built-In WebView2 · REST APIs · Native Messaging</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">Built-In WebView2 · REST APIs · Native Messaging</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>Automate Web Portals, REST APIs &amp; Instant Team Alerts (Email, Slack, Teams, Discord, LINE)</h1>
+    <p class="recipe-lead">Stop fighting mismatched browser drivers and brittle webhook scripts. LogicPad embeds a dockable Chromium WebView2 browser right inside your workspace alongside pure native C++ connectors for email and every major team messaging platform.</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+      <a class="btn-emerald" href="../recipes/category-05-web-browser-automation.html">Browse 70 05. Web Browser Automation Recipes →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>Key Capabilities &amp; Architecture</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>Driverless Dockable WebView2 Browser Automation</h3><p>Navigate SPAs, wait for XPath elements, fill forms, extract tables, run page JS, and capture web screenshots side-by-side with your flowchart.</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>No-Code REST API &amp; Hierarchical JSON Processing</h3><p>Call authenticated HTTPS endpoints and parse or build nested JSON payloads with dedicated visual nodes.</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>Pure Native C++ Email (SMTP/IMAP) &amp; Chat Connectors</h3><p>Built-in nodes for Email send/receive, Microsoft Teams (Workflows &amp; Graph), Slack, Discord, LINE Messaging API, and X (OAuth 2.0 PKCE)—compiling into ultra-light standalone <code class="ltr-token">.exe</code> tools without Python overhead.</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>Structured Error Catching &amp; Retry Pipelines</h3><p>Pair network steps with <code class="ltr-token">catch_error</code> and timer backoffs for dependable unattended monitoring.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Core Built-In Nodes Used in This Solution</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>Node / type</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Parameters</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>Open internal browser URL</strong><br><span class="type-pill">web_open_url</span></td><td>Internal Browser</td><td>Open the entered URL in the internal browser.</td><td>input</td></tr><tr><td><strong>XPath string acquisition</strong><br><span class="type-pill">web_get_xpath_text</span></td><td>Internal Browser</td><td>Get hit tag string using XPath</td><td>XPath, output variable</td></tr><tr><td><strong>REST API</strong><br><span class="type-pill">http_request</span></td><td>Internal Browser</td><td>Calls the REST API.</td><td>uniform resouce locator, method, header, body, response code, response</td></tr><tr><td><strong>Send Email</strong><br><span class="type-pill">mail_send</span></td><td>SNS &amp; Messaging</td><td>Sends mail via the specified SMTP server.</td><td>SMTP Server, Username, Password, Send to email address, Sender&#x27;s email address, Subject, Body</td></tr><tr><td><strong>Post to Slack</strong><br><span class="type-pill">post_slack</span></td><td>SNS &amp; Messaging</td><td>Post the specified message to Slack.</td><td>Client ID, Client Secret, Access Token, Refresh Token, Channel, Message</td></tr><tr><td><strong>Post to Teams channel</strong><br><span class="type-pill">post_teams</span></td><td>SNS &amp; Messaging</td><td>Posts the specified message to the Teams channel.</td><td>Directory (tenant) ID, Application (client) ID, Client Secret, Team ID, Channel ID, Subject, Message, Important</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Ready-to-Run Sample Workflows (.lpf Included)</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="../recipes/0281-web-portal-kpi-scrape-standard-pipeline.html"><span class="rel-pat-id">#0281 · 0281_web_portal_kpi_scrape_standard_pipeline.lpf</span><span class="rel-pat-title">Internal KPI Portal Dashboard Scraper — Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="../recipes/0351-api-inventory-rest-standard-pipeline.html"><span class="rel-pat-id">#0351 · 0351_api_inventory_rest_standard_pipeline.lpf</span><span class="rel-pat-title">Inventory Availability REST API &amp; JSON Query — Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="../recipes/0421-notify-morning-kpi-brief-standard-pipeline.html"><span class="rel-pat-id">#0421 · 0421_notify_morning_kpi_brief_standard_pipeline.lpf</span><span class="rel-pat-title">Morning Standup KPI Achievement Alert — Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="../recipes/0467-notify-new-lead-assign-multi-rule-gate.html"><span class="rel-pat-id">#0467 · 0467_notify_new_lead_assign_multi_rule_gate.lpf</span><span class="rel-pat-title">Inbound Enterprise Sales Lead Instant Alert — Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Frequently Asked Questions</h2>
+    <div><div class="faq-item"><p class="faq-q">Do I need to download or update ChromeDriver / Selenium?</p><p class="faq-a">No. LogicPad uses the native Windows Edge WebView2 engine directly, eliminating external WebDriver version mismatches.</p></div><div class="faq-item"><p class="faq-q">Are Webhook URLs and mail passwords protected when exporting a standalone .exe?</p><p class="faq-a">Yes. The static analyzer automatically detects secret parameters and protects them via Windows DPAPI or target-machine environment variables.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Explore Other Automation Solutions</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="rpa-desktop-automation.html"><span class="rel-pat-id">Desktop RPA · 4-Layer Self-Healing UI</span><span class="rel-pat-title">Resilient Windows Desktop RPA That Survives Layout &amp; Coordinate Shifts</span></a><a class="rel-pat-link" href="standalone-exe-builder.html"><span class="rel-pat-id">Standalone .exe Export · Zero-Install Distribution</span><span class="rel-pat-title">Compile Visual Workflows into Single-File Windows .exe Tools</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">Cloud AI · Local LLMs · 5-Layer Secret Masking</span><span class="rel-pat-title">Orchestrate ChatGPT, Claude, Gemini &amp; Local Ollama LLMs in Visual Workflows</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel · CSV · Visual 2D Array Grid</span><span class="rel-pat-title">Automate Excel Reports, CSV Pipelines &amp; 2D Table Analytics Without Macros</span></a><a class="rel-pat-link current" href="web-scraping-api-automation.html"><span class="rel-pat-id">Built-In WebView2 · REST APIs · Native Messaging</span><span class="rel-pat-title">Automate Web Portals, REST APIs &amp; Instant Team Alerts (Email, Slack, Teams, Discord, LINE)</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">Algorithm Education · Citizen Developer Training · Python 3.13</span><span class="rel-pat-title">Learn Algorithms Visually &amp; Scale Smoothly from No-Code to Python 3.13</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

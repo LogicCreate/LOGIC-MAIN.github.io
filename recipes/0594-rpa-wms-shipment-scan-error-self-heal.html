@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warehouse Terminal Continuous Barcode Commit: Self-Healing Local Error Recovery (catch_error) — Windows Automation Recipe #0594 | LogicPad</title>
+  <meta name="description" content="[09. Desktop RPA &amp; UI Control] Automate Warehouse Terminal Continuous Barcode Commit using the Self-Healing Local Error Recovery (catch_error) pattern in LogicPad (#0594, 7 nodes: Window Control, individual exception, UI Element Get Attribute, Assign to variable, Output). Downloadable .lpf workflow,">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Warehouse Terminal Continuous Barcode Commit: Self-Healing Local Error Recovery (catch_error) — Windows Automation Recipe #0594 | LogicPad">
+  <meta property="og:description" content="[09. Desktop RPA &amp; UI Control] Automate Warehouse Terminal Continuous Barcode Commit using the Self-Healing Local Error Recovery (catch_error) pattern in LogicPad (#0594, 7 nodes: Window Control, individual exception, UI Element Get Attribute, Assign to variable, Output). Downloadable .lpf workflow,">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Warehouse Terminal Continuous Barcode Commit: Self-Healing Local Error Recovery (catch_error) — Windows Automation Recipe #0594 | LogicPad">
+  <meta name="twitter:description" content="[09. Desktop RPA &amp; UI Control] Automate Warehouse Terminal Continuous Barcode Commit using the Self-Healing Local Error Recovery (catch_error) pattern in LogicPad (#0594, 7 nodes: Window Control, individual exception, UI Element Get Attribute, Assign to variable, Output). Downloadable .lpf workflow,">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html", "en": "../recipes/0594-rpa-wms-shipment-scan-error-self-heal.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Warehouse Terminal Continuous Barcode Commit — Self-Healing Local Error Recovery (catch_error)","description":"Attaches a local catch_error exception edge to the primary external operation so transient file locks or network timeouts automatically route to a safe fallback value instead of halting.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Window Control (window_control)","text":"Activates, maximizes, minimizes, moves/resizes, closes, or gets bounds of a target window."},{"@type":"HowToStep","position":3,"name":"individual exception (catch_error)","text":"Executed when an exception occurs at the specified node. Local self-healing handler triggered automatically if the monitored node encounters a runtime error."},{"@type":"HowToStep","position":4,"name":"UI Element Get Attribute (ui_get_value)","text":"Reads text, value, enabled/checked state, or bounding rectangle from a desktop UI element into a variable."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"09. Desktop RPA & UI Control","item":"https://logicpad.org/recipes/category-09-desktop-rpa-ui-control.html"},{"@type":"ListItem","position":4,"name":"#0594 Warehouse Terminal Continuous Barcode Commit","item":"https://logicpad.org/recipes/0594-rpa-wms-shipment-scan-error-self-heal.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">1,058 Recipes</a> <span>/</span>
+    <a href="category-09-desktop-rpa-ui-control.html">09. Desktop RPA &amp; UI Control</a> <span>/</span>
+    <span class="ltr-token">#0594</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0594</span>
+        <a class="smp-cat-badge" href="category-09-desktop-rpa-ui-control.html" style="text-decoration:none;">09. Desktop RPA &amp; UI Control</a>
+        <span class="smp-lvl-badge smp-lvl-3">Advanced</span>
+        <span class="smp-nodecnt-badge">7 nodes</span>
+        <span class="smp-file-code ltr-token">0594_rpa_wms_shipment_scan_error_self_heal.lpf</span>
+      </div>
+      <h1>Warehouse Terminal Continuous Barcode Commit — Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</h1>
+      <p class="recipe-lead"><strong>09. Desktop RPA &amp; UI Control · Warehouse Terminal Continuous Barcode Commit</strong> — 70 Windows RPA recipes for ERP order entry, UI element waits, hotkeys, mouse drags, and offline screen OCR inspection.</p>
+      <p class="recipe-lead" style="margin-top:-8px;">Attaches a local <code class="ltr-token">catch_error</code> exception edge to the primary external operation so transient file locks or network timeouts automatically route to a safe fallback value instead of halting.</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../samples/0594_rpa_wms_shipment_scan_error_self_heal.lpf" download>Download .lpf</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>Visual Flowchart Blueprint</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">start</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. Window Control</div><div class="bf-node-param ltr-token">倉庫出荷ターミナル · activate · 0</div></div><span class="bf-node-type">window_control</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-error"><div class="bf-node-main"><div class="bf-node-title">3. individual exception</div></div><span class="bf-node-type">catch_error</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. UI Element Get Attribute</div><div class="bf-node-param ltr-token">wnd=倉庫出荷ターミナル;aid=lblCount · text_or_value · 10</div></div><span class="bf-node-type">ui_get_value</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. Assign to variable</div><div class="bf-node-param ltr-token">$status_msg · [RPA_WMS] Fallback recovery applied</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. Output</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">end</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>2. Step-by-Step Node &amp; Parameter Walkthrough</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 1</span><strong>start</strong><span class="type-pill">start</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 2</span><strong>Window Control</strong><span class="type-pill">window_control</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Activates, maximizes, minimizes, moves/resizes, closes, or gets bounds of a target window.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>Target Window:</strong> <code class="ltr-token">倉庫出荷ターミナル</code></span><span class="smp-param-kv"><strong>Action Mode (activate/maximize/minimize/restore/move_resize...):</strong> <code class="ltr-token">activate</code></span><span class="smp-param-kv"><strong>X coordinate:</strong> <code class="ltr-token">0</code></span><span class="smp-param-kv"><strong>Y-coordinate:</strong> <code class="ltr-token">0</code></span><span class="smp-param-kv"><strong>width:</strong> <code class="ltr-token">1280</code></span><span class="smp-param-kv"><strong>height:</strong> <code class="ltr-token">800</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$ok_flag</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 3</span><strong>individual exception</strong><span class="type-pill">catch_error</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">Executed when an exception occurs at the specified node. Local self-healing handler triggered automatically if the monitored node encounters a runtime error.</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 4</span><strong>UI Element Get Attribute</strong><span class="type-pill">ui_get_value</span><span class="smp-step-cat">Windows</span></div><div class="smp-step-desc">Reads text, value, enabled/checked state, or bounding rectangle from a desktop UI element into a variable.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>UI Selector:</strong> <code class="ltr-token">wnd=倉庫出荷ターミナル;aid=lblCount</code></span><span class="smp-param-kv"><strong>Attribute (text_or_value/name/is_enabled/is_checked/is_offscreen...):</strong> <code class="ltr-token">text_or_value</code></span><span class="smp-param-kv"><strong>Timeout (sec):</strong> <code class="ltr-token">10</code></span><span class="smp-param-kv"><strong>output variable:</strong> <code class="ltr-token">$status_msg</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 5</span><strong>Assign to variable</strong><span class="type-pill">assign</span><span class="smp-step-cat">Variables</span></div><div class="smp-step-desc">Assigns the entered value to the variable with the entered variable name.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>variable name:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>value:</strong> <code class="ltr-token">[RPA_WMS] Fallback recovery applied</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 6</span><strong>Output</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">Outputs the input string.</div><div class="smp-step-params"><span>Configured Parameters:</span> <span class="smp-param-kv"><strong>input:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>Add a new line at the end:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">Step 7</span><strong>end</strong><span class="type-pill">end</span><span class="smp-step-cat">Basic</span></div><div class="smp-step-desc">This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete.</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>3. Variables, Data Types, Sample Values &amp; Roles</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type / Shape</th>
+              <th>Initial Sample Value</th>
+              <th>Role &amp; What to Customize</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_entry_value</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>JAN-49012345</code></td><td>Input parameter variable (customize with your file path, URL, or target value; can be exposed on the standalone .exe input form via Ctrl+Shift+B or overridden via --var: CLI flags).</td></tr><tr><td class="ltr-token"><code>$rpa_batch_2d</code></td><td><span class="type-pill">string[2x2]</span></td><td class="ltr-token"><code>[[&quot;JAN-49012345&quot;, &quot;OK&quot;], [&quot;JAN-49012345-B&quot;, &quot;OK&quot;</code></td><td>1D list / 2D table array variable (supports direct rectangular Ctrl+C / Ctrl+V copy-and-paste with Microsoft Excel inside the Variable Dialog grid).</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>Computed numeric metric (stores row count, total amount, text length, or HTTP status code).</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>Decision threshold variable compared in the Conditional Branch (<code class="ltr-token">if</code>) node.</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>Boolean state flag tracking validation, UI readiness, confirmation, or dry-run mode.</td></tr><tr><td class="ltr-token"><code>$snap_img</code></td><td><span class="type-pill">image</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>Output / result variable holding formatted text, extracted values, processed images, or final log messages.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ Ready-to-Use AI Chat Prompt (Ctrl+Space)</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">Paste this prompt into LogicPad&#x27;s built-in AI Chat (Ctrl+Space) to generate or customize this workflow for your own files and endpoints.</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">Build a &#x27;Self-Healing Local Error Recovery (`catch_error`)&#x27; workflow for &#x27;Warehouse Terminal Continuous Barcode Commit&#x27;.
+Recommended nodes: Window Control, individual exception, UI Element Get Attribute, Assign to variable, Output.
+Define input parameters with an in_ prefix so they can be exposed on a standalone .exe startup form, and write a clear completion summary to the Output window.</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ Copied!">Copy AI Prompt</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>Production Tips &amp; Standalone .exe CLI Example (Ctrl+Shift+B)</h2>
+      <p style="margin:0 0 10px;color:#374151;">In real unattended operations, temporary I/O hiccups happen. Extend the <code class="ltr-token">catch_error</code> lane with a <code class="ltr-token">wait_seconds</code> retry or chat alert to build rock-solid self-healing automation.</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">rpa_wms_shipment_scan_error_self_heal.exe --var:in_entry_value=JAN-49012345</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ Copied!">Copy CLI Command</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>All 10 Architecture Patterns for Warehouse Terminal Continuous Barcode Commit</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0591-rpa-wms-shipment-scan-standard-pipeline.html"><span class="rel-pat-id">#0591 · 9 nodes</span><span class="rel-pat-title">Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="0592-rpa-wms-shipment-scan-threshold-branch.html"><span class="rel-pat-id">#0592 · 8 nodes</span><span class="rel-pat-title">Threshold Conditional Branch &amp; Merge</span></a><a class="rel-pat-link" href="0593-rpa-wms-shipment-scan-table-loop-scan.html"><span class="rel-pat-id">#0593 · 8 nodes</span><span class="rel-pat-title">2D Table / Array Batch Iteration Loop</span></a><a class="rel-pat-link current" href="0594-rpa-wms-shipment-scan-error-self-heal.html"><span class="rel-pat-id">#0594 · 7 nodes</span><span class="rel-pat-title">Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="0595-rpa-wms-shipment-scan-stats-and-export.html"><span class="rel-pat-id">#0595 · 9 nodes</span><span class="rel-pat-title">Data Transformation &amp; Secondary Export</span></a><a class="rel-pat-link" href="0596-rpa-wms-shipment-scan-timestamped-audit.html"><span class="rel-pat-id">#0596 · 9 nodes</span><span class="rel-pat-title">Timestamped Audit Trail &amp; Log Append</span></a><a class="rel-pat-link" href="0597-rpa-wms-shipment-scan-multi-rule-gate.html"><span class="rel-pat-id">#0597 · 8 nodes</span><span class="rel-pat-title">Multi-Condition Business Rule Gate (<code class="ltr-token">logic_op</code>)</span></a><a class="rel-pat-link" href="0598-rpa-wms-shipment-scan-interactive-confirm.html"><span class="rel-pat-id">#0598 · 7 nodes</span><span class="rel-pat-title">Operator Confirmation Dialog Guard</span></a><a class="rel-pat-link" href="0599-rpa-wms-shipment-scan-subflow-modular.html"><span class="rel-pat-id">#0599 · 9 nodes</span><span class="rel-pat-title">Global <code class="ltr-token">catch_all</code> Supervision &amp; Modular Subflow</span></a><a class="rel-pat-link" href="0600-rpa-wms-shipment-scan-standalone-exe-tool.html"><span class="rel-pat-id">#0600 · 9 nodes</span><span class="rel-pat-title">Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0593-rpa-wms-shipment-scan-table-loop-scan.html">
+        <span class="pn-label">← Previous Recipe</span>
+        <span class="pn-title">#0593 Warehouse Terminal Continuous Barcode Commit — 2D Table / Array Batch Iteration Loop</span>
+      </a>
+      <a class="pn-card" href="0595-rpa-wms-shipment-scan-stats-and-export.html" style="text-align:right;">
+        <span class="pn-label">Next Recipe →</span>
+        <span class="pn-title">#0595 Warehouse Terminal Continuous Barcode Commit — Data Transformation &amp; Secondary Export</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

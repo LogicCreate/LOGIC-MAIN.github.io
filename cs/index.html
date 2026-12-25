@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Platforma pro vizuální programování a AI automatizaci ve Windows</title>
+  <meta name="description" content="LogicPad je nativní platforma pro Windows určená pro vizuální programování a automatizaci s AI. Nabízí 221 vestavěných uzlů, vícerozměrná pole, cloudové i lokální LLM, Excel, WebView2, offline OCR, RPA a integrovaný Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Platforma pro vizuální programování a AI automatizaci ve Windows">
+  <meta property="og:description" content="LogicPad je nativní platforma pro Windows určená pro vizuální programování a automatizaci s AI. Nabízí 221 vestavěných uzlů, vícerozměrná pole, cloudové i lokální LLM, Excel, WebView2, offline OCR, RPA a integrovaný Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/cs/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="cs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Platforma pro vizuální programování a AI automatizaci ve Windows">
+  <meta name="twitter:description" content="LogicPad je nativní platforma pro Windows určená pro vizuální programování a automatizaci s AI. Nabízí 221 vestavěných uzlů, vícerozměrná pole, cloudové i lokální LLM, Excel, WebView2, offline OCR, RPA a integrovaný Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="cs";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"cs","url":"https://logicpad.org/cs/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad je nativní platforma pro Windows určená pro vizuální programování a automatizaci s AI. Nabízí 221 vestavěných uzlů, vícerozměrná pole, cloudové i lokální LLM, Excel, WebView2, offline OCR, RPA a integrovaný Python 3.13 + Pillow.","featureList":["AI Chat tvůrce postupů a lokální LLM","Komplexní knihovna standardních uzlů v 15 kategoriích","N-rozměrná pole a tabulková mřížka ve stylu Excelu","Samostatný Python (+ Pillow) a skriptování","Prohlížeč WebView2, REST API a stahování","Rychlé čtení/zápis oblastí Excelu, PDF a offline OCR","Chytré topologické rozvržení a lomené šipky","Discord, Slack, Teams, e-mail a desktopové RPA","Dialogová ergonomie a 97 jazyků","Tvůrce samostatných souborů .exe a přenosných balíčků ZIP"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Podívejte se na LogicPad v akci za 2:37 sekund","description":"Vyzkoušejte si reálnou tvorbu pracovních postupů krok za krokem — od vizuálního vyhledávání uzlů, generování přes AI Chat a živého běhu za 0 ms až po mřížku 2D polí ve stylu Excel, samoopravnou RPA a export do jediného souboru .exe.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/cs/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"cs"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 uzlů · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Ukázky</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Začínáme a příručka</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1 058 receptů</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Řešení</a>
+        <a href="#features" id="nav-features">Funkce</a>
+        <a href="#download" id="nav-download">Stáhnout</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Čeština</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">CS</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Nativní platforma pro vizuální programování a AI automatizaci ve Windows navržená pro přehlednost, spolehlivost a rychlost. Sestavujte pracovní postupy snadno pomocí 221 vestavěných standardních uzlů, vícerozměrných polí, cloudových i lokálních LLM modelů, Excelu, WebView2, offline OCR, desktopového RPA a integrovaného prostředí Python 3.13.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Získat v Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Přečíst úvod a kompletní příručku</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Zhlédnout 2m 37s prohlídku</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15denní bezplatná zkušební verze se všemi funkcemi v Microsoft Store</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Vestavěných standardních uzlů (15 kategorií)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Typovaná pole a tabulková mřížka ve stylu Excelu</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Integrovaný s Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Jazyků rozhraní · Světlý a tmavý režim</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">60sekundová praktická prohlídka produktu</span>
+    <h2 id="vid-h2">Podívejte se na LogicPad v akci za 2:37 sekund</h2>
+    <p id="vid-p">Vyzkoušejte si reálnou tvorbu pracovních postupů krok za krokem — od vizuálního vyhledávání uzlů, generování přes AI Chat a živého běhu za 0 ms až po mřížku 2D polí ve stylu Excel, samoopravnou RPA a export do jediného souboru .exe.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Vizuální uzly</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI kopilot</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. Živý běh 0 ms</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. Mřížka 2D polí</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Záznam RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Sestavení .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Zvuk ZAP</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Přehrát znovu</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Vizuální uzly</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Vyhledejte &#x27;csv&#x27; v levém prohlížeči uzlů a přetáhněte standardní uzly na mřížku — vizuálně propojte Čtení CSV → Podmíněná větev → Zápis rozsahu Excel.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Čisté pracovní prostředí ve světlém i tmavém režimu</h2>
+    <p id="sc-p">Vektorové vykreslování Direct2D s podporou High-DPI udržuje složité grafy uzlů, tabulky polí i vysvětlení od AI dokonale ostré ve zvoleném jazyce rozhraní.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI tvůrce vývojových diagramů</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Tabulková 2D mřížka polí ve stylu Excelu</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Cloudová AI a lokální LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel a Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Vizuální editory médií</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/cs_1.webp?v=126" alt="LogicPad | Platforma pro vizuální programování a AI automatizaci ve Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Tmavý režim — Automaticky vytvářejte a vysvětlujte vícekrokové pracovní postupy s větvením a smyčkami pomocí přirozeného jazyka v AI Chatu.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Katalog 1 050 praktických firemních automatizací (15 kategorií × 70 receptů)</span>
+      <h2>1 058 praktických ukázkových workflow (8 základních lekcí + 1 050 podnikových scénářů v 15 oblastech)</h2>
+      <p>Prozkoumejte 1 050 okamžitě spustitelných pracovních postupů v 15 firemních oblastech — sestavy Excel, 2D tabulky CSV, správa souborů/ZIP/PDF, čištění textu Regex, webová automatizace, REST API, upozornění do Slacku/Teams/Discordu/e-mailu, generativní AI a lokální LLM, desktopové RPA i samostatné nástroje .exe — spolu s 8 základními výukovými ukázkami. Kliknutím na „Zobrazit podrobný výklad“ zobrazíte popis scénáře, krokový rozbor uzlů, tabulku proměnných a tipy pro praxi a jedním kliknutím stáhnete soubor .lpf.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel a tabulky</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 kancelářských receptů pro měsíční tržby, neuhrazené faktury, minimální zásoby, odchylky rozpočtu a makra VBA.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV a 2D datová analytika</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 datových receptů pro žebříčky POS, deduplikaci kontaktů, převod kódování, párování bankovních výpisů a 2D pole.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Soubory, ZIP a PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 správních receptů pro denní ZIP zálohy, kontrolu dodávek, audit PDF faktur, rotaci logů a archivaci smluv.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Čištění textu a Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 textových receptů pro hromadnou extrakci e-mailů a telefonů, doplňování nul, maskování údajů, sběr URL a analýzu logů.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Automatizace prohlížeče</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 receptů WebView2 pro sběr KPI z portálů, hlídání cen, kurzy měn, čekání na XPath, dotazy JS DOM a snímky stránek.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API a JSON integrace</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integračních receptů pro dotazy na sklad přes REST, odesílání Webhook POST, vnořený JSON a stahování přes HTTP.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. E-mail a týmové notifikace</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 receptů hlášení pro ranní přehledy KPI, SLA alarmy a reporty nočních dávek do Slacku, Teams, Discordu, LINE a SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generativní AI a lokální LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 AI receptů pro zápisy z porad, analýzu sentimentu, překlad DeepL, kontrolu NDA přes lokální Ollama a revizi SQL.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Desktopové RPA a ovládání UI</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 receptů Windows RPA pro zadávání do ERP, čekání na prvky UI, klávesové zkratky, tažení myší a offline OCR obrazovky.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Obrázky, QR kódy a OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 mediálních receptů pro změnu velikosti fotek, vodoznaky, generování/čtení inventárních QR kódů a offline OCR účtenek.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Datum, lhůty a plánování</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 časových receptů pro splatnost +30 dní, hlídání konce smluv, výpočet odpracované doby, časová razítka a start v 09:00.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finance, daně a přesné počty</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 přesných receptů pro výpočet DPH bez chyby plovoucí čárky, hrubou marži, složené úročení, limity slev a bod zvratu.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT provoz, bezpečnost a prostředí</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 systémových receptů pro kontrolu SHA-256/512, dohled nad procesy, proměnné prostředí, schránku a hlasová hlášení TTS.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell a C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 vícejazyčných skriptů kombinujících vestavěný Python 3.13 (včetně Pillow), PowerShell, C#, VB.NET, JS a nástroje CLI.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Podprocesy, obnova a .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 architektonických receptů pro modulární podprocesy, samoopravu chyb, potvrzovací dialogy a sestavení .exe přes Ctrl+Shift+B.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1 058 receptů →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Řešení →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Oficiální dokumentace · 8 částí · 20 kapitol · Encyklopedie 221 uzlů</span>
+      <h2 id="gp-h2">Učte se krok za krokem s průvodcem Začínáme a kompletní příručkou</h2>
+      <p id="gp-p">Od vašeho úplně prvního tříminutového pracovního postupu přes přehledné vizuální návody k podmínkám, smyčkám, 2D polím, tvorbě promptů pro AI, Excelu, WebView2, offline OCR a desktopovému RPA až po interaktivní přehled všech 221 uzlů.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Krok 1: Rychlý start</span><h3>Váš první postup za 3 minuty</h3><p>Nainstalujte LogicPad, propojte Start → Výstup → Konec, stiskněte F5 pro spuštění a ovládněte 6 hlavních panelů pracovní plochy.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Krok 2: Základy logiky</span><h3>Proměnné, větvení If, smyčky a pole</h3><p>Vizuálně pochopte racionální matematiku s nulovou chybou, čisté 2D rozvržení podmínek If, zlatá pravidla zpětných hran smyček a statistiky 2D tabulek.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Krok 3: Skutečná automatizace</span><h3>AI Co-Pilot, Excel, Web, OCR a RPA</h3><p>Sestavujte praktické procesy pomocí AI v přirozeném jazyce, CSV/JSON/PDF, bleskových rozsahů OpenXML Excelu, okrajové výplně border_fill, offline OCR a RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Krok 4: Encyklopedie</span><h3>Všech 221 uzlů, taháky a FAQ</h3><p>Prohledávejte každý uzel a parametr napříč 15 kategoriemi včetně taháků pro Regex/XPath/zkratky, spustitelných ukázek .lpf a častých dotazů FAQ.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Otevřít průvodce Začínáme a kompletní příručku →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Klíčové schopnosti</h2>
+    <p id="ft-p">Upřednostněte přehledné a snadno udržovatelné vizuální standardní uzly a kdykoliv potřebujete vlastní algoritmy, přejděte k vestavěnému skriptování.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>AI Chat tvůrce postupů a lokální LLM</h3><p>Generujte, vysvětlujte a ovládejte vývojové diagramy pomocí přirozeného jazyka. Podporuje OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity a lokální koncové body (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 uzlů</span><h3>Komplexní knihovna standardních uzlů v 15 kategoriích</h3><p>Vytvářejte kompletní pracovní postupy bez psaní kódu pomocí 221 vestavěných uzlů pro podmínky, smyčky, výjimky, matematiku, regulární výrazy, statistiky polí, CSV, JSON, ZIP, PDF, oblasti Excelu, offline OCR, TTS a desktopové RPA.</p></div><div class="feature-card"><span class="feature-tag">Data a pole</span><h3>N-rozměrná pole a tabulková mřížka ve stylu Excelu</h3><p>Vytvářejte 1D seznamy, 2D tabulky a N-D pole všech datových typů s tabulkovou editací, vkládáním TSV, indexováním matrix[r, c], statistikami v jediném uzlu, odstraněním duplicit a výřezy (slicing).</p></div><div class="feature-card"><span class="feature-tag">Vestavěný Python 3.13</span><h3>Samostatný Python (+ Pillow) a skriptování</h3><p>Obsahuje integrované běhové prostředí Python 3.13 se všemi 20 standardními C rozšířeními a knihovnou Pillow (PIL) přímo v základu – plus uzly pro C#, VB.NET, PowerShell, JavaScript, VBScript a Batch.</p></div><div class="feature-card"><span class="feature-tag">Web a API</span><h3>Prohlížeč WebView2, REST API a stahování</h3><p>Automatizujte moderní webové aplikace pomocí vestavěného čekání na XPath ve WebView2, klikání, vyplňování formulářů, vyhodnocování JavaScriptu a snímků obrazovky, nebo se připojte přímo k REST API, HTTP stahování a e-mailu IMAP.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF a OCR</span><h3>Rychlé čtení/zápis oblastí Excelu, PDF a offline OCR</h3><p>Čtěte a zapisujte celé oblasti Excelu během milisekund i bez nainstalovaného Excelu, spouštějte makra VBA, vykreslujte stránky PDF, přebarvujte vnější pozadí obrázků (border_fill) a používejte offline Windows OCR.</p></div><div class="feature-card"><span class="feature-tag">Rozvržení grafu</span><h3>Chytré topologické rozvržení a lomené šipky</h3><p>Automatické 2D hierarchické formátování úhledně zarovnává větve a smyčky na 25px mřížku s obcházením překážek a nepřekrývajícími se popisky TRUE/FALSE.</p></div><div class="feature-card"><span class="feature-tag">Zprávy a RPA</span><h3>Discord, Slack, Teams, e-mail a desktopové RPA</h3><p>Doručujte reporty a přílohy na Discord Webhooky, Teams, Slack, LINE, SMTP e-mail a hlasové TTS, nebo automatizujte aplikace Windows pomocí myši, klávesnice, oken a řízení procesů se záložním režimem pro uzamčenou obrazovku.</p></div><div class="feature-card"><span class="feature-tag">Nativní UX</span><h3>Dialogová ergonomie a 97 jazyků</h3><p>Navrženo s bleskovou odezvou Win32 a Direct2D: rychlé vkládání uzlů přes Ctrl+I, klikání na popisky a pohyb přes Tab/Shift+Tab v Paletě vlastností, body zastavení, soubory .lpf ve formátu JSON vhodné pro Git a 97 jazyků rozhraní.</p></div><div class="feature-card"><span class="feature-tag">Samostatné .exe</span><h3>Tvůrce samostatných souborů .exe a přenosných balíčků ZIP</h3><p>Exportujte libovolný workflow pomocí Ctrl+Shift+B jako jediný soubor .exe nebo přenosný .zip pro počítače bez nainstalovaného LogicPadu či Pythonu – se vstupním formulářem, CLI, vlastní ikonou .png/.ico, UAC, podpisem .pfx a ochranou DPAPI.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Historie verzí</h2>
+      <p id="hist-p">Nepřetržitý vývoj zaměřený na dlouhodobou spolehlivost, čistou vizuální strukturu a soběstačnou automatizaci ve Windows.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 standardních uzlů, N-D pole a soběstačné běhové prostředí</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Moderní rozhraní „Bento Glass“, 15denní bezplatná zkušební verze a hodnocení v aplikaci, řádková navigace ↑/↓ ve víceřádkových polích a podpora 86 jazyků ve Store.</li><li>v1.0.115.0: Konstantní spotřeba paměti O(1) v dlouhých cyklech a 27bodová optimalizace zdrojů — Konstantní paměť O(1) se Zpět/Znovu jedním kliknutím: Přepracovaná správa paměti okamžitě uvolňuje mezivýsledky a obrázky (OpenCV/Bitmap), pole i podprocesy bez růstu RAM při zachování Zpět jedním kliknutím a vláknově bezpečného vykreslování UI. Úplné uvolňování zdrojů Excel COM, Python, ActiveScript, bufferů Schannel TLS, WinHTTP a dočasných souborů. Vyšší stabilita Direct2D, WebView2, dokovacích panelů, záznamu RPA a schránky.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Přechod na X API v2 OAuth 2.0 (1klikové PKCE a DPAPI rotace tokenů), čistě nativní C++ SMTP/IMAP e-mail a modernizované uzly Teams (Adaptive Card Webhook a Graph OAuth2), Slack, LINE a Discord bez závislosti na Pythonu/zlib (o 40+ MB menší .exe), RPA záznam Win+R a překlad do 97 jazyků.</li><li>v0.0.0.112: Přepracovaný tiskový engine Direct2D s vysokým rozlišením (oprava prázdných stránek, automatické přizpůsobení listu, tisk z tmavého režimu a Ctrl+P) — Oprava tisku prázdných stránek a nový pásový tisk až 600 DPI: vyřešeno vykreslování uzlů, šipek a poznámek do obrazovkového cíle místo tiskárny pomocí softwarového Direct2D rasterizéru a StretchDIBits pro laserové, inkoustové, PDF i 2400x600 DPI tiskárny bez limitů GPU textur. Automatické přizpůsobení stránce a čistý černý tisk i v tmavém režimu: přesný výpočet ohraničení všech uzlů, poznámek, Bézierových šipek a štítků TRUE/FALSE vystředí malé i rozsáhlé diagramy včetně záporných souřadnic a vždy tiskne černě na bílý papír bez mřížky a úchytů. Zkratka Ctrl+P a tisk výběru: přidána klávesová zkratka Ctrl+P, podpora volby Výběr v tiskovém dialogu Windows a název souboru v titulku tiskové úlohy.</li><li>v0.0.0.111: Přímé zadávání čísel a textu v podmínce (If), 100% zrcadlově symetrické vedení šipek bez překryvů a 1 058 ukázek + 60s video — Přímý zápis čísel a řetězců v uzlu Podmínka (If): do Hodnoty 1 a Hodnoty 2 lze přímo psát čísla (10, -3.5, zlomky 1/3), texty, prázdné porovnání, logické hodnoty, data i barvy bez pomocných proměnných, při zachování výběru všech typů proměnných a indexování arr[i] se 100% shodou mezi IDE a samostatným .exe. 100% levo-pravě symetrické trasování šipek bez křížení uzlů: sjednocené větvení vlevo i vpravo dolů (bok-&gt;vrch), slučování (spodek-&gt;bok), vnější návraty smyček, 45° úhly a obloukové obcházení překážek pomocí Bézierových křivek i čisté rozmístění štítků TRUE/FALSE. Rozšíření oficiální příručky v 97 jazycích o 1 058 praktických LPF v2 ukázek, 120 FAQ + 120 pojmů slovníčku a 60sekundové Full-HD ukázkové video.</li><li>v0.0.0.110: Formát LPF v2 pro AI a Git, sjednocení všech 221 uzlů do snake_case, obousměrné kopírování polí s Excelem a lokalizace voleb do 97 jazyků — Formát LPF v2 a standardizace snake_case u všech 221 uzlů: nový formát .lpf přináší deterministické řazení, jednořádkové Git diffy, neměnné anglické klíče parametrů, tajné proměnné přes Správce pověření Windows a sjednocené názvy typů uzlů v snake_case s automatickou migrací starších souborů. Obousměrné kopírování a vkládání mezi mřížkou polí a Excelem: výběr oblasti a Ctrl+C / Ctrl+V mezi 1D/2D mřížkou proměnných a Excelem s automatickým rozšířením řádků a sloupců, krokem zpět Ctrl+Z, víceřádkovými buňkami, ochranou úvodních nul a vylepšenými 2D uzly CSV/Excel. Lokalizace rozbalovacích voleb do 97 jazyků, spolehlivý export .exe mezi instancemi a oprava RPA tažení: 77 voleb ve 12 uzlech je přeloženo do 97 jazyků, vylepšeno přibalení proměnných a podtoků při kopírování mezi okny LogicPadu do samostatného .exe a opraveno ukládání číselných souřadnic tažení myši.</li><li>v0.0.0.109: 6stupňové řízení rychlosti přehrávání, maximální režim s nulovým čekáním (0 ms) a nastavení rychlosti pro samostatné .exe — Výběr rychlosti přehrávání na panelu nástrojů (6 předvoleb a přepínání za běhu): vedle tlačítka Spustit přibyl přepínač rychlosti Max (0 ms), 4x (25 ms), 2x (50 ms), 1x Standardní (100 ms), 0.5x (250 ms) a 0.2x (500 ms) s okamžitou změnou i během běhu a automatickým uložením. Výkonný režim maximální rychlosti s nulovým čekáním (0 ms): volba Max zcela odstraňuje prodlevy mezi uzly i čekání na překreslení UI po každém uzlu pro maximální propustnost smyček při zachování explicitních uzlů Časovač a Čekání. Nastavení rychlosti samostatného .exe a vyšší stabilita plátna: průvodce sestavením .exe (Ctrl+Shift+B) nově umožňuje zvolit výchozí rychlost (dědí rychlost IDE, ukládá do šifrovaného manifestu VM a podporuje přepínače --speed= / --delay-ms=) a opravuje čištění zvýraznění při Nový/Otevřít.</li><li>v0.0.0.108: Plné dokování vestavěného prohlížeče, zrychlení vykreslování Direct2D a sjednocení rozhraní — Plné dokování a slučování do karet pro vestavěný prohlížeč (WebView2): prohlížeč nyní podporuje dokování do 4 směrů, plynulé skládání do karet bez dvojitého záhlaví i odpojení do plovoucího okna a opětovné zadokování po boku ostatních panelů. Zrychlení vykreslovacího jádra Direct2D: odstraněna alokace štětců a formátů textu v každém snímku, sjednoceny továrny Direct2D a DirectWrite a všech 20 prvků dialogu proměnných sloučeno do jediného cíle vykreslování pro zhruba 2x rychlejší otevření. Modrý přechod animace AI chatu, vystředěné nastavení a značky v nabídce Zobrazit: čekací animace AI chatu ladí s modrou paletou ikony aplikace, dialog Nastavení se otevírá uprostřed hlavního okna bez oříznutí u kraje monitoru a synchronizuje zaškrtnutí v nabídce Zobrazit.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Pokročilá automatizace a integrace cloudových služeb</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Přidány uzly automatizace Excel COM pro vytváření sešitů, čtení a zápis buněk, spouštění maker a vkládání obrázků.</li><li>Zavedena komunikace přes REST API a uzly cloudové AI (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Rozšířena oznámení přes e-mail, Microsoft Teams, Slack a LINE, strukturované JSON postupy a směrování výjimek.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Veřejná ukázka a základní nativní architektura</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Přidána podpora High-DPI pro jednotlivé monitory, flexibilní dokovatelné panely, automatizace prohlížeče WebView2 a vícejazyčné skriptování.</li><li>Vybudováno plátno uzlů Direct2D, přichytávání k mřížce, engine přesných racionálních čísel a nedestruktivní historie Zpět/Znovu (Undo/Redo).</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Začněte s aplikací LogicPad</h2>
+    <p id="dl-p">Oficiálně k dispozici v Microsoft Store pro Windows 10 a Windows 11 (x64) s automatickými aktualizacemi. Prozkoumejte průvodce Začínáme a spustitelné ukázky a pusťte se do práce.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Otevřít v Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Přečíst úvod a kompletní příručku</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15denní bezplatná zkušební verze se všemi funkcemi v Microsoft Store</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="cs" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Všechna práva vyhrazena.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Domů</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Začínáme a příručka</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1 058 receptů</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Řešení</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Poznámky k vydání</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Zásady ochrany osobních údajů</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Zpětná vazba</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

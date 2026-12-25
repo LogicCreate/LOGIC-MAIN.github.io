@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Vizualiojo programavimo ir DI automatizavimo platforma „Windows“ sistemai</title>
+  <meta name="description" content="LogicPad yra „Windows“ sistemai sukurta vizualiojo programavimo ir DI automatizavimo platforma su 221 integruotų mazgų, daugiamačiais masyvais, debesijos ir vietiniais LLM, Excel, WebView2, vietiniu OCR, RPA bei įtraukta Python 3.13 + Pillow aplinka.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Vizualiojo programavimo ir DI automatizavimo platforma „Windows“ sistemai">
+  <meta property="og:description" content="LogicPad yra „Windows“ sistemai sukurta vizualiojo programavimo ir DI automatizavimo platforma su 221 integruotų mazgų, daugiamačiais masyvais, debesijos ir vietiniais LLM, Excel, WebView2, vietiniu OCR, RPA bei įtraukta Python 3.13 + Pillow aplinka.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/lt/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="lt">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Vizualiojo programavimo ir DI automatizavimo platforma „Windows“ sistemai">
+  <meta name="twitter:description" content="LogicPad yra „Windows“ sistemai sukurta vizualiojo programavimo ir DI automatizavimo platforma su 221 integruotų mazgų, daugiamačiais masyvais, debesijos ir vietiniais LLM, Excel, WebView2, vietiniu OCR, RPA bei įtraukta Python 3.13 + Pillow aplinka.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="lt";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"lt","url":"https://logicpad.org/lt/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad yra „Windows“ sistemai sukurta vizualiojo programavimo ir DI automatizavimo platforma su 221 integruotų mazgų, daugiamačiais masyvais, debesijos ir vietiniais LLM, Excel, WebView2, vietiniu OCR, RPA bei įtraukta Python 3.13 + Pillow aplinka.","featureList":["DI pokalbių darbo eigų kūrėjas ir vietiniai LLM","Išsami 15 kategorijų standartinių mazgų biblioteka","N-mačiai masyvai ir Excel stiliaus tinklelis","Savarankiškas Python (+ Pillow) ir scenarijų rašymas","WebView2 naršyklė, REST API ir atsisiuntimai","Sparti Excel intervalų įvestis/išvestis, PDF atvaizdavimas ir vietinis OCR","Išmanusis topologinis išdėstymas ir laužtinis maršrutizavimas","Discord, Slack, Teams, el. paštas ir darbalaukio RPA","Dialogų ergonomika ir 97 kalbos","Savarankiškų .exe failų ir perkeliamų ZIP paketų kūrėjas"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Pamatykite LogicPad veikimą per 2:37 sekundžių","description":"Patirkite tikrą nuoseklų darbo eigų kūrimą – nuo vizualinės mazgų paieškos, AI Chat generavimo ir 0 ms vykdymo realiuoju laiku iki Excel stiliaus 2D masyvo tinklelio, save atkuriančio RPA ir eksporto į vieną .exe failą.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/lt/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"lt"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 mazgai · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Apžvalga</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Darbo pradžia ir vadovas</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Pavyzdinių .lpf atsisiuntimas (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Galimybės</a>
+        <a href="#features" id="nav-features">Galimybės</a>
+        <a href="#download" id="nav-download">Atsisiųsti</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Lietuvių</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">LT</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">„Windows“ terpei sukurta vizualiojo programavimo ir DI automatizavimo platforma, pasižyminti aiškumu, patikimumu ir sparta. Lengvai kurkite darbo eigas su 221 integruotų standartinių mazgų, daugiamačiais masyvais, debesijos ir vietiniais LLM, Excel, WebView2, vietiniu OCR, darbalaukio RPA bei savarankiška Python 3.13 vykdymo aplinka.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Gauti iš „Microsoft Store“</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Skaityti darbo pradžią ir išsamų vadovą</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Žiūrėti 2:37 sek. produkto turą</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Išbandykite visas funkcijas nemokamai 15 dienų: DI pokalbį, RPA įrašymą ir EXE eksportą</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Integruoti standartiniai mazgai (15 kategorijų)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Tipizuoti masyvai ir Excel stiliaus tinklelis</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Įtrauktas Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Sąsajos kalbos · Šviesusis ir tamsusis režimai</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 sekundžių praktinis produkto turas</span>
+    <h2 id="vid-h2">Pamatykite LogicPad veikimą per 2:37 sekundžių</h2>
+    <p id="vid-p">Patirkite tikrą nuoseklų darbo eigų kūrimą – nuo vizualinės mazgų paieškos, AI Chat generavimo ir 0 ms vykdymo realiuoju laiku iki Excel stiliaus 2D masyvo tinklelio, save atkuriančio RPA ir eksporto į vieną .exe failą.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Vizualūs mazgai</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI asistentas</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms vykdymas gyvai</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D masyvo tinklelis</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Įrašyti RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Sukurti .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Garsas ĮJ.</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Kartoti</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Vizualūs mazgai</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Kairėje esančioje mazgų naršyklėje ieškokite &#x27;csv&#x27; ir numeskite standartinius mazgus ant tinklelio – vizualiai sujungdami Skaityti CSV → Sąlygos šaka → Rašyti į Excel sritį.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Tvarkinga darbo erdvė šviesiuoju ir tamsiuoju režimais</h2>
+    <p id="sc-p">Didelės raiškos (High-DPI) Direct2D vektorinis atvaizdavimas užtikrina, kad sudėtingi mazgų grafai, masyvų lentelės ir DI paaiškinimai išliktų ryškūs jūsų pasirinkta sąsajos kalba.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. DI schemų kūrimo įrankis</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel stiliaus 2D masyvų tinklelis</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Debesijos DI ir vietiniai LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Žiniatinklis, Excel ir Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Vizualieji medijos redaktoriai</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/lt_1.webp?v=126" alt="LogicPad | Vizualiojo programavimo ir DI automatizavimo platforma „Windows“ sistemai">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Tamsusis režimas — automatiškai kurkite ir paaiškinkite kelių žingsnių darbo eigas su šakomis ir ciklais natūraliąja kalba DI pokalbiuose.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1 050 praktinių biuro ir verslo automatizavimų katalogas (15 kategorijų × 70 receptų)</span>
+      <h2>1 058 praktinių darbo eigų pavyzdžių (8 pagrindų pamokos + 1 050 verslo scenarijų 15 sričių)</h2>
+      <p>Išbandykite 1 050 paruoštų vykdyti darbo eigų 15 verslo sričių — Excel ataskaitas, 2D CSV lenteles, failų/ZIP/PDF valdymą, Regex teksto valymą, naršyklės automatizavimą, REST API, Slack/Teams/Discord/el. pašto pranešimus, generatyvinį DI ir vietinius LLM modelius, darbalaukio RPA bei savarankiškus .exe įrankius — kartu su 8 įvadinėmis pamokomis. Spustelėkite „Atidaryti išsamų vadovą“, kad peržiūrėtumėte verslo tikslą, pažingsninį mazgų paaiškinimą, kintamųjų lentelę ir pritaikymo patarimus, ir atsisiųskite .lpf failą vienu spustelėjimu.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel ir skaičiuoklės</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 biuro receptų mėnesio pardavimų suvestinėms, neapmokėtoms sąskaitoms, atsargų minimumui, biudžeto nuokrypiams ir VBA makrokomandoms.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV ir 2D lentelių analizė</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 duomenų receptų POS reitingams, kontaktų dublikatų šalinimui, koduotėms, banko išrašų sutikrinimui ir 2D masyvams.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Failai, ZIP ir PDF valdymas</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 administravimo receptų kasdienėms ZIP kopijoms, pristatymų patikrai, PDF sąskaitų auditui, žurnalų rotacijai ir sutarčių archyvui.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Teksto valymas ir Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 teksto receptų el. pašto ir telefonų ištraukimui, nulių pridėjimui, duomenų maskavimui, URL rinkimui ir klaidų analizei.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Naršyklės automatizavimas</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2 receptų portalo KPI surinkimui, kainų stebėsenai, valiutų kursams, XPath laukimui, JS DOM ir ekrano kopijoms.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API ir JSON debesija</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integravimo receptų likučių REST užklausoms, Webhook POST siuntimui, įdėtiniam JSON ir HTTP atsisiuntimams.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. El. pašto ir pokalbių pranešimai</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 pranešimų receptų ryto KPI suvestinėms, SLA pavojams ir naktinių darbų ataskaitoms į Slack, Teams, Discord, LINE ir SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generatyvinis DI ir vietinis LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 DI receptų susirinkimų santraukoms, nuotaikų analizei, DeepL vertimui, vietinei Ollama NDA patikrai ir SQL peržiūrai.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Darbalaukio RPA ir UI valdymas</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows RPA receptų užsakymų įvedimui į ERP, UI elementų laukimui, spartiesiems klavišams, pelės vilkimui ir ekrano OCR.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Vaizdai, QR kodai ir OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 medijos receptų prekių nuotraukų dydžio keitimui, vandens ženklams, turto QR kodams ir čekių autonominiam OCR.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Datos, terminai ir tvarkaraščiai</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 laiko receptų +30 dienų mokėjimo terminams, sutarčių priminimams, darbo laiko skaičiavimui, laiko žymoms ir 09:00 darbams.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finansai, mokesčiai ir tikslumas</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tikslių trupmeninių receptų PVM apvalinimui be paklaidų, bendrajai maržai, sudėtinėms palūkanoms ir lūžio taškui.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT priežiūra, sauga ir aplinka</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 sistemos receptų SHA-256/512 patikrai, procesų stebėjimui, aplinkos kintamiesiems, iškarpinei ir TTS balso pranešimams.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell ir C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 daugiakalbių scenarijų su integruotu Python 3.13 (su Pillow), PowerShell, C#, VB.NET, JS ir CLI komandomis.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Poeigės, atkūrimas ir .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 architektūros receptų modulinėms poeigėms, klaidų savitaisai, patvirtinimo langams ir Ctrl+Shift+B .exe įrankiams.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Pavyzdinių .lpf atsisiuntimas (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Galimybės →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Oficiali dokumentacija · 8 dalys · 20 skyrių · 221 mazgų enciklopedija</span>
+      <h2 id="gp-h2">Mokykitės žingsnis po žingsnio su darbo pradžios vadovu ir išsamiu žinynu</h2>
+      <p id="gp-p">Nuo pat pirmosios 3 minučių darbo eigos iki aiškių vaizdinių sąlygų, ciklų, 2D masyvų, DI užklausų kūrimo, Excel, WebView2, vietinio OCR, darbalaukio RPA vadovų bei interaktyvaus visų 221 mazgų žinyno.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1 žingsnis: Greita pradžia</span><h3>Pirmoji darbo eiga per 3 minutes</h3><p>Įdiekite LogicPad, sujunkite Pradžia → Išvestis → Pabaiga, paspauskite F5 vykdymui ir perpraskite 6 pagrindinius darbo erdvės skydelius.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2 žingsnis: Pagrindinė logika</span><h3>Kintamieji, If šakos, ciklai ir masyvai</h3><p>Vaizdžiai supraskite tikslią racionaliųjų skaičių matematiką be apvalinimo klaidų, tvarkingus 2D If išdėstymus, auksines ciklų taisykles ir 2D lentelių statistiką.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3 žingsnis: Praktinis automatizavimas</span><h3>DI pagalbininkas, Excel, žiniatinklis, OCR ir RPA</h3><p>Kurkite praktines duomenų grandines su natūraliosios kalbos DI, CSV/JSON/PDF, momentiniais OpenXML Excel intervalais, kraštų užliejimu, vietiniu OCR ir RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4 žingsnis: Enciklopedija</span><h3>Visi 221 mazgų, atmintinės ir DUK</h3><p>Ieškokite bet kurio mazgo ir parametro visose 15 kategorijų, naudokitės Regex/XPath/spartieji klavišai atmintinėmis, vykdomais .lpf pavyzdžiais ir DUK.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Atverti darbo pradžios ir išsamų vadovą →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Pagrindinės galimybės</h2>
+    <p id="ft-p">Teikite pirmenybę vizualiesiems standartiniams mazgams dėl skaitomumo ir lengvos priežiūros, o prireikus nestandartinių algoritmų pasitelkite integruotą scenarijų rašymą.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">DI pagalbininkas</span><h3>DI pokalbių darbo eigų kūrėjas ir vietiniai LLM</h3><p>Generuokite, paaiškinkite ir valdykite blokines schemas natūraliąja kalba. Palaiko OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity ir vietinius serverius (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 mazgų</span><h3>Išsami 15 kategorijų standartinių mazgų biblioteka</h3><p>Sukurkite pilnas darbo eigas be kodo, naudodami 221 integruotų mazgų sąlygoms, ciklams, išimtims, matematikai, regex, masyvų statistikai, CSV, JSON, ZIP, PDF, Excel intervalams, vietiniam OCR, TTS ir darbalaukio RPA.</p></div><div class="feature-card"><span class="feature-tag">Duomenys ir masyvai</span><h3>N-mačiai masyvai ir Excel stiliaus tinklelis</h3><p>Kurkite 1D sąrašus, 2D lenteles ir N-D masyvus visiems duomenų tipams su skaičiuoklės redagavimu, TSV įklijavimu, matrix[r, c] indeksavimu, vieno mazgo statistika, dublikatų šalinimu ir rėžiais.</p></div><div class="feature-card"><span class="feature-tag">Integruotas Python 3.13</span><h3>Savarankiškas Python (+ Pillow) ir scenarijų rašymas</h3><p>Apima įterptąją Python 3.13 vykdymo aplinką su visais 20 standartinių C plėtinių ir iš anksto įtrauktu Pillow (PIL), taip pat C#, VB.NET, PowerShell, JavaScript, VBScript ir Batch mazgus.</p></div><div class="feature-card"><span class="feature-tag">Žiniatinklis ir API</span><h3>WebView2 naršyklė, REST API ir atsisiuntimai</h3><p>Automatizuokite šiuolaikines žiniatinklio programas su integruotu WebView2 XPath laukimu, spustelėjimais, formų pildymu, JavaScript vykdymu ir ekrano kopijomis arba tiesiogiai junkitės prie REST API, HTTP atsisiuntimų ir IMAP el. pašto.</p></div><div class="feature-card"><span class="feature-tag">Biuras, PDF ir OCR</span><h3>Sparti Excel intervalų įvestis/išvestis, PDF atvaizdavimas ir vietinis OCR</h3><p>Skaitykite ir įrašykite ištisus Excel intervalus per milisekundes net neįdiegę Excel, vykdykite VBA makrokomandas, atvaizduokite PDF puslapius, perspalvinkite išorinį vaizdų foną (border_fill) ir naudokite vietinį Windows OCR.</p></div><div class="feature-card"><span class="feature-tag">Grafo išdėstymas</span><h3>Išmanusis topologinis išdėstymas ir laužtinis maršrutizavimas</h3><p>Automatinis 2D hierarchinis formatavimas tvarkingai išdėsto šakas ir ciklus 25 px tinklelyje, apeidamas kliūtis rodyklėmis ir neleisdamas persidengti TRUE/FALSE žymoms.</p></div><div class="feature-card"><span class="feature-tag">Pranešimai ir RPA</span><h3>Discord, Slack, Teams, el. paštas ir darbalaukio RPA</h3><p>Siųskite ataskaitas ir failų priedus į Discord Webhooks, Teams, Slack, LINE, SMTP el. paštą ir TTS balsą arba automatizuokite Windows programas pelės, klaviatūros, langų ir procesų valdymu net užrakinto ekrano režimu.</p></div><div class="feature-card"><span class="feature-tag">Gimtoji naudotojo patirtis</span><h3>Dialogų ergonomika ir 97 kalbos</h3><p>Sukurta su žaibiška Win32 ir Direct2D reakcija: Ctrl+I greitas mazgų įterpimas, spustelėjimas ant žymos ir Tab/Shift+Tab naršymas ypatybėse, stabdos taškai, Git pritaikyti .lpf JSON failai ir 97 sąsajos kalbos.</p></div><div class="feature-card"><span class="feature-tag">Savarankiškas .exe</span><h3>Savarankiškų .exe failų ir perkeliamų ZIP paketų kūrėjas</h3><p>Eksportuokite bet kurią darbo eigą su Ctrl+Shift+B į vieną .exe failą arba perkeliamą .zip archyvą kompiuteriams be įdiegto LogicPad ar Python – su įvesties forma, CLI, pasirinktine .png/.ico piktograma, UAC, .pfx parašu ir DPAPI apsauga.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Versijų istorija</h2>
+      <p id="hist-p">Nuosekli inžinerinė plėtra, skirta ilgalaikiam patikimumui, aiškiai vizualinei struktūrai ir savarankiškam Windows automatizavimui.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 standartinių mazgų, N-D masyvai ir savarankiška vykdymo aplinka</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Išbandykite visas funkcijas nemokamai 15 dienų: DI pokalbį, RPA įrašymą ir EXE eksportą</li><li>v1.0.115.0: Pastovus O(1) atminties naudojimas ilguose cikluose ir 27 punktų išteklių optimizavimas — Pastovi O(1) atmintis su 1 spustelėjimo Atšaukti/Grąžinti: atnaujintas atminties valdymas iškart atlaisvina tarpinius duomenis ir vaizdus (OpenCV/Bitmap), masyvus bei darbo eigas be RAM augimo ir užtikrina gijų saugų UI atvaizdavimą. Visiškas Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP ir laikinųjų failų išteklių atlaisvinimas. Didesnis Direct2D, WebView2, prijungiamų skydelių, RPA įrašymo ir iškarpinės stabilumas.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Perėjimas prie X API v2 OAuth 2.0 (1 spustelėjimo PKCE ir DPAPI žetonų kaita), grynas C++ SMTP/IMAP el. paštas ir atnaujinti Teams, Slack, LINE bei Discord mazgai be Python/zlib (40+ MB mažesni .exe failai), RPA Win+R įrašymas ir pilnas vertimas į 97 kalbas.</li><li>v0.0.0.112: Atnaujintas didelės raiškos Direct2D spausdinimo variklis (tuščių puslapių pataisymas, automatinis pritaikymas lape, švarus spausdinimas tamsiuoju režimu ir Ctrl+P) — Ištaisytas tuščių lapų spausdinimas ir naujas 600 DPI juostinis variklis: pašalinta klaida, kai mazgai, rodyklės ir pastabos buvo piešiami į ekraną vietoj spausdintuvo, naudojant programinį Direct2D rastravimą ir StretchDIBits lazeriniams, rašaliniams, PDF bei 2400x600 DPI spausdintuvams. Automatinis pritaikymas puslapiui ir ryškus juodas rašalas tamsiuoju režimu: apskaičiuoja tikslias visų mazgų, komentarų, Bézier rodyklių ir TRUE/FALSE žymų ribas net neigiamose koordinatėse, visada spausdinant baltame popieriuje be tinklelio ar žymėjimo rankenėlių. Spartusis klavišas Ctrl+P ir žymėjimo spausdinimas: pridėtas Ctrl+P klavišų derinys, pažymėtų objektų spausdinimas Windows lange ir failo pavadinimas spausdinimo užduotyje.</li><li>v0.0.0.111: Tiesioginis skaičių ir teksto įvedimas sąlygos mazge (If), 100 % veidrodinis simetriškas rodyklių maršrutizavimas be persidengimų ir 1 058 pavyzdžiai + 60 s vaizdo įrašas — Tiesioginės reikšmės Sąlygos (If) mazge: įveskite skaičius (10, -3.5, trupmenas kaip 1/3), tekstą, tuščios eilutės palyginimą, logines reikšmes, datas ir spalvų kodus tiesiai į 1 reikšmę ir 2 reikšmę be laikinų kintamųjų, kartu su visų tipų kintamųjų parinkikliu ir arr[i] indeksavimu, užtikrinant 100 % sutapimą IDE ir savarankiškame .exe. 100 % kairės-dešinės simetriškas rodyklių vedimas nekertant mazgų: suvienodinti išsišakojimai (šonas-&gt;viršus), susiliejimai (apačia-&gt;šonas), išoriniai ciklų grįžimai, 45° ribos ir Bézier kliūčių apėjimas su švariomis TRUE/FALSE žymomis. Pridėta 1 058 praktiniai LPF v2 pavyzdžiai, 240 DUK ir žodyno įrašų bei 60 sekundžių Full-HD apžvalginis vaizdo įrašas visomis 97 kalbomis.</li><li>v0.0.0.110: LPF v2 formatas DI ir Git, visų 221 mazgų snake_case standartizavimas, dvikryptis kopijavimas su Excel ir parinktys 97 kalbomis — LPF v2 failo formatas ir vieningi snake_case identifikatoriai visiems 221 mazgams: deterministinis rikiavimas, vienos eilutės Git skirtumai, nekintami angliški parametrų raktai, slapti kintamieji per Windows kredencialų tvarkytuvę ir automatinis esamų .lpf failų perkėlimas atidarant. Dvikryptis kopijavimas ir įklijavimas tarp kintamųjų masyvų tinklelio ir Excel: srities žymėjimas ir Ctrl+C / Ctrl+V mainai tarp 1D/2D tinklelio ir Excel su automatiniu eilučių/stulpelių išplėtimu, Ctrl+Z atšaukimu, kelių eilučių langeliais, priekinių nulių išsaugojimu ir patobulintais 2D CSV/Excel mazgais. Išskleidžiamųjų parinkčių lokalizavimas į 97 kalbas, patikimas .exe eksportas tarp langų ir RPA vilkimo pataisa: 77 parinktys 12 mazgų rodomos 97 kalbomis, įklijavimas tarp LogicPad langų įtraukia kintamuosius ir poeigas į savarankišką .exe, o RPA vilkimas įrašo grynas skaitines koordinates.</li><li>v0.0.0.109: Darbo eigos atkūrimo greičio 6 lygiai, maksimalaus greičio variklis be laukimo (0 ms) ir savarankiško .exe greičio nustatymas — Atkūrimo greičio parinkiklis įrankių juostoje (6 lygiai ir keitimas vykdymo metu): šalia mygtuko Vykdyti pridėtas parinkiklis Maks. (0 ms), 4x (25 ms), 2x (50 ms), 1x Įprastas (100 ms), 0.5x (250 ms) ir 0.2x (500 ms), veikiantis iš karto ir išsaugomas automatiškai. Tikras nulinio laukimo (0 ms) maksimalaus greičio vykdymo variklis: režimas Maks. visiškai pašalina delsą tarp mazgų ir sąsajos perpiešimo laukimą po kiekvieno mazgo, kad ciklai veiktų greičiausiai, išsaugant Laikmačio ir Laukimo mazgus. Savarankiško .exe atkūrimo greitis ir stabilumo patobulinimas: .exe vediklis (Ctrl+Shift+B) perima IDE greitį, išsaugo jį šifruotame VM manifeste su --speed= / --delay-ms= komandinės eilutės parinktimis ir saugiai išvalo drobės nuorodas kuriant naują ar atidarant failą.</li><li>v0.0.0.108: Pilnas integruotos naršyklės prijungimas, Direct2D atvaizdavimo pagreitinimas ir vientisa sąsaja — Pilnas integruotos naršyklės (WebView2) prijungimas ir kortelių sujungimas: dabar palaikomas padalytas prijungimas 4 kryptimis, sklandus sujungimas į korteles be dvigubos antraštės bei atskyrimas į slankųjį langą ir pakartotinis prijungimas šalia Ypatybių, Kintamųjų, Išvesties ir DI pokalbio. Direct2D atvaizdavimo variklio pagreitinimas: pašalintas teptukų ir teksto formatų kūrimas kiekviename kadre, visoje programoje bendrinamos Direct2D ir DirectWrite gamyklos, o visi 20 kintamųjų dialogo valdiklių sujungti į vieną atvaizdavimo taikinį ~2 kartus greitesniam atidarymui. Programos piktogramos mėlyno gradiento DI pokalbio animacija, centruoti nustatymai ir Rodinio meniu varnelės: laukimo animacija naudoja burlaivio piktogramos mėlyną gradientą, nustatymų langas atsidaro centre neišeidamas už monitoriaus ribų, o Rodinio meniu varnelės tiksliai sinchronizuojamos.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Išplėstinis automatizavimas ir debesijos paslaugų integracija</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Pridėti Excel COM automatizavimo mazgai darbaknygėms kurti, langeliams skaityti/rašyti, makrokomandoms vykdyti ir vaizdams įterpti.</li><li>Įdiegtas REST API ryšys ir debesijos DI mazgai (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Išplėsti el. pašto, Microsoft Teams, Slack, LINE pranešimai, struktūrinės JSON darbo eigos ir išimčių nukreipimas.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Viešoji peržiūra ir bazinė gimtoji architektūra</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Pridėtas atskirų monitorių High-DPI palaikymas, lankstūs prijungiami skydeliai, WebView2 naršyklės automatizavimas ir daugiakalbis scenarijų rašymas.</li><li>Sukurta Direct2D mazgų drobė, pritraukimas prie tinklelio, tikslių racionaliųjų skaičių variklis ir neardomoji Atšaukimo/Grąžinimo (Undo/Redo) istorija.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Pradėkite dirbti su LogicPad</h2>
+    <p id="dl-p">Oficialiai pasiekiama „Microsoft Store“ parduotuvėje „Windows 10“ ir „Windows 11“ (x64) sistemoms su automatiniais naujinimais. Peržiūrėkite darbo pradžios vadovą ir vykdomus pavyzdžius, kad pradėtumėte iš karto.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Atverti „Microsoft Store“</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Skaityti darbo pradžią ir išsamų vadovą</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Išbandykite visas funkcijas nemokamai 15 dienų: DI pokalbį, RPA įrašymą ir EXE eksportą</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="lt" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Visos teisės saugomos.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Pradžia</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Darbo pradžia ir vadovas</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Pavyzdinių .lpf atsisiuntimas (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Galimybės</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Laidos pastabos</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Privatumo politika</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Atsiliepimai</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

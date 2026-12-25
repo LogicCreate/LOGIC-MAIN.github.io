@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Platforma programowania wizualnego i automatyzacji AI dla systemu Windows</title>
+  <meta name="description" content="LogicPad to natywna dla systemu Windows platforma programowania wizualnego i automatyzacji AI oferująca 221 wbudowanych węzłów, tablice wielowymiarowe, modele LLM w chmurze i lokalne, obsługę Excel, WebView2, offline OCR, RPA oraz wbudowane środowisko Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Platforma programowania wizualnego i automatyzacji AI dla systemu Windows">
+  <meta property="og:description" content="LogicPad to natywna dla systemu Windows platforma programowania wizualnego i automatyzacji AI oferująca 221 wbudowanych węzłów, tablice wielowymiarowe, modele LLM w chmurze i lokalne, obsługę Excel, WebView2, offline OCR, RPA oraz wbudowane środowisko Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/pl/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Platforma programowania wizualnego i automatyzacji AI dla systemu Windows">
+  <meta name="twitter:description" content="LogicPad to natywna dla systemu Windows platforma programowania wizualnego i automatyzacji AI oferująca 221 wbudowanych węzłów, tablice wielowymiarowe, modele LLM w chmurze i lokalne, obsługę Excel, WebView2, offline OCR, RPA oraz wbudowane środowisko Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="pl";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"pl","url":"https://logicpad.org/pl/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad to natywna dla systemu Windows platforma programowania wizualnego i automatyzacji AI oferująca 221 wbudowanych węzłów, tablice wielowymiarowe, modele LLM w chmurze i lokalne, obsługę Excel, WebView2, offline OCR, RPA oraz wbudowane środowisko Python 3.13 + Pillow.","featureList":["Kreator przepływów w czacie AI i lokalne LLM","Kompleksowa biblioteka standardowa w 15 kategoriach","Tablice N-wymiarowe i siatka w stylu Excel","Samodzielny Python (+ Pillow) i skrypty","Przeglądarka WebView2, REST API i pobieranie","Szybkie zakresy Excel, renderowanie PDF i offline OCR","Inteligentny układ topologiczny i prowadzenie strzałek","Discord, Slack, Teams, e-mail i desktopowe RPA","Wygoda okien dialogowych i 97 języków","Kreator samodzielnych plików .exe i przenośnych paczek ZIP"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Zobacz LogicPad w akcji w 2:37 sekund","description":"Poznaj tworzenie procesów krok po kroku — od wizualnego wyszukiwania węzłów, generowania w AI Chat i wykonywania na żywo w 0 ms po siatkę tablic 2D w stylu Excel, samonaprawiającą się RPA i eksport do jednego pliku .exe.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/pl/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"pl"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 węzłów · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Prezentacja</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Wprowadzenie i przewodnik</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1058 przepisów</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Rozwiązania</a>
+        <a href="#features" id="nav-features">Funkcje</a>
+        <a href="#download" id="nav-download">Pobierz</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Polski</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">PL</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Natywna dla systemu Windows platforma programowania wizualnego i automatyzacji AI zaprojektowana z myślą o przejrzystości, niezawodności i szybkości. Twórz przepływy pracy bez wysiłku dzięki 221 wbudowanym węzłom standardowym, tablicom wielowymiarowym, chmurowym i lokalnym modelom LLM, obsłudze Excel, WebView2, offline OCR, desktopowemu RPA oraz samodzielnemu środowisku Python 3.13.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Pobierz z Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Przeczytaj wprowadzenie i pełny przewodnik</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Obejrzyj 5-sek. prezentację</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15-dniowa bezpłatna wersja próbna z pełną funkcjonalnością w Microsoft Store</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Wbudowanych węzłów standardowych (15 kategorii)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Typowane tablice i siatka w stylu Excel</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">W zestawie z Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Języków interfejsu · Tryb jasny i ciemny</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">5-sekundowa prezentacja w praktyce</span>
+    <h2 id="vid-h2">Zobacz LogicPad w akcji w 2:37 sekund</h2>
+    <p id="vid-p">Poznaj tworzenie procesów krok po kroku — od wizualnego wyszukiwania węzłów, generowania w AI Chat i wykonywania na żywo w 0 ms po siatkę tablic 2D w stylu Excel, samonaprawiającą się RPA i eksport do jednego pliku .exe.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Węzły wizualne</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. Asystent AI</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. Start na żywo 0 ms</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. Siatka tablic 2D</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Nagrywanie RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Budowanie .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Dźwięk WŁ.</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Odtwórz ponownie</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Węzły wizualne</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Wyszukaj &#x27;csv&#x27; w lewej przeglądarce węzłów i upuść standardowe węzły na siatkę — wizualnie łącząc «Odczyt CSV» → «Rozgałęzienie warunkowe» → «Zapis zakresu Excel».</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Przejrzysty obszar roboczy w trybie jasnym i ciemnym</h2>
+    <p id="sc-p">Wektorowe renderowanie Direct2D w wysokiej rozdzielczości (High-DPI) sprawia, że złożone grafy węzłów, tabele danych i wyjaśnienia AI są zawsze ostre i czytelne w wybranym języku interfejsu.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. Kreator schematów AI</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Siatka tablic 2D w stylu Excel</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Chmurowe AI i lokalne LLM</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel i Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Wizualne edytory multimediów</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/pl_1.webp?v=126" alt="LogicPad | Platforma programowania wizualnego i automatyzacji AI dla systemu Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Tryb ciemny — automatycznie buduj i wyjaśniaj wieloetapowe przepływy pracy z rozgałęzieniami i pętlami za pomocą czatu AI w języku naturalnym.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Katalog 1 050 praktycznych automatyzacji biznesowych (15 kategorii × 70 przepisów)</span>
+      <h2>1 058 praktycznych przepływów pracy (8 samouczków podstawowych + 1 050 gotowych scenariuszy biznesowych)</h2>
+      <p>Katalog obejmuje 1 050 gotowych do uruchomienia przepływów w 15 obszarach biznesowych — raporty Excel, tabele 2D CSV, archiwa ZIP/PDF, czyszczenie tekstu Regex, automatyzację przeglądarki, REST API, powiadomienia Slack/Teams/Discord/e-mail, generatywne AI i lokalne modele LLM, desktopowe RPA oraz samodzielne narzędzia .exe — a także 8 samouczków wprowadzających. Kliknij „Otwórz szczegółowy opis”, aby poznać cel biznesowy, opis krok po kroku każdego węzła, tabelę zmiennych i wskazówki wdrożeniowe, po czym pobierz plik .lpf jednym kliknięciem.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel i arkusze kalkulacyjne</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów biurowych: miesięczne raporty sprzedaży, niezapłacone faktury, stany minimalne, odchylenia budżetowe i makra VBA.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. Analiza CSV i tabel 2D</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów danych: rankingi kas POS, deduplikacja leadów, konwersja kodowania, uzgadnianie wyciągów bankowych i tabele 2D.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Pliki, archiwa ZIP i PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów administracyjnych: codzienne kopie ZIP, weryfikacja dostaw, audyt faktur PDF, rotacja logów i archiwum umów.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Czyszczenie tekstu i Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów tekstowych: ekstrakcja adresów e-mail i telefonów, dopełnianie zerami, maskowanie RODO, zbieranie linków i analiza logów.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Automatyzacja przeglądarki</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów WebView2: pobieranie KPI z portali, monitoring cen, kursy walut, oczekiwanie XPath, zapytania JS DOM i zrzuty ekranu.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API i integracje JSON</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów integracyjnych: zapytania o stany magazynowe REST, wysyłka Webhook POST, zagnieżdżony JSON i pobieranie HTTP.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Powiadomienia e-mail i czat</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów alertów: poranne raporty KPI, alerty SLA i podsumowania zadań nocnych do Slack, Teams, Discord, LINE i SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generatywne AI i lokalne LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów AI: podsumowania spotkań, analiza wydźwięku ankiet, tłumaczenia DeepL, analiza NDA przez lokalny Ollama i przegląd SQL.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Desktopowe RPA i obsługa UI</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów RPA Windows: wprowadzanie zamówień w ERP, oczekiwanie na kontrolki UI, skróty klawiszowe, przeciąganie myszą i OCR ekranu.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Obraz, kody QR i OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów multimedialnych: skalowanie zdjęć produktów, znaki wodne, generowanie/odczyt kodów QR majątku i offline OCR paragonów.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Daty, terminy i harmonogramy</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów czasowych: termin płatności +30 dni, alerty wygasania umów, rozliczanie czasu pracy, znaczniki czasu i start o 09:00.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finanse, podatki i obliczenia</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 precyzyjnych przepisów: zaokrąglenia VAT bez błędów zmiennoprzecinkowych, marża brutto, procent składany i próg rentowności.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. Operacje IT, bezpieczeństwo</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów systemowych: kontrola sum SHA-256/512, nadzór procesów, zmienne środowiskowe, schowek i komunikaty głosowe TTS.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell i C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 wielojęzycznych skryptów łączących wbudowany Python 3.13 (z Pillow), PowerShell, C#, VB.NET, JS i polecenia CLI.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Podprzepływy, naprawa i .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 przepisów architektonicznych: modułowe podprzepływy, samonaprawa błędów, okna potwierdzenia i kompilacja .exe przez Ctrl+Shift+B.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1058 przepisów →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Rozwiązania →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Oficjalna dokumentacja · 8 części · 20 rozdziałów · Encyklopedia 221 węzłów</span>
+      <h2 id="gp-h2">Ucz się krok po kroku z przewodnikiem dla początkujących i pełnym podręcznikiem</h2>
+      <p id="gp-p">Od pierwszego 3-minutowego przepływu pracy po przejrzyste wizualne omówienie instrukcji warunkowych, pętli, tablic 2D, tworzenia promptów AI, arkuszy Excel, WebView2, offline OCR, desktopowego RPA oraz interaktywną encyklopedię wszystkich 221 węzłów.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Krok 1: Szybki start</span><h3>Twój pierwszy przepływ w 3 minuty</h3><p>Zainstaluj LogicPad, połącz Start → Wyjście → Koniec, naciśnij F5, aby uruchomić, i poznaj 6 głównych paneli obszaru roboczego.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Krok 2: Podstawy logiki</span><h3>Zmienne, warunki If, pętle i tablice</h3><p>Zrozum wizualnie bezbłędną arytmetykę wymierną, czytelne układy rozgałęzień If 2D, złote zasady pętli oraz statystyki tabel 2D.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Krok 3: Praktyczna automatyzacja</span><h3>Asystent AI, Excel, Web, OCR i RPA</h3><p>Buduj praktyczne potoki z użyciem AI w języku naturalnym, CSV/JSON/PDF, błyskawicznych zakresów OpenXML Excel, wypełniania obramowania, offline OCR i RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Krok 4: Encyklopedia</span><h3>Wszystkie 221 węzłów, ściągawki i FAQ</h3><p>Przeszukuj każdy węzeł i parametr we wszystkich 15 kategoriach, korzystaj ze ściągawek Regex/XPath/skrótów, gotowych przykładów .lpf oraz sekcji FAQ.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Otwórz wprowadzenie i pełny przewodnik →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Kluczowe możliwości</h2>
+    <p id="ft-p">Stawiaj na wizualne węzły standardowe dla czytelności i łatwego utrzymania, a po wbudowane skrypty sięgaj zawsze wtedy, gdy potrzebujesz niestandardowych algorytmów.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>Kreator przepływów w czacie AI i lokalne LLM</h3><p>Generuj, wyjaśniaj i steruj schematami blokowymi w języku naturalnym. Obsługuje OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity oraz lokalne punkty końcowe (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 węzłów</span><h3>Kompleksowa biblioteka standardowa w 15 kategoriach</h3><p>Twórz kompletne przepływy pracy bez pisania kodu dzięki 221 wbudowanym węzłom dla warunków, pętli, wyjątków, matematyki, wyrażeń regularnych, statystyk tablic, CSV, JSON, ZIP, PDF, zakresów Excel, offline OCR, TTS i desktopowego RPA.</p></div><div class="feature-card"><span class="feature-tag">Dane i tablice</span><h3>Tablice N-wymiarowe i siatka w stylu Excel</h3><p>Twórz listy 1D, tabele 2D oraz tablice N-D wszystkich typów danych z edycją arkuszową, wklejaniem TSV, indeksowaniem matrix[r, c], statystykami w jednym węźle, usuwaniem duplikatów i wycinaniem fragmentów.</p></div><div class="feature-card"><span class="feature-tag">Wbudowany Python 3.13</span><h3>Samodzielny Python (+ Pillow) i skrypty</h3><p>Zawiera wbudowane środowisko uruchomieniowe Python 3.13 ze wszystkimi 20 standardowymi rozszerzeniami C oraz biblioteką Pillow (PIL) od razu po instalacji — a także węzły C#, VB.NET, PowerShell, JavaScript, VBScript i Batch.</p></div><div class="feature-card"><span class="feature-tag">Web i API</span><h3>Przeglądarka WebView2, REST API i pobieranie</h3><p>Automatyzuj nowoczesne aplikacje internetowe dzięki wbudowanemu oczekiwaniu na XPath w WebView2, kliknięciom, wypełnianiu formularzy, wykonywaniu JavaScript i zrzutom ekranu lub łącz się bezpośrednio z REST API, pobieraniem HTTP i pocztą IMAP.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF i OCR</span><h3>Szybkie zakresy Excel, renderowanie PDF i offline OCR</h3><p>Odczytuj i zapisuj całe zakresy arkuszy Excel w milisekundach nawet bez zainstalowanego programu Excel, uruchamiaj makra VBA, renderuj strony PDF, zmieniaj kolor zewnętrznego tła obrazów (border_fill) i korzystaj z offline OCR systemu Windows.</p></div><div class="feature-card"><span class="feature-tag">Układ grafu</span><h3>Inteligentny układ topologiczny i prowadzenie strzałek</h3><p>Automatyczne hierarchiczne formatowanie 2D rozmieszcza rozgałęzienia i pętle przejrzyście na siatce 25 px, z omijaniem przeszkód przez strzałki oraz nienachodzącymi na siebie etykietami TRUE/FALSE.</p></div><div class="feature-card"><span class="feature-tag">Komunikatory i RPA</span><h3>Discord, Slack, Teams, e-mail i desktopowe RPA</h3><p>Wysyłaj raporty i załączniki do webhooków Discord, Teams, Slack, LINE, poczty SMTP oraz syntezy mowy TTS, albo automatyzuj aplikacje Windows przez sterowanie myszą, klawiaturą, oknami i procesami z obsługą zablokowanego ekranu.</p></div><div class="feature-card"><span class="feature-tag">Natywna ergonomia</span><h3>Wygoda okien dialogowych i 97 języków</h3><p>Zaprojektowany z myślą o błyskawicznej responsywności Win32 i Direct2D: szybkie wstawianie węzłów Ctrl+I, nawigacja po właściwościach kliknięciem etykiety oraz klawiszami Tab/Shift+Tab, punkty przerwania, przyjazne dla Git pliki JSON .lpf i 97 języków interfejsu.</p></div><div class="feature-card"><span class="feature-tag">Samodzielny .exe</span><h3>Kreator samodzielnych plików .exe i przenośnych paczek ZIP</h3><p>Eksportuj dowolny przepływ skrótem Ctrl+Shift+B do jednego pliku .exe lub przenośnego archiwum .zip działającego na komputerach bez LogicPad i Pythona – z formularzem parametrów, CLI, własną ikoną .png/.ico, UAC, podpisem .pfx i ochroną DPAPI.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Historia wydań</h2>
+      <p id="hist-p">Ciągły rozwój inżynieryjny skoncentrowany na długoterminowej niezawodności, przejrzystej strukturze wizualnej i samodzielnej automatyzacji w systemie Windows.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 węzłów standardowych, tablice N-D i samodzielne środowisko uruchomieniowe</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Nowoczesny interfejs „Bento Glass”, 15-dniowy darmowy okres próbny i ocena w aplikacji, nawigacja ↑/↓ w polach wielowierszowych oraz stabilizacja Claude Code CLI — Odświeżony jasny/ciemny obszar roboczy, 86 języków w Microsoft Store i 15 dni bezpłatnego testowania wszystkich funkcji.</li><li>v1.0.115.0: Stałe zużycie pamięci O(1) w długich pętlach i 27-punktowa optymalizacja zasobów — Stała pamięć O(1) z Cofnij/Ponów jednym kliknięciem: Przebudowane zarządzanie pamięcią natychmiast zwalnia dane i obrazy pośrednie (OpenCV/Bitmap), tablice oraz podprocesy bez wzrostu RAM, zachowując 1-klikowe Cofnij i bezpieczne wielowątkowe rysowanie UI. Pełne zwalnianie zasobów Excel COM, Python, ActiveScript, buforów Schannel TLS, uchwytów WinHTTP i plików tymczasowych. Wyższa stabilność Direct2D, WebView2, dokowania paneli, nagrywania RPA oraz schowka.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Migracja do X API v2 OAuth 2.0, natywna przebudowa C++ wszystkich 6 węzłów poczty i komunikatorów (pliki .exe mniejsze o 40+ MB) oraz nagrywanie RPA Win+R — Publikacja w X oparta na X API v2 OAuth 2.0: autoryzacja PKCE jednym kliknięciem, automatyczna rotacja jednorazowych tokenów odświeżania w Windows DPAPI, wysyłanie obrazów DATA_IMAGE/GIF i pobieranie ID odpowiedzi. Wysyłanie i odbieranie poczty (SMTP / IMAP4rev1) w czystym C++: silnik Windows Schannel TLS 1.2/1.3 bez zależności od Pythona i zlib1.dll (samodzielne pliki .exe mniejsze o ponad 40 MB), obsługa XOAUTH2, wielu odbiorców oraz częściowego pobierania IMAP z pominięciem dużych załączników. Zoptymalizowane węzły Teams, Slack, LINE i Discord: Teams Workflows Webhook (Adaptive Card v1.4) + Graph OAuth2, Slack Webhook / sam token xoxb- / rotacja OAuth v2, LINE Multicast i podział co 5000 znaków, Discord bezpośredni załącznik DATA_IMAGE z pamięci i podział co 2000 znaków oraz ochrona sekretów w .exe. Nagrywanie i natychmiastowe odtwarzanie skrótów Win+R / klawisza Windows w RPA oraz pełne tłumaczenie na 97 języków.</li><li>v0.0.0.112: Odnowiony silnik drukowania Direct2D o wysokiej rozdzielczości (naprawa pustych stron, automatyczne dopasowanie do arkusza, czysty wydruk w trybie ciemnym i Ctrl+P) — Naprawiono drukowanie pustych stron i wprowadzono pasmowy silnik 600 DPI: usunięto błąd rysowania węzłów, strzałek i notatek do celu ekranowego zamiast drukarki dzięki programowej rasteryzacji Direct2D i StretchDIBits dla drukarek laserowych, atramentowych, PDF i 2400x600 DPI. Automatyczne dopasowanie do strony i ostry czarny druk także w trybie ciemnym: oblicza dokładne granice wszystkich węzłów, komentarzy, krzywych Béziera i etykiet TRUE/FALSE również przy ujemnych współrzędnych, drukując zawsze na białym papierze bez siatki i uchwytów zaznaczenia. Skrót Ctrl+P i drukowanie zaznaczenia: dodano globalny skrót Ctrl+P, obsługę opcji Zaznaczenie w oknie drukowania systemu Windows oraz nazwę pliku w tytule zadania drukowania.</li><li>v0.0.0.111: Bezpośrednie wpisywanie liczb i tekstu w węźle Warunek (If), w 100% lustrzanie symetryczne prowadzenie strzałek bez nakładania oraz 1058 przykładów + film 60 s — Bezpośrednie wartości literałowe w węźle Warunek (If): wpisuj liczby (10, -3.5, ułamki jak 1/3), ciągi znaków, porównania z pustym tekstem, wartości logiczne, daty i kolory wprost w Wartość 1 i Wartość 2 bez zmiennych tymczasowych, równolegle z wyborem zmiennych wszystkich typów i indeksowaniem arr[i], ze 100% zgodnością między IDE a samodzielnym .exe. W 100% symetryczne lewo-prawo prowadzenie strzałek bez przecinania węzłów: ujednolicone rozgałęzienia (bok-&gt;góra), łączenia (dół-&gt;bok), zewnętrzne powroty pętli, granice 45° i omijanie przeszkód krzywymi Béziera oraz niepokrywające się etykiety TRUE/FALSE. Dodano 1058 praktycznych przykładów LPF v2, 240 pozycji FAQ i słownika oraz 60-sekundowy film instruktażowy Full-HD we wszystkich 97 językach.</li><li>v0.0.0.110: Format LPF v2 dla AI i Gita, standaryzacja snake_case wszystkich 221 węzłów, dwukierunkowe kopiowanie tablic z Excelem i opcje w 97 językach — Format pliku LPF v2 i spójne identyfikatory snake_case dla 221 węzłów: deterministyczne sortowanie, jednowierszowe diffy w Gicie, stałe angielskie klucze parametrów, tajne zmienne przez Menedżera poświadczeń systemu Windows oraz automatyczna migracja starszych plików .lpf przy otwieraniu. Dwukierunkowe kopiowanie i wklejanie między siatką tablic zmiennych a Excelem: zaznaczanie zakresu oraz Ctrl+C / Ctrl+V między siatką 1D/2D a Excelem z automatycznym rozszerzaniem wierszy i kolumn, cofaniem Ctrl+Z, komórkami wielowierszowymi, ochroną zer wiodących i ulepszonymi węzłami 2D CSV/Excel. Lokalizacja list rozwijanych na 97 języków, pewny eksport .exe między oknami i poprawka przeciągania RPA: wszystkie 77 opcji w 12 węzłach wyświetla się w 97 językach, wklejanie między instancjami LogicPada dołącza zmienne i podprzepływy do pliku .exe, a nagrywanie przeciągania RPA zapisuje czyste współrzędne liczbowe.</li><li>v0.0.0.109: 6-stopniowa kontrola prędkości odtwarzania przepływu, silnik maksymalnej prędkości bez oczekiwania (0 ms) i ustawienie dla samodzielnego .exe — Wybór prędkości odtwarzania na pasku narzędzi (6 poziomów i zmiana w locie): obok przycisku Uruchom dodano przełącznik Maks. (0 ms), 4x (25 ms), 2x (50 ms), 1x Normalna (100 ms), 0.5x (250 ms) i 0.2x (500 ms), działający natychmiast podczas wykonywania i zapisywany automatycznie. Prawdziwy silnik maksymalnej prędkości z zerowym oczekiwaniem (0 ms): tryb Maks. eliminuje wszelkie opóźnienia między węzłami oraz oczekiwanie na przerysowanie interfejsu po każdym węźle dla maksymalnej wydajności pętli, zachowując jawne węzły Timera i Oczekiwania. Konfiguracja prędkości w kreatorze samodzielnego .exe i poprawa stabilności: kreator .exe (Ctrl+Shift+B) dziedziczy prędkość z IDE, zapisuje ją w zaszyfrowanym manifeście Micro-VM z opcjami CLI --speed= / --delay-ms= oraz bezpiecznie czyści odwołania płótna przy Nowy/Otwórz.</li><li>v0.0.0.108: Pełne dokowanie wbudowanej przeglądarki, przyspieszenie silnika Direct2D i spójniejszy interfejs — Pełne dokowanie i łączenie w karty dla wbudowanej przeglądarki (WebView2): obsługuje dokowanie dzielone w 4 kierunkach, płynne łączenie w karty bez podwójnego nagłówka oraz odłączanie do okna pływającego i ponowne dokowanie obok Właściwości, Zmiennych, Wyjścia i Czatu AI. Przyspieszenie silnika renderowania Direct2D: wyeliminowano tworzenie pędzli i formatów tekstu w każdej klatce, współdzielono fabryki Direct2D i DirectWrite w całej aplikacji oraz połączono wszystkie 20 kontrolek okna zmiennych na jednym celu renderowania dla około 2x szybszego otwierania. Niebieski gradient ikony w animacji czatu AI, wyśrodkowane Ustawienia i znaczniki menu Widok: animacja oczekiwania czatu AI wykorzystuje niebieski gradient ikony żaglówki, okno Ustawienia otwiera się na środku bez przycinania przy krawędzi monitora, a znaczniki w menu Widok są precyzyjnie synchronizowane.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Zaawansowana automatyzacja i integracja z usługami chmurowymi</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Dodano węzły automatyzacji Excel COM do tworzenia skoroszytów, odczytu i zapisu komórek, uruchamiania makr oraz wstawiania obrazów.</li><li>Wprowadzono komunikację REST API oraz węzły chmurowej sztucznej inteligencji (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Rozbudowano powiadomienia e-mail, Microsoft Teams, Slack i LINE, ustrukturyzowane przepływy JSON oraz obsługę wyjątków.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Publiczna wersja zapoznawcza i natywna architektura bazowa</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Dodano obsługę High-DPI dla każdego monitora osobno, elastyczne panele dokowane, automatyzację przeglądarki WebView2 oraz skrypty wielojęzyczne.</li><li>Zbudowano płótno węzłów Direct2D, przyciąganie do siatki, silnik dokładnych liczb wymiernych oraz nieniszczącą historię Cofnij/Ponów.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Rozpocznij pracę z LogicPad</h2>
+    <p id="dl-p">Program jest oficjalnie dostępny w sklepie Microsoft Store dla systemów Windows 10 i Windows 11 (x64) z automatycznymi aktualizacjami. Zapoznaj się z przewodnikiem dla początkujących i gotowymi przykładami, aby zacząć.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Otwórz w Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Przeczytaj wprowadzenie i pełny przewodnik</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15-dniowa bezpłatna wersja próbna z pełną funkcjonalnością w Microsoft Store</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="pl" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Wszelkie prawa zastrzeżone.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Strona główna</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Wprowadzenie i przewodnik</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1058 przepisów</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Rozwiązania</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Informacje o wydaniu</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Polityka prywatności</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Opinie i kontakt</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

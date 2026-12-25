@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows 原生可视化编程与 AI 自动化平台</title>
+  <meta name="description" content="LogicPad 是一款专为 Windows 打造的可视化编程与 AI 自动化平台，内置 221 个标准节点、多维数组、云端与本地大模型（LLM）、Excel、WebView2、离线 OCR、桌面 RPA 以及开箱即用的 Python 3.13 + Pillow 运行环境。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows 原生可视化编程与 AI 自动化平台">
+  <meta property="og:description" content="LogicPad 是一款专为 Windows 打造的可视化编程与 AI 自动化平台，内置 221 个标准节点、多维数组、云端与本地大模型（LLM）、Excel、WebView2、离线 OCR、桌面 RPA 以及开箱即用的 Python 3.13 + Pillow 运行环境。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/zh-Hans/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows 原生可视化编程与 AI 自动化平台">
+  <meta name="twitter:description" content="LogicPad 是一款专为 Windows 打造的可视化编程与 AI 自动化平台，内置 221 个标准节点、多维数组、云端与本地大模型（LLM）、Excel、WebView2、离线 OCR、桌面 RPA 以及开箱即用的 Python 3.13 + Pillow 运行环境。">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="zh-Hans";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"zh-Hans","url":"https://logicpad.org/zh-Hans/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad 是一款专为 Windows 打造的可视化编程与 AI 自动化平台，内置 221 个标准节点、多维数组、云端与本地大模型（LLM）、Excel、WebView2、离线 OCR、桌面 RPA 以及开箱即用的 Python 3.13 + Pillow 运行环境。","featureList":["AI 对话构建工作流与本地大模型支持","涵盖 15 大分类的完备标准节点库","N 维强类型数组与类 Excel 网格编辑器","免配置自包含 Python（含 Pillow）与多语言脚本","内置 WebView2 浏览器、REST API 与文件下载","高速 Excel 区域读写、PDF 渲染与离线 OCR","二维拓扑自动排版与避障折线路由","Discord、Slack、Teams、邮件与桌面 RPA","对话框级高效键盘流与 97 种语言界面","单文件可执行程序 (.exe) 与便携式 ZIP 生成器"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"在真实界面中从零完整构建 LogicPad 自动化流程","description":"不跳帧连续演示同一条销售报表流程的完整制作过程：从新建变量与二维数组表格、搜索拖拽与双击放置节点、方向键快速选节点、1x 与 0ms 极速运行对比，到 AI 对话原地扩展、四层自愈 RPA 录制与独立 .exe 打包。","thumbnailUrl":["https://logicpad.org/assets/video/poster_zh-Hans.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_zh-Hans.mp4?v=126","embedUrl":"https://logicpad.org/zh-Hans/#tour","inLanguage":"zh-Hans"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"zh-Hans"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 个 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">界面预览</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">入门指南与完全手册</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 自动化示例</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">行业方案</a>
+        <a href="#features" id="nav-features">核心功能</a>
+        <a href="#download" id="nav-download">立即下载</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">简体中文</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">ZH-HANS</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">专为清晰度、高可靠性与极速响应而生的 Windows 原生可视化编程与 AI 自动化平台。集 221 个内置标准节点、多维数组、云端与本地大模型、Excel、WebView2、离线 OCR、桌面 RPA 及免配置的 Python 3.13 运行环境于一体，轻松构建各类自动化工作流。</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">从 Microsoft Store 获取</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">阅读入门指南与完全手册</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">观看 2分37秒 完整实操教程</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Microsoft Store 官方提供 15 天全功能免费试用</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">内置标准节点（涵盖 15 大分类）</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">强类型多维数组与类 Excel 表格编辑</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">内置 Pillow 图像库 + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">界面语言 · 支持浅色与深色模式</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">真实界面实机录制 · 从零构建完整工作流教程（2分37秒）</span>
+    <h2 id="vid-h2">在真实界面中从零完整构建 LogicPad 自动化流程</h2>
+    <p id="vid-p">不跳帧连续演示同一条销售报表流程的完整制作过程：从新建变量与二维数组表格、搜索拖拽与双击放置节点、方向键快速选节点、1x 与 0ms 极速运行对比，到 AI 对话原地扩展、四层自愈 RPA 录制与独立 .exe 打包。</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. 创建变量与 Excel 兼容二维数组表格</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. 节点逐字搜索、拖拽放置、端口连线与属性输入</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 标准速度（1x）步进追踪与极速（0ms）零等待运行</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 通过 AI 对话（Ctrl+Space）原地扩展当前流程</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. 操作录制 RPA（Ctrl+Shift+R）预览与四层自愈集成</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. 一键打包生成独立可执行文件 .exe（Ctrl+Shift+B）</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="zh-Hans"
+        src="../assets/video/logicpad_promo_zh-Hans.mp4?v=126"
+        poster="../assets/video/poster_zh-Hans.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="zh-Hans" src="../assets/video/captions/captions_zh-Hans.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">开启声音</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">重新播放</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. 创建变量与 Excel 兼容二维数组表格</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">直接点击单元格修改数值，或使用 Ctrl+C / Ctrl+V 与 Excel 双向复制粘贴表格数据。</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">浅色与深色模式兼备的清爽工作区</h2>
+    <p id="sc-p">基于高 DPI Direct2D 矢量渲染技术，无论是复杂的节点流程图、数组表格还是 AI 步骤解析，都能在您所选的界面语言下保持清晰锐利。</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI 流程图构建器</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. 类 Excel 二维数组网格</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. 云端 AI 与本地大模型</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web、Excel 与 Python 协同</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. 可视化多媒体编辑器</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/zh_1.webp?v=126" alt="LogicPad | Windows 原生可视化编程与 AI 自动化平台">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">深色模式 — 通过自然语言 AI 对话，自动构建包含条件分支与循环的多步工作流，并生成逐步说明。</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1,050 个日常办公与业务自动化实战目录（15 大领域 × 各 70 例）</span>
+      <h2>1,058 个实战示例工作流（8 个基础教程 + 15 大领域 1,050 个办公自动化范例）</h2>
+      <p>全面收录涵盖 Excel 报表、CSV 二维表分析、文件/ZIP/PDF 归档、正则清洗、网页抓取、REST API、企业聊天通知、生成式 AI 与本地大模型、桌面 RPA 及独立 .exe 小工具的 1,050 个实战示例与 8 个入门教程。点击任意卡片的“查看详细解说”即可阅读业务场景、分步节点精讲、变量表与定制技巧，并一键下载可直接运行的 .lpf 文件。</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel 与电子表格办公</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖月度销售汇总、应收账款台账、库存预警、预算差异对比与宏调用的 70 个 Excel 自动化范例。</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV 与二维表数据分析</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖门店销售排行、客户线索去重、编码转换、银行流水对账与二维数组统计的 70 个数据范例。</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. 文件、ZIP 与 PDF 管理</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖日报自动 ZIP 备份、交付包校验、发票 PDF 读取、日志轮转与合同归档的 70 个文档范例。</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. 文本清洗与正则表达式</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖邮箱/电话批量提取、单号补零对齐、隐私脱敏、链接采集与错误日志解析的 70 个文本范例。</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. 网页浏览器自动化</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖内网看板采集、竞品价格监控、汇率查询、XPath 等待输入、JS 脚本提取与网页截图的 70 个范例。</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API 与 JSON 集成</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖库存 API 查询、订单 Webhook 推送、嵌套 JSON 读写与 HTTP 文件自动下载的 70 个接口范例。</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. 邮件与群聊自动通知</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖晨会 KPI 播报、SLA 告警、夜间批处理完成通知推送至 Slack、Teams、Discord、LINE 与邮件的 70 个范例。</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. 生成式 AI 与本地大模型</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖会议纪要提取、问卷情感分析、DeepL 跨境邮件翻译、本地 Ollama 合同审阅与代码审查的 70 个 AI 范例。</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. 桌面 RPA 与界面自动化</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖 ERP 录单、控件就绪等待、快捷键发送、鼠标拖拽与屏幕离线 OCR 巡检的 70 个桌面 RPA 范例。</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. 图像处理、二维码与 OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖商品图批量缩放、水印文字绘制、资产二维码生成识别与票据离线 OCR 提取的 70 个图像范例。</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. 日期计算、期限与定时调度</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖账期 30 天推算、合同到期提醒、工时计算、时间戳命名与早 9 点定时执行的 70 个时间范例。</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. 财务会计、税率与精确计算</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">基于任意精度有理数的 10%/8% 税额取整、毛利率、复利测算、区间限幅定价与盈亏平衡点 70 个范例。</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. 系统运维、安全审计与环境</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖 SHA-256 校验、后台进程守护、环境变量配置、剪贴板清洗与语音播报提醒的 70 个运维范例。</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python、PowerShell 与 C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">融合内置 Python 3.13（含 Pillow）、PowerShell、C#、VB.NET 与批处理命令的 70 个多语言脚本范例。</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. 子流程、异常自愈与独立 EXE</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">涵盖公共子流程复用、异常自动恢复、人工确认弹窗与 Ctrl+Shift+B 独立 .exe 分发工具的 70 个架构范例。</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1,058 自动化示例 →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>行业方案 →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">官方文档 · 共 8 篇 · 20 章教程 · 221 节点百科辞典</span>
+      <h2 id="gp-h2">借助《入门指南与完全手册》循序渐进轻松掌握</h2>
+      <p id="gp-p">从 3 分钟跑通第一个工作流开始，配合直观图解深入讲解条件分支、循环结构、二维数组、AI 提示词技巧、Excel、WebView2、离线 OCR、桌面 RPA，并提供全部 221 个节点的交互式检索辞典。</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">第 1 步：快速上手</span><h3>3 分钟跑通第一个流程</h3><p>安装 LogicPad，连接“开始 → 输出 → 结束”，按 F5 立即运行，快速掌握 6 大核心面板的操作方法。</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">第 2 步：核心逻辑</span><h3>变量、If 分支、循环与数组</h3><p>通过图解轻松理解零误差有理数运算、清爽的二维 If 分支布局、循环回边黄金法则以及二维表统计。</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">第 3 步：实战自动化</span><h3>AI 助手、Excel、Web、OCR 与 RPA</h3><p>运用自然语言 AI、CSV/JSON/PDF、毫秒级 OpenXML Excel 区域读写、外边缘填充、离线 OCR 与桌面 RPA 构建实用流水线。</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">第 4 步：完整百科</span><h3>221 节点辞典、速查表与常见问题</h3><p>检索全部 15 大分类下的每个节点与参数说明，附带正则/XPath/快捷键速查表、可运行的 .lpf 示例与排错 FAQ。</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">打开入门指南与完全手册 →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">核心能力一览</h2>
+    <p id="ft-p">优先使用直观易读的标准可视化节点构建高可维护流程，并在需要自定义算法时随时调用内置多语言脚本。</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI 智能副驾驶</span><h3>AI 对话构建工作流与本地大模型支持</h3><p>用自然语言生成、解释和操控流程图。全面支持 OpenAI、Claude、Claude Code CLI、Gemini、DeepSeek、Grok、Perplexity 以及本地端点（Ollama、LM Studio、vLLM）。</p></div><div class="feature-card"><span class="feature-tag">221 个标准节点</span><h3>涵盖 15 大分类的完备标准节点库</h3><p>无需编写代码即可完成端到端自动化：涵盖条件分支、循环、异常处理、数学、正则表达式、数组统计、CSV、JSON、ZIP、PDF、Excel 区域读写、离线 OCR、TTS 语音及桌面 RPA。</p></div><div class="feature-card"><span class="feature-tag">数据与多维数组</span><h3>N 维强类型数组与类 Excel 网格编辑器</h3><p>支持所有数据类型的一维列表、二维表格及多维数组，支持电子表格直接编辑、TSV 粘贴、matrix[r, c] 索引访问、单节点统计、去重与切片。</p></div><div class="feature-card"><span class="feature-tag">内置 Python 3.13</span><h3>免配置自包含 Python（含 Pillow）与多语言脚本</h3><p>原生内嵌 Python 3.13 运行时、全部 20 个标准 C 扩展模块及 Pillow (PIL) 图像库，无需额外安装即可运行；同时支持 C#、VB.NET、PowerShell、JavaScript、VBScript 与批处理节点。</p></div><div class="feature-card"><span class="feature-tag">Web 与 API</span><h3>内置 WebView2 浏览器、REST API 与文件下载</h3><p>使用内置 WebView2 浏览器执行 XPath 等待、点击、表单输入、JavaScript 求值与网页截图，或直接连接 REST API、HTTP 文件下载与 IMAP 邮件收取。</p></div><div class="feature-card"><span class="feature-tag">办公、PDF 与 OCR</span><h3>高速 Excel 区域读写、PDF 渲染与离线 OCR</h3><p>即使未安装 Excel 也能在毫秒级完成整表区域读写，支持运行 VBA 宏、渲染 PDF 页面、外边缘背景换色（border_fill）以及 Windows 原生离线 OCR。</p></div><div class="feature-card"><span class="feature-tag">智能图形布局</span><h3>二维拓扑自动排版与避障折线路由</h3><p>二维分层自动排版可将分支与循环整齐对齐到 25px 网格上，配合智能避障箭头折线与互不重叠的 TRUE/FALSE 标签，让复杂逻辑一目了然。</p></div><div class="feature-card"><span class="feature-tag">消息通知与 RPA</span><h3>Discord、Slack、Teams、邮件与桌面 RPA</h3><p>支持向 Discord Webhook、Teams、Slack、LINE、SMTP 邮件发送报告与附件并播报 TTS 语音；同时提供具备锁屏回退机制的鼠标、键盘、窗口与进程自动化控制。</p></div><div class="feature-card"><span class="feature-tag">原生交互体验</span><h3>对话框级高效键盘流与 97 种语言界面</h3><p>基于 Win32 与 Direct2D 打造丝滑响应体验：支持 Ctrl+I 快速插入节点、点击标签聚焦与 Tab/Shift+Tab 切换属性、断点单步调试、对 Git 友好的 .lpf JSON 文件以及 97 种原生界面语言。</p></div><div class="feature-card"><span class="feature-tag">独立 .exe 打包</span><h3>单文件可执行程序 (.exe) 与便携式 ZIP 生成器</h3><p>按 Ctrl+Shift+B 即可将任意工作流导出为单个 .exe 文件或免解压临时目录的便携式 .zip，在未安装 LogicPad 或 Python 的 Windows 电脑上直接双击运行——支持参数输入表单、CLI (--var:)、系统托盘驻留、自定义 .png/.ico 图标、UAC 提权、.pfx 数字签名与 DPAPI 密钥保护。</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">版本演进历史</h2>
+      <p id="hist-p">持续深耕工程品质，专注于长期稳定性、清晰的视觉结构与开箱即用的 Windows 本机自动化体验。</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 个标准节点体系、多维数组与自包含运行时</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: 全新“Bento Glass”现代界面重构、15天全功能免费试用与应用内评分、多行方向键跨行移动与 Claude Code CLI 稳定化 — 全面升级护眼浅色/深色 Bento Glass 工作区、分类矢量图标节点与双环选择手柄；新增多行文本框上下方向键跨行移动、Claude Code CLI 异步三管道隔离、86种商店语言包支持及15天全功能免费试用。</li><li>v1.0.115.0: 长时间循环运行内存恒定化（O(1)）与全引擎 27 项资源释放优化 — 大规模循环内存恒定化（O(1)）与一键撤销兼顾：重构工作流运行时的内存代数管理，在数千至数万次循环、OpenCV/图像流水线、数组更新与子工作流调用中就地即时释放中间数据，实现零内存增长，同时保留一键撤销/重做与多线程 UI 安全渲染。 Excel COM、Python、JScript/VBScript 与 TLS 通信零泄漏：全面消除 Excel 自动化 COM 引用、Python 异常时的对象与标准输出残留、ActiveScript 缓冲、Schannel TLS 握手缓冲、WinHTTP 句柄与通知临时文件残留。 Direct2D 界面、WebView2、停靠面板、RPA 与剪贴板稳定性增强：优化 AI 对话与内置浏览器的回调生命周期、浮动面板拆离/重停靠清理、RPA UI 元素释放及图像与文本剪贴板抗冲突重试。</li><li>v1.0.114.0: 全 97 种语言属性面板完整本地化、AI 对话五层机密保护与 Microsoft Store 原生更新检查 — 属性面板与弹窗全 97 种语言本地化：完成全部节点属性、下拉选项及颜色/日期时间/变量选择器（共 21,728 项）的 97 语言翻译与 DirectWrite 自适应防溢出排版，同时保持 .lpf 文件跨语言完全兼容。 AI 对话五层机密掩码与隐私透明说明：发送前自动将 API 密钥、令牌与密码替换为本地占位符并在应用时安全还原，明确展示发送范围。 统一版本号（1.0.114.0）与 Microsoft Store 原生更新检查，并更新全部 15 种语言实机操作演示视频（真实 1x 速度与实时 RPA 屏幕录制）。</li><li>v1.0.113.0: X 节点全面升级至 X API v2 OAuth 2.0、邮件与社交全 6 节点纯原生 C++ 重构（独立 EXE 缩减 40MB+）及 RPA Win+R 录制支持 — 发布到 X 升级至 X API v2 OAuth 2.0：支持一键 PKCE 浏览器授权及单次有效刷新令牌的 Windows DPAPI 加密自动轮换，支持内存图像变量（DATA_IMAGE）、GIF 上传与回复链接 ID 自动提取。 邮件收发（SMTP / IMAP4rev1）纯原生 C++ 重构：基于 Windows Schannel TLS 1.2/1.3 实现，彻底移除 Python 与 zlib1.dll 依赖（含邮件接收的独立 .exe 体积缩减逾 40MB），支持 XOAUTH2、RFC 2047 主题编码、多收件人及不改变已读状态且跳过大附件的 IMAP 高速分部拉取。 Teams、Slack、LINE、Discord 最新 API 适配与密钥保护：支持 Teams Workflows Webhook（Adaptive Card v1.4）与 Graph 委派 OAuth2 双模式、Slack Webhook / xoxb- 令牌直连 / OAuth v2 轮换、LINE 多行输入与多人 Multicast 及 5000 字自动分段、Discord 内存图像直传与 2000 字自动分段，以及独立 .exe 密钥自动加密保护。 新增 RPA 对 Win+R 等 Windows 键快捷键的录制与零等待极速回放，并完善全 97 种语言原生翻译。</li><li>v0.0.0.112: 全面升级 Direct2D 高分辨率打印引擎（修复打印空白页、自动适应纸张、深色模式纸面配色优化及 Ctrl+P 快捷键） — 修复打印空白页问题并引入最高 600DPI 分带打印引擎：修复了节点、箭头与注释便签未输出至打印机渲染目标导致空白页的问题，采用专用 Direct2D 软件分带光栅化与 StretchDIBits 传输，全面兼容激光、喷墨、PDF 及 2400x600 DPI 等非正方分辨率打印机。自动居中适应纸张与深色模式纸面优化：自动计算所有节点、注释、贝塞尔箭头及 TRUE/FALSE 标签边界，负坐标或大型多列流程均可保留均衡边距自动缩放并水平居中；深色模式下亦始终以白底黑字与淡黄便签清晰打印，并自动隐藏网格、选框与断点标记。支持 Ctrl+P 快捷键与所选内容局部打印：新增与文件菜单一致的 Ctrl+P 打印快捷键，并在选中对象时支持系统打印对话框的“所选内容”局部打印与文件名任务标题。</li><li>v0.0.0.111: 条件分支（If）支持直接输入数值与字符串常量、100% 左右对称防重叠箭头连线路由、新增 1,058 个示例与 60 秒操作视频 — 条件分支（If）节点支持直接输入数值与字符串字面量：无需创建临时变量即可在“值 1”和“值 2”中直接输入数值（如 10、-3.5、分数 1/3）、字符串、空值比较、布尔值、日期与颜色代码，同时保留全类型变量选择器与 arr[i] 数组索引，IDE 与独立 .exe（Micro-VM）判定结果 100% 一致。100% 左右镜像对称且防重叠的自然箭头路由：统一左下与右下分支展开（侧→上）、左右汇合（下→侧）、外围循环回连、45° 边界及同行弧形绕行，结合贝塞尔曲线避障、贴合节点轮廓的多箭头分散排布与 TRUE/FALSE 标签防重叠。全 97 语言官方指南新增 1,058 个实战示例、240 条 FAQ 与术语表及 60 秒高清演示视频：官网新增覆盖 21 个领域的 1,058 个 LPF v2 示例工作流、120 条 FAQ（含 AI 聊天数据透明度与 DPAPI 说明）+ 120 条新手术语表及 60 秒全高清章节演示视频。</li><li>v0.0.0.110: LPF v2（面向 AI、Git 与长期兼容格式）及全 221 节点 snake_case 标准命名、变量数组与 Excel 双向复制粘贴、全 97 语言下拉选项本地化 — 全新 LPF v2 文件格式与全 221 节点 snake_case 命名标准化（旧版 .lpf 自动迁移）：推出支持确定性排序、多行脚本单行 Git diff、固定英文参数键及系统凭据管理器机密变量的 LPF v2 格式，并将全部 221 个节点 JSON 类型名统一为清晰的 snake_case（打开旧文件自动无缝升级）。变量对话框数组网格与 Excel 双向复制粘贴及二维表增强：一维/二维数组网格支持鼠标框选与 Ctrl+C / Ctrl+V 同 Excel 双向复制粘贴（自动扩展行列、Ctrl+Z 撤销、多行单元格引号解析与前导零字符串保护），并增强 CSV / Excel 二维读写节点文件浏览与搜索。全 97 语言下拉选项本地化、多窗口复制粘贴导出独立 .exe 强化与 RPA 拖拽坐标修复：将 UI 元素等待等 12 个节点的 77 项下拉选项扩展至 97 种界面语言显示，强化多实例间复制粘贴节点并导出独立 .exe 时的关联变量与相对子流程自动打包，并修复 RPA 拖拽录制保存纯数字坐标。</li><li>v0.0.0.109: 工作流 6 档播放速度切换、零等待（0ms）极速执行引擎与独立 EXE 速度配置 — 工具栏播放速度下拉选择器（6 档预设与运行中实时调速）：在“运行”按钮右侧新增速度选择胶囊，支持最快（0 ms）、4x（25 ms）、2x（50 ms）、1x 标准（100 ms）、0.5x（250 ms）、0.2x（500 ms）六档切换，运行中可实时生效并自动保存。真正零等待（0 ms）的“最快”执行引擎：选择“最快”时完全消除节点间步进延迟与逐节点跨线程界面重绘等待（0 ms 零等待），在保留定时器等显式等待节点的同时大幅提升循环与数据处理吞吐性能。独立可执行文件（.exe）播放速度配置与稳定性提升：在独立 EXE 生成向导（Ctrl+Shift+B）中新增播放速度选项（默认继承 IDE 当前速度），贯穿加密清单与字节码 VM 及子流程，支持 --speed= / --delay-ms= 命令行覆盖，并修复新建工作流时的画布高亮引用清理。</li><li>v0.0.0.108: 内置浏览器全面支持停靠与标签合并、Direct2D 渲染引擎提速及界面一致性增强 — 内置浏览器窗口（WebView2）全面支持停靠与标签合并：现与属性、变量列表、输出及 AI 聊天面板一致，支持上下左右四向分屏停靠、拖入中心无缝合并为一体式标签页（自动隐藏独立标题栏），以及悬浮分离与重新停靠。Direct2D 渲染引擎全面提速：消除各面板每帧重复创建画刷与文本格式的开销，全局共享 Direct2D 与 DirectWrite 工厂，并将变量对话框内全部 20 个按钮与复选框整合至父窗口单一渲染目标，使对话框启动提速约 2 倍并实现亚毫秒级重绘。AI 聊天等待动画图标蓝渐变、设置窗口居中与视图菜单勾选同步：AI 聊天等待动画采用帆船应用图标同色系蓝色渐变；设置对话框默认在主窗口居中并自动限制在显示器工作区内；修复“视图 → 属性/内置浏览器”勾选标记同步。</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>高级业务自动化与云端服务集成</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>新增 Excel COM 自动化节点群，支持新建工作簿、单元格读写、运行 VBA 宏及插入图像。</li><li>引入 REST API 通信节点与主流云端 AI 节点（OpenAI、Claude、Gemini、Grok、DeepSeek、DeepL）。</li><li>扩展电子邮件、Microsoft Teams、Slack、LINE 消息通知、结构化 JSON 工作流与异常路由机制。</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>公开预览版与核心原生架构奠基</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>支持多显示器高 DPI 缩放、灵活停靠面板、WebView2 浏览器自动化与多语言脚本执行引擎。</li><li>构建 Direct2D 节点画布、网格吸附、精确有理数计算引擎以及非破坏性撤销/重做（Undo/Redo）历史系统。</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">立即开始使用 LogicPad</h2>
+    <p id="dl-p">已在 Microsoft Store 面向 Windows 10 与 Windows 11 (x64) 官方上架，支持自动更新。欢迎结合入门指南与可运行示例立即体验。</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">在 Microsoft Store 中打开</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">阅读入门指南与完全手册</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Microsoft Store 官方提供 15 天全功能免费试用</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="zh" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. 保留所有权利。</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">首页</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">入门指南与完全手册</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 自动化示例</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">行业方案</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">发行说明</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">隐私政策</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">意见反馈</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

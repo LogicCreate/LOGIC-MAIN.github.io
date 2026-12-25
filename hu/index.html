@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Vizuális programozási és AI-automatizálási platform Windowsra</title>
+  <meta name="description" content="A LogicPad egy natív Windows vizuális programozási és AI-automatizálási platform 221 beépített csomóponttal, többdimenziós tömbökkel, felhőalapú és helyi LLM-modellekkel, Excel-, WebView2-, offline OCR- és RPA-támogatással, valamint beépített Python 3.13 + Pillow környezettel.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Vizuális programozási és AI-automatizálási platform Windowsra">
+  <meta property="og:description" content="A LogicPad egy natív Windows vizuális programozási és AI-automatizálási platform 221 beépített csomóponttal, többdimenziós tömbökkel, felhőalapú és helyi LLM-modellekkel, Excel-, WebView2-, offline OCR- és RPA-támogatással, valamint beépített Python 3.13 + Pillow környezettel.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/hu/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="hu">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Vizuális programozási és AI-automatizálási platform Windowsra">
+  <meta name="twitter:description" content="A LogicPad egy natív Windows vizuális programozási és AI-automatizálási platform 221 beépített csomóponttal, többdimenziós tömbökkel, felhőalapú és helyi LLM-modellekkel, Excel-, WebView2-, offline OCR- és RPA-támogatással, valamint beépített Python 3.13 + Pillow környezettel.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="hu";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"hu","url":"https://logicpad.org/hu/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"A LogicPad egy natív Windows vizuális programozási és AI-automatizálási platform 221 beépített csomóponttal, többdimenziós tömbökkel, felhőalapú és helyi LLM-modellekkel, Excel-, WebView2-, offline OCR- és RPA-támogatással, valamint beépített Python 3.13 + Pillow környezettel.","featureList":["AI Csevegés munkafolyamat-építő és helyi LLM-ek","Átfogó, 15 kategóriás szabványos csomópontkönyvtár","N-dimenziós tömbök és Excel-stílusú rács","Önálló Python (+ Pillow) és szkriptelés","WebView2 böngésző, REST API és letöltések","Gyors Excel-tartomány I/O, PDF-renderelés és offline OCR","Intelligens topologikus elrendezés és törtvonalú nyilak","Discord, Slack, Teams, E-mail és asztali RPA","Párbeszédpanel-szintű ergonómia és 97 nyelv","Önálló .exe és hordozható ZIP csomagkészítő"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Nézze meg a LogicPadot működés közben 2:37 másodperc alatt","description":"Tapasztalja meg a valós, lépésről lépésre történő munkafolyamat-építést — a vizuális csomópont-kereséstől, az AI Chat generálástól és a 0 ms-os élő futtatástól az Excel-stílusú 2D tömbrácson és az öngyógyító RPA-n át az egyfájlos .exe exportálásig.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/hu/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"hu"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 csomópont · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Bemutató</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Kezdő lépések és Útmutató</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1 058 Recept</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Megoldások</a>
+        <a href="#features" id="nav-features">Funkciók</a>
+        <a href="#download" id="nav-download">Letöltés</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Magyar</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">HU</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Átláthatóságra, megbízhatóságra és sebességre tervezett, natív Windows vizuális programozási és AI-automatizálási platform. Készítsen munkafolyamatokat könnyedén 221 beépített szabványos csomóponttal, többdimenziós tömbökkel, felhőalapú és helyi LLM-ekkel, Excellel, WebView2-vel, offline OCR-rel, asztali RPA-val és önálló Python 3.13 futtatókörnyezettel.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Beszerzés a Microsoft Store-ból</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Kezdő lépések és Teljes Kézikönyv megnyitása</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">2:37 mp-es bemutató megtekintése</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15 napos, teljes funkcionalitású ingyenes próbaidőszak a Microsoft Store-ban</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Beépített szabványos csomópont (15 kategória)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Típusos tömbök és Excel-stílusú rács</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow csomaggal + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Felületi nyelv · Világos és sötét mód</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 másodperces gyakorlati termékbemutató</span>
+    <h2 id="vid-h2">Nézze meg a LogicPadot működés közben 2:37 másodperc alatt</h2>
+    <p id="vid-p">Tapasztalja meg a valós, lépésről lépésre történő munkafolyamat-építést — a vizuális csomópont-kereséstől, az AI Chat generálástól és a 0 ms-os élő futtatástól az Excel-stílusú 2D tömbrácson és az öngyógyító RPA-n át az egyfájlos .exe exportálásig.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Vizuális csomópontok</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI-asszisztens</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms élő futás</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D tömbrács</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA rögzítése</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe építése</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Hang BE</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Újrajátszás</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Vizuális csomópontok</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Keressen rá a &#x27;csv&#x27; kifejezésre a bal oldali csomópont-böngészőben, és húzza az alapértelmezett csomópontokat a rácsra — vizuálisan összekötve a CSV olvasása → Feltételes ág → Excel-tartomány írása elemeket.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Letisztult munkaterület világos és sötét módban</h2>
+    <p id="sc-p">A nagy felbontású (High-DPI) Direct2D vektoros megjelenítés tűélesen tartja az összetett csomópontgráfokat, tömbtáblázatokat és AI-magyarázatokat a választott nyelven.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI folyamatábra-építő</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel-stílusú 2D tömbrács</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Felhőalapú AI és helyi LLM-ek</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel és Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Vizuális médiaszerkesztők</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/hu_1.webp?v=126" alt="LogicPad | Vizuális programozási és AI-automatizálási platform Windowsra">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Sötét mód — Többlépéses, elágazásokat és ciklusokat tartalmazó munkafolyamatok automatikus felépítése és magyarázata természetes nyelvű AI Csevegéssel.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1 050 gyakorlati üzleti és irodai munkafolyamat katalógusa (15 kategória × 70 recept)</span>
+      <h2>1 058 gyakorlati mintafolyamat (8 alapozó oktatóanyag + 1 050 üzleti automatizálási recept 15 területen)</h2>
+      <p>Fedezzen fel 1 050 azonnal futtatható üzleti munkafolyamatot 15 szakterületen — Excel-kimutatások, 2D CSV-táblák, fájl/ZIP/PDF-kezelés, Regex-tisztítás, böngészőautomatizálás, REST API-k, Slack/Teams/Discord/e-mail riasztások, generatív AI és helyi LLM-ek, asztali RPA és önálló .exe céleszközök — valamint 8 alapozó fejezeti mintát. Kattintson a „Részletes útmutató megnyitása” gombra az üzleti cél, a lépésenkénti csomópont-magyarázat, a változótáblázat és a testreszabási tippek megtekintéséhez, majd töltse le az .lpf fájlt egy kattintással.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel és táblázatkezelés</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 irodai recept havi árbevétel-összesítéshez, kintlévőségekhez, minimumkészlethez, terv-tény elemzéshez és VBA-makrókhoz.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV és 2D adatelemzés</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 adatrecept POS-rangsorokhoz, ügyféllista-duplikációszűréshez, karakterkódoláshoz, banki egyeztetéshez és 2D tömbökhöz.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Fájl-, ZIP- és PDF-kezelés</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 adminisztrációs recept napi ZIP-mentéshez, szállítmányellenőrzéshez, PDF-számlaaudithoz, naplóforgatáshoz és szerződésarchívumhoz.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Szövegtisztítás és Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 szöveges recept tömeges e-mail-/telefonszám-kinyeréshez, vezető nullákhoz, adatmaszkoláshoz, URL-gyűjtéshez és hibanaplókhoz.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Böngészőautomatizálás</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2-recept portál-KPI-khoz, árfigyeléshez, árfolyamokhoz, XPath-várakozáshoz, JS DOM-kiértékeléshez és képernyőképekhez.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API és JSON felhő</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integrációs recept készletlekérdezéshez, Webhook POST-küldéshez, beágyazott JSON-feldolgozáshoz és HTTP-letöltéshez.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. E-mail és csoportos értesítések</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 riasztási recept reggeli KPI-jelentésekhez, SLA-riasztásokhoz és éjszakai batch-összefoglalókhoz Slack, Teams, Discord, LINE és SMTP felé.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generatív AI és helyi LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 AI-recept értekezlet-összefoglalókhoz, hangulatelemzéshez, DeepL-fordításhoz, helyi Ollama NDA-ellenőrzéshez és SQL-felülvizsgálathoz.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Asztali RPA és UI-vezérlés</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows RPA-recept ERP-adatrögzítéshez, UI-elemre várakozáshoz, gyorsbillentyűkhöz, egérhúzáshoz és offline képernyő-OCR-hez.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Képfeldolgozás, QR és OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 médiarecept termékfotó-átméretezéshez, vízjelezéshez, leltári QR-kód-generáláshoz és szkennelt nyugták offline OCR-olvasásához.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Dátum, határidők és ütemezés</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 időrecept 30 napos fizetési határidőhöz, szerződésmegújítási riasztáshoz, munkaidő-számításhoz, időbélyegekhez és 9 órás indításhoz.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Pénzügy, adó és pontos számítás</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 egzakt racionális számítási recept kerekítési hiba nélküli áfához, fedezeti hányadhoz, kamatos kamathoz és fedezeti ponthoz.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT-üzemeltetés és biztonság</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 rendszerrecept SHA-256/512 ellenőrzéshez, folyamatfelügyelethez, környezeti változókhoz, vágólaphoz és TTS hangjelzéshez.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell és C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 többnyelvű szkriptrecept beágyazott Python 3.13 (Pillow-val), PowerShell, C#, VB.NET, JS és CLI-eszközök kombinálásával.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Alfolyamatok, hibajavítás és .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 architektúrarecept moduláris alfolyamatokhoz, öngyógyító hibakezeléshez, megerősítő ablakokhoz és Ctrl+Shift+B .exe-készítéshez.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1 058 Recept →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Megoldások →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Hivatalos dokumentáció · 8 rész · 20 fejezet · 221 csomópont enciklopédiája</span>
+      <h2 id="gp-h2">Tanuljon lépésről lépésre a Kezdő útmutatóval és a Teljes Kézikönyvvel</h2>
+      <p id="gp-p">Az első 3 perces munkafolyamattól a feltételes elágazások, ciklusok, 2D tömbök, AI-utasításírás, Excel, WebView2, offline OCR és asztali RPA szemléletes bemutatásáig, kiegészítve mind a 221 csomópont interaktív referenciájával.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1. lépés: Gyorsindítás</span><h3>Az első munkafolyamat 3 perc alatt</h3><p>Telepítse a LogicPadet, kösse össze a Start → Output → End csomópontokat, futtassa az F5-tel, és ismerje meg a 6 fő munkapanelt.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2. lépés: Alaplogika</span><h3>Változók, If elágazások, ciklusok és tömbök</h3><p>Sajátítsa el vizuálisan a hibamentes racionális matematikát, az áttekinthető 2D If-elrendezést, a ciklusok aranyszabályait és a 2D táblázatstatisztikákat.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3. lépés: Valós automatizálás</span><h3>AI társpilóta, Excel, Web, OCR és RPA</h3><p>Építsen gyakorlati folyamatokat természetes nyelvű AI, CSV/JSON/PDF, azonnali OpenXML Excel-tartományok, border_fill kitöltés, offline OCR és RPA használatával.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4. lépés: Enciklopédia</span><h3>Mind a 221 csomópont, puskák és GYIK</h3><p>Keressen rá bármely csomópontra és paraméterre mind a 15 kategóriában, használja a Regex/XPath/billentyűparancs puskákat, a futtatható .lpf mintákat és a GYIK-et.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Kezdő lépések és Teljes Kézikönyv megnyitása →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Főbb képességek</h2>
+    <p id="ft-p">Használjon áttekinthető szabványos vizuális csomópontokat a könnyű olvashatóság és karbantarthatóság érdekében, egyedi algoritmusokhoz pedig váltson a beépített szkriptnyelvekre.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI társpilóta</span><h3>AI Csevegés munkafolyamat-építő és helyi LLM-ek</h3><p>Folyamatábrák generálása, magyarázata és vezérlése természetes nyelven. Támogatja az OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity szolgáltatókat és a helyi végpontokat (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 csomópont</span><h3>Átfogó, 15 kategóriás szabványos csomópontkönyvtár</h3><p>Valósítson meg teljes munkafolyamatokat kódolás nélkül 221 beépített csomóponttal: feltételek, ciklusok, kivételek, matematika, regex, tömbstatisztikák, CSV, JSON, ZIP, PDF, Excel-tartományok, offline OCR, TTS és asztali RPA.</p></div><div class="feature-card"><span class="feature-tag">Adatok és tömbök</span><h3>N-dimenziós tömbök és Excel-stílusú rács</h3><p>Hozzon létre 1D listákat, 2D táblázatokat és N-D tömböket minden adattípushoz táblázatos szerkesztéssel, TSV-beillesztéssel, matrix[r, c] indexeléssel, egycsomópontos statisztikákkal, duplikátumszűréssel és szeleteléssel.</p></div><div class="feature-card"><span class="feature-tag">Beépített Python 3.13</span><h3>Önálló Python (+ Pillow) és szkriptelés</h3><p>Beágyazott Python 3.13 futtatókörnyezetet tartalmaz mind a 20 szabványos C-kiterjesztéssel és előre csomagolt Pillow (PIL) könyvtárral — továbbá C#, VB.NET, PowerShell, JavaScript, VBScript és Batch csomópontokat.</p></div><div class="feature-card"><span class="feature-tag">Web és API</span><h3>WebView2 böngésző, REST API és letöltések</h3><p>Automatizáljon modern webalkalmazásokat beépített WebView2 XPath-várakozással, kattintásokkal, űrlapkitöltéssel, JavaScript-kiértékeléssel és képernyőképekkel, vagy csatlakozzon közvetlenül REST API-khoz, HTTP-letöltésekhez és IMAP e-mailekhez.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF és OCR</span><h3>Gyors Excel-tartomány I/O, PDF-renderelés és offline OCR</h3><p>Olvasson és írjon teljes Excel-tartományokat ezredmásodpercek alatt akár telepített Excel nélkül is, futtasson VBA-makrókat, rendereljen PDF-oldalakat, színezze át a külső képhátteret (border_fill), és használjon offline Windows OCR-t.</p></div><div class="feature-card"><span class="feature-tag">Gráfelrendezés</span><h3>Intelligens topologikus elrendezés és törtvonalú nyilak</h3><p>Az automatikus 2D hierarchikus formázás rendezetten helyezi el az elágazásokat és ciklusokat egy 25 képpontos rácson, akadálykerülő nyilakkal és átfedésmentes TRUE/FALSE címkékkel.</p></div><div class="feature-card"><span class="feature-tag">Üzenetküldés és RPA</span><h3>Discord, Slack, Teams, E-mail és asztali RPA</h3><p>Küldjön jelentéseket és csatolmányokat Discord Webhookra, Teamsre, Slackre, LINE-ra, SMTP e-mailben vagy TTS hangon, illetve vezéreljen Windows-alkalmazásokat egérrel, billentyűzettel, ablak- és folyamatkezeléssel, zárolt képernyős tartalék móddal.</p></div><div class="feature-card"><span class="feature-tag">Natív felhasználói élmény</span><h3>Párbeszédpanel-szintű ergonómia és 97 nyelv</h3><p>Villámgyors Win32 és Direct2D felület: Ctrl+I gyors csomópont-beszúrás, címkekattintásos és Tab/Shift+Tab tulajdonságnavigáció, töréspontok, Git-barát .lpf JSON fájlok és 97 felületi nyelv.</p></div><div class="feature-card"><span class="feature-tag">Önálló .exe</span><h3>Önálló .exe és hordozható ZIP csomagkészítő</h3><p>Exportáljon bármilyen munkafolyamatot a Ctrl+Shift+B billentyűkkel egyetlen .exe fájlba vagy hordozható .zip csomagba, amely LogicPad és Python telepítése nélkül fut más Windows-gépeken – beviteli űrlappal, CLI-vel, saját .png/.ico ikonnal, UAC-vel és DPAPI-védelemmel.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Kiadási előzmények</h2>
+      <p id="hist-p">Folyamatos mérnöki fejlesztés a hosszú távú megbízhatóság, a tiszta vizuális felépítés és az önálló Windows-automatizálás jegyében.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 szabványos csomópont, N-D tömbök és önálló futtatókörnyezet</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Modern „Bento Glass” felület, 15 napos ingyenes próba és alkalmazáson belüli értékelés, ↑/↓ sornavigáció többsoros mezőkben és 86 áruházi nyelv támogatása.</li><li>v1.0.115.0: Állandó O(1) memóriahasználat hosszú ciklusokban és 27 pontos erőforrás-optimalizálás — Állandó O(1) memória 1 kattintásos Visszavonással: Az új futásidejű memóriakezelés azonnal felszabadítja a köztes adatokat és képeket (OpenCV/Bitmap), tömböket és alfolyamatokat RAM-növekedés nélkül, megőrizve az 1 kattintásos Visszavonást és a szálbiztos UI-megjelenítést. Teljes erőforrás-felszabadítás Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP és ideiglenes fájlok esetén. Fokozott Direct2D, WebView2, dokkolópanel, RPA-rögzítés és vágólap-stabilitás.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Átállás X API v2 OAuth 2.0-ra (1 kattintásos PKCE és DPAPI tokenforgatás), tisztán natív C++ SMTP/IMAP e-mail motor és megújult Teams, Slack, LINE és Discord csomópontok Python/zlib függőség nélkül (40+ MB-tal kisebb önálló .exe), RPA Win+R rögzítés és teljes 97 nyelvű fordítás.</li><li>v0.0.0.112: Megújult, nagy felbontású Direct2D nyomtatómotor (üres oldalak javítása, automatikus oldalhoz igazítás, tiszta nyomat sötét módban és Ctrl+P) — Üres oldalak nyomtatásának javítása és új, 600 DPI-s sávos nyomtatómotor: megszűnt a hiba, amelynél a csomópontok, nyilak és jegyzetek a nyomtató helyett a képernyőre rajzolódtak, szoftveres Direct2D raszterezéssel és StretchDIBits átvitellel lézer-, tintasugaras, PDF- és 2400x600 DPI-s nyomtatókhoz. Automatikus lapra illesztés és éles fekete tinta sötét módban is: pontosan kiszámítja az összes csomópont, megjegyzés, Bézier-nyíl és TRUE/FALSE felirat határait negatív koordinátáknál is, és mindig fehér papírra nyomtat rács és kijelölőfogantyúk nélkül. Ctrl+P gyorsbillentyű és kijelölés nyomtatása: bekerült a globális Ctrl+P billentyűparancs, a Kijelölés nyomtatása a Windows párbeszédpaneljén, valamint a fájlnév a nyomtatási feladat címébe.</li><li>v0.0.0.111: Közvetlen szám- és szövegbevitel a Feltétel (If) csomópontban, 100%-ban tükörszimmetrikus, átfedésmentes nyílútvonal-tervezés és 1058 példa + 60 mp-es videó — Közvetlen literálértékek a Feltétel (If) csomópontban: írjon számokat (10, -3.5, törtek pl. 1/3), szövegeket, üres összehasonlítást, logikai értékeket, dátumokat és színkódokat közvetlenül az 1. és 2. érték mezőbe ideiglenes változók nélkül, az összes típust támogató változóválasztóval és arr[i] indexeléssel 100%-os IDE és önálló .exe azonosság mellett. 100%-ban bal-jobb szimmetrikus nyílvezetés csomópont-keresztezés nélkül: egységes elágazások (oldal-&gt;tető), egyesítések (alj-&gt;oldal), külső ciklusvisszatérések, 45°-os határok és Bézier-akadálykerülés tiszta TRUE/FALSE feliratokkal. 1058 gyakorlati LPF v2 minta, 240 GYIK- és szójegyzékelem, valamint 60 másodperces Full-HD bemutatóvideó mind a 97 nyelven.</li><li>v0.0.0.110: LPF v2 formátum AI-hoz és Githez, mind a 221 csomópont snake_case egységesítése, kétirányú tömb-Excel másolás és 97 nyelvű opciók — LPF v2 fájlformátum és egységes snake_case azonosítók mind a 221 csomóponton: determinisztikus rendezés, egysoros Git-diffek, állandó angol paraméterkulcsok, Windows Hitelesítőadat-kezelővel védett titkos változók és a meglévő .lpf fájlok automatikus átalakítása megnyitáskor. Kétirányú másolás és beillesztés a változótömb-rács és az Excel között: tartománykijelölés és Ctrl+C / Ctrl+V adatcsere az 1D/2D rács és az Excel között automatikus sor-/oszlopbővítéssel, Ctrl+Z visszavonással, többsoros cellákkal, vezető nullák megőrzésével és továbbfejlesztett 2D CSV/Excel csomópontokkal. Legördülő opciók 97 nyelven, megbízható .exe export példányok között és RPA húzásjavítás: 12 csomópont 77 opciója 97 nyelven jelenik meg, a LogicPad ablakok közötti beillesztés automatikusan becsomagolja a változókat és alfolyamatokat az önálló .exe-be, az RPA egérhúzás pedig tiszta számkoordinátákat ment.</li><li>v0.0.0.109: 6 fokozatú munkafolyamat-lejátszási sebesség, várakozás nélküli (0 ms) maximális sebességű motor és önálló .exe sebességbeállítás — Lejátszási sebesség választó az eszköztáron (6 fokozat, futás közbeni váltás): a Futtatás gomb mellett megjelent a Max (0 ms), 4x (25 ms), 2x (50 ms), 1x Normál (100 ms), 0.5x (250 ms) és 0.2x (500 ms) választó, amely futás közben is azonnal érvényes és automatikusan mentődik. Valódi nulla várakozású (0 ms) maximális sebességű végrehajtó motor: a Max fokozat megszünteti a csomópontok közötti késleltetést és a csomópontonkénti felület-újrarajzolási várakozást a ciklusok maximális áteresztéséért, megőrizve az Időzítő és Várakozás csomópontokat. Önálló .exe lejátszási sebesség és stabilitásjavítás: az .exe varázsló (Ctrl+Shift+B) átveszi az IDE sebességét, eltárolja a titkosított VM-manifesztben a --speed= / --delay-ms= parancssori kapcsolókkal, és biztonságosan törli a vászonhivatkozásokat Új/Megnyitás esetén.</li><li>v0.0.0.108: Teljes dokkolhatóság a beépített böngészőhöz, Direct2D-gyorsítás és egységesebb felület — Teljes dokkolás és lapokba rendezés a beépített böngészőhöz (WebView2): a Tulajdonságok, Változók, Kimenet és AI-csevegés mellett már támogatja a 4 irányú osztott dokkolást, a dupla fejléc nélküli egyesített füleket, valamint a lebegő ablakként való leválasztást és visszadokkolást. Direct2D megjelenítőmotor gyorsítása: megszűnt a képkockánkénti ecset- és szövegformátum-foglalás, alkalmazásszinten közösek a Direct2D és DirectWrite gyárak, és a változóablak mind a 20 vezérlője egyetlen szülő renderfelületre rajzol a közel kétszer gyorsabb megnyitásért. Alkalmazásikon kék színátmenetű AI-csevegés animáció, középre igazított Beállítások és Nézet menü pipák: a várakozó animáció a vitorlás ikon kék árnyalatait követi, a Beállítások ablak a monitor határain belül középen nyílik meg, és a Nézet menü jelölései pontosan szinkronizálódnak.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Fejlett automatizálás és felhőszolgáltatások integrációja</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Excel COM automatizálási csomópontok hozzáadása munkafüzetek létrehozásához, cellák olvasásához/írásához, makrófuttatáshoz és képek beszúrásához.</li><li>REST API kommunikáció és felhőalapú AI csomópontok bevezetése (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>E-mail, Microsoft Teams, Slack, LINE értesítések, strukturált JSON munkafolyamatok és kivételkezelési útvonalak bővítése.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Nyilvános előzetes és alapvető natív architektúra</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Monitoronkénti High-DPI támogatás, rugalmasan dokkolható panelek, WebView2 böngészőautomatizálás és többnyelvű szkriptelés hozzáadása.</li><li>A Direct2D csomópontvászon, a rácshoz igazítás, a pontos racionális számmotor és a roncsolásmentes Visszavonás/Mégis előzménykezelés felépítése.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Kezdje el használni a LogicPadet</h2>
+    <p id="dl-p">Hivatalosan elérhető a Microsoft Store-ban Windows 10 és Windows 11 (x64) rendszerekre, automatikus frissítésekkel. Indulásként tekintse meg a Kezdő útmutatót és a futtatható mintákat.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Megnyitás a Microsoft Store-ban</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Kezdő lépések és Teljes Kézikönyv megnyitása</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15 napos, teljes funkcionalitású ingyenes próbaidőszak a Microsoft Store-ban</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="hu" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Projekt. Minden jog fenntartva.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Kezdőlap</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Kezdő lépések és Útmutató</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1 058 Recept</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Megoldások</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Kiadási megjegyzések</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Adatvédelmi irányelvek</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Visszajelzés</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

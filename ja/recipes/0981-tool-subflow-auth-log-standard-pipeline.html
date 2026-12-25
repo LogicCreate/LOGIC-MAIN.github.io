@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>共通認証・監査ログ記録サブフロー呼び出し（標準ストレート自動実行フロー）の自動化レシピ #0981 | LogicPad</title>
+  <meta name="description" content="【15. サブフロー・例外復旧・単体EXE】共通認証・監査ログ記録サブフロー呼び出しを「標準ストレート自動実行フロー」で自動化するLogicPad実践レシピ（#0981・全7ノード：出力クリア, 論理演算, 文字列連結, サブフロー実行, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/recipes/0981-tool-subflow-auth-log-standard-pipeline.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0981-tool-subflow-auth-log-standard-pipeline.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0981-tool-subflow-auth-log-standard-pipeline.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0981-tool-subflow-auth-log-standard-pipeline.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="共通認証・監査ログ記録サブフロー呼び出し（標準ストレート自動実行フロー）の自動化レシピ #0981 | LogicPad">
+  <meta property="og:description" content="【15. サブフロー・例外復旧・単体EXE】共通認証・監査ログ記録サブフロー呼び出しを「標準ストレート自動実行フロー」で自動化するLogicPad実践レシピ（#0981・全7ノード：出力クリア, 論理演算, 文字列連結, サブフロー実行, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/recipes/0981-tool-subflow-auth-log-standard-pipeline.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="共通認証・監査ログ記録サブフロー呼び出し（標準ストレート自動実行フロー）の自動化レシピ #0981 | LogicPad">
+  <meta name="twitter:description" content="【15. サブフロー・例外復旧・単体EXE】共通認証・監査ログ記録サブフロー呼び出しを「標準ストレート自動実行フロー」で自動化するLogicPad実践レシピ（#0981・全7ノード：出力クリア, 論理演算, 文字列連結, サブフロー実行, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0981-tool-subflow-auth-log-standard-pipeline.html", "en": "../../recipes/0981-tool-subflow-auth-log-standard-pipeline.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"共通認証・監査ログ記録サブフロー呼び出し — 標準ストレート自動実行フロー","description":"入力から加工・保存・結果出力までを一直線につないだ最も分かりやすい基本構成です。毎日の定型作業をワンクリック（F5）でミスなく完了させたい場面に最適です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"出力クリア (output_clear)","text":"出力ウィンドウの文字をクリアします。"},{"@type":"HowToStep","position":3,"name":"論理演算 (logic_op)","text":"真偽値の論理演算（AND / OR / NOT / XOR / NAND / NOR）を行い結果を変数に格納します。"},{"@type":"HowToStep","position":4,"name":"文字列連結 (string_concat)","text":"入力された 2 つの文字列を連結します。"},{"@type":"HowToStep","position":5,"name":"サブフロー実行 (run_workflow)","text":"別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"15. サブフロー・例外復旧・単体EXE","item":"https://logicpad.org/ja/recipes/category-15-subflows-recovery-standalone-exe.html"},{"@type":"ListItem","position":4,"name":"#0981 共通認証・監査ログ記録サブフロー呼び出し","item":"https://logicpad.org/ja/recipes/0981-tool-subflow-auth-log-standard-pipeline.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">自動化レシピ集</a> <span>/</span>
+    <a href="category-15-subflows-recovery-standalone-exe.html">15. サブフロー・例外復旧・単体EXE</a> <span>/</span>
+    <span class="ltr-token">#0981</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0981</span>
+        <a class="smp-cat-badge" href="category-15-subflows-recovery-standalone-exe.html" style="text-decoration:none;">15. サブフロー・例外復旧・単体EXE</a>
+        <span class="smp-lvl-badge smp-lvl-1">初級・基本</span>
+        <span class="smp-nodecnt-badge">7 ノード</span>
+        <span class="smp-file-code ltr-token">0981_tool_subflow_auth_log_standard_pipeline.lpf</span>
+      </div>
+      <h1>共通認証・監査ログ記録サブフロー呼び出し — 標準ストレート自動実行フロー</h1>
+      <p class="recipe-lead"><strong>15. サブフロー・例外復旧・単体EXE · 共通認証・監査ログ記録サブフロー呼び出し</strong> — 共通サブフロー呼び出し、エラー自己修復、確認ダイアログ、Ctrl+Shift+B 単体 .exe 配布用ツールの70レシピです。</p>
+      <p class="recipe-lead" style="margin-top:-8px;">入力から加工・保存・結果出力までを一直線につないだ最も分かりやすい基本構成です。毎日の定型作業をワンクリック（F5）でミスなく完了させたい場面に最適です。</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../../samples/0981_tool_subflow_auth_log_standard_pipeline.lpf" download>.lpf をダウンロード</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>視覚フローチャート設計図</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">開始</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. 出力クリア</div></div><span class="bf-node-type">output_clear</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. 論理演算</div><div class="bf-node-param ltr-token">and · $in_dry_run · True</div></div><span class="bf-node-type">logic_op</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. 文字列連結</div><div class="bf-node-param ltr-token">[MOD_AUTH]  · $in_operator_name · $out_summary</div></div><span class="bf-node-type">string_concat</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. サブフロー実行</div><div class="bf-node-param ltr-token">01_hello_logicpad.lpf · True</div></div><span class="bf-node-type">run_workflow</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. 出力</div><div class="bf-node-param ltr-token">$out_summary · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">終了</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>② ステップ順の詳しい処理フロー解説</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 1</span><strong>開始</strong><span class="type-pill">start</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 2</span><strong>出力クリア</strong><span class="type-pill">output_clear</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">出力ウィンドウの文字をクリアします。</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 3</span><strong>論理演算</strong><span class="type-pill">logic_op</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">真偽値の論理演算（AND / OR / NOT / XOR / NAND / NOR）を行い結果を変数に格納します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>動作モード (and/or/not/xor/nand...):</strong> <code class="ltr-token">and</code></span><span class="smp-param-kv"><strong>値 1:</strong> <code class="ltr-token">$in_dry_run</code></span><span class="smp-param-kv"><strong>値 2:</strong> <code class="ltr-token">True</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$in_dry_run</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 4</span><strong>文字列連結</strong><span class="type-pill">string_concat</span><span class="smp-step-cat">文字列</span></div><div class="smp-step-desc">入力された 2 つの文字列を連結します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>値1:</strong> <code class="ltr-token">[MOD_AUTH] </code></span><span class="smp-param-kv"><strong>値2:</strong> <code class="ltr-token">$in_operator_name</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$out_summary</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 5</span><strong>サブフロー実行</strong><span class="type-pill">run_workflow</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>入力ファイルパス:</strong> <code class="ltr-token">01_hello_logicpad.lpf</code></span><span class="smp-param-kv"><strong>変数を引き継ぐ:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 6</span><strong>出力</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">入力された文字列を出力します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>入力:</strong> <code class="ltr-token">$out_summary</code></span><span class="smp-param-kv"><strong>末尾に改行を付加する:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 7</span><strong>終了</strong><span class="type-pill">end</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>③ 使用する変数・データ型・初期値と役割</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>変数名</th>
+              <th>データ型 / 配列形状</th>
+              <th>初期サンプル値</th>
+              <th>役割とカスタマイズ箇所</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_operator_name</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>営業第一部 山田</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$work_items</code></td><td><span class="type-pill">string[2]</span></td><td class="ltr-token"><code>[&quot;営業第一部 山田&quot;, &quot;MOD_AUTH&quot;]</code></td><td>配列・2次元テーブル変数（変数ダイアログのグリッド上で Excel と Ctrl+C / Ctrl+V 双方向コピー＆ペーストが可能）</td></tr><tr><td class="ltr-token"><code>$in_target_count</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>5</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>1</code></td><td>判定しきい値変数（条件分岐ノードで処理実行／スキップを切り替える基準値）</td></tr><tr><td class="ltr-token"><code>$out_summary</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>出力・結果格納変数（整形済みテキスト、抽出データ、画像、最終ログメッセージを格納）</td></tr><tr><td class="ltr-token"><code>$in_dry_run</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ 内蔵AIチャット（Ctrl+Space）用カスタマイズプロンプト</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">LogicPad の AI チャット欄にそのまま貼り付けて、自社のファイルパスや通知先へ自在にアレンジできます。</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">「共通認証・監査ログ記録サブフロー呼び出し」の業務自動化フロー（標準ストレート自動実行フロー）を作成してください。
+使用ノードの目安: 出力クリア, 論理演算, 文字列連結, サブフロー実行, 出力。
+入力変数は単体 .exe 出力時の公開フォームに対応できるよう in_ プレフィックスで定義し、完了時に結果サマリを出力ウィンドウへ表示してください。</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ コピーしました">プロンプトをコピー</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>実務運用のコツ ＆ 単体 .exe バッチ実行例（Ctrl+Shift+B）</h2>
+      <p style="margin:0 0 10px;color:#374151;">最初に <code class="ltr-token">in_</code> 変数（ファイルパスや対象URL等）をご自身の環境に合わせて変更してください。ツールバーの再生スピードで「1x 標準」または「0.5x」を選ぶと、各ノードの動作を視覚的に追いながら安全にテストできます。</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">tool_subflow_auth_log_standard_pipeline.exe --var:in_operator_name=&quot;営業第一部 山田&quot; --var:in_target_count=5 --var:in_dry_run=True</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ コピーしました">CLIコマンド例をコピー</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>「共通認証・監査ログ記録サブフロー呼び出し」の関連実装パターン比較（全10種）</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link current" href="0981-tool-subflow-auth-log-standard-pipeline.html"><span class="rel-pat-id">#0981 · 7 nodes</span><span class="rel-pat-title">標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="0982-tool-subflow-auth-log-threshold-branch.html"><span class="rel-pat-id">#0982 · 8 nodes</span><span class="rel-pat-title">しきい値判定・条件分岐＆合流フロー</span></a><a class="rel-pat-link" href="0983-tool-subflow-auth-log-table-loop-scan.html"><span class="rel-pat-id">#0983 · 8 nodes</span><span class="rel-pat-title">配列・2次元テーブル全件反復ループ</span></a><a class="rel-pat-link" href="0984-tool-subflow-auth-log-error-self-heal.html"><span class="rel-pat-id">#0984 · 7 nodes</span><span class="rel-pat-title">エラー捕捉・自己修復フォールバック構成</span></a><a class="rel-pat-link" href="0985-tool-subflow-auth-log-stats-and-export.html"><span class="rel-pat-id">#0985 · 7 nodes</span><span class="rel-pat-title">データ変換・集計＆別形式エクスポート</span></a><a class="rel-pat-link" href="0986-tool-subflow-auth-log-timestamped-audit.html"><span class="rel-pat-id">#0986 · 9 nodes</span><span class="rel-pat-title">実行日時スタンプ付与＆監査ログ追記</span></a><a class="rel-pat-link" href="0987-tool-subflow-auth-log-multi-rule-gate.html"><span class="rel-pat-id">#0987 · 8 nodes</span><span class="rel-pat-title">複合ビジネスルール（論理演算AND）承認ゲート</span></a><a class="rel-pat-link" href="0988-tool-subflow-auth-log-interactive-confirm.html"><span class="rel-pat-id">#0988 · 7 nodes</span><span class="rel-pat-title">担当者確認ダイアログ付き安全実行フロー</span></a><a class="rel-pat-link" href="0989-tool-subflow-auth-log-subflow-modular.html"><span class="rel-pat-id">#0989 · 9 nodes</span><span class="rel-pat-title">汎用例外ハンドラ＋共通サブフロー分割設計</span></a><a class="rel-pat-link" href="0990-tool-subflow-auth-log-standalone-exe-tool.html"><span class="rel-pat-id">#0990 · 9 nodes</span><span class="rel-pat-title">単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0980-script-js-payload-norm-standalone-exe-tool.html">
+        <span class="pn-label">← 前のレシピ</span>
+        <span class="pn-title">#0980 Python hashlib＋スクリプト多段検証 — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span>
+      </a>
+      <a class="pn-card" href="0982-tool-subflow-auth-log-threshold-branch.html" style="text-align:right;">
+        <span class="pn-label">次のレシピ →</span>
+        <span class="pn-title">#0982 共通認証・監査ログ記録サブフロー呼び出し — しきい値判定・条件分岐＆合流フロー</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

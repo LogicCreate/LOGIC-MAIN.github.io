@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Export Automation Workflows as Standalone Windows .exe Files | LogicPad</title>
+  <meta name="description" content="Package visual RPA, Excel, AI, and Python workflows into standalone .exe files or portable ZIPs (Ctrl+Shift+B) that run on other Windows PCs without setup. Try free for 15 days.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/solutions/standalone-exe-builder.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/standalone-exe-builder.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/standalone-exe-builder.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/standalone-exe-builder.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Export Automation Workflows as Standalone Windows .exe Files | LogicPad">
+  <meta property="og:description" content="Package visual RPA, Excel, AI, and Python workflows into standalone .exe files or portable ZIPs (Ctrl+Shift+B) that run on other Windows PCs without setup. Try free for 15 days.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/solutions/standalone-exe-builder.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Export Automation Workflows as Standalone Windows .exe Files | LogicPad">
+  <meta name="twitter:description" content="Package visual RPA, Excel, AI, and Python workflows into standalone .exe files or portable ZIPs (Ctrl+Shift+B) that run on other Windows PCs without setup. Try free for 15 days.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/solutions/standalone-exe-builder.html", "en": "../solutions/standalone-exe-builder.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Compile Visual Workflows into Single-File Windows .exe Tools","description":"Package visual RPA, Excel, AI, and Python workflows into standalone .exe files or portable ZIPs (Ctrl+Shift+B) that run on other Windows PCs without setup. Try free for 15 days.","inLanguage":"en","url":"https://logicpad.org/solutions/standalone-exe-builder.html","image":"https://logicpad.org/screenshot.png?v=126","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Solutions","item":"https://logicpad.org/solutions/"},{"@type":"ListItem","position":3,"name":"Standalone .exe Export · Zero-Install Distribution","item":"https://logicpad.org/solutions/standalone-exe-builder.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do target Windows PCs need LogicPad or Python pre-installed to run exported .exe files?","acceptedAnswer":{"@type":"Answer","text":"No. Exported standalone .exe and portable ZIP packages are self-contained and run directly on Windows 10 and Windows 11 (x64) without extra runtime setup."}},{"@type":"Question","name":"Who can we contact for volume or team deployment inquiries?","acceptedAnswer":{"@type":"Answer","text":"For organization-wide or volume deployment inquiries, please reach out anytime via our Feedback form or email contact@logicpad.org."}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">Solutions</a> <span>/</span>
+    <span>Standalone .exe Export · Zero-Install Distribution</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">Standalone .exe Export · Zero-Install Distribution</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>Compile Visual Workflows into Single-File Windows .exe Tools</h1>
+    <p class="recipe-lead">Sharing scripts or RPA flows with teammates usually fails at setup—installing Python, matching package versions, or licensing runtime agents on every PC. LogicPad compiles your flowchart into a self-contained Windows executable (.exe) with automatic dependency tree-shaking.</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+      <a class="btn-emerald" href="../recipes/category-15-subflows-recovery-standalone-exe.html">Browse 70 15. Subflows, Recovery &amp; .exe Recipes →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>Key Capabilities &amp; Architecture</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>1-Click Single-File .exe &amp; Portable ZIP (Ctrl+Shift+B)</h3><p>Static dependency analysis bundles only the modules your workflow actually uses, powered by an ultra-compact ~860 KB Micro-VM core for pure native flows.</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>Auto-Generated Startup Input Forms</h3><p>Expose selected input variables as a clean native Windows GUI form so non-technical coworkers can pick files, dates, or options and click Run.</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>Task Scheduler &amp; Headless CLI Ready (--var:)</h3><p>Pass parameters via <code class="ltr-token">--var:name=value</code> and run unattended from Windows Task Scheduler, CI pipelines, or system tray mode.</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>DPAPI Secret Protection &amp; .pfx Code Signing</h3><p>Keep API keys out of binaries with first-run DPAPI vaulting or environment variables, and sign executables with your organization&#x27;s Authenticode .pfx certificate.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Core Built-In Nodes Used in This Solution</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>Node / type</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Parameters</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>Confirm Dialog</strong><br><span class="type-pill">dialog_confirm</span></td><td>LogicPad</td><td>Displays a Yes/No confirmation dialog and stores the user&#x27;s choice in a boolean variable.</td><td>Title, Message, output variable</td></tr><tr><td><strong>text entry</strong><br><span class="type-pill">dialog_input_text</span></td><td>LogicPad</td><td>Displays a dialog that prompts the user to enter text and assigns the entered text to a variable.</td><td>Message, output variable</td></tr><tr><td><strong>individual exception</strong><br><span class="type-pill">catch_error</span></td><td>Basic</td><td>Executed when an exception occurs at the specified node.</td><td>-</td></tr><tr><td><strong>Desktop Notification</strong><br><span class="type-pill">toast_notify</span></td><td>Windows</td><td>Desktop notification with specified text and images.</td><td>Title, body, image</td></tr><tr><td><strong>Run Sub-Workflow</strong><br><span class="type-pill">run_workflow</span></td><td>LogicPad</td><td>Calls and executes another LogicPad workflow (.lpf) file as a subroutine.</td><td>input file path, Share Variables</td></tr><tr><td><strong>file read</strong><br><span class="type-pill">file_read</span></td><td>Files</td><td>Reads the contents of the file at the specified path into a variable.</td><td>input file path, variable</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Ready-to-Run Sample Workflows (.lpf Included)</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="../recipes/0010-excel-monthly-sales-standalone-exe-tool.html"><span class="rel-pat-id">#0010 · 0010_excel_monthly_sales_standalone_exe_tool.lpf</span><span class="rel-pat-title">Monthly Sales Workbook (Dept Rollup) — Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a><a class="rel-pat-link" href="../recipes/0470-notify-new-lead-assign-standalone-exe-tool.html"><span class="rel-pat-id">#0470 · 0470_notify_new_lead_assign_standalone_exe_tool.lpf</span><span class="rel-pat-title">Inbound Enterprise Sales Lead Instant Alert — Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a><a class="rel-pat-link" href="../recipes/0990-tool-subflow-auth-log-standalone-exe-tool.html"><span class="rel-pat-id">#0990 · 0990_tool_subflow_auth_log_standalone_exe_tool.lpf</span><span class="rel-pat-title">Shared Auth &amp; Audit Sub-Workflow Runner — Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a><a class="rel-pat-link" href="../recipes/1050-tool-approval-gate-exe-standalone-exe-tool.html"><span class="rel-pat-id">#1050 · 1050_tool_approval_gate_exe_standalone_exe_tool.lpf</span><span class="rel-pat-title">Budget Approval Gate Mini-Tool (.exe Ready) — Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Frequently Asked Questions</h2>
+    <div><div class="faq-item"><p class="faq-q">Do target Windows PCs need LogicPad or Python pre-installed to run exported .exe files?</p><p class="faq-a">No. Exported standalone .exe and portable ZIP packages are self-contained and run directly on Windows 10 and Windows 11 (x64) without extra runtime setup.</p></div><div class="faq-item"><p class="faq-q">Who can we contact for volume or team deployment inquiries?</p><p class="faq-a">For organization-wide or volume deployment inquiries, please reach out anytime via our Feedback form or email contact@logicpad.org.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Explore Other Automation Solutions</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="rpa-desktop-automation.html"><span class="rel-pat-id">Desktop RPA · 4-Layer Self-Healing UI</span><span class="rel-pat-title">Resilient Windows Desktop RPA That Survives Layout &amp; Coordinate Shifts</span></a><a class="rel-pat-link current" href="standalone-exe-builder.html"><span class="rel-pat-id">Standalone .exe Export · Zero-Install Distribution</span><span class="rel-pat-title">Compile Visual Workflows into Single-File Windows .exe Tools</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">Cloud AI · Local LLMs · 5-Layer Secret Masking</span><span class="rel-pat-title">Orchestrate ChatGPT, Claude, Gemini &amp; Local Ollama LLMs in Visual Workflows</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel · CSV · Visual 2D Array Grid</span><span class="rel-pat-title">Automate Excel Reports, CSV Pipelines &amp; 2D Table Analytics Without Macros</span></a><a class="rel-pat-link" href="web-scraping-api-automation.html"><span class="rel-pat-id">Built-In WebView2 · REST APIs · Native Messaging</span><span class="rel-pat-title">Automate Web Portals, REST APIs &amp; Instant Team Alerts (Email, Slack, Teams, Discord, LINE)</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">Algorithm Education · Citizen Developer Training · Python 3.13</span><span class="rel-pat-title">Learn Algorithms Visually &amp; Scale Smoothly from No-Code to Python 3.13</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://logicpad.org/sitemaps/sitemap-core-97langs.xml</loc>
+    <lastmod>2026-12-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://logicpad.org/sitemaps/sitemap-recipes-ja.xml</loc>
+    <lastmod>2026-12-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://logicpad.org/sitemaps/sitemap-recipes-en.xml</loc>
+    <lastmod>2026-12-25</lastmod>
+  </sitemap>
+</sitemapindex>

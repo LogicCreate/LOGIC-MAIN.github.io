@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Վիզուալ ծրագրավորման և ԱԲ ավտոմատացման հարթակ Windows-ի համար</title>
+  <meta name="description" content="LogicPad-ը Windows-ի համար ստեղծված վիզուալ ծրագրավորման և ԱԲ ավտոմատացման բնիկ հարթակ է՝ 221 ներկառուցված հանգույցներով, բազմաչափ զանգվածներով, ամպային և լոկալ LLM-ներով, Excel-ով, WebView2-ով, անցանց OCR-ով, RPA-ով և ներդրված Python 3.13 + Pillow միջավայրով։">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Վիզուալ ծրագրավորման և ԱԲ ավտոմատացման հարթակ Windows-ի համար">
+  <meta property="og:description" content="LogicPad-ը Windows-ի համար ստեղծված վիզուալ ծրագրավորման և ԱԲ ավտոմատացման բնիկ հարթակ է՝ 221 ներկառուցված հանգույցներով, բազմաչափ զանգվածներով, ամպային և լոկալ LLM-ներով, Excel-ով, WebView2-ով, անցանց OCR-ով, RPA-ով և ներդրված Python 3.13 + Pillow միջավայրով։">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/hy/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="hy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Վիզուալ ծրագրավորման և ԱԲ ավտոմատացման հարթակ Windows-ի համար">
+  <meta name="twitter:description" content="LogicPad-ը Windows-ի համար ստեղծված վիզուալ ծրագրավորման և ԱԲ ավտոմատացման բնիկ հարթակ է՝ 221 ներկառուցված հանգույցներով, բազմաչափ զանգվածներով, ամպային և լոկալ LLM-ներով, Excel-ով, WebView2-ով, անցանց OCR-ով, RPA-ով և ներդրված Python 3.13 + Pillow միջավայրով։">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="hy";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"hy","url":"https://logicpad.org/hy/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad-ը Windows-ի համար ստեղծված վիզուալ ծրագրավորման և ԱԲ ավտոմատացման բնիկ հարթակ է՝ 221 ներկառուցված հանգույցներով, բազմաչափ զանգվածներով, ամպային և լոկալ LLM-ներով, Excel-ով, WebView2-ով, անցանց OCR-ով, RPA-ով և ներդրված Python 3.13 + Pillow միջավայրով։","featureList":["ԱԲ զրուցարանով հոսքերի կառուցիչ և լոկալ LLM-ներ","15 կատեգորիայից բաղկացած ստանդարտ հանգույցների հարուստ գրադարան","N-չափանի զանգվածներ և Excel-ի ոճով աղյուսակ","Ինքնաբավ Python (+ Pillow) և սկրիպտավորում","WebView2 դիտարկիչ, REST API և ներբեռնումներ","Excel միջակայքերի արագ մուտք/ելք, PDF և անցանց OCR","Խելացի տոպոլոգիական դասավորություն և ուղղանկյուն սլաքներ","Discord, Slack, Teams, էլ. փոստ և աշխատասեղանի RPA","Էրգոնոմիկ կառավարում և 97 լեզու","Ինքնավար .exe ֆայլերի և դյուրակիր ZIP փաթեթների կառուցիչ"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Տեսեք LogicPad-ը գործողության մեջ 2:37 վայրկյանում","description":"Փորձեք իրական քայլ առ քայլ աշխատահոսքի կառուցում՝ վիզուալ հանգույցների որոնումից, AI Chat գեներացիայից և 0 ms ուղիղ կատարումից մինչև Excel ոճի 2D զանգվածների աղյուսակ, ինքնավերականգնվող RPA և մեկ ֆայլով .exe արտահանում։","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/hy/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"hy"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 հանգույց · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Ցուցադրություն</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Մեկնարկ և ուղեցույց</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Օրինակելի .lpf ֆայլեր (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Հնարավորություններ</a>
+        <a href="#features" id="nav-features">Հնարավորություններ</a>
+        <a href="#download" id="nav-download">Ներբեռնել</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Հայերեն</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">HY</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Windows-ի համար նախագծված վիզուալ ծրագրավորման և ԱԲ ավտոմատացման բնիկ հարթակ՝ ստեղծված պարզության, հուսալիության և արագության համար։ Հեշտությամբ կառուցեք աշխատանքային հոսքեր 221 ներկառուցված ստանդարտ հանգույցների, բազմաչափ զանգվածների, ամպային և լոկալ LLM-ների, Excel-ի, WebView2-ի, անցանց OCR-ի, աշխատասեղանի RPA-ի և ինքնաբավ Python 3.13 միջավայրի օգնությամբ։</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Ներբեռնել Microsoft Store-ից</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Կարդալ մեկնարկը և ամբողջական ուղեցույցը</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Դիտել 2:37 վայրկյանանոց շնորհանդեսը</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Փորձեք բոլոր հնարավորությունները 15 օր անվճար՝ ԱԲ չաթ, RPA ձայնագրում և EXE արտահանում</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Ներկառուցված ստանդարտ հանգույցներ (15 կատեգորիա)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Տիպավորված զանգվածներ և Excel-ի ոճով աղյուսակ</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Ներդրված Pillow-ով + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Միջերեսի լեզուներ · Բաց և մուգ թեմաներ</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">5-վայրկյանանոց գործնական ծանոթություն</span>
+    <h2 id="vid-h2">Տեսեք LogicPad-ը գործողության մեջ 2:37 վայրկյանում</h2>
+    <p id="vid-p">Փորձեք իրական քայլ առ քայլ աշխատահոսքի կառուցում՝ վիզուալ հանգույցների որոնումից, AI Chat գեներացիայից և 0 ms ուղիղ կատարումից մինչև Excel ոճի 2D զանգվածների աղյուսակ, ինքնավերականգնվող RPA և մեկ ֆայլով .exe արտահանում։</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Վիզուալ հանգույցներ</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI օգնական</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms ուղիղ գործարկում</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D զանգվածի աղյուսակ</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA ձայնագրում</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe կառուցում</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Ձայնը ՄԻԱՑՎԱԾ Է</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Կրկնել</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Վիզուալ հանգույցներ</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Որոնեք &#x27;csv&#x27; ձախ կողմի Node Browser-ում և տեղադրեք ստանդարտ հանգույցները ցանցի վրա՝ վիզուալ կապելով Read CSV → If Branch → Write Excel Range։</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Մաքուր աշխատանքային միջավայր բաց և մուգ ռեժիմներում</h2>
+    <p id="sc-p">Բարձր խտության (High-DPI) Direct2D վեկտորային արտապատկերումը պահպանում է բարդ գրաֆների, զանգվածների աղյուսակների և ԱԲ բացատրությունների հստակությունը ձեր ընտրած լեզվով։</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. ԱԲ բլոկ-սխեմաների կառուցիչ</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel-ի ոճով 2D զանգվածների աղյուսակ</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Ամպային ԱԲ և լոկալ LLM-ներ</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Վեբ, Excel և Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Մեդիա տվյալների վիզուալ խմբագրիչներ</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/hy_1.webp?v=126" alt="LogicPad | Վիզուալ ծրագրավորման և ԱԲ ավտոմատացման հարթակ Windows-ի համար">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Մուգ ռեժիմ — Ավտոմատ կառուցեք և բացատրեք ճյուղավորումներով ու ցիկլերով բազմաքայլ աշխատանքային հոսքեր՝ բնական լեզվով ԱԲ զրուցարանի միջոցով։</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1 050 գործնական գրասենյակային և բիզնես ավտոմատացումների կատալոգ (15 բաժին × 70 բաղադրատոմս)</span>
+      <h2>1 058 գործնական աշխատահոսքերի օրինակներ (8 հիմնական դաս + 1 050 բիզնես սցենար 15 ոլորտներում)</h2>
+      <p>Ուսումնասիրեք 1 050 պատրաստի աշխատահոսք 15 գործարար ոլորտներում՝ Excel հաշվետվություններ, 2D CSV աղյուսակներ, ֆայլերի/ZIP/PDF կառավարում, Regex տեքստի մաքրում, դիտարկիչի ավտոմատացում, REST API, Slack/Teams/Discord/էլ․ փոստի ծանուցումներ, գեներատիվ ԱԲ և տեղային LLM մոդելներ, աշխատասեղանի RPA և անկախ .exe գործիքներ, ինչպես նաև 8 հիմնական ուսուցողական օրինակ։ Սեղմեք «Բացել մանրամասն ուղեցույցը»՝ տեսնելու բիզնես նպատակը, հանգույցների քայլ առ քայլ բացատրությունը, փոփոխականների աղյուսակը և հարմարեցման խորհուրդները, ապա ներբեռնեք .lpf ֆայլը մեկ սեղմումով։</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel և էլեկտրոնային աղյուսակներ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 գրասենյակային բաղադրատոմս՝ ամսական վաճառքներ, չվճարված հաշիվներ, նվազագույն պաշար, բյուջեի շեղում և VBA մակրոներ։</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV և 2D աղյուսակների վերլուծություն</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 տվյալային բաղադրատոմս՝ POS վարկանիշներ, կրկնօրինակների հեռացում, կոդավորումներ, բանկային համադրում և 2D զանգվածներ։</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Ֆայլեր, ZIP և PDF կառավարում</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 վարչական բաղադրատոմս՝ ամենօրյա ZIP պահուստավորում, մատակարարումների ստուգում, PDF հաշիվների աուդիտ և պայմանագրերի արխիվ։</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Տեքստի մաքրում և Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 տեքստային բաղադրատոմս՝ էլ․ հասցեների և հեռախոսների քաղում, զրոներով լրացում, տվյալների քողարկում, URL հավաքում և մատյաններ։</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Վեբ դիտարկիչի ավտոմատացում</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2 բաղադրատոմս՝ պորտալների KPI հավաքում, գների մոնիթորինգ, փոխարժեքներ, XPath սպասում, JS DOM և էկրանի նկարներ։</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API և JSON ինտեգրում</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ինտեգրման բաղադրատոմս՝ պաշարների REST հարցումներ, Webhook POST ուղարկում, ներդրված JSON և HTTP ներբեռնումներ։</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Էլ․ փոստ և թիմային չատի ազդանշաններ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ծանուցման բաղադրատոմս՝ առավոտյան KPI ամփոփագրեր, SLA տագնապներ և գիշերային հաշվետվություններ Slack, Teams, Discord, LINE և SMTP։</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Գեներատիվ ԱԲ և տեղային LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ԱԲ բաղադրատոմս՝ ժողովների ամփոփում, տրամադրության վերլուծություն, DeepL թարգմանություն, NDA ստուգում տեղային Ollama-ով և SQL աուդիտ։</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Աշխատասեղանի RPA և UI կառավարում</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows RPA բաղադրատոմս՝ պատվերների մուտքագրում ERP, UI տարրերի սպասում, ստեղնաշարի դյուրանցումներ, մկնիկի քաշում և էկրանի OCR։</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Պատկերներ, QR կոդեր և OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 մեդիա բաղադրատոմս՝ ապրանքների նկարների չափափոխում, ջրանիշեր, գույքի QR կոդեր և անդորրագրերի օֆլայն OCR։</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Ամսաթվեր, ժամկետներ և գրաֆիկներ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ժամանակային բաղադրատոմս՝ +30 օր վճարման ժամկետ, պայմանագրի հիշեցում, հերթափոխի հաշվարկ, ժամանակային դրոշմ և 09:00 մեկնարկ։</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Ֆինանսներ, հարկեր և ճշգրիտ հաշվարկ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ճշգրիտ կոտորակային բաղադրատոմս՝ ԱԱՀ կլորացում առանց սխալի, համախառն մարժա, բարդ տոկոս և ինքնածախսածածկման կետ։</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. ՏՏ շահագործում և անվտանգություն</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 համակարգային բաղադրատոմս՝ SHA-256/512 ստուգում, գործընթացների հսկում, միջավայրի փոփոխականներ, սեղմատախտակ և TTS ձայնային ազդանշան։</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell և C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 բազմալեզու սցենար՝ ներկառուցված Python 3.13 (Pillow-ով), PowerShell, C#, VB.NET, JS և CLI գործիքների համադրմամբ։</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Ենթահոսքեր, վերականգնում և .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ճարտարապետական բաղադրատոմս՝ մոդուլային ենթահոսքեր, սխալների ինքնավերականգնում, հաստատման պատուհան և Ctrl+Shift+B .exe հավաքում։</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Օրինակելի .lpf ֆայլեր (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Հնարավորություններ →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Պաշտոնական փաստաթղթավորում · 8 մաս · 20 գլուխ · 221 հանգույցի հանրագիտարան</span>
+      <h2 id="gp-h2">Սովորեք քայլ առ քայլ՝ Արագ մեկնարկի և ամբողջական ձեռնարկի միջոցով</h2>
+      <p id="gp-p">Ձեր առաջին 3-րոպեանոց հոսքից մինչև պայմանների, ցիկլերի, 2D զանգվածների, ԱԲ հրահանգների կազմման, Excel-ի, WebView2-ի, անցանց OCR-ի, աշխատասեղանի RPA-ի վիզուալ ուղեցույցներ և բոլոր 221 հանգույցների ինտերակտիվ տեղեկատու։</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Քայլ 1. Արագ մեկնարկ</span><h3>Ձեր առաջին հոսքը 3 րոպեում</h3><p>Տեղադրեք LogicPad-ը, միացրեք Start → Output → End, սեղմեք F5՝ գործարկելու համար, և յուրացրեք աշխատանքային 6 հիմնական վահանակները։</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Քայլ 2. Հիմնական տրամաբանություն</span><h3>Փոփոխականներ, If ճյուղավորումներ, ցիկլեր և զանգվածներ</h3><p>Տեսողականորեն հասկացեք անսխալ ռացիոնալ թվաբանությունը, If-ի մաքուր 2D դասավորությունը, ցիկլի վերադարձի ոսկե կանոնները և 2D աղյուսակների վիճակագրությունը։</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Քայլ 3. Իրական ավտոմատացում</span><h3>ԱԲ օգնական, Excel, Վեբ, OCR և RPA</h3><p>Կառուցեք գործնական հոսքեր բնական լեզվով ԱԲ-ի, CSV/JSON/PDF-ի, OpenXML Excel միջակայքերի, եզրային ներկման, անցանց OCR-ի և RPA-ի միջոցով։</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Քայլ 4. Հանրագիտարան</span><h3>Բոլոր 221 հանգույցները, հուշաթերթիկներ և ՀՏՀ</h3><p>Որոնեք յուրաքանչյուր հանգույց և պարամետր բոլոր 15 կատեգորիաներում, ինչպես նաև Regex/XPath/ստեղնաշարի հուշաթերթիկներ, պատրաստի .lpf օրինակներ և ՀՏՀ։</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Բացել արագ մեկնարկը և ամբողջական ուղեցույցը →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Հիմնական հնարավորություններ</h2>
+    <p id="ft-p">Առաջնահերթություն տվեք վիզուալ ստանդարտ հանգույցներին՝ ընթեռնելիության և սպասարկելիության համար, և կիրառեք ներկառուցված սկրիպտավորումը, երբ անհրաժեշտ են հատուկ ալգորիթմներ։</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">ԱԲ օգնական</span><h3>ԱԲ զրուցարանով հոսքերի կառուցիչ և լոկալ LLM-ներ</h3><p>Գեներացրեք, բացատրեք և կառավարեք բլոկ-սխեմաներ բնական լեզվով։ Աջակցում է OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity և լոկալ մոդելներ (Ollama, LM Studio, vLLM)։</p></div><div class="feature-card"><span class="feature-tag">221 հանգույց</span><h3>15 կատեգորիայից բաղկացած ստանդարտ հանգույցների հարուստ գրադարան</h3><p>Կառուցեք ամբողջական հոսքեր առանց կոդ գրելու՝ օգտագործելով 221 հանգույց պայմանների, ցիկլերի, բացառությունների, մաթեմատիկայի, regex-ի, զանգվածների վիճակագրության, CSV, JSON, ZIP, PDF, Excel, անցանց OCR, TTS և RPA-ի համար։</p></div><div class="feature-card"><span class="feature-tag">Տվյալներ և զանգվածներ</span><h3>N-չափանի զանգվածներ և Excel-ի ոճով աղյուսակ</h3><p>Ստեղծեք 1D ցուցակներ, 2D աղյուսակներ և N-D զանգվածներ տվյալների բոլոր տիպերի համար՝ աղյուսակային խմբագրմամբ, TSV տեղադրմամբ, matrix[r, c] ինդեքսավորմամբ, մեկ հանգույցով վիճակագրությամբ, կրկնօրինակների հեռացմամբ և կտրվածքներով։</p></div><div class="feature-card"><span class="feature-tag">Ներկառուցված Python 3.13</span><h3>Ինքնաբավ Python (+ Pillow) և սկրիպտավորում</h3><p>Ներառում է ներդրված Python 3.13 միջավայր՝ բոլոր 20 ստանդարտ C ընդլայնումներով և Pillow (PIL) գրադարանով, ինչպես նաև C#, VB.NET, PowerShell, JavaScript, VBScript և Batch հանգույցներ։</p></div><div class="feature-card"><span class="feature-tag">Վեբ և API</span><h3>WebView2 դիտարկիչ, REST API և ներբեռնումներ</h3><p>Ավտոմատացրեք ժամանակակից վեբ հավելվածները ներկառուցված WebView2-ի XPath սպասումներով, սեղմումներով, ձևաթղթերի լրացմամբ, JavaScript-ի կատարմամբ և էկրանակադրերով, կամ ուղիղ միացեք REST API-ներին, HTTP ներբեռնումներին և IMAP փոստին։</p></div><div class="feature-card"><span class="feature-tag">Office, PDF և OCR</span><h3>Excel միջակայքերի արագ մուտք/ելք, PDF և անցանց OCR</h3><p>Կարդացեք և գրեք Excel-ի ամբողջական միջակայքեր միլիվայրկյանների ընթացքում նույնիսկ առանց տեղադրված Excel-ի, գործարկեք VBA մակրոսներ, արտապատկերեք PDF էջեր, փոխեք պատկերի արտաքին ֆոնը (border_fill) և կատարեք անցանց Windows OCR։</p></div><div class="feature-card"><span class="feature-tag">Գրաֆի դասավորություն</span><h3>Խելացի տոպոլոգիական դասավորություն և ուղղանկյուն սլաքներ</h3><p>Ավտոմատ 2D հիերարխիկ ձևաչափումը կոկիկ դասավորում է ճյուղավորումներն ու ցիկլերը 25px ցանցի վրա՝ խոչընդոտները շրջանցող սլաքներով և չվերածածկվող TRUE/FALSE պիտակներով։</p></div><div class="feature-card"><span class="feature-tag">Հաղորդագրություններ և RPA</span><h3>Discord, Slack, Teams, էլ. փոստ և աշխատասեղանի RPA</h3><p>Ուղարկեք հաշվետվություններ և կցված ֆայլեր Discord Webhook-ներին, Teams-ին, Slack-ին, LINE-ին, SMTP փոստին և TTS ձայնային համակարգին, կամ ավտոմատացրեք Windows ծրագրերը մկնիկի, ստեղնաշարի, պատուհանների և պրոցեսների կառավարմամբ՝ նույնիսկ կողպված էկրանի դեպքում։</p></div><div class="feature-card"><span class="feature-tag">Բնիկ UX</span><h3>Էրգոնոմիկ կառավարում և 97 լեզու</h3><p>Նախագծված է Win32 և Direct2D արագագործությամբ՝ Ctrl+I հանգույցի արագ տեղադրում, պիտակի սեղմմամբ և Tab/Shift+Tab-ով հատկությունների նավիգացիա, կանգառի կետեր, Git-ի համար հարմար .lpf JSON ֆայլեր և 97 լեզու։</p></div><div class="feature-card"><span class="feature-tag">Ինքնավար .exe</span><h3>Ինքնավար .exe ֆայլերի և դյուրակիր ZIP փաթեթների կառուցիչ</h3><p>Արտահանեք ցանկացած աշխատանքային հոսք Ctrl+Shift+B-ով որպես մեկ .exe ֆայլ կամ դյուրակիր .zip փաթեթ՝ առանց LogicPad կամ Python տեղադրված Windows համակարգիչների համար՝ ներառյալ մուտքային ձև, CLI, .png/.ico պատկերակ, UAC, .pfx ստորագրություն և DPAPI պաշտպանություն։</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Թողարկումների պատմություն</h2>
+      <p id="hist-p">Շարունակական ճարտարագիտական զարգացում՝ ուղղված երկարաժամկետ հուսալիությանը, մաքուր վիզուալ կառուցվածքին և Windows-ի ինքնաբավ ավտոմատացմանը։</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 ստանդարտ հանգույց, N-D զանգվածներ և ինքնաբավ կատարման միջավայր</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Փորձեք բոլոր հնարավորությունները 15 օր անվճար՝ ԱԲ չաթ, RPA ձայնագրում և EXE արտահանում</li><li>v1.0.115.0: Հաստատուն O(1) հիշողության օգտագործում երկար ցիկլերում և ռեսուրսների օպտիմալացում 27 կետով — Հաստատուն O(1) հիշողություն և 1 սեղմումով Հետարկել/Կրկնել․ հիշողության նոր կառավարումն անմիջապես ազատում է միջանկյալ տվյալներն ու պատկերները (OpenCV/Bitmap), զանգվածները և ենթահոսքերը՝ առանց RAM-ի աճի և բազմահոսք անվտանգ UI գծագրմամբ։ Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP և ժամանակավոր ֆայլերի ռեսուրսների լիարժեք ազատում։ Direct2D, WebView2, ամրացվող վահանակների, RPA գրանցման և սեղմատախտակի բարձր կայունություն։</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Անցում X API v2 OAuth 2.0-ի (1 հպումով PKCE և DPAPI թոքենների թարմացում), մաքուր C++ SMTP/IMAP էլ. փոստ և արդիականացված Teams, Slack, LINE և Discord հանգույցներ առանց Python/zlib-ի (40+ ՄԲ ավելի փոքր .exe), RPA Win+R ձայնագրում և 97 լեզուների լիարժեք թարգմանություն։</li><li>v0.0.0.112: Թարմացված բարձր լուծաչափով Direct2D տպագրության շարժիչ (դատարկ էջերի շտկում, ավտոմատ տեղավորում էջում, մաքուր տպագրություն մուգ ռեժիմում և Ctrl+P) — Դատարկ էջերի տպագրության շտկում և նոր 600-DPI շերտային շարժիչ. վերացվել է սխալը, երբ հանգույցները, սլաքները և նշումները գծվում էին էկրանին՝ տպիչի փոխարեն, ծրագրային Direct2D ռաստերիզացիայով և StretchDIBits-ով՝ լազերային, թանաքային, PDF և 2400x600 DPI տպիչների համար։ Ավտոմատ տեղավորում թղթի վրա և հստակ սև թանաք նաև մուգ ռեժիմում. հաշվարկում է բոլոր հանգույցների, մեկնաբանությունների, Բեզյեի սլաքների և TRUE/FALSE պիտակների սահմանները նույնիսկ բացասական կոորդինատներում՝ միշտ տպելով սպիտակ թղթի վրա առանց ցանցի ու նշման բռնակների։ Ctrl+P դյուրանցում և ընտրվածի տպագրություն. ավելացվել է Ctrl+P ստեղնաշարային դյուրանցումը, ընտրված օբյեկտների տպագրությունը Windows-ի պատուհանում և ֆայլի անունը տպագրության առաջադրանքում։</li><li>v0.0.0.111: Թվերի և տեքստի ուղղակի մուտքագրում պայմանի (If) հանգույցում, սլաքների 100% հայելային համաչափ ուղղորդում առանց համընկնումների և 1058 օրինակ + 60վ տեսանյութ — Ուղղակի թվային և տեքստային արժեքներ Պայմանի (If) հանգույցում. Արժեք 1 և Արժեք 2 դաշտերում առանց ժամանակավոր փոփոխականների մուտքագրեք թվեր (10, -3.5, կոտորակներ՝ 1/3), տողեր, դատարկ համեմատություն, տրամաբանական արժեքներ, ամսաթվեր և գույներ՝ բոլոր տիպերի փոփոխականների ընտրիչի ու arr[i]-ի հետ միասին՝ IDE-ում և անկախ .exe-ում 100% նույնական գնահատմամբ։ Սլաքների 100% աջ-ձախ համաչափ ուղղորդում առանց հանգույցների հատման. միասնական ճյուղավորումներ (կողմ-&gt;վերև), միավորումներ (ներքև-&gt;կողմ), արտաքին ցիկլային վերադարձներ, 45° անկյուններ և Բեզյեի խոչընդոտների շրջանցում՝ առանց TRUE/FALSE պիտակների համընկնման։ Ավելացվել են 1058 գործնական LPF v2 օրինակներ, 240 ՀՏՀ և բառարանային եզրույթներ ու 60 վայրկյանանոց Full-HD ուղեցույց տեսանյութ բոլոր 97 լեզուներով։</li><li>v0.0.0.110: LPF v2 ձևաչափ ԱԲ-ի և Git-ի համար, բոլոր 221 հանգույցների snake_case ստանդարտացում, երկկողմանի պատճենում Excel-ի հետ և ընտրանքներ 97 լեզվով — LPF v2 ֆայլային ձևաչափ և snake_case անվանումներ բոլոր 221 հանգույցների համար. դետերմինիստական դասավորում, մեկ տողով Git տարբերություններ, հաստատուն անգլերեն պարամետրերի բանալիներ, գաղտնի փոփոխականներ Windows-ի հավատարմագրերի կառավարչով և առկա .lpf ֆայլերի ավտոմատ փոխակերպում։ Երկկողմանի պատճենում և տեղադրում զանգվածների ցանցի և Excel-ի միջև. տիրույթի ընտրություն և Ctrl+C / Ctrl+V փոխանակում 1D/2D ցանցի ու Excel-ի միջև՝ տողերի/սյուների ավտոմատ ընդլայնմամբ, Ctrl+Z հետարկմամբ, բազմատող բջիջներով, սկզբնական զրոների պահպանմամբ և բարելավված CSV/Excel 2D հանգույցներով։ Բացվող ընտրանքների տեղայնացում 97 լեզվով, հուսալի .exe արտահանում պատուհանների միջև և RPA քաշման ուղղում. 12 հանգույցի 77 ընտրանքները ցուցադրվում են 97 լեզվով, LogicPad-ի պատուհանների միջև տեղադրումը ներառում է փոփոխականներն ու ենթահոսքերը .exe-ում, իսկ RPA քաշումը պահպանում է մաքուր թվային կոորդինատներ։</li><li>v0.0.0.109: Աշխատահոսքի նվագարկման արագության 6-աստիճան կառավարում, զրոյական սպասման (0 ms) առավելագույն արագության շարժիչ և ինքնուրույն .exe-ի արագության կարգավորում — Գործիքագոտու նվագարկման արագության ընտրիչ (6 ռեժիմ և փոփոխում կատարման ընթացքում)․ Գործարկել կոճակի կողքին ավելացվել է Առավելագույն (0 ms), 4x (25 ms), 2x (50 ms), 1x Ստանդարտ (100 ms), 0.5x (250 ms) և 0.2x (500 ms) ընտրիչը՝ անմիջական կիրառմամբ և ավտոմատ պահպանմամբ։ Իրական զրոյական սպասումով (0 ms) առավելագույն արագության շարժիչ․ Առավելագույն ռեժիմը վերացնում է հանգույցների միջև բոլոր դադարները և UI-ի վերագծման սպասումները՝ ապահովելով ցիկլերի առավելագույն արագություն և պահպանելով ժամաչափի հանգույցները։ Ինքնուրույն .exe-ի արագության կարգավորում և կայունության բարելավում․ .exe-ի ստեղծման վարպետում (Ctrl+Shift+B) ավելացվել է արագության ընտրություն (IDE-ի արագության ժառանգում, VM մանիֆեստի պահպանում, --speed= / --delay-ms= CLI ընտրանքներ) և կտավի հղումների անվտանգ մաքրում նոր ֆայլ բացելիս։</li><li>v0.0.0.108: Ներկառուցված դիտարկիչի լիարժեք ամրացում, Direct2D արագացում և միասնական միջերես — Ներկառուցված դիտարկիչի (WebView2) լիարժեք ամրացում և ներդիրների միավորում․ ապահովվում է 4 ուղղությամբ բաժանված ամրացում, առանց կրկնակի վերնագրի ներդիրներով միավորում, ինչպես նաև լողացող պատուհանի անջատում և վերաամրացում մյուս վահանակների կողքին։ Direct2D գծագրման շարժիչի արագացում․ վերացվել է ամեն կադրում վրձինների ու տեքստային ձևաչափերի ստեղծումը, ընդհանրացվել են Direct2D և DirectWrite գործարանները, իսկ փոփոխականների պատուհանի բոլոր 20 տարրերը միավորվել են մեկ ընդհանուր մակերեսի վրա՝ մոտ 2 անգամ արագ բացվելու համար։ Հավելվածի պատկերակի կապույտ գրադիենտ AI զրույցում, կենտրոնացված կարգավորումներ և Դիտում մենյուի նշումներ․ սպասման անիմացիան օգտագործում է առագաստանավի պատկերակի կապույտ գույները, կարգավորումների պատուհանը բացվում է կենտրոնում՝ էկրանի սահմաններում, իսկ Դիտում մենյուի նշումները համաժամեցվում են։</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Ընդլայնված ավտոմատացում և ամպային ծառայությունների ինտեգրում</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Ավելացվել են Excel COM ավտոմատացման հանգույցներ՝ աշխատագիրք ստեղծելու, բջիջներ կարդալու/գրելու, մակրոսներ գործարկելու և պատկերներ տեղադրելու համար։</li><li>Ներդրվել են REST API հաղորդակցության և ամպային ԱԲ հանգույցներ (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL)։</li><li>Ընդլայնվել են էլ. փոստի, Microsoft Teams-ի, Slack-ի, LINE ծանուցումների, կառուցվածքային JSON հոսքերի և բացառությունների ուղղորդման հնարավորությունները։</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Հանրային նախադիտում և հիմնական բնիկ ճարտարապետություն</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Ավելացվել է յուրաքանչյուր մոնիտորի համար High-DPI աջակցություն, ճկուն ամրացվող վահանակներ, WebView2 դիտարկիչի ավտոմատացում և բազմալեզու սկրիպտավորում։</li><li>Կառուցվել է Direct2D հանգույցների կտավը, ցանցին կպչելու մեխանիզմը, ճշգրիտ ռացիոնալ թվերի շարժիչը և ոչ քայքայիչ Հետարկել/Կրկնել պատմությունը։</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Սկսեք աշխատել LogicPad-ով</h2>
+    <p id="dl-p">Պաշտոնապես հասանելի է Microsoft Store-ում Windows 10-ի և Windows 11-ի (x64) համար՝ ավտոմատ թարմացումներով։ Սկսելու համար ուսումնասիրեք մեկնարկի ուղեցույցը և պատրաստի օրինակները։</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Բացել Microsoft Store-ում</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Կարդալ մեկնարկը և ամբողջական ուղեցույցը</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Փորձեք բոլոր հնարավորությունները 15 օր անվճար՝ ԱԲ չաթ, RPA ձայնագրում և EXE արտահանում</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="hy" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad նախագիծ։ Բոլոր իրավունքները պաշտպանված են։</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Գլխավոր</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Մեկնարկ և ուղեցույց</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Օրինակելի .lpf ֆայլեր (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Հնարավորություններ</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Թողարկման նշումներ</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Գաղտնիության քաղաքականություն</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Հետադարձ կապ</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

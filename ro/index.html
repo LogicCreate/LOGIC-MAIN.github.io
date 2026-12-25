@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Platformă de programare vizuală și automatizare AI pentru Windows</title>
+  <meta name="description" content="LogicPad este o platformă nativă Windows de programare vizuală și automatizare AI cu 221 noduri integrate, tablouri multidimensionale, modele LLM în cloud și locale, Excel, WebView2, OCR offline, RPA și Python 3.13 + Pillow incluse.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Platformă de programare vizuală și automatizare AI pentru Windows">
+  <meta property="og:description" content="LogicPad este o platformă nativă Windows de programare vizuală și automatizare AI cu 221 noduri integrate, tablouri multidimensionale, modele LLM în cloud și locale, Excel, WebView2, OCR offline, RPA și Python 3.13 + Pillow incluse.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/ro/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Platformă de programare vizuală și automatizare AI pentru Windows">
+  <meta name="twitter:description" content="LogicPad este o platformă nativă Windows de programare vizuală și automatizare AI cu 221 noduri integrate, tablouri multidimensionale, modele LLM în cloud și locale, Excel, WebView2, OCR offline, RPA și Python 3.13 + Pillow incluse.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="ro";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"ro","url":"https://logicpad.org/ro/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad este o platformă nativă Windows de programare vizuală și automatizare AI cu 221 noduri integrate, tablouri multidimensionale, modele LLM în cloud și locale, Excel, WebView2, OCR offline, RPA și Python 3.13 + Pillow incluse.","featureList":["Generator de fluxuri prin AI Chat și LLM-uri locale","Bibliotecă standard completă în 15 categorii","Tablouri N-dimensionale și grilă în stil Excel","Python autonom (+ Pillow) și scripting","Browser WebView2, REST API și descărcări","I/O rapid pe intervale Excel, randare PDF și OCR offline","Aranjare topologică inteligentă și rutare ortogonală","Discord, Slack, Teams, e-mail și RPA desktop","Ergonomie de tip dialog și 97 de limbi","Generator de executabile independente (.exe) și pachete ZIP"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Vezi LogicPad în acțiune în 2:37 de secunde","description":"Experimentează construirea reală a fluxurilor pas cu pas — de la căutarea vizuală a nodurilor, generarea prin AI Chat și execuția live în 0 ms până la grila de matrice 2D în stil Excel, RPA cu auto-vindecare și exportul într-un singur fișier .exe.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/ro/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"ro"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 noduri · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Prezentare</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Inițiere și ghid</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1.058 Rețete</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Soluții</a>
+        <a href="#features" id="nav-features">Funcționalități</a>
+        <a href="#download" id="nav-download">Descărcare</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Română</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">RO</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">O platformă nativă Windows de programare vizuală și automatizare AI proiectată pentru claritate, fiabilitate și viteză. Construiți fluxuri de lucru fără efort cu 221 noduri standard integrate, tablouri multidimensionale, modele LLM în cloud și locale, Excel, WebView2, OCR offline, RPA desktop și un mediu Python 3.13 autonom.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Descărcați din Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Citiți ghidul de inițiere și manualul complet</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Vezi turul de 2m 37s</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Perioadă de probă gratuită de 15 zile cu toate funcțiile în Microsoft Store</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Noduri standard integrate (15 categorii)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Tablouri tipizate și grilă în stil Excel</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Inclus cu Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Limbi pentru interfață · Mod luminos și întunecat</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">Tur practic al produsului în 2:37 de secunde</span>
+    <h2 id="vid-h2">Vezi LogicPad în acțiune în 2:37 de secunde</h2>
+    <p id="vid-p">Experimentează construirea reală a fluxurilor pas cu pas — de la căutarea vizuală a nodurilor, generarea prin AI Chat și execuția live în 0 ms până la grila de matrice 2D în stil Excel, RPA cu auto-vindecare și exportul într-un singur fișier .exe.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Noduri vizuale</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. Copilot AI</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. Rulare live 0 ms</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. Grilă matrice 2D</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Înregistrare RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Generare .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Sunet PORNIT</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Redă din nou</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Noduri vizuale</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Caută &#x27;csv&#x27; în navigatorul de noduri din stânga și plasează nodurile standard pe grilă — conectând vizual Citire CSV → Ramură condițională → Scriere interval Excel.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Spațiu de lucru curat în modurile luminos și întunecat</h2>
+    <p id="sc-p">Randarea vectorială Direct2D High-DPI menține grafurile complexe de noduri, tabelele de tablouri și explicațiile AI impecabil de clare în limba aleasă pentru interfață.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. Generator AI de diagrame logice</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Grilă de tablouri 2D în stil Excel</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. AI în cloud și modele LLM locale</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel și Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Editoare media vizuale</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/ro_1.webp?v=126" alt="LogicPad | Platformă de programare vizuală și automatizare AI pentru Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Mod întunecat — Construiți și explicați automat fluxuri de lucru în mai mulți pași, cu ramificări și bucle, prin AI Chat în limbaj natural.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Catalogul celor 1.050 de automatizări practice de birou și business (15 categorii × 70 rețete)</span>
+      <h2>1.058 fluxuri de lucru practice (8 tutoriale de bază + 1.050 scenarii reale de afaceri în 15 domenii)</h2>
+      <p>Explorați 1.050 de fluxuri de lucru gata de rulare în 15 domenii de activitate — rapoarte Excel, tabele 2D CSV, gestiune fișiere/ZIP/PDF, curățare text cu Regex, automatizare web, REST API, alerte Slack/Teams/Discord/e-mail, AI generativ și modele LLM locale, RPA desktop și instrumente .exe independente — plus 8 tutoriale fundamentale. Apăsați „Deschide ghidul detaliat” pentru a consulta scenariul, explicația pas cu pas a nodurilor, tabelul variabilelor și sfaturile practice, apoi descărcați fișierul .lpf cu un singur clic.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel și foi de calcul</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete pentru centralizări lunare de vânzări, facturi restante, stocuri minime, abateri bugetare și macrocomenzi VBA.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. Analiză CSV și tabele 2D</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete de date pentru clasamente POS, deduplicare leaduri, conversie codare, reconciliere bancară și tablouri 2D.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Fișiere, arhive ZIP și PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete administrative pentru backupuri zilnice ZIP, verificarea livrărilor, auditul facturilor PDF, rotația jurnalelor și contracte.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Curățare text și Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete text pentru extragerea în lot a e-mailurilor/telefoanelor, completare cu zerouri, anonimizare, extragere URL și analiză loguri.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Automatizare browser web</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete WebView2 pentru extragere KPI din portaluri, monitorizare prețuri, curs valutar, așteptare XPath, JS DOM și capturi.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API și integrări JSON</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete de integrare pentru interogări stoc REST, trimitere Webhook POST, procesare JSON imbricat și descărcări HTTP.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Alerte e-mail și chat de echipă</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete de notificare pentru rapoarte KPI de dimineață, alerte SLA și rapoarte de noapte în Slack, Teams, Discord, LINE și SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. AI generativ și LLM local</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete AI pentru minute de ședință, analiză de sentiment, traducere DeepL, revizuire NDA cu Ollama local și audit SQL.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. RPA desktop și control UI</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete Windows RPA pentru introducere comenzi în ERP, așteptare controale UI, scurtături taste, tragere mouse și OCR ecran.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Imagini, coduri QR și OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete media pentru redimensionare fotografii produse, filigrane, generare/citire coduri QR de inventar și OCR offline chitanțe.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Date, termene și programări</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete temporale pentru scadențe la 30 de zile, alerte reînnoire contracte, calcul pontaj, marcaje de timp și rulare la 09:00.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finanțe, taxe și calcul exact</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete matematice exacte pentru rotunjire TVA fără erori binare, marjă brută, dobândă compusă, plafonare discount și prag de rentabilitate.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. Operațiuni IT și securitate</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete de sistem pentru verificare SHA-256/512, supraveghere procese, variabile de mediu, clipboard și anunțuri vocale TTS.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell și C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de scripturi poliglote combinând Python 3.13 încorporat (cu Pillow), PowerShell, C#, VB.NET, JS și utilitare CLI.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Subfluxuri, recuperare și .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 de rețete arhitecturale pentru subfluxuri modulare, auto-reparare erori, dialoguri de confirmare și compilare .exe cu Ctrl+Shift+B.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1.058 Rețete →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Soluții →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Documentație oficială · 8 părți · 20 de capitole · Enciclopedie cu 221 noduri</span>
+      <h2 id="gp-h2">Învățați pas cu pas cu Ghidul de inițiere și Manualul complet</h2>
+      <p id="gp-p">De la primul dvs. flux de lucru de 3 minute până la ghiduri vizuale clare despre condiții, bucle, tablouri 2D, formularea prompturilor AI, Excel, WebView2, OCR offline, RPA desktop și o referință interactivă pentru toate cele 221 noduri.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Pasul 1: Start rapid</span><h3>Primul dvs. flux în 3 minute</h3><p>Instalați LogicPad, conectați Start → Ieșire → Sfârșit, apăsați F5 pentru rulare și stăpâniți cele 6 panouri principale ale spațiului de lucru.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Pasul 2: Logică de bază</span><h3>Variabile, ramificări If, bucle și tablouri</h3><p>Înțelegeți vizual aritmetica rațională fără erori, așezarea curată 2D a ramificărilor If, regulile de aur ale buclelor și statisticile pe tabele 2D.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Pasul 3: Automatizare reală</span><h3>Copilot AI, Excel, Web, OCR și RPA</h3><p>Construiți fluxuri practice cu AI în limbaj natural, CSV/JSON/PDF, intervale Excel OpenXML instantanee, umplere contur, OCR offline și RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Pasul 4: Enciclopedie</span><h3>Toate cele 221 noduri, fișe rapide și FAQ</h3><p>Căutați fiecare nod și parametru din toate cele 15 categorii, plus fișe rapide pentru Regex/XPath/scurtături, exemple .lpf rulabile și întrebări frecvente.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Deschideți Ghidul de inițiere și Manualul complet →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Capabilități esențiale</h2>
+    <p id="ft-p">Acordați prioritate nodurilor vizuale standard pentru lizibilitate și mentenanță și apelați la scripturile integrate ori de câte ori sunt necesari algoritmi personalizați.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>Generator de fluxuri prin AI Chat și LLM-uri locale</h3><p>Generați, explicați și controlați diagrame logice din limbaj natural. Suportă OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity și servere locale (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 noduri</span><h3>Bibliotecă standard completă în 15 categorii</h3><p>Realizați fluxuri de lucru complete fără cod folosind 221 noduri integrate pentru condiții, bucle, excepții, matematică, regex, statistici pe tablouri, CSV, JSON, ZIP, PDF, intervale Excel, OCR offline, TTS și RPA desktop.</p></div><div class="feature-card"><span class="feature-tag">Date și tablouri</span><h3>Tablouri N-dimensionale și grilă în stil Excel</h3><p>Creați liste 1D, tabele 2D și tablouri N-D pentru toate tipurile de date, cu editare tabelară, lipire TSV, indexare matrix[r, c], statistici printr-un singur nod, eliminare a duplicatelor și feliere.</p></div><div class="feature-card"><span class="feature-tag">Python 3.13 integrat</span><h3>Python autonom (+ Pillow) și scripting</h3><p>Include un mediu Python 3.13 încorporat cu toate cele 20 de extensii C standard și Pillow (PIL) preinstalate — plus noduri pentru C#, VB.NET, PowerShell, JavaScript, VBScript și Batch.</p></div><div class="feature-card"><span class="feature-tag">Web și API</span><h3>Browser WebView2, REST API și descărcări</h3><p>Automatizați aplicații web moderne cu așteptări XPath integrate în WebView2, clicuri, completare de formulare, evaluare JavaScript și capturi de ecran sau conectați-vă direct la REST API, descărcări HTTP și e-mail IMAP.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF și OCR</span><h3>I/O rapid pe intervale Excel, randare PDF și OCR offline</h3><p>Citiți și scrieți intervale întregi Excel în milisecunde chiar și fără Excel instalat, rulați macrocomenzi VBA, randați pagini PDF, recolorați fundalurile exterioare ale imaginilor (border_fill) și rulați OCR offline în Windows.</p></div><div class="feature-card"><span class="feature-tag">Așezare în pagină</span><h3>Aranjare topologică inteligentă și rutare ortogonală</h3><p>Formatarea ierarhică 2D automată aliniază curat ramificările și buclele pe o grilă de 25px, cu ocolirea inteligentă a obstacolelor de către săgeți și etichete TRUE/FALSE fără suprapuneri.</p></div><div class="feature-card"><span class="feature-tag">Mesagerie și RPA</span><h3>Discord, Slack, Teams, e-mail și RPA desktop</h3><p>Trimiteți rapoarte și fișiere atașate către Discord Webhooks, Teams, Slack, LINE, e-mail SMTP și sinteză vocală TTS sau automatizați aplicații Windows prin controlul mouse-ului, tastaturii, ferestrelor și proceselor, inclusiv cu ecranul blocat.</p></div><div class="feature-card"><span class="feature-tag">UX nativ</span><h3>Ergonomie de tip dialog și 97 de limbi</h3><p>Construit cu reactivitate nativă Win32 și Direct2D: inserare rapidă de noduri cu Ctrl+I, navigare prin clic pe etichetă și Tab/Shift+Tab în proprietăți, puncte de întrerupere, fișiere JSON .lpf compatibile cu Git și 97 de limbi UI.</p></div><div class="feature-card"><span class="feature-tag">Executabil .exe</span><h3>Generator de executabile independente (.exe) și pachete ZIP</h3><p>Exportați orice flux cu Ctrl+Shift+B ca un singur fișier .exe sau arhivă .zip portabilă pentru PC-uri fără LogicPad ori Python instalat – cu formular de intrare, mod CLI, pictogramă .png/.ico, UAC, semnătură .pfx și protecție DPAPI.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Istoricul versiunilor</h2>
+      <p id="hist-p">Inginerie continuă axată pe fiabilitate pe termen lung, structură vizuală clară și automatizare Windows complet autonomă.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 noduri standard, tablouri N-D și mediu de execuție autonom</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Interfață modernă „Bento Glass”, perioadă gratuită de 15 zile și evaluare în aplicație, navigare ↑/↓ în câmpuri multilinie și suport pentru 86 de limbi în Store.</li><li>v1.0.115.0: Consum constant de memorie O(1) în bucle lungi și optimizarea resurselor în 27 de puncte — Memorie constantă O(1) cu Anulare/Refacere dintr-un clic: noua gestionare a memoriei eliberează instantaneu datele și imaginile intermediare (OpenCV/Bitmap), tablourile și subfluxurile fără creșterea RAM, păstrând randarea UI sigură pe fire multiple. Eliberare completă a resurselor pentru Excel COM, Python, ActiveScript, buffere Schannel TLS, WinHTTP și fișiere temporare. Stabilitate sporită pentru Direct2D, WebView2, panouri andocabile, înregistrare RPA și clipboard.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Migrare la X API v2 OAuth 2.0 (autorizare PKCE cu 1 clic și rotație DPAPI a tokenurilor), motor C++ nativ pentru e-mail SMTP/IMAP și noduri modernizate Teams (Adaptive Card Webhook &amp; Graph OAuth2), Slack, LINE și Discord fără Python/zlib (fișiere .exe mai mici cu 40+ MB), înregistrare RPA Win+R și 97 de limbi.</li><li>v0.0.0.112: Motor de imprimare Direct2D de înaltă rezoluție refăcut (remedierea paginilor goale, încadrare automată în pagină, cerneală clară în modul întunecat și Ctrl+P) — Remedierea imprimării paginilor albe și motor nou pe benzi de până la 600 DPI: s-a rezolvat problema prin care nodurile, săgețile și notele erau desenate pe ținta ecranului în locul imprimantei, folosind rasterizare software Direct2D și StretchDIBits pentru imprimante laser, inkjet, PDF și 2400x600 DPI. Încadrare și centrare automate pe coală și cerneală neagră clară chiar și în modul întunecat: calculează limitele exacte ale tuturor nodurilor, comentariilor, săgeților Bézier și etichetelor TRUE/FALSE inclusiv la coordonate negative, imprimând mereu pe hârtie albă fără grilă sau mânere de selecție. Comanda rapidă Ctrl+P și imprimarea selecției: s-a adăugat scurtătura globală Ctrl+P, opțiunea Selecție în dialogul de imprimare Windows și numele fișierului în titlul sarcinii de imprimare.</li><li>v0.0.0.111: Introducere directă de numere și text în nodul Condiție (If), rutare a săgeților 100% simetrică fără suprapuneri și 1.058 exemple + videoclip de 60 s — Valori literale directe în nodul Condiție (If): introduceți numere (10, -3.5, fracții precum 1/3), șiruri, verificare de șir gol, valori booleene, date și culori direct în Valoare 1 și Valoare 2 fără variabile temporare, alături de selectorul de variabile pentru toate tipurile și indexarea arr[i], cu paritate de 100% între IDE și .exe independent. Rutare a săgeților 100% simetrică stânga-dreapta fără intersectarea nodurilor: ramificații inferioare (lateral-&gt;sus), unificări (jos-&gt;lateral), întoarceri exterioare de buclă, limite la 45° și ocolire Bézier a obstacolelor cu etichete TRUE/FALSE clare. 1.058 exemple practice LPF v2, 240 de întrebări FAQ și termeni de glosar și un videoclip demonstrativ Full-HD de 60 de secunde în toate cele 97 de limbi.</li><li>v0.0.0.110: Format LPF v2 pentru IA și Git, standardizare snake_case pentru toate cele 221 de noduri, copiere bidirecțională cu Excel și opțiuni în 97 de limbi — Formatul de fișier LPF v2 și identificatori snake_case pe toate cele 221 de noduri: sortare deterministă, diferențe Git pe un singur rând, chei fixe în engleză pentru parametri, variabile secrete prin Windows Credential Manager și migrare automată la deschiderea fișierelor .lpf existente. Copiere și lipire bidirecțională între grila de tablouri și Excel: selecție de interval și Ctrl+C / Ctrl+V între grila 1D/2D și Excel cu extindere automată de rânduri și coloane, anulare Ctrl+Z, celule multilinie, păstrarea zerourilor inițiale și noduri 2D CSV/Excel îmbunătățite. Opțiuni derulante în 97 de limbi, export .exe fiabil între instanțe și corectarea tragerii RPA: toate cele 77 de opțiuni din 12 noduri sunt afișate în 97 de limbi, lipirea între ferestre LogicPad include variabilele și subfluxurile în .exe, iar tragerea RPA salvează coordonate numerice curate.</li><li>v0.0.0.109: Control în 6 trepte al vitezei de redare a fluxului, motor de viteză maximă fără așteptare (0 ms) și setare de viteză pentru .exe independent — Selector de viteză de redare în bara de instrumente (6 trepte și comutare în timpul rulării): lângă butonul Executare a fost adăugat selectorul Max (0 ms), 4x (25 ms), 2x (50 ms), 1x Normal (100 ms), 0.5x (250 ms) și 0.2x (500 ms), cu aplicare imediată și salvare automată. Motor autentic de viteză maximă cu așteptare zero (0 ms): modul Max elimină toate pauzele dintre noduri și așteptările de redesenare a interfeței după fiecare nod pentru randament maxim în bucle, păstrând nodurile explicite Temporizator și Așteptare. Setarea vitezei în expertul pentru .exe independent și stabilitate sporită: expertul .exe (Ctrl+Shift+B) moștenește viteza din IDE, o salvează în manifestul criptat Micro-VM cu opțiunile CLI --speed= / --delay-ms= și curăță în siguranță referințele pânzei la Nou/Deschidere.</li><li>v0.0.0.108: Andocare completă pentru browserul integrat, accelerare Direct2D și interfață armonizată — Andocare completă și grupare în file pentru browserul integrat (WebView2): acceptă acum andocare împărțită în 4 direcții, îmbinare fluidă în file fără antet dublu, precum și desprindere în fereastră flotantă și reandocare alături de Proprietăți, Variabile, Ieșire și Chat AI. Accelerarea motorului de randare Direct2D: au fost eliminate alocările per cadru pentru pensule și formate de text, fabricile Direct2D și DirectWrite sunt partajate în toată aplicația, iar toate cele 20 de controale din dialogul variabilelor folosesc o singură țintă de randare pentru o deschidere de ~2x mai rapidă. Animație chat AI în gradientul albastru al pictogramei, Setări centrate și bife sincronizate în meniul Vizualizare: animația de așteptare preia nuanțele albastre ale pictogramei cu velier, fereastra Setări se deschide centrat în limitele monitorului, iar bifele din meniul Vizualizare rămân sincronizate.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Automatizare avansată și integrare cu servicii cloud</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Adăugarea nodurilor de automatizare Excel COM pentru crearea registrelor de lucru, citirea/scrierea celulelor, execuția macrocomenzilor și inserarea imaginilor.</li><li>Introducerea comunicației REST API și a nodurilor AI în cloud (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Extinderea notificărilor prin e-mail, Microsoft Teams, Slack și LINE, a fluxurilor structurate JSON și a rutării excepțiilor.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Previzualizare publică și arhitectură nativă de bază</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Adăugarea suportului High-DPI per monitor, a panourilor andocabile flexibile, a automatizării browserului WebView2 și a scriptingului multi-limbaj.</li><li>Construirea pânzei de noduri Direct2D, a alinierii la grilă, a motorului exact de numere raționale și a istoricului nedistructiv Undo/Redo.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Începeți să lucrați cu LogicPad</h2>
+    <p id="dl-p">Disponibil oficial în Microsoft Store pentru Windows 10 și Windows 11 (x64), cu actualizări automate. Explorați ghidul de inițiere și exemplele rulabile pentru a începe.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Deschideți în Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Citiți ghidul de inițiere și manualul complet</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Perioadă de probă gratuită de 15 zile cu toate funcțiile în Microsoft Store</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="ro" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© Proiectul LogicPad. Toate drepturile rezervate.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Acasă</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Inițiere și ghid</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1.058 Rețete</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Soluții</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Note de lansare</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Politica de confidențialitate</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

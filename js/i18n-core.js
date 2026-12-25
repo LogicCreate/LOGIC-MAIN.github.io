@@ -34,6 +34,22 @@
     }
   };
 
+  /* Base relative prefix for nested static SEO directories (e.g. "../" in /ja/, "../../" in /ja/recipes/) */
+  var BASE = (typeof window.__LP_BASE_PATH === 'string') ? window.__LP_BASE_PATH : '';
+
+  function recipeSlugFromLpfFile(fileName, isTutorial) {
+    var stem = String(fileName || '').replace(/\.lpf$/i, '').replace(/_/g, '-');
+    return (isTutorial ? ('tutorial-' + stem) : stem) + '.html';
+  }
+
+  function recipesPrefixForLang(code) {
+    return BASE + (code === 'ja' ? 'ja/recipes/' : 'recipes/');
+  }
+
+  function solutionsPrefixForLang(code) {
+    return BASE + (code === 'ja' ? 'ja/solutions/' : 'solutions/');
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;')
@@ -85,6 +101,11 @@
       }
     } catch (e) {}
 
+    if (typeof window.__LP_PAGE_LANG === 'string' && window.__LP_PAGE_LANG) {
+      var fixedLang = resolveLangCode(window.__LP_PAGE_LANG);
+      if (fixedLang) return fixedLang;
+    }
+
     try {
       var saved = resolveLangCode(localStorage.getItem('logicpad_lang'));
       if (saved) return saved;
@@ -109,7 +130,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/' + encodeURIComponent(target) + '.js?v=123';
+      sc.src = BASE + 'i18n/' + encodeURIComponent(target) + '.js?v=126';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -129,7 +150,7 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/samples/' + encodeURIComponent(target) + '.js?v=123';
+      sc.src = BASE + 'i18n/samples/' + encodeURIComponent(target) + '.js?v=126';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
@@ -149,7 +170,7 @@
     pendingFaqCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = 'i18n/faq/' + encodeURIComponent(target) + '.js?v=123';
+      sc.src = BASE + 'i18n/faq/' + encodeURIComponent(target) + '.js?v=126';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadFaqLocale('en', callback);
@@ -186,6 +207,7 @@
   }
 
   function syncInternalLinks(code) {
+    var isDedicatedLangDir = (typeof window.__LP_PAGE_LANG === 'string' && window.__LP_PAGE_LANG === code && BASE === '../');
     var links = document.querySelectorAll('a[data-keep-lang]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
@@ -195,8 +217,25 @@
       var pathPart = hashIdx >= 0 ? baseHref.slice(0, hashIdx) : baseHref;
       var hashPart = hashIdx >= 0 ? baseHref.slice(hashIdx) : '';
       if (pathPart) {
-        a.setAttribute('href', pathPart + '?lang=' + encodeURIComponent(code) + hashPart);
+        var cleanFile = pathPart.replace(/^(\.\.\/)+/, '').split('?')[0];
+        if (isDedicatedLangDir && (cleanFile === 'index.html' || cleanFile === 'guide.html' || cleanFile === 'privacy.html' || cleanFile === './')) {
+          a.setAttribute('href', (cleanFile === 'index.html' || cleanFile === './' ? './' : cleanFile) + hashPart);
+        } else if (cleanFile === 'index.html' || cleanFile === 'guide.html' || cleanFile === 'privacy.html' || cleanFile === './') {
+          var isHome = (cleanFile === 'index.html' || cleanFile === './');
+          var targetDir = (code === 'en' && BASE === '') ? './' : (BASE + encodeURIComponent(code) + '/');
+          a.setAttribute('href', (isHome ? targetDir : ((code === 'en' && BASE === '' ? '' : targetDir) + cleanFile)) + hashPart);
+        } else {
+          a.setAttribute('href', pathPart + '?lang=' + encodeURIComponent(code) + hashPart);
+        }
       }
+    }
+    var recLinks = document.querySelectorAll('a[data-recipes-link]');
+    for (var r = 0; r < recLinks.length; r++) {
+      recLinks[r].setAttribute('href', recipesPrefixForLang(code));
+    }
+    var solLinks = document.querySelectorAll('a[data-solutions-link]');
+    for (var s = 0; s < solLinks.length; s++) {
+      solLinks[s].setAttribute('href', solutionsPrefixForLang(code));
     }
   }
 
@@ -280,6 +319,8 @@
     setText('nav-showcase', loc.nav.showcase);
     setText('nav-features', loc.nav.features);
     setText('nav-guide', loc.nav.guide);
+    setText('nav-recipes', loc.nav.recipes || '1,058 Recipes');
+    setText('nav-solutions', loc.nav.solutions || 'Solutions');
     setText('nav-reference', loc.nav.reference);
     setText('nav-history', loc.nav.history);
     setText('nav-download', loc.nav.download);
@@ -292,6 +333,8 @@
     setText('ft-rights', loc.nav.rights);
     setText('ft-home', loc.nav.home);
     setText('ft-guide', loc.nav.guide);
+    setText('ft-recipes', loc.nav.recipes || '1,058 Recipes');
+    setText('ft-solutions', loc.nav.solutions || 'Solutions');
     setText('ft-release', loc.nav.release_notes);
     setText('ft-privacy', loc.nav.privacy);
     setText('ft-feedback', loc.nav.feedback);
@@ -325,7 +368,7 @@
       else win.classList.remove('light');
     }
     if (img) {
-      img.src = 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=111';
+      img.src = BASE + 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=126';
     }
     if (wt) wt.textContent = sm.title;
     if (cap) cap.textContent = h.sc_caps[homeSlideIdx - 1] || '';
@@ -402,10 +445,10 @@
     if (vid) {
       var PROMO_VIDEO_MAP = {"ja": "ja", "en": "en", "en-US": "en", "en-GB": "en", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "ko": "ko", "de": "de", "lb": "de", "fr": "fr", "br": "fr", "es": "es", "ca": "es", "gl": "es", "eu": "es", "pt": "pt", "pt-BR": "pt", "pt-PT": "pt", "it": "it", "mt": "it", "ru": "ru", "be": "ru", "kk": "ru", "ky": "ru", "tg": "ru", "tt": "ru", "ba": "ru", "uk": "ru", "id": "id", "ms": "id", "tr": "tr", "az": "tr", "vi": "vi", "ar": "ar"};
       var targetTag = PROMO_VIDEO_MAP[loc.code] || 'en';
-      var wantSrc = 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=123';
-      var wantPoster = 'assets/video/poster_' + targetTag + '.webp?v=123';
+      var wantSrc = BASE + 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=126';
+      var wantPoster = BASE + 'assets/video/poster_' + targetTag + '.webp?v=126';
       var trk = document.getElementById('lp-promo-track');
-      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', 'assets/video/captions/captions_' + targetTag + '.vtt?v=123'); }
+      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', BASE + 'assets/video/captions/captions_' + targetTag + '.vtt?v=126'); }
       if (vid.getAttribute('data-vid-lang') !== targetTag) {
         var prevTime = vid.currentTime || 0;
         var wasPaused = vid.paused;
@@ -464,6 +507,10 @@
     setText('hero-btn-store', h.btn_store);
     setText('hero-btn-guide', h.btn_guide);
     setText('hero-btn-explore', (h.promo && h.promo.btn_hero) ? h.promo.btn_hero : h.btn_explore);
+    if (h.trial_badge) {
+      setText('hero-trial-badge-txt', h.trial_badge);
+      setText('dl-trial-badge-txt', h.trial_badge);
+    }
 
     renderPromoVideoSection(loc);
 
@@ -484,8 +531,11 @@
     var gpAnchors = ['#quickstart', '#part-1', '#part-4', '#reference'];
     var gpGrid = document.getElementById('gp-cards-grid');
     if (gpGrid && h.gp_cards) {
+      var guideBase = (typeof window.__LP_PAGE_LANG === 'string' && window.__LP_PAGE_LANG === loc.code && BASE === '../')
+        ? 'guide.html'
+        : (BASE + encodeURIComponent(loc.code) + '/guide.html');
       gpGrid.innerHTML = h.gp_cards.map(function (c, idx) {
-        var href = 'guide.html?lang=' + encodeURIComponent(loc.code) + (gpAnchors[idx] || '');
+        var href = guideBase + (gpAnchors[idx] || '');
         return (
           '<a class="gp-card" href="' + href + '">' +
             '<span class="gp-step">' + esc(c[0]) + '</span>' +
@@ -839,13 +889,19 @@
     setText('smp-p', su.p);
     var smpGrid = document.getElementById('smp-grid');
     if (smpGrid) {
+      var tutRecPrefix = recipesPrefixForLang(loc.code);
+      var tutDetailLbl = (loc.code === 'ja') ? '解説ページ →' : 'Full Recipe →';
       smpGrid.innerHTML = su.list.map(function (s) {
+        var recHref = tutRecPrefix + recipeSlugFromLpfFile(s[0], true);
         return (
           '<div class="sample-card">' +
             '<div><div class="ltr-token" style="font-family:Consolas,monospace;font-size:0.8rem;color:#0067c0;font-weight:700;margin-bottom:4px;">' + esc(s[0]) + '</div>' +
-            '<h4 style="margin:0 0 6px;font-size:0.96rem;">' + esc(s[1]) + '</h4>' +
+            '<h4 style="margin:0 0 6px;font-size:0.96rem;"><a href="' + recHref + '" style="color:inherit;text-decoration:none;">' + esc(s[1]) + '</a></h4>' +
             '<p style="margin:0;font-size:0.86rem;color:#4b5563;">' + esc(s[2]) + '</p></div>' +
-            '<div><a class="btn-secondary" style="padding:7px 14px;font-size:0.83rem;" href="samples/' + encodeURIComponent(s[0]) + '" download>' + esc(su.btn_dl) + '</a></div>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+              '<a class="smp-permalink-btn" href="' + recHref + '">' + esc(tutDetailLbl) + '</a>' +
+              '<a class="btn-secondary" style="padding:7px 14px;font-size:0.83rem;" href="' + BASE + 'samples/' + encodeURIComponent(s[0]) + '" download>' + esc(su.btn_dl) + '</a>' +
+            '</div>' +
           '</div>'
         );
       }).join('');
@@ -1106,14 +1162,15 @@
             '<span class="smp-nodecnt-badge">' + item.nodes.length + ' ' + esc(ui.nodes_unit) + '</span>' +
             '<span class="smp-file-code ltr-token">' + esc(item.file) + '</span>' +
           '</div>' +
-          '<h4 class="smp-card-title">' + esc(fullTitle) + '</h4>' +
+          '<h4 class="smp-card-title"><a href="' + recipesPrefixForLang(loc.code) + recipeSlugFromLpfFile(item.file, false) + '" style="color:inherit;text-decoration:none;">' + fmtCode(fullTitle) + '</a></h4>' +
           '<p class="smp-card-summary">' + fmtCode(patTri[1]) + '</p>' +
           flowStrip +
           '<div class="smp-card-actions">' +
             '<button type="button" class="smp-toggle-btn' + (isOpen ? ' open' : '') + '" data-smp-toggle="' + item.id + '" aria-expanded="' + (isOpen ? 'true' : 'false') + '">' +
               esc(isOpen ? ui.btn_close : ui.btn_open) +
             '</button>' +
-            '<a class="btn-emerald smp-dl-btn" href="samples/' + encodeURIComponent(item.file) + '" download>' + esc(ui.btn_dl) + '</a>' +
+            '<a class="smp-permalink-btn" href="' + recipesPrefixForLang(loc.code) + recipeSlugFromLpfFile(item.file, false) + '">' + esc(loc.code === 'ja' ? '個別解説ページ →' : 'Dedicated Recipe Page →') + '</a>' +
+            '<a class="btn-emerald smp-dl-btn" href="' + BASE + 'samples/' + encodeURIComponent(item.file) + '" download>' + esc(ui.btn_dl) + '</a>' +
           '</div>' +
           detailHtml +
         '</article>'
@@ -1188,6 +1245,33 @@
   window.setLogicPadLang = function (code) {
     var resolved = resolveLangCode(code) || 'en';
     try { localStorage.setItem('logicpad_lang', resolved); } catch (e) {}
+
+    var pageKind = document.body.getAttribute('data-page') || 'home';
+    var hash = window.location.hash || '';
+
+    if (pageKind === 'home' || pageKind === 'guide' || pageKind === 'privacy') {
+      var filePart = (pageKind === 'home') ? '' : (pageKind + '.html');
+      var targetUrl = BASE + encodeURIComponent(resolved) + '/' + filePart + hash;
+      if (typeof window.__LP_PAGE_LANG === 'string' && window.__LP_PAGE_LANG === resolved) {
+        loadLocale(resolved, applyLocale);
+        return;
+      }
+      window.location.href = targetUrl;
+      return;
+    }
+
+    if (pageKind === 'recipe' || pageKind === 'solution') {
+      var altMap = window.__LP_ALT_LANG_URLS || {};
+      if (altMap[resolved]) {
+        window.location.href = altMap[resolved] + hash;
+        return;
+      }
+      if (resolved !== 'ja' && altMap.en) {
+        window.location.href = altMap.en + '?lang=' + encodeURIComponent(resolved) + hash;
+        return;
+      }
+    }
+
     try {
       var url = new URL(window.location.href);
       url.searchParams.set('lang', resolved);
@@ -1228,6 +1312,22 @@
       });
     }
     document.addEventListener('click', function (ev) {
+      if (ev.target) {
+        var copyBtn = ev.target.closest('[data-copy-target]');
+        if (copyBtn) {
+          var targetId = copyBtn.getAttribute('data-copy-target');
+          var srcEl = targetId ? document.getElementById(targetId) : null;
+          if (srcEl && navigator.clipboard && navigator.clipboard.writeText) {
+            var origLabel = copyBtn.getAttribute('data-orig-label') || copyBtn.textContent;
+            copyBtn.setAttribute('data-orig-label', origLabel);
+            var copiedLabel = copyBtn.getAttribute('data-copied-label') || '✓ Copied!';
+            navigator.clipboard.writeText(srcEl.textContent || '').then(function () {
+              copyBtn.textContent = copiedLabel;
+              setTimeout(function () { copyBtn.textContent = origLabel; }, 1800);
+            });
+          }
+        }
+      }
       if (siteNav && !siteNav.contains(ev.target)) {
         closeMobileMenu();
       }

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="eu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows-erako programazio bisualeko eta AA bidezko automatizazio-plataforma</title>
+  <meta name="description" content="LogicPad Windows-eko jatorrizko programazio bisualeko eta adimen artifizial bidezko automatizazio-plataforma da: integratutako 221 nodo, dimentsio anitzeko matrizeak, hodeiko eta tokiko LLMak, Excel, WebView2, lineaz kanpoko OCRa, RPA eta Python 3.13 + Pillow barne hartzen ditu.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows-erako programazio bisualeko eta AA bidezko automatizazio-plataforma">
+  <meta property="og:description" content="LogicPad Windows-eko jatorrizko programazio bisualeko eta adimen artifizial bidezko automatizazio-plataforma da: integratutako 221 nodo, dimentsio anitzeko matrizeak, hodeiko eta tokiko LLMak, Excel, WebView2, lineaz kanpoko OCRa, RPA eta Python 3.13 + Pillow barne hartzen ditu.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/eu/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="eu">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows-erako programazio bisualeko eta AA bidezko automatizazio-plataforma">
+  <meta name="twitter:description" content="LogicPad Windows-eko jatorrizko programazio bisualeko eta adimen artifizial bidezko automatizazio-plataforma da: integratutako 221 nodo, dimentsio anitzeko matrizeak, hodeiko eta tokiko LLMak, Excel, WebView2, lineaz kanpoko OCRa, RPA eta Python 3.13 + Pillow barne hartzen ditu.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="eu";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"eu","url":"https://logicpad.org/eu/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad Windows-eko jatorrizko programazio bisualeko eta adimen artifizial bidezko automatizazio-plataforma da: integratutako 221 nodo, dimentsio anitzeko matrizeak, hodeiko eta tokiko LLMak, Excel, WebView2, lineaz kanpoko OCRa, RPA eta Python 3.13 + Pillow barne hartzen ditu.","featureList":["AA txat bidezko fluxu-sortzailea eta tokiko LLMak","15 kategoriako nodo estandarren liburutegi osoa","N dimentsioko matrizeak eta Excel estiloko sareta","Python autonomoa (+ Pillow) eta scriptak","WebView2 nabigatzailea, REST APIa eta deskargak","Excel barrutien S/I bizkorra, PDF errendatzea eta tokiko OCRa","Diseinu topologiko adimenduna eta ibilbide ortogonalak","Discord, Slack, Teams, posta eta mahaigaineko RPA","Elkarrizketa-koadroen ergonomia eta 97 hizkuntza",".exe exekutagarri autonomoen eta ZIP eramangarrien sortzailea"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Ikusi LogicPad martxan 2:37 segundotan","description":"Bizi lan-fluxuak urratsez urrats benetan sortzea: nodoen bilaketa bisualetik, AI Chat bidezko sorkuntzatik eta 0 ms-ko zuzeneko exekuziotik Excel estiloko 2D matrize-saretara, bere burua konpontzen duen RPAra eta fitxategi bakarreko .exe esportaziora.","thumbnailUrl":["https://logicpad.org/assets/video/poster_es.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_es.mp4?v=126","embedUrl":"https://logicpad.org/eu/#tour","inLanguage":"es"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"eu"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodo · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Ikuspegia</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Hasierako gida</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">.lpf adibideen deskargak (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Ezaugarriak</a>
+        <a href="#features" id="nav-features">Ezaugarriak</a>
+        <a href="#download" id="nav-download">Deskargatu</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Euskara</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EU</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Argitasunerako, fidagarritasunerako eta abiadurarako diseinatutako Windows-eko jatorrizko programazio bisualeko eta AA bidezko automatizazio-plataforma. Sortu lan-fluxuak esfortzurik gabe integratutako 221 nodo estandarrekin, dimentsio anitzeko matrizeekin, hodeiko eta tokiko LLMekin, Excelekin, WebView2-rekin, lineaz kanpoko OCRarekin, mahaigaineko RPArekin eta Python 3.13 exekuzio-ingurune autonomoarekin.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Eskuratu Microsoft Store-n</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Irakurri hasierako gida eta eskuliburu osoa</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Ikusi 2:37 segundoko produktu-ibilbidea</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">Probatu funtzio guztiak doan 15 egunez: AA txata, RPA grabazioa eta EXE esportazioa</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Integratutako nodo estandarrak (15 kategoria)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Matrize tipatuak eta Excel estiloko sareta</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow + C# / PS / JS barne</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Interfaze-hizkuntzak · Modu argia eta iluna</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 segundoko produktu-ibilbide praktikoa</span>
+    <h2 id="vid-h2">Ikusi LogicPad martxan 2:37 segundotan</h2>
+    <p id="vid-p">Bizi lan-fluxuak urratsez urrats benetan sortzea: nodoen bilaketa bisualetik, AI Chat bidezko sorkuntzatik eta 0 ms-ko zuzeneko exekuziotik Excel estiloko 2D matrize-saretara, bere burua konpontzen duen RPAra eta fitxategi bakarreko .exe esportaziora.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Nodo bisualak</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AA kopilotua</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms-ko exekuzioa</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D matrize-sareta</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Grabatu RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Sortu .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="es"
+        src="../assets/video/logicpad_promo_es.mp4?v=126"
+        poster="../assets/video/poster_es.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="es" src="../assets/video/captions/captions_es.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Soinua PIZTUTA</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Berriro erreproduzitu</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Nodo bisualak</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Bilatu &#x27;csv&#x27; ezkerreko Nodo-arakatzailean eta jaregin nodo estandarrak saretan, bisualki konektatuz Irakurri CSV → If adarkatzea → Idatzi Excel barrutia.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Lan-eremu garbia modu argian zein ilunean</h2>
+    <p id="sc-p">Bereizmen handiko (High-DPI) Direct2D errendatze bektorialari esker, nodo-grafo konplexuak, matrize-taulak eta AAren azalpenak argi eta garbi ikusten dira hautatutako hizkuntzan.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AA bidezko fluxu-diagramen sortzailea</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel estiloko 2D matrize-sareta</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Hodeiko AA eta tokiko LLMak</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Weba, Excel eta Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Multimedia-editore bisualak</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/eu_1.webp?v=126" alt="LogicPad | Windows-erako programazio bisualeko eta AA bidezko automatizazio-plataforma">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Modu iluna — Sortu eta azaldu automatikoki urrats anitzeko lan-fluxuak adar eta begiztekin, hizkuntza naturaleko AA txataren bidez.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Bulegoko eta negozioko 1.050 automatizazio praktikoren katalogoa (15 kategoria × 70 errezeta)</span>
+      <h2>1.058 lan-fluxu praktiko (8 oinarrizko tutorial + 1.050 enpresa-egoera 15 arlotan)</h2>
+      <p>Arakatu exekutatzeko prest dauden 1.050 lan-fluxu 15 negozio-arlotan — Excel txostenak, 2D CSV taulak, fitxategi/ZIP/PDF kudeaketa, Regex testu-garbiketa, nabigatzailearen automatizazioa, REST API, Slack/Teams/Discord/posta abisuak, AA sortzailea eta tokiko LLM ereduak, mahaigaineko RPA eta .exe tresna autonomoak — gehi 8 oinarrizko ariketa. Sakatu «Ireki gida xehatua» negozio-helburua, nodo bakoitzaren urratsez urratseko azalpena, aldagaien taula eta egokitzeko aholkuak ikusteko, eta deskargatu .lpf fitxategia klik bakar batean.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel eta kalkulu-orriak</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 bulego-errezeta hileko salmentetarako, ordaindu gabeko fakturetarako, gutxieneko izakinetarako, aurrekontu-desbideratzeetarako eta VBA makroetarako.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV eta 2D taulen analisia</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 datu-errezeta POS sailkapenetarako, bikoiztuak kentzeko, karaktere-kodeketarako, banku-berdinketarako eta 2D tauletarako.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Fitxategiak, ZIP eta PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 administrazio-errezeta eguneroko ZIP babeskopietarako, bidalketa-egiaztapenerako, PDF fakturen ikuskaritzarako eta kontratu-artxiborako.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Testu-garbiketa eta Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 testu-errezeta helbide elektronikoak eta telefonoak ateratzeko, zeroz betetzeko, datuak maskaratzeko, URLak biltzeko eta logak aztertzeko.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Web-nabigatzailearen automatizazioa</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2 errezeta atarietako KPIak biltzeko, prezioak zaintzeko, truke-tasetarako, XPath itxaroteko, JS DOM eta pantaila-argazkietarako.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API eta JSON hodeia</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integrazio-errezeta izakinen REST kontsultetarako, Webhook POST bidalketarako, JSON habiaraturako eta HTTP deskargetarako.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Posta eta talde-txat abisuak</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 jakinarazpen-errezeta goizeko KPI laburpenak, SLA alarmak eta gaueko txostenak Slack, Teams, Discord, LINE eta SMTPra bidaltzeko.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. AA sortzailea eta tokiko LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 AA errezeta bilera-aktetarako, iritzi-analisirako, DeepL itzulpenerako, tokiko Ollama bidezko NDA berrikuspenerako eta SQL ikuskaritzarako.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Mahaigaineko RPA eta UI kontrola</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows RPA errezeta ERP eskaerak sartzeko, UI elementuen zain egoteko, laster-tekletarako, sagu-arrasterako eta pantaila-OCRrako.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Irudiak, QR kodeak eta OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 multimedia-errezeta produktuen argazkiak eskalatzeko, ur-marketarako, aktiboen QR kodeetarako eta ordainagirien lineaz kanpoko OCRrako.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Datak, epeak eta ordutegiak</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 denbora-errezeta 30 eguneko muga-egunetarako, kontratu-abisuetarako, lanaldi-kalkulurako, denbora-zigiluetarako eta 09:00etako lanetarako.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finantzak, zergak eta zehaztasuna</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 kalkulu zehatzeko errezeta erroredun koma mugikorrik gabeko BEZ biribilketarako, marjina gordinerako, interes konposaturako eta oreka-punturako.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT eragiketak eta segurtasuna</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 sistema-errezeta SHA-256/512 egiaztapenerako, prozesu-zaintzarako, ingurune-aldagaietarako, arbeletarako eta TTS ahots-mezuetarako.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell eta C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 script eleaniztun txertatutako Python 3.13 (Pillow barne), PowerShell, C#, VB.NET, JS eta CLI tresnak uztartuz.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Azpifluxuak, berreskuratzea eta .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 arkitektura-errezeta azpifluxu modularretarako, erroreen autokonponketarako, berrespen-leihoetarako eta Ctrl+Shift+B .exe tresnetarako.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>.lpf adibideen deskargak (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Ezaugarriak →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Dokumentazio ofiziala · 8 atal · 20 kapitulu · 221 nodoen entziklopedia</span>
+      <h2 id="gp-h2">Ikasi urratsez urrats hasierako gidarekin eta eskuliburu osoarekin</h2>
+      <p id="gp-p">Zure lehen 3 minutuko lan-fluxutik hasi eta baldintza, begizta, 2D matrize, AA gonbiten idazketa, Excel, WebView2, lineaz kanpoko OCR eta mahaigaineko RPAri buruzko gida bisual argietaraino, 221 nodo guztien erreferentzia interaktiboarekin.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">1. urratsa: Abiatze azkarra</span><h3>Zure lehen fluxua 3 minututan</h3><p>Instalatu LogicPad, konektatu Hasiera → Irteera → Amaiera, sakatu F5 exekutatzeko eta menderatu lan-eremuko 6 panel nagusiak.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">2. urratsa: Oinarrizko logika</span><h3>Aldagaiak, If adarrak, begiztak eta matrizeak</h3><p>Ulertu modu bisualean akatsik gabeko matematika arrazionala, 2D If diseinu garbiak, begizten itzulera-arau nagusiak eta 2D taulen estatistikak.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">3. urratsa: Benetako automatizazioa</span><h3>AA kopilotua, Excel, Weba, OCR eta RPA</h3><p>Eraiki lan-katea praktikoak hizkuntza naturaleko AA, CSV/JSON/PDF, berehalako OpenXML Excel barrutiak, ertzen kolore-betetzea, lineaz kanpoko OCR eta RPA erabiliz.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">4. urratsa: Entziklopedia</span><h3>221 nodoak, kontsulta-orriak eta ohiko galderak</h3><p>Bilatu nodo eta parametro guztiak 15 kategorietan, Regex/XPath/lasterbideen kontsulta-orriekin, exekutatzeko prest dauden .lpf adibideekin eta ohiko galderekin.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Ireki hasierako gida eta eskuliburu osoa →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Gaitasun nagusiak</h2>
+    <p id="ft-p">Lehenetsi nodo estandar bisualak irakurgarritasuna eta mantentze-erraztasuna bermatzeko, eta erabili integratutako scriptak algoritmo pertsonalizatuak behar dituzunean.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>AA txat bidezko fluxu-sortzailea eta tokiko LLMak</h3><p>Sortu, azaldu eta kontrolatu fluxu-diagramak hizkuntza naturaletik abiatuta. OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity eta tokiko zerbitzariak (Ollama, LM Studio, vLLM) onartzen ditu.</p></div><div class="feature-card"><span class="feature-tag">221 nodo</span><h3>15 kategoriako nodo estandarren liburutegi osoa</h3><p>Osatu lan-fluxu osoak koderik idatzi gabe integratutako 221 nodoekin: baldintzak, begiztak, salbuespenak, matematika, regex, matrize-estatistikak, CSV, JSON, ZIP, PDF, Excel barrutiak, lineaz kanpoko OCRa, TTS eta mahaigaineko RPA.</p></div><div class="feature-card"><span class="feature-tag">Datuak eta matrizeak</span><h3>N dimentsioko matrizeak eta Excel estiloko sareta</h3><p>Sortu 1D zerrendak, 2D taulak eta N-D matrizeak datu-mota guztietan, kalkulu-orri moduko edizioarekin, TSV itsastearekin, matrix[r, c] indexazioarekin, nodo bakarreko estatistikekin, bikoiztuen ezabaketarekin eta zatiketarekin.</p></div><div class="feature-card"><span class="feature-tag">Python 3.13 barne</span><h3>Python autonomoa (+ Pillow) eta scriptak</h3><p>Integratutako Python 3.13 exekuzio-ingurunea dakar C hedapen estandar guztiekin (20 guztira) eta Pillow (PIL) liburutegiarekin, baita C#, VB.NET, PowerShell, JavaScript, VBScript eta Batch nodoak ere.</p></div><div class="feature-card"><span class="feature-tag">Weba eta APIa</span><h3>WebView2 nabigatzailea, REST APIa eta deskargak</h3><p>Automatizatu web-aplikazio modernoak WebView2 barneko XPath itxaronaldiekin, klikekin, inprimaki-sarrerekin, JavaScript ebaluazioarekin eta pantaila-argazkiekin, edo konektatu zuzenean REST APIetara, HTTP deskargetara eta IMAP postara.</p></div><div class="feature-card"><span class="feature-tag">Bulegoa, PDFa eta OCRa</span><h3>Excel barrutien S/I bizkorra, PDF errendatzea eta tokiko OCRa</h3><p>Irakurri eta idatzi Excel barruti osoak milisegundotan Excel instalatuta eduki gabe ere, exekutatu VBA makroak, errendatu PDF orriak, birkoloreztatu irudien kanpo-atzeko planoak (border_fill) eta erabili lineaz kanpoko Windows OCRa.</p></div><div class="feature-card"><span class="feature-tag">Grafoen diseinua</span><h3>Diseinu topologiko adimenduna eta ibilbide ortogonalak</h3><p>2D formatu hierarkiko automatikoak adarrak eta begiztak txukun antolatzen ditu 25 px-eko saretan, oztopoak saihesten dituzten geziekin eta gainjartzen ez diren TRUE/FALSE etiketekin.</p></div><div class="feature-card"><span class="feature-tag">Mezularitza eta RPA</span><h3>Discord, Slack, Teams, posta eta mahaigaineko RPA</h3><p>Bidali txostenak eta eranskinak Discord Webhook, Teams, Slack, LINE, SMTP posta eta TTS ahotsera, edo automatizatu Windows aplikazioak saguaren, teklatuaren, leihoen eta prozesuen kontrolaren bidez, pantaila blokeatuetarako babes-moduarekin.</p></div><div class="feature-card"><span class="feature-tag">Jatorrizko UXa</span><h3>Elkarrizketa-koadroen ergonomia eta 97 hizkuntza</h3><p>Win32 eta Direct2D erantzun bizkor eta zorrotzarekin garatua: nodoen txertatze azkarra Ctrl+I bidez, propietateen nabigazioa etiketan klik eginda eta Tab/Shift+Tab erabilita, eten-puntuak, Git-ekin bateragarriak diren .lpf JSON fitxategiak eta 97 interfaze-hizkuntza.</p></div><div class="feature-card"><span class="feature-tag">.exe autonomoa</span><h3>.exe exekutagarri autonomoen eta ZIP eramangarrien sortzailea</h3><p>Esportatu edozein lan-fluxu Ctrl+Shift+B bidez .exe fitxategi bakar edo .zip pakete eramangarri gisa LogicPad edo Python instalatu gabeko ordenagailuetan ibiltzeko – sarrera-inprimakia, CLI, .png/.ico ikonoa, UAC, .pfx sinadura eta DPAPI babesa barne.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Bertsioen historia</h2>
+      <p id="hist-p">Epe luzeko fidagarritasunean, egitura bisual garbian eta Windows-eko automatizazio autonomoan oinarritutako etengabeko ingeniaritza.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 nodo estandar, N-D matrizeak eta exekuzio-ingurune autonomoa</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Probatu funtzio guztiak doan 15 egunez: AA txata, RPA grabazioa eta EXE esportazioa</li><li>v1.0.115.0: Begizta luzeen exekuzioa O(1) memoria konstantean eta 27 puntuko baliabideen optimizazioa — O(1) memoria konstantea klik bakarreko Desegin/Berregin aukerarekin: memoria-kudeaketa berrituak berehala askatzen ditu tarteko datuak eta irudiak (OpenCV/Bitmap), matrizeak eta azpifluxuak RAM igoerarik gabe eta hari anitzeko UI marrazketa seguruarekin. Baliabideen garbiketa osoa Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP eta aldi baterako fitxategietan. Egonkortasun handiagoa Direct2D, WebView2, panel akoplagarri, RPA grabazio eta arbelean.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: X API v2 OAuth 2.0 migrazioa (klik bakarreko PKCE eta DPAPI token-txandakatzea), C++ hutsezko SMTP/IMAP posta eta Teams, Slack, LINE zein Discord nodo berrituak Python/zlib gabe (40 MB+ txikiagoak diren .exe fitxategiak), RPA Win+R grabazioa eta 97 hizkuntzatan itzulpen osoa.</li><li>v0.0.0.112: Bereizmen handiko Direct2D inprimatze-motor berritua (orri zurien konponketa, orrira automatikoki doitzea, tinta garbia modu ilunean eta Ctrl+P) — Orri zuriak inprimatzearen konponketa eta 600 DPI arteko zerrenda-motor berria: nodoak, geziak eta oharrak inprimagailura beharrean pantailara marraztea konpondu da, software bidezko Direct2D eta StretchDIBits erabiliz laser, tinta, PDF eta 2400x600 DPI inprimagailuetarako. Orrira automatikoki doitzea eta tinta beltz garbia modu ilunean ere: nodo, iruzkin, Bezier gezi eta TRUE/FALSE etiketa guztien mugak kalkulatzen ditu koordenatu negatiboetan ere, beti paper zurian saretarik eta hautapen-heldulekurik gabe inprimatuz. Ctrl+P lasterbidea eta hautapenaren inprimaketa: Ctrl+P lasterbidea, Windows-eko elkarrizketan hautatutako objektuak bakarrik inprimatzeko aukera eta fitxategi-izena inprimatze-lanean gehitu dira.</li><li>v0.0.0.111: Zenbaki eta testu literalen sarrera zuzena Baldintza (If) nodoetan, % 100 ezker-eskuin simetrikoa den gezi-bideratzea eta 1.058 adibide + 60 s-ko bideoa — Balio literal zuzenak Baldintza (If) nodoetan: idatzi zenbakiak (10, -3.5, 1/3 bezalako zatikiak), kateak, hutsik dagoen konparazioa, boolearrak, datak eta koloreak zuzenean 1. balioan eta 2. balioan aldi baterako aldagairik gabe, mota guztietako aldagai-hautatzailearekin eta arr[i] indizeekin batera, % 100eko parekotasunez IDEan eta .exe fitxategian. % 100 ispilu-simetrikoa eta gainjartzerik gabeko gezi-bideratzea: ezker/eskuin adarkatzeak (alboa-&gt;goia), bateratzeak (behea-&gt;alboa), kanpoko begizta-itzulerak, 45°-ko mugak eta Bezier oztopo-saihestea TRUE/FALSE etiketa garbiekin. 1.058 LPF v2 adibide praktiko, 240 FAQ eta glosario-sarrera eta 60 segundoko Full-HD azalpen-bideoa 97 hizkuntzatan.</li><li>v0.0.0.110: AA eta Giterako LPF v2 formatua, 221 nodoen snake_case estandarizazioa, Excelekin norabide biko kopiatzea eta aukerak 97 hizkuntzatan — LPF v2 fitxategi-formatua eta snake_case identifikatzaileak 221 nodoetan: ordenazio determinista, lerro bakarreko Git diff-ak, ingelesezko parametro-gako finkoak, Windows Kredentzialen Kudeatzailearekin lotutako aldagai sekretuak eta lehendik dauden .lpf fitxategien migrazio automatikoa. Norabide biko kopiatu eta itsastea aldagaien matrize-saretaren eta Excelen artean: barruti-hautapena eta Ctrl+C / Ctrl+V 1D/2D saretaren eta Excelen artean errenkada/zutabeen hedapen automatikoarekin, Ctrl+Z desegitearekin, lerro anitzeko gelaxkekin, hasierako zeroen babesarekin eta 2D CSV/Excel nodo hobetuekin. Goitibeherako aukerak 97 hizkuntzatan, instantzien arteko .exe esportazio sendoa eta RPA arrastatzearen zuzenketa: 12 nodotako 77 aukerak 97 hizkuntzatan agertzen dira, LogicPad leihoen arteko itsasteak aldagaiak eta azpifluxuak .exe fitxategian biltzen ditu, eta RPA arrastatzeak zenbakizko koordenatu garbiak gordetzen ditu.</li><li>v0.0.0.109: 6 mailako lan-fluxuaren erreprodukzio-abiadura, zero itxaronaldiko (0 ms) abiadura goreneko motorra eta .exe autonomoen abiadura-ezarpena — Erreprodukzio-abiaduraren hautatzailea tresna-barran (6 aurrezarpen eta aldaketa zuzenean): Exekutatu botoiaren ondoan Max (0 ms), 4x (25 ms), 2x (50 ms), 1x Normala (100 ms), 0.5x (250 ms) eta 0.2x (500 ms) hautatzailea gehitu da, exekuzioan zehar ere berehala aplikatzen dena eta saioen artean gordetzen dena. Benetako zero itxaronaldiko (0 ms) abiadura goreneko motorra: Max aukerak nodoen arteko pausa guztiak eta UI birmarrazteko itxaronaldiak ezabatzen ditu begizten errendimendu gorenerako, Tenporizadore eta Itxaron nodo esplizituak errespetatuz. .exe autonomoen abiadura-konfigurazioa eta egonkortasun-hobekuntza: .exe morroian (Ctrl+Shift+B) erreprodukzio-abiaduraren aukera gehitu da (IDEaren abiadura jasotzen du, enkriptatutako VM manifestuan gordetzen du eta --speed= / --delay-ms= CLI aukerak onartzen ditu), eta mihiseko erreferentzien garbiketa hobetu da.</li><li>v0.0.0.108: Integratutako nabigatzailearen atrakatze osoa, Direct2D azelerazioa eta interfaze bateratua — Integratutako nabigatzailearen (WebView2) atrakatze osoa eta fitxen pilaketa: 4 norabideko atrakatze zatitua, goiburu bikoitzik gabeko fitxa- bateratzea eta leiho mugikor gisa askatu zein berriro atrakatzeko aukera gehitu dira beste panelen parean. Direct2D errendatze-motorraren azelerazioa: fotograma bakoitzeko brotxa eta testu-formatuen sorrera ezabatu da, Direct2D eta DirectWrite fabrikak partekatu dira eta aldagaien elkarrizketako 20 kontrolak errendatze-helburu bakar batean bateratu dira ~2 aldiz azkarrago irekitzeko. Ikonoaren degradatu urdina AI txatean, Ezarpenak erdiratuta eta Ikusi menuko markak: AI txataren itxarote-animazioak belaontzi-ikonoaren degradatu urdina darabil, Ezarpenen leihoa pantailatik atera gabe erdiratzen da eta Ikusi menuko egiaztapen-markak sinkronizatuta mantentzen dira.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Automatizazio aurreratua eta hodeiko zerbitzuen integrazioa</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Excel COM automatizazio-nodoak gehitu dira lan-liburuak sortzeko, gelaxkak irakurri/idazteko, makroak exekutatzeko eta irudiak txertatzeko.</li><li>REST API komunikazioa eta hodeiko AA nodoak (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL) gehitu dira.</li><li>Posta elektronikoa, Microsoft Teams, Slack eta LINE jakinarazpenak, JSON lan-fluxu egituratuak eta salbuespenen bideratzea zabaldu dira.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Aurrebista publikoa eta oinarrizko jatorrizko arkitektura</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Monitore bakoitzeko High-DPI euskarria, panel akoplagarri malguak, WebView2 nabigatzailearen automatizazioa eta lengoaia anitzeko scriptak gehitu dira.</li><li>Direct2D nodo-oihala, saretara doitzea, zenbaki arrazional zehatzen motorra eta Desegin/Berregin historia ez-suntsitzailea eraiki dira.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Hasi LogicPad erabiltzen</h2>
+    <p id="dl-p">Ofizialki eskuragarri Microsoft Store-n Windows 10 eta Windows 11 (x64) sistemetarako, eguneratze automatikoekin. Arakatu hasierako gida eta exekutatzeko adibideak abiatzeko.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Ireki Microsoft Store-n</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Irakurri hasierako gida eta eskuliburu osoa</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">Probatu funtzio guztiak doan 15 egunez: AA txata, RPA grabazioa eta EXE esportazioa</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="eu" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Eskubide guztiak erreserbatuta.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Hasiera</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Hasierako gida</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">.lpf adibideen deskargak (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Ezaugarriak</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Bertsio-oharrak</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Pribatutasun-politika</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Iradokizunak</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

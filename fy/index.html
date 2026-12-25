@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="fy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Platfoarm foar fisueel programmearjen en AI-automatisearring foar Windows</title>
+  <meta name="description" content="LogicPad is in Windows-eigen platfoarm foar fisueel programmearjen en AI-automatisearring mei 221 yngeboude knooppunten, meardiminsjonale arrays, wolk- en lokale LLM&#x27;s, Excel, WebView2, offline OCR, RPA en ynbegrepen Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Platfoarm foar fisueel programmearjen en AI-automatisearring foar Windows">
+  <meta property="og:description" content="LogicPad is in Windows-eigen platfoarm foar fisueel programmearjen en AI-automatisearring mei 221 yngeboude knooppunten, meardiminsjonale arrays, wolk- en lokale LLM&#x27;s, Excel, WebView2, offline OCR, RPA en ynbegrepen Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/fy/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="fy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Platfoarm foar fisueel programmearjen en AI-automatisearring foar Windows">
+  <meta name="twitter:description" content="LogicPad is in Windows-eigen platfoarm foar fisueel programmearjen en AI-automatisearring mei 221 yngeboude knooppunten, meardiminsjonale arrays, wolk- en lokale LLM&#x27;s, Excel, WebView2, offline OCR, RPA en ynbegrepen Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="fy";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"fy","url":"https://logicpad.org/fy/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad is in Windows-eigen platfoarm foar fisueel programmearjen en AI-automatisearring mei 221 yngeboude knooppunten, meardiminsjonale arrays, wolk- en lokale LLM's, Excel, WebView2, offline OCR, RPA en ynbegrepen Python 3.13 + Pillow.","featureList":["AI-chat wurkstreambouwer & lokale LLM's","Folsleine bibleteek mei standertknooppunten yn 15 kategoryen","N-diminsjonale arrays & Excel-eftich ruster","Selsstannige Python (+ Pillow) & skripts","WebView2-browser, REST API & downloads","Rappe Excel-berik-I/O, PDF-werjefte & offline OCR","Tûke topologyske opmaak & hoeke-rûtearring","Discord, Slack, Teams, e-post & buroblêd-RPA","Dialoochfreonlike ergonomy & 97 talen","Bouwer foar selsstannige .exe & draachbere ZIP-pakketten"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Sjoch LogicPad yn 2:37 sekonden yn aksje","description":"Belibje it stap-foar-stap bouwen fan echte wurkstreamen—fan fisueel sykjen nei knooppunten, it generearjen mei AI Chat en live útfiering mei 0 ms oant it 2D-tabelraster yn Excel-styl, selsgenêzende RPA en it eksportearjen as ien inkeld .exe-bestân.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/fy/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"fy"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 knooppunten · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Presintaasje</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Snelstart &amp; hânlieding</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">Foarbyldbestannen (.lpf) downloade (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Funksjes</a>
+        <a href="#features" id="nav-features">Funksjes</a>
+        <a href="#download" id="nav-download">Downloade</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Frysk</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">FY</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">In Windows-eigen platfoarm foar fisueel programmearjen en AI-automatisearring, ûntwurpen foar dúdlikens, betrouberens en snelheid. Bou muoiteleas wurkstreamen mei 221 yngeboude standertknooppunten, meardiminsjonale arrays, wolk- en lokale LLM&#x27;s, Excel, WebView2, offline OCR, buroblêd-RPA en in selsstannige Python 3.13-runtime.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Download yn Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Lês de snelstart &amp; folsleine hânlieding</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Besjoch produktrûnlieding fan 2:37 sekonden</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15-day full-feature Free Trial available officially on Microsoft Store</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Yngeboude standertknooppunten (15 kategoryen)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Typearre arrays &amp; Excel-eftich ruster</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Ynbegrepen mei Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">UI-talen · Ljochte &amp; tsjustere modus</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">Praktyske produktrûnlieding fan 2:37 sekonden</span>
+    <h2 id="vid-h2">Sjoch LogicPad yn 2:37 sekonden yn aksje</h2>
+    <p id="vid-p">Belibje it stap-foar-stap bouwen fan echte wurkstreamen—fan fisueel sykjen nei knooppunten, it generearjen mei AI Chat en live útfiering mei 0 ms oant it 2D-tabelraster yn Excel-styl, selsgenêzende RPA en it eksportearjen as ien inkeld .exe-bestân.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Fisuele knooppunten</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI-ko-piloat</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. Live útfiering (0 ms)</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D-tabelraster</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA opnimme</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe bouwe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Lûd OAN</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Op &#x27;e nij ôfspylje</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Fisuele knooppunten</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Sykje op &#x27;csv&#x27; yn de knooppuntferkenner lofts en sleep standert knooppunten nei it raster—ferbyn Lês csv → As-fertakking → Skriuw Excel-berik fisueel.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Oersichtlike wurkromte yn ljochte en tsjustere modus</h2>
+    <p id="sc-p">Direct2D-fektorwerjefte mei hege DPI hâldt komplekse knooppuntgrafiken, arraytabellen en AI-útlis skerp yn jo keazen UI-taal.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI-streamdiagram-bouwer</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel-eftich 2D-arrayruster</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Wolk-AI &amp; lokale LLM&#x27;s</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel &amp; Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Fisuele mediabewurkers</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/fy_1.webp?v=126" alt="LogicPad | Platfoarm foar fisueel programmearjen en AI-automatisearring foar Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Tsjustere modus — Bou en ferklearje automatysk mearstaps wurkstreamen mei fertakkingen en lussen fia AI-chat yn natuerlike taal.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">Katalogus fan 1.050 praktyske kantoar- en bedriuwsworkflows (15 kategoryen × 70 resepten)</span>
+      <h2>1.058 praktyske foarbyld-workflows (8 basislessen + 1.050 saaklike resepten yn 15 domeinen)</h2>
+      <p>Ferken 1.050 klear-foar-gebrûk workflows yn 15 saaklike gebieten — Excel-rapporten, 2D CSV-tabellen, bestâns-/ZIP-/PDF-behear, Regex-tekstskjinmeitsjen, browserautomatisearring, REST API, meldingen nei Slack/Teams/Discord/e-mail, generative AI en lokale LLM&#x27;s, buroblêd-RPA en selsstannige .exe-ark — plus 8 basislessen. Klik op &#x27;Iepenje detaillearre gids&#x27; om it saaklike senario, stap-foar-stap knoopútlis, fariabeletabel en oanpassingstips te besjen, en download it .lpf-bestân mei ien klik.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel &amp; Rekkenblêden</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 kantoarresepten foar moanneomset, iepensteande faktueren, minimumfoarried, budzjetferskillen en VBA-makro&#x27;s.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV &amp; 2D-Tabelanalyze</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 dataresepten foar kassarankings, ûntdûbeljen fan leads, tekenkodearring, bankôfstimming en 2D-tabellen.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Bestannen, ZIP &amp; PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 behearresepten foar deistige ZIP-backups, leveringskontrôle, PDF-faktueraudit, logrotaasje en kontraktargyf.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Tekstskjinmeitsjen &amp; Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tekstresepten foar e-mail-/telefoanwinning, foaropnullen, gegevensmaskering, URL-samling en flaterloganalyze.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Webbrowser-automatisearring</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2-resepten foar portaal-KPI&#x27;s, priismonitoring, wikselkoersen, XPath-wachtsjen, JS DOM en skermôfdrukken.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API &amp; JSON-wolk</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 yntegraasjeresepten foar foarried-API&#x27;s, Webhook POST, yninoar lizzende JSON en automatyske HTTP-downloads.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. E-mail &amp; Teamchat-meldingen</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 meldingsresepten foar moarns-KPI&#x27;s, SLA-alarmen en nachtbatchrapporten nei Slack, Teams, Discord, LINE en SMTP.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generative AI &amp; Lokale LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 AI-resepten foar gearkomsteferslaggen, sentimintanalyze, DeepL-oersetting, lokale Ollama NDA-kontrôle en SQL-beoardieling.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Buroblêd-RPA &amp; UI-bestjoering</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows-RPA-resepten foar ERP-ynfier, wachtsjen op UI-eleminten, fluchtoetsen, mûsslepen en offline skerm-OCR.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Ofbyldings, QR-koade &amp; OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 mediaresepten foar produktfoto&#x27;s skalearjen, wettermerken, ynventaris-QR-koades en offline bonnen-OCR.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Datum, Terminen &amp; Planning</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tiidresepten foar betellingsterminen fan 30 dagen, kontraktmeldingen, wurktiidrekkenjen, tiidstimpels en 09:00-taken.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Finânsjes, Btw &amp; Rekkening</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 eksakte rekkenresepten foar btw-ôfrûning sûnder flater, brutomarze, gearstalde rinte en break-evenpunt.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT-behear, Feiligens &amp; Omjouwing</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 systeemresepten foar SHA-256/512-kontrôle, prosesbewaking, omjouwingsfariabelen, klamboerd en TTS-spraakmeldingen.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell en C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 meartalige skriptresepten mei ynboude Python 3.13 (mei Pillow), PowerShell, C#, VB.NET, JS en CLI-ark.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Subflows, Herstel &amp; .exe-ark</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 arsjitektuerresepten foar werbrûkbere subflows, selsherstel by flaters, befestigingsfinsters en Ctrl+Shift+B .exe-ark.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>Foarbyldbestannen (.lpf) downloade (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Funksjes →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Offisjele dokumintaasje · 8 dielen · 20 haadstikken · Ensyklopedy mei 221 knooppunten</span>
+      <h2 id="gp-h2">Lear stap foar stap mei de snelstartgids en it folsleine hânboek</h2>
+      <p id="gp-p">Fan jo alderearste wurkstream yn 3 minuten oant heldere fisuele útlis oer betingsten, lussen, 2D-arrays, AI-prompts, Excel, WebView2, offline OCR, buroblêd-RPA en in ynteraktyf neislachwurk foar alle 221 knooppunten.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Stap 1: Snelstart</span><h3>Jo earste wurkstream yn 3 minuten</h3><p>Ynstallearje LogicPad, ferbyn Start → Utfier → Ein, druk op F5 om út te fieren en lear de 6 kearnfinsters fan de wurkromte kennen.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Stap 2: Kearnlogika</span><h3>Fariabelen, If-fertakkingen, lussen &amp; arrays</h3><p>Begryp fisueel flaterfrije rasjonale wiskunde, oersichtlike 2D-If-opmaken, de gouden regels foar werompylken yn lussen en 2D-tabelstatistiken.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Stap 3: Echte automatisearring</span><h3>AI-assistint, Excel, Web, OCR en RPA</h3><p>Bou praktyske pipelines mei AI yn natuerlike taal, CSV/JSON/PDF, bliksemrappe OpenXML Excel-berikken, rânefolling (border_fill), offline OCR en RPA.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Stap 4: Ensyklopedy</span><h3>Alle 221 knooppunten, spiekbriefkes &amp; FAQ</h3><p>Trochsykje elk knooppunt en elke parameter yn alle 15 kategoryen, ynklusyf Regex/XPath/fluchtoets-spiekbriefkes, útfierbere .lpf-foarbylden en FAQ.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Iepenje snelstart &amp; folsleine hânlieding →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Wichtigste mooglikheden</h2>
+    <p id="ft-p">Jou foarrang oan fisuele standertknooppunten foar lêsberens en ûnderhâldberens, en brûk yngeboude skripttaal sadree&#x27;t oanpaste algoritmen nedich binne.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>AI-chat wurkstreambouwer &amp; lokale LLM&#x27;s</h3><p>Generearje, ferklearje en stjoer streamdiagrammen oan út natuerlike taal wei. Stipet OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity en lokale einpunten (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 knooppunten</span><h3>Folsleine bibleteek mei standertknooppunten yn 15 kategoryen</h3><p>Realisearje folsleine wurkstreamen sûnder koade mei 221 yngeboude knooppunten foar betingsten, lussen, útsûnderingen, wiskunde, regex, arraystatistiken, CSV, JSON, ZIP, PDF, Excel-berikken, offline OCR, TTS en buroblêd-RPA.</p></div><div class="feature-card"><span class="feature-tag">Gegevens &amp; arrays</span><h3>N-diminsjonale arrays &amp; Excel-eftich ruster</h3><p>Meitsje 1D-listen, 2D-tabellen en N-D-arrays foar alle gegevenstypen mei rekkenblêdbewurking, TSV-plakken, matrix[r, c]-yndeksearjen, statistiken yn ien knooppunt, ûntdûbeljen en slicen.</p></div><div class="feature-card"><span class="feature-tag">Yngeboude Python 3.13</span><h3>Selsstannige Python (+ Pillow) &amp; skripts</h3><p>Befettet in ynbêde Python 3.13-runtime mei alle 20 standert C-útwreidingen en Pillow (PIL) direkt klear foar gebrûk — plus knooppunten foar C#, VB.NET, PowerShell, JavaScript, VBScript en Batch.</p></div><div class="feature-card"><span class="feature-tag">Web &amp; API</span><h3>WebView2-browser, REST API &amp; downloads</h3><p>Automatisearje moderne webapps mei yngeboude WebView2 XPath-wachtsjen, klikken, formulier-ynfier, JavaScript-útfiering en skermôfbyldings, of ferbyn direkt mei REST API&#x27;s, HTTP-downloads en IMAP-e-post.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF &amp; OCR</span><h3>Rappe Excel-berik-I/O, PDF-werjefte &amp; offline OCR</h3><p>Lês en skriuw folsleine Excel-berikken yn millisekonden sels sûnder ynstallearre Excel, fier VBA-makro&#x27;s út, renderje PDF-siden, kleurje bûtenste ôfbyldingsachtergrûnen opnij (border_fill) en brûk offline Windows OCR.</p></div><div class="feature-card"><span class="feature-tag">Grafykopmaak</span><h3>Tûke topologyske opmaak &amp; hoeke-rûtearring</h3><p>Automatyske 2D-hiërargyske opmaak oardert fertakkingen en lussen kreas op in ruster fan 25px, mei obstakelbewuste pylkomliedingen en net-oerlapjende TRUE/FALSE-labels.</p></div><div class="feature-card"><span class="feature-tag">Berjochten &amp; RPA</span><h3>Discord, Slack, Teams, e-post &amp; buroblêd-RPA</h3><p>Ferstjoer rapporten en bestânsbylagen nei Discord Webhooks, Teams, Slack, LINE, SMTP-e-post en TTS-spraak, of automatisearje Windows-apps fia mûs-, toetseboerd-, finster- en prosesbehear mei stipe by fergrendele skerm.</p></div><div class="feature-card"><span class="feature-tag">Eigen Windows-UX</span><h3>Dialoochfreonlike ergonomy &amp; 97 talen</h3><p>Boud mei skerpe Win32- en Direct2D-reaksjesnelheid: Ctrl+I fluch knooppunt ynfoegje, klik-op-label en Tab/Shift+Tab-navigaasje yn eigenskippen, brekpunten, Git-freonlike .lpf JSON-bestannen en 97 UI-talen.</p></div><div class="feature-card"><span class="feature-tag">Selsstannige .exe</span><h3>Bouwer foar selsstannige .exe &amp; draachbere ZIP-pakketten</h3><p>Eksportearje elke workflow mei Ctrl+Shift+B nei ien .exe-bestân of draachbere .zip dy&#x27;t direkt wurket op Windows-pc&#x27;s sûnder LogicPad of Python – mei ynfierformulier, CLI, eigen .png/.ico-ikoan, UAC, .pfx-ûndertekening en DPAPI-beskerming.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Ferzjeskiednis</h2>
+      <p id="hist-p">Trochgeande ûntwikkeling rjochte op betrouberens op lange termyn, skjinne fisuele struktuer en selsstannige Windows-automatisearring.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 standertknooppunten, N-D-arrays &amp; selsstannige runtime</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: v1.0.120.0: Modern &#x27;Bento Glass&#x27; UI Overhaul, 15-Day Free Trial &amp; In-App Store Rating, Multiline Arrow Navigation &amp; Hardened Claude Code CLI — Redesigned Light and Dark workspaces around eye-friendly Bento Glass cards, category vector badges, 1-line parameter summary pills, and unified dual-ring handles. Added Up/Down arrow line navigation in multiline inputs, isolated 3-pipe async I/O for Claude Code CLI, full 86-language Store package registration, non-intrusive in-app Store rating, and a 15-day full-feature free trial.</li><li>v1.0.115.0: Constant-Memory O(1) Long-Loop Execution &amp; 27-Point Engine Resource Optimization — Overhauled execution arena management so multi-thousand-iteration loops, OpenCV/Bitmap pipelines, array updates, and sub-workflows reclaim intermediate memory immediately in place with zero RAM growth while preserving instant 1-click Undo/Redo and thread-safe UI rendering, alongside deterministic cleanup across Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP, WebView2, Docking, RPA UIA, and Clipboard.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Localized 21,728 property labels, options, and pickers across all 97 languages while keeping .lpf files 100% cross-language compatible; added automatic 5-layer local masking of API keys/tokens/passwords before AI Chat transmission, Windows StoreContext update checks, and refreshed 15-language hands-on tutorial videos.</li><li>v1.0.113.0: X API v2 OAuth 2.0 Migration, Pure Native C++ Mail &amp; Messaging Overhaul (40 MB+ Smaller EXEs) &amp; RPA Win+R Support — Migrated Post to X to 1-click PKCE OAuth 2.0 with DPAPI token rotation; rebuilt SMTP &amp; IMAP4rev1 email on pure C++ + Windows Schannel TLS with zero Python/zlib dependencies; upgraded Teams, Slack, LINE &amp; Discord nodes; and added RPA Win+R / Windows-key recording.</li><li>v0.0.0.112: Fernijde Direct2D-ôfdrukengine mei hege resolúsje (oplossing foar lege siden, automatysk passend op side, skerpe inket yn tsjustere modus en Ctrl+P) — Ofdrukken fan lege siden ferholpen en nije 600-DPI stripe-ôfdrukengine: lost it probleem op wêrby&#x27;t knopen, pylken en notysjes nei it skerm yn stee fan de printer tekene waarden, mei softwaremjittige Direct2D-rastering en StretchDIBits foar laser-, inkjet-, PDF- en 2400x600 DPI-printers. Automatysk passend op papier en skerpe swarte inket yn tsjustere modus: berekkenet de krekte grinzen fan alle knopen, opmerkingen, Bézier-pylken en TRUE/FALSE-labels ynklusyf negative koördinaten en drukt altyd skerp ôf op wyt papier sûnder roaster of seleksjegrepen. Fluchtoets Ctrl+P en seleksje ôfdrukke: foeget de globale fluchtoets Ctrl+P, it ôfdrukken fan selektearre objekten yn it Windows-ôfdrukfinster en de bestânsnamme yn de ôfdruktaak ta.</li><li>v0.0.0.111: Direkte getal- en tekstynfier yn Betingst-knopen (If), 100% spegelsymmetryske pylkrûtering sûnder oerlap en 1.058 foarbylden + 60s-fideo — Direkte letterlike wearden yn Betingst-knopen (If): typ getallen (10, -3.5, breuken lykas 1/3), tekst, lege-stringfergelikingen, booleans, datums en kleurkoderingen direkt yn Wearde 1 en Wearde 2 sûnder tydlike fariabelen, njonken de fariabelenkiezer foar alle typen en arr[i]-yndeksearring mei 100% gelikense útwurking yn IDE en selsstannige .exe. 100% lofts-rjochts-symmetryske pylkrûtering sûnder knopen te krusen: unifoarme fertakkingen (side-&gt;boppe), gearfoegingen (ûnder-&gt;side), bûtenste lus-weromkearingen, 45°-grinzen en Bézier-obstakelfermijing mei frije TRUE/FALSE-labels. 1.058 praktyske LPF v2-foarbylden, 240 FAQ- en wurdlistitems en in 60-sekonden Full-HD-ynstruksjefideo yn alle 97 talen tafoege.</li><li>v0.0.0.110: LPF v2-opmaak foar KI en Git, snake_case-standertisaasje fan alle 221 knopen, twarichtingskopiearjen mei Excel en opsjes yn 97 talen — LPF v2-bestânsopmaak en snake_case-nammen foar alle 221 knopen: deterministyske sortearring, Git-ferskillen fan 1 rigel, fêste Ingelske parametersleutels, geheime fariabelen fia Windows Referinsjebehear en automatyske migraasje by it iepenjen fan besteande .lpf-bestannen. Yn twa richtingen kopiearje en plakke tusken it fariabelen-arrayraster en Excel: berikseleksje en Ctrl+C / Ctrl+V tusken it 1D/2D-raster en Excel mei automatyske rige-/kolomútwreiding, Ctrl+Z ûngedien meitsje, mearrigelige sellen, behâld fan foarloopnullen en ferbettere 2D CSV/Excel-knopen. Utklapopsjes yn 97 talen, betroubere .exe-eksport tusken finsters en RPA-sleepkorreksje: alle 77 opsjes yn 12 knopen wurde yn 97 talen toand, plakke tusken LogicPad-finsters bondelt fariabelen en subflows yn selsstannige .exe-bestannen, en RPA-mûsslepen slacht suvere numerike koördinaten op.</li><li>v0.0.0.109: Ôfspylsnelheid yn 6 stappen foar wurkstreamen, maksimale snelheid sûnder wachttiid (0 ms) &amp; snelheidsynstelling foar selsstannige .exe — Snelheidskiezer op de arkbalke (6 foarkarren &amp; live wikselje ûnder it útfieren): direkt njonken Utfier kieze jo no Maks (0 ms), 4x (25 ms), 2x (50 ms), 1x Normaal (100 ms), 0.5x (250 ms) en 0.2x (500 ms), direkt aktyf en automatysk bewarre. Echte nul-wachttiid-motor (0 ms) op maksimale snelheid: de stân Maks hellet alle stappauzes tusken knopen en syngroane UI-opnijtekenwachttiden per knoop fuort foar maksimale lussnelheid, mei behâld fan eksplisite Timer- en Wacht-knopen. Ofspylsnelheid foar selsstannige .exe &amp; ferbettere stabiliteit: de .exe-wizard (Ctrl+Shift+B) nimt de IDE-snelheid oer, slacht dy op yn it fersifere Micro-VM-manifest mei --speed= / --delay-ms= CLI-opsjes en makket tydlike kanvasferwizingen feilich skjin by Nij/Iepenje.</li><li>v0.0.0.108: Folslein fêstsetten fan ynboude browser, Direct2D-fersnelling en ienfoarmige ynterface — Folslein fêstsetten en ljepblêden stapelje foar de ynboude browser (WebView2): stipet no splitsen yn 4 rjochtingen, naadleas gearfoegjen yn ljepblêden sûnder dûbele titelbalke en loskeppeljen as sweevjend finster njonken Eigenskippen, Fariabelen, Utfier en AI-chat. Direct2D-renderfersnelling: kwast- en tekstformaattawizings per frame binne fuorthelle, Direct2D- en DirectWrite-fabriken wurde app-breed dield en alle 20 bestjoeringseleminten yn it fariabelenfinster tekenje op ien mienskiplik renderdoel foar ~2x flugger iepenjen. Blau ikoanferrin yn AI-chat, sintrearre ynstellingen en finkjes yn menu Byld: de wachtanimaasje fan de AI-chat brûkt it blauwe kleurferrin fan it sylboatikoan, it ynstellingsfinster iepenet sintrearre binnen it skermberik en finkjes yn it menu Byld bliuwe syngroan.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Avansearre automatisearring &amp; wolktsjinst-yntegraasje</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Excel COM-automatisearringsknooppunten tafoege foar it oanmeitsjen fan wurkboeken, lêzen/skriuwen fan sellen, útfieren fan makro&#x27;s en ynfoegjen fan ôfbyldings.</li><li>REST API-kommunikaasje en wolk-AI-knooppunten yntrodusearre (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>E-post, Microsoft Teams, Slack, LINE-meldingen, strukturearre JSON-wurkstreamen en útsûnderingsôfhanneling útwreide.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Iepenbiere preview &amp; eigen kearnarsjitektuer</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>High-DPI-stipe per skerm, fleksibele keppelbere panielen, WebView2-browserautomatisearring en skripts yn meardere talen tafoege.</li><li>It Direct2D-knooppuntkanvas, rusterútlining, de eksakte rasjonale rekkenmasine en net-destruktive Ungedien meitsje / Opnij útfiere-skiednis boud.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Gean oan &#x27;e slach mei LogicPad</h2>
+    <p id="dl-p">Offisjeel beskikber yn de Microsoft Store foar Windows 10 en Windows 11 (x64) mei automatyske updates. Besjoch de snelstartgids en útfierbere foarbylden om te begjinnen.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Iepenje yn Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Lês de snelstart &amp; folsleine hânlieding</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15-day full-feature Free Trial available officially on Microsoft Store</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="fy" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Alle rjochten foarbehâlden.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Startside</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Snelstart &amp; hânlieding</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">Foarbyldbestannen (.lpf) downloade (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Funksjes</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Ferzjenotysjes</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Privacybelied</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

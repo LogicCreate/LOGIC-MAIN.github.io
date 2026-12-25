@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows Desktop RPA &amp; Action Recorder | 4-Layer Self-Healing UI — LogicPad</title>
+  <meta name="description" content="Record mouse and keyboard actions into clean visual flowcharts in one click. Automate Windows apps reliably with UI Automation, visual anchors, and offline OCR. Try free for 15 days.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/solutions/rpa-desktop-automation.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/rpa-desktop-automation.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/rpa-desktop-automation.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/rpa-desktop-automation.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Windows Desktop RPA &amp; Action Recorder | 4-Layer Self-Healing UI — LogicPad">
+  <meta property="og:description" content="Record mouse and keyboard actions into clean visual flowcharts in one click. Automate Windows apps reliably with UI Automation, visual anchors, and offline OCR. Try free for 15 days.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/solutions/rpa-desktop-automation.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Windows Desktop RPA &amp; Action Recorder | 4-Layer Self-Healing UI — LogicPad">
+  <meta name="twitter:description" content="Record mouse and keyboard actions into clean visual flowcharts in one click. Automate Windows apps reliably with UI Automation, visual anchors, and offline OCR. Try free for 15 days.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/solutions/rpa-desktop-automation.html", "en": "../solutions/rpa-desktop-automation.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Resilient Windows Desktop RPA That Survives Layout & Coordinate Shifts","description":"Record mouse and keyboard actions into clean visual flowcharts in one click. Automate Windows apps reliably with UI Automation, visual anchors, and offline OCR. Try free for 15 days.","inLanguage":"en","url":"https://logicpad.org/solutions/rpa-desktop-automation.html","image":"https://logicpad.org/screenshot.png?v=126","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Solutions","item":"https://logicpad.org/solutions/"},{"@type":"ListItem","position":3,"name":"Desktop RPA · 4-Layer Self-Healing UI","item":"https://logicpad.org/solutions/rpa-desktop-automation.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does it break if the target window moves or display scaling changes?","acceptedAnswer":{"@type":"Answer","text":"No. Because LogicPad prioritizes Windows UI Automation element trees and visual anchor templates rather than raw pixel coordinates alone, it tracks controls across window positions."}},{"@type":"Question","name":"Can it automate legacy Win32, .NET, or custom-drawn line-of-business apps?","acceptedAnswer":{"@type":"Answer","text":"Yes. Standard Win32/WPF/WinForms controls are handled via UI Automation, while custom-rendered canvases are covered by template matching and offline screen OCR nodes."}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">Solutions</a> <span>/</span>
+    <span>Desktop RPA · 4-Layer Self-Healing UI</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">Desktop RPA · 4-Layer Self-Healing UI</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>Resilient Windows Desktop RPA That Survives Layout &amp; Coordinate Shifts</h1>
+    <p class="recipe-lead">Traditional macro recorders break the moment a window moves or a button shifts by a few pixels. LogicPad records your real desktop and web actions directly into readable flowchart nodes backed by a 4-layer self-healing UI selector engine.</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+      <a class="btn-emerald" href="../recipes/category-09-desktop-rpa-ui-control.html">Browse 70 09. Desktop RPA &amp; UI Control Recipes →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>Key Capabilities &amp; Architecture</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>1-Click Action Recorder (Ctrl+Shift+R)</h3><p>Click and type through your task once—LogicPad captures UI Automation selectors, system shortcuts (including Win+R), and 64×64 visual anchor templates into editable flowchart blocks.</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>4-Layer Self-Healing Target Resolution</h3><p>Automatically falls back across UI Automation attributes, relative label anchors, template image matching, and offline Windows OCR so workflows keep running reliably.</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>1-Click AI Loop Parameterization</h3><p>Record a single form entry and let built-in AI convert hardcoded inputs into a 2D table loop driven by Excel or CSV rows.</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>6-Stage Live Speed Control</h3><p>Verify every UI interaction step-by-step at 0.5x/1x during testing, then switch to event-driven ui_wait and zero-wait execution in production.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Core Built-In Nodes Used in This Solution</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>Node / type</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Parameters</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>UI Element Click</strong><br><span class="type-pill">ui_click</span></td><td>Windows</td><td>Clicks, double-clicks, toggles, or background-invokes a desktop UI element via Windows UI Automation with 4-layer self-healing fallback.</td><td>UI Selector, Action Mode (click/doubleclick/rightclick/invoke_bg/toggle), Fallback Anchor Image Var, Timeout (sec)</td></tr><tr><td><strong>UI Element Set Text</strong><br><span class="type-pill">ui_set_value</span></td><td>Windows</td><td>Enters text or DPAPI-protected secret into a UI input field via UI Automation ValuePattern or IME-safe Unicode input.</td><td>UI Selector, input, Action Mode (auto_value_or_ime/background_value/clear_and_type/append_type), Secret / Env Name (Optional), Timeout (sec)</td></tr><tr><td><strong>UI Element Wait</strong><br><span class="type-pill">ui_wait</span></td><td>Windows</td><td>Waits until a target UI element appears, disappears, becomes enabled, or contains expected text.</td><td>UI Selector, Wait Condition (appear/disappear/enabled/text_contains), Expected Text, Timeout (sec), output variable</td></tr><tr><td><strong>UI List Child Elements</strong><br><span class="type-pill">ui_list_children</span></td><td>Windows</td><td>Enumerates child UI elements (list items, table rows, buttons) into a 1D or 2D array variable.</td><td>UI Selector, ControlType Filter, Action Mode (names_1d/details_2d), Timeout (sec), output variable</td></tr><tr><td><strong>Screen Region OCR</strong><br><span class="type-pill">screen_ocr</span></td><td>Windows</td><td>Captures a window, UI element, or screen region and extracts visible text offline using Windows OCR.</td><td>UI Selector, X coordinate, Y-coordinate, width, height, Language Code, output variable</td></tr><tr><td><strong>Send Keys / Keyboard Input</strong><br><span class="type-pill">keyboard_send_keys</span></td><td>Windows</td><td>Sends text input or keyboard shortcuts (such as Ctrl+C, Enter, Alt+F4).</td><td>Action Mode (text/keys), input, Target Window</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Ready-to-Run Sample Workflows (.lpf Included)</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="../recipes/0561-rpa-erp-order-entry-standard-pipeline.html"><span class="rel-pat-id">#0561 · 0561_rpa_erp_order_entry_standard_pipeline.lpf</span><span class="rel-pat-title">ERP Order Entry Form Automated Input — Standard Straight-Through Pipeline</span></a><a class="rel-pat-link" href="../recipes/0564-rpa-erp-order-entry-error-self-heal.html"><span class="rel-pat-id">#0564 · 0564_rpa_erp_order_entry_error_self_heal.lpf</span><span class="rel-pat-title">ERP Order Entry Form Automated Input — Self-Healing Local Error Recovery (<code class="ltr-token">catch_error</code>)</span></a><a class="rel-pat-link" href="../recipes/0570-rpa-erp-order-entry-standalone-exe-tool.html"><span class="rel-pat-id">#0570 · 0570_rpa_erp_order_entry_standalone_exe_tool.lpf</span><span class="rel-pat-title">ERP Order Entry Form Automated Input — Standalone <code class="ltr-token">.exe</code> Public Form &amp; Dry-Run Tool</span></a><a class="rel-pat-link" href="../recipes/0581-rpa-hr-onboarding-app-standard-pipeline.html"><span class="rel-pat-id">#0581 · 0581_rpa_hr_onboarding_app_standard_pipeline.lpf</span><span class="rel-pat-title">HR Master App Employee ID Onboarding RPA — Standard Straight-Through Pipeline</span></a></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Frequently Asked Questions</h2>
+    <div><div class="faq-item"><p class="faq-q">Does it break if the target window moves or display scaling changes?</p><p class="faq-a">No. Because LogicPad prioritizes Windows UI Automation element trees and visual anchor templates rather than raw pixel coordinates alone, it tracks controls across window positions.</p></div><div class="faq-item"><p class="faq-q">Can it automate legacy Win32, .NET, or custom-drawn line-of-business apps?</p><p class="faq-a">Yes. Standard Win32/WPF/WinForms controls are handled via UI Automation, while custom-rendered canvases are covered by template matching and offline screen OCR nodes.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Explore Other Automation Solutions</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link current" href="rpa-desktop-automation.html"><span class="rel-pat-id">Desktop RPA · 4-Layer Self-Healing UI</span><span class="rel-pat-title">Resilient Windows Desktop RPA That Survives Layout &amp; Coordinate Shifts</span></a><a class="rel-pat-link" href="standalone-exe-builder.html"><span class="rel-pat-id">Standalone .exe Export · Zero-Install Distribution</span><span class="rel-pat-title">Compile Visual Workflows into Single-File Windows .exe Tools</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">Cloud AI · Local LLMs · 5-Layer Secret Masking</span><span class="rel-pat-title">Orchestrate ChatGPT, Claude, Gemini &amp; Local Ollama LLMs in Visual Workflows</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel · CSV · Visual 2D Array Grid</span><span class="rel-pat-title">Automate Excel Reports, CSV Pipelines &amp; 2D Table Analytics Without Macros</span></a><a class="rel-pat-link" href="web-scraping-api-automation.html"><span class="rel-pat-id">Built-In WebView2 · REST APIs · Native Messaging</span><span class="rel-pat-title">Automate Web Portals, REST APIs &amp; Instant Team Alerts (Email, Slack, Teams, Discord, LINE)</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">Algorithm Education · Citizen Developer Training · Python 3.13</span><span class="rel-pat-title">Learn Algorithms Visually &amp; Scale Smoothly from No-Code to Python 3.13</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

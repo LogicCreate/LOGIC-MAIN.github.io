@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>受注同期Webhook POST送信＆結果確認（配列・2次元テーブル全件反復ループ）の自動化レシピ #0363 | LogicPad</title>
+  <meta name="description" content="【06. REST API・JSON連携】受注同期Webhook POST送信＆結果確認を「配列・2次元テーブル全件反復ループ」で自動化するLogicPad実践レシピ（#0363・全8ノード：変数へ代入, 配列サイズ取得, 条件分岐, REST API, 出力, 1 を足す）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/recipes/0363-api-order-webhook-table-loop-scan.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0363-api-order-webhook-table-loop-scan.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0363-api-order-webhook-table-loop-scan.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0363-api-order-webhook-table-loop-scan.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="受注同期Webhook POST送信＆結果確認（配列・2次元テーブル全件反復ループ）の自動化レシピ #0363 | LogicPad">
+  <meta property="og:description" content="【06. REST API・JSON連携】受注同期Webhook POST送信＆結果確認を「配列・2次元テーブル全件反復ループ」で自動化するLogicPad実践レシピ（#0363・全8ノード：変数へ代入, 配列サイズ取得, 条件分岐, REST API, 出力, 1 を足す）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/recipes/0363-api-order-webhook-table-loop-scan.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="受注同期Webhook POST送信＆結果確認（配列・2次元テーブル全件反復ループ）の自動化レシピ #0363 | LogicPad">
+  <meta name="twitter:description" content="【06. REST API・JSON連携】受注同期Webhook POST送信＆結果確認を「配列・2次元テーブル全件反復ループ」で自動化するLogicPad実践レシピ（#0363・全8ノード：変数へ代入, 配列サイズ取得, 条件分岐, REST API, 出力, 1 を足す）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0363-api-order-webhook-table-loop-scan.html", "en": "../../recipes/0363-api-order-webhook-table-loop-scan.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"受注同期Webhook POST送信＆結果確認 — 配列・2次元テーブル全件反復ループ","description":"配列データの件数を array_size で自動取得し、カウンタ $loop_idx を 0 から increment で1ずつ増やしながら全行を順番に処理する実践ループ構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"変数へ代入 (assign)","text":"入力された変数名の変数に入力された値を代入します。"},{"@type":"HowToStep","position":3,"name":"配列サイズ取得 (array_size)","text":"配列（リスト・表）の要素数や行数・列数を取得して変数に格納します。"},{"@type":"HowToStep","position":4,"name":"条件分岐 (if)","text":"条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。"},{"@type":"HowToStep","position":5,"name":"REST API (http_request)","text":"REST API を呼び出します。"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"1 を足す (increment)","text":"指定された変数を 1 加算します。"},{"@type":"HowToStep","position":8,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"06. REST API・JSON連携","item":"https://logicpad.org/ja/recipes/category-06-rest-api-json-cloud.html"},{"@type":"ListItem","position":4,"name":"#0363 受注同期Webhook POST送信＆結果確認","item":"https://logicpad.org/ja/recipes/0363-api-order-webhook-table-loop-scan.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">自動化レシピ集</a> <span>/</span>
+    <a href="category-06-rest-api-json-cloud.html">06. REST API・JSON連携</a> <span>/</span>
+    <span class="ltr-token">#0363</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0363</span>
+        <a class="smp-cat-badge" href="category-06-rest-api-json-cloud.html" style="text-decoration:none;">06. REST API・JSON連携</a>
+        <span class="smp-lvl-badge smp-lvl-2">中級・実務</span>
+        <span class="smp-nodecnt-badge">8 ノード</span>
+        <span class="smp-file-code ltr-token">0363_api_order_webhook_table_loop_scan.lpf</span>
+      </div>
+      <h1>受注同期Webhook POST送信＆結果確認 — 配列・2次元テーブル全件反復ループ</h1>
+      <p class="recipe-lead"><strong>06. REST API・JSON連携 · 受注同期Webhook POST送信＆結果確認</strong> — Web APIからの在庫・受注データ取得、階層JSONの構築・抽出、HTTPダウンロードとステータス判定を行う70レシピです。</p>
+      <p class="recipe-lead" style="margin-top:-8px;">配列データの件数を <code class="ltr-token">array_size</code> で自動取得し、カウンタ <code class="ltr-token">$loop_idx</code> を <code class="ltr-token">0</code> から <code class="ltr-token">increment</code> で1ずつ増やしながら全行を順番に処理する実践ループ構成です。</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../../samples/0363_api_order_webhook_table_loop_scan.lpf" download>.lpf をダウンロード</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>視覚フローチャート設計図</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">開始</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. 変数へ代入</div><div class="bf-node-param ltr-token">$loop_idx · 0</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">3. 配列サイズ取得</div><div class="bf-node-param ltr-token">$items_arr · 0 · $loop_limit</div></div><span class="bf-node-type">array_size</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">4. 条件分岐</div><div class="bf-node-param ltr-token">$loop_idx · &lt; · $loop_limit</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. REST API</div><div class="bf-node-param ltr-token">$in_api_url · POST · Accept: application/json
+User-Agent:...</div></div><span class="bf-node-type">http_request</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. 出力</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">7. 1 を足す</div><div class="bf-node-param ltr-token">$loop_idx</div></div><span class="bf-node-type">increment</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">終了</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>② ステップ順の詳しい処理フロー解説</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 1</span><strong>開始</strong><span class="type-pill">start</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 2</span><strong>変数へ代入</strong><span class="type-pill">assign</span><span class="smp-step-cat">変数</span></div><div class="smp-step-desc">入力された変数名の変数に入力された値を代入します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>変数名:</strong> <code class="ltr-token">$loop_idx</code></span><span class="smp-param-kv"><strong>値:</strong> <code class="ltr-token">0</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 3</span><strong>配列サイズ取得</strong><span class="type-pill">array_size</span><span class="smp-step-cat">変数</span></div><div class="smp-step-desc">配列（リスト・表）の要素数や行数・列数を取得して変数に格納します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>配列変数:</strong> <code class="ltr-token">$items_arr</code></span><span class="smp-param-kv"><strong>対象 (0:総数, 1:行数, 2:列数):</strong> <code class="ltr-token">0</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$loop_limit</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 4</span><strong>条件分岐</strong><span class="type-pill">if</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>値1:</strong> <code class="ltr-token">$loop_idx</code></span><span class="smp-param-kv"><strong>条件 (=/!=/&lt;/&lt;=/&gt;...):</strong> <code class="ltr-token">&lt;</code></span><span class="smp-param-kv"><strong>値2:</strong> <code class="ltr-token">$loop_limit</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 5</span><strong>REST API</strong><span class="type-pill">http_request</span><span class="smp-step-cat">内部ブラウザ</span></div><div class="smp-step-desc">REST API を呼び出します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>URL:</strong> <code class="ltr-token">$in_api_url</code></span><span class="smp-param-kv"><strong>メソッド:</strong> <code class="ltr-token">POST</code></span><span class="smp-param-kv"><strong>ヘッダー:</strong> <code class="ltr-token">Accept: application/json
+User-Agent:...</code></span><span class="smp-param-kv"><strong>ボディ:</strong> <code class="ltr-token">{&quot;order_id&quot;:&quot;ORD-9001&quot;,&quot;priority&quot;:&quot;h...</code></span><span class="smp-param-kv"><strong>レスポンスコード:</strong> <code class="ltr-token">$metric_val</code></span><span class="smp-param-kv"><strong>レスポンス:</strong> <code class="ltr-token">$status_msg</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 6</span><strong>出力</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">入力された文字列を出力します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>入力:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>末尾に改行を付加する:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 7</span><strong>1 を足す</strong><span class="type-pill">increment</span><span class="smp-step-cat">数学</span></div><div class="smp-step-desc">指定された変数を 1 加算します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>入力/出力変数:</strong> <code class="ltr-token">$loop_idx</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 8</span><strong>終了</strong><span class="type-pill">end</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>③ 使用する変数・データ型・初期値と役割</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>変数名</th>
+              <th>データ型 / 配列形状</th>
+              <th>初期サンプル値</th>
+              <th>役割とカスタマイズ箇所</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_api_url</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>https://api.example.com/v1/orders/sync</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$items_arr</code></td><td><span class="type-pill">string[1]</span></td><td class="ltr-token"><code>[&quot;result.order_status&quot;]</code></td><td>配列・2次元テーブル変数（変数ダイアログのグリッド上で Excel と Ctrl+C / Ctrl+V 双方向コピー＆ペーストが可能）</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>200</code></td><td>集計・計測数値変数（行数、金額、文字数、ステータスコードなどの算出結果を保持）</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>200</code></td><td>判定しきい値変数（条件分岐ノードで処理実行／スキップを切り替える基準値）</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>{&quot;order_id&quot;:&quot;ORD-9001&quot;,&quot;priority&quot;:&quot;high&quot;}</code></td><td>出力・結果格納変数（整形済みテキスト、抽出データ、画像、最終ログメッセージを格納）</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>真偽値フラグ変数（条件一致、UI待機結果、ドライラン切替などの ON/OFF 状態を保持）</td></tr><tr><td class="ltr-token"><code>$api_token</code></td><td><span class="type-pill">secret</span></td><td class="ltr-token"><code>******</code></td><td>機密保護変数（secret: true により .lpf には空欄保存され、実行時にOS環境変数またはWindows資格情報マネージャーから安全に自動取得）</td></tr><tr><td class="ltr-token"><code>$loop_idx</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>0</code></td><td>ループ制御変数（全件反復処理の現在行インデックスおよび終了件数上限を保持）</td></tr><tr><td class="ltr-token"><code>$loop_limit</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>3</code></td><td>ループ制御変数（全件反復処理の現在行インデックスおよび終了件数上限を保持）</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ 内蔵AIチャット（Ctrl+Space）用カスタマイズプロンプト</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">LogicPad の AI チャット欄にそのまま貼り付けて、自社のファイルパスや通知先へ自在にアレンジできます。</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">「受注同期Webhook POST送信＆結果確認」の業務自動化フロー（配列・2次元テーブル全件反復ループ）を作成してください。
+使用ノードの目安: 変数へ代入, 配列サイズ取得, 条件分岐, REST API, 出力, 1 を足す。
+入力変数は単体 .exe 出力時の公開フォームに対応できるよう in_ プレフィックスで定義し、完了時に結果サマリを出力ウィンドウへ表示してください。</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ コピーしました">プロンプトをコピー</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>実務運用のコツ ＆ 単体 .exe バッチ実行例（Ctrl+Shift+B）</h2>
+      <p style="margin:0 0 10px;color:#374151;">データの行数が10件から10,000件に増えてもフローを変更せずそのまま全件処理できます。大量行を回す際はツールバー右上の再生スピードを「最速（0 ms）」にすると待ち時間ゼロで超高速に完了します。</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">api_order_webhook_table_loop_scan.exe --var:in_api_url=https://api.example.com/v1/orders/sync</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ コピーしました">CLIコマンド例をコピー</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>「受注同期Webhook POST送信＆結果確認」の関連実装パターン比較（全10種）</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0361-api-order-webhook-standard-pipeline.html"><span class="rel-pat-id">#0361 · 7 nodes</span><span class="rel-pat-title">標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="0362-api-order-webhook-threshold-branch.html"><span class="rel-pat-id">#0362 · 8 nodes</span><span class="rel-pat-title">しきい値判定・条件分岐＆合流フロー</span></a><a class="rel-pat-link current" href="0363-api-order-webhook-table-loop-scan.html"><span class="rel-pat-id">#0363 · 8 nodes</span><span class="rel-pat-title">配列・2次元テーブル全件反復ループ</span></a><a class="rel-pat-link" href="0364-api-order-webhook-error-self-heal.html"><span class="rel-pat-id">#0364 · 7 nodes</span><span class="rel-pat-title">エラー捕捉・自己修復フォールバック構成</span></a><a class="rel-pat-link" href="0365-api-order-webhook-stats-and-export.html"><span class="rel-pat-id">#0365 · 7 nodes</span><span class="rel-pat-title">データ変換・集計＆別形式エクスポート</span></a><a class="rel-pat-link" href="0366-api-order-webhook-timestamped-audit.html"><span class="rel-pat-id">#0366 · 9 nodes</span><span class="rel-pat-title">実行日時スタンプ付与＆監査ログ追記</span></a><a class="rel-pat-link" href="0367-api-order-webhook-multi-rule-gate.html"><span class="rel-pat-id">#0367 · 8 nodes</span><span class="rel-pat-title">複合ビジネスルール（論理演算AND）承認ゲート</span></a><a class="rel-pat-link" href="0368-api-order-webhook-interactive-confirm.html"><span class="rel-pat-id">#0368 · 7 nodes</span><span class="rel-pat-title">担当者確認ダイアログ付き安全実行フロー</span></a><a class="rel-pat-link" href="0369-api-order-webhook-subflow-modular.html"><span class="rel-pat-id">#0369 · 9 nodes</span><span class="rel-pat-title">汎用例外ハンドラ＋共通サブフロー分割設計</span></a><a class="rel-pat-link" href="0370-api-order-webhook-standalone-exe-tool.html"><span class="rel-pat-id">#0370 · 9 nodes</span><span class="rel-pat-title">単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0362-api-order-webhook-threshold-branch.html">
+        <span class="pn-label">← 前のレシピ</span>
+        <span class="pn-title">#0362 受注同期Webhook POST送信＆結果確認 — しきい値判定・条件分岐＆合流フロー</span>
+      </a>
+      <a class="pn-card" href="0364-api-order-webhook-error-self-heal.html" style="text-align:right;">
+        <span class="pn-label">次のレシピ →</span>
+        <span class="pn-title">#0364 受注同期Webhook POST送信＆結果確認 — エラー捕捉・自己修復フォールバック構成</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

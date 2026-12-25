@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Visuaalinen ohjelmointi- ja tekoälyautomaatioalusta Windowsille</title>
+  <meta name="description" content="LogicPad on natiivi Windowsin visuaalinen ohjelmointi- ja tekoälyautomaatioalusta, jossa on 221 sisäänrakennettua solmua, moniulotteiset taulukot, pilvi- ja paikalliset kielimallit (LLM), Excel, WebView2, offline-OCR, RPA sekä mukana tuleva Python 3.13 + Pillow.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Visuaalinen ohjelmointi- ja tekoälyautomaatioalusta Windowsille">
+  <meta property="og:description" content="LogicPad on natiivi Windowsin visuaalinen ohjelmointi- ja tekoälyautomaatioalusta, jossa on 221 sisäänrakennettua solmua, moniulotteiset taulukot, pilvi- ja paikalliset kielimallit (LLM), Excel, WebView2, offline-OCR, RPA sekä mukana tuleva Python 3.13 + Pillow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/fi/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="fi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Visuaalinen ohjelmointi- ja tekoälyautomaatioalusta Windowsille">
+  <meta name="twitter:description" content="LogicPad on natiivi Windowsin visuaalinen ohjelmointi- ja tekoälyautomaatioalusta, jossa on 221 sisäänrakennettua solmua, moniulotteiset taulukot, pilvi- ja paikalliset kielimallit (LLM), Excel, WebView2, offline-OCR, RPA sekä mukana tuleva Python 3.13 + Pillow.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="fi";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"fi","url":"https://logicpad.org/fi/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad on natiivi Windowsin visuaalinen ohjelmointi- ja tekoälyautomaatioalusta, jossa on 221 sisäänrakennettua solmua, moniulotteiset taulukot, pilvi- ja paikalliset kielimallit (LLM), Excel, WebView2, offline-OCR, RPA sekä mukana tuleva Python 3.13 + Pillow.","featureList":["AI Chat -työnkulkurakentaja ja paikalliset LLM-mallit","Kattava 15 kategorian vakiosolmukirjasto","N-ulotteiset taulukot ja Excel-tyylinen ruudukko","Itsenäinen Python (+ Pillow) ja skriptaus","WebView2-selain, REST API ja lataukset","Nopea Excel-alueiden luku/kirjoitus, PDF-piirto ja offline-OCR","Älykäs topologinen asettelu ja kulmareititys","Discord, Slack, Teams, sähköposti ja työpöydän RPA","Valintaikkunamainen ergonomia ja 97 kieltä","Itsenäisen .exe-tiedoston & siirrettävän ZIP-paketin luonti"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"Näe LogicPad toiminnassa 2:37 sekunnissa","description":"Koe aito vaiheittainen työnkulkujen rakentaminen – visuaalisesta solmuhausta, AI Chat -luonnista ja 0 ms reaaliaikaisesta suorituksesta aina Excel-tyyliseen 2D-taulukkoruudukkoon, itsekorjautuvaan RPA:han ja yksittäisen .exe-tiedoston vientiin.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/fi/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"fi"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 solmua · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">Esittely</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">Aloitusopas ja käsikirja</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1 058 Reseptiä</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Ratkaisut</a>
+        <a href="#features" id="nav-features">Ominaisuudet</a>
+        <a href="#download" id="nav-download">Lataa</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">Suomi</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">FI</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">Windowsille natiivisti rakennettu visuaalinen ohjelmointi- ja tekoälyautomaatioalusta, joka on suunniteltu selkeyttä, luotettavuutta ja nopeutta varten. Rakenna työnkulkuja vaivattomasti 221 valmiilla perussolmulla, moniulotteisilla taulukoilla, pilvi- ja paikallisilla LLM-malleilla, Excelillä, WebView2:lla, offline-OCR:llä, työpöydän RPA:lla ja täysin itsenäisellä Python 3.13 -ajoympäristöllä.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Hanki Microsoft Storesta</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">Lue aloitusopas ja täydellinen käsikirja</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">Katso 2m 37s tuote-esittely</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">15 päivän täyden toiminnallisuuden maksuton kokeilu Microsoft Storessa</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">Sisäänrakennettua vakiosolmua (15 kategoriaa)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">Tyypitetyt taulukot ja Excel-tyylinen ruudukko</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Sisältää Pillow-kirjaston + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">Käyttöliittymäkieltä · Vaalea ja tumma tila</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">2:37 sekunnin käytännön tuote-esittely</span>
+    <h2 id="vid-h2">Näe LogicPad toiminnassa 2:37 sekunnissa</h2>
+    <p id="vid-p">Koe aito vaiheittainen työnkulkujen rakentaminen – visuaalisesta solmuhausta, AI Chat -luonnista ja 0 ms reaaliaikaisesta suorituksesta aina Excel-tyyliseen 2D-taulukkoruudukkoon, itsekorjautuvaan RPA:han ja yksittäisen .exe-tiedoston vientiin.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. Visuaaliset solmut</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. Tekoälyapuri</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms reaaliaikainen ajo</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D-taulukkoruudukko</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. Nauhoita RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. Käännä .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">Ääni PÄÄLLÄ</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">Toista uudelleen</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. Visuaaliset solmut</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">Hae &#x27;csv&#x27; vasemmasta solmuselaimesta ja pudota vakiosolmuja ruudukkoon – yhdistä visuaalisesti Lue CSV → Ehtohaara → Kirjoita Excel-alue.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">Selkeä työtila vaaleassa ja tummassa tilassa</h2>
+    <p id="sc-p">Korkean DPI:n Direct2D-vektoripiirto pitää monimutkaiset solmukaaviot, taulukot ja tekoälyn selitykset terävinä valitsemallasi käyttöliittymäkielellä.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. Tekoälyvuokaavioiden rakentaja</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel-tyylinen 2D-taulukkoruudukko</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Pilvitekoäly ja paikalliset LLM-mallit</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. Web, Excel ja Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. Visuaaliset mediaeditorit</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/fi_1.webp?v=126" alt="LogicPad | Visuaalinen ohjelmointi- ja tekoälyautomaatioalusta Windowsille">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">Tumma tila — Rakenna ja selitä monivaiheisia haarautuvia ja silmukoita sisältäviä työnkulkuja automaattisesti luonnollisen kielen tekoälykeskustelussa.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1 050 käytännön toimisto- ja yritysautomaation luettelo (15 alaa × 70 reseptiä)</span>
+      <h2>1 058 käytännön esimerkkityönkulkua (8 perusopasta + 1 050 työelämän automaatioreseptiä 15 alalta)</h2>
+      <p>Tutustu 1 050 käyttövalmiiseen työnkulkuun 15 liiketoiminta-alueelta — Excel-raportit, 2D CSV -taulukot, tiedosto-/ZIP-/PDF-hallinta, Regex-tekstinpuhdistus, selainautomaatio, REST API, Slack/Teams/Discord/sähköposti-ilmoitukset, generatiivinen tekoäly ja paikalliset LLM-mallit, työpöytä-RPA sekä itsenäiset .exe-työkalut — sekä 8 perusoppaaseen. Napsauta ”Avaa yksityiskohtainen opas” nähdäksesi käyttötapauksen, vaiheittaisen solmuselityksen, muuttujataulukon ja räätälöintivinkit, ja lataa .lpf-tiedosto yhdellä napsautuksella.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel ja taulukkolaskenta</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 toimistoreseptiä kuukausimyyntiin, avoimiin laskuihin, hälytysvarastoon, budjettipoikkeamiin ja VBA-makroihin.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV ja 2D-data-analytiikka</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 datareseptiä POS-myyntikärkiin, liidien duplikaattien poistoon, merkistömuunnoksiin, tiliotteiden täsmäytykseen ja 2D-taulukoihin.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. Tiedostot, ZIP ja PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ylläpitoreseptiä päivittäisiin ZIP-varmuuskopioihin, toimitustarkistuksiin, PDF-laskujen tarkastukseen, lokikiertoon ja sopimusarkistoon.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. Tekstin siivous ja Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tekstireseptiä sähköpostien ja puhelinnumeroiden poimintaan, etunolliin, tietosuojamaskaukseen, URL-keräykseen ja lokianalyysiin.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. Web-selainautomaatio</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 WebView2-reseptiä portaalien KPI-hakuun, hintaseurantaan, valuuttakursseihin, XPath-odotukseen, JS DOM -kyselyihin ja kuvakaappauksiin.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API ja JSON-pilvi</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 integraatioreseptiä saldokyselyihin, Webhook POST -lähetyksiin, sisäkkäiseen JSON-käsittelyyn ja HTTP-latauksiin.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. Sähköposti- ja pikaviestihälytykset</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 ilmoitusreseptiä aamun KPI-koosteisiin, SLA-hälytyksiin ja yöajojen raportteihin Slackiin, Teamsiin, Discordiin, LINEen ja SMTP:hen.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. Generatiivinen AI ja paikallinen LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tekoälyreseptiä muistioiden tiivistämiseen, sävyanalyysiin, DeepL-käännöksiin, paikalliseen Ollama NDA -tarkastukseen ja SQL-arviointiin.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. Työpöytä-RPA ja käyttöliittymä</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 Windows-RPA-reseptiä ERP-tallennukseen, UI-elementtien odotukseen, pikanäppäimiin, hiirivetoon ja näytön offline-OCR:ään.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. Kuvankäsittely, QR ja OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 mediareseptiä tuotekuvien skaalaukseen, vesileimoihin, laite-QR-koodien luontiin/lukuun ja kuittien offline-OCR-tulkintaan.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. Päivämäärät, määräajat ja ajastus</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 aikareseptiä 30 päivän eräpäiviin, sopimusmuistutuksiin, työaikalaskentaan, aikaleimoihin ja klo 09:00 aamuajoihin.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. Talous, verot ja tarkka laskenta</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 tarkkaa murtolukureseptiä virheettömään ALV-pyöristykseen, myyntikatteeseen, korkoa korolle -laskentaan ja kriittiseen pisteeseen.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT-ylläpito, tietoturva ja ympäristö</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 järjestelmäreseptiä SHA-256/512-tarkistuksiin, prosessivalvontaan, ympäristömuuttujiin, leikepöytään ja TTS-ääniviesteihin.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell ja C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 monikielistä skriptireseptiä sisäisellä Python 3.13:lla (Pillow mukana), PowerShellillä, C#:lla, VB.NETillä, JS:llä ja CLI-työkaluilla.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. Alityönkulut, toipuminen ja .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">70 arkkitehtuurireseptiä modulaarisiin alivuohin, virheistä toipumiseen, vahvistusikkunoihin ja Ctrl+Shift+B .exe-työkaluihin.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>1 058 Reseptiä →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>Ratkaisut →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">Virallinen dokumentaatio · 8 osaa · 20 lukua · 221 solmun tietosanakirja</span>
+      <h2 id="gp-h2">Opi vaihe vaiheelta aloitusoppaan ja täydellisen käsikirjan avulla</h2>
+      <p id="gp-p">Ensimmäisestä 3 minuutin työnkulusta selkeisiin visuaalisiin oppaisiin ehtolauseista, silmukoista, 2D-taulukoista, tekoälykehotteista, Excelistä, WebView2:sta, offline-OCR:stä, työpöydän RPA:sta sekä kaikkien 221 solmun vuorovaikutteiseen hakemistoon.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">Vaihe 1: Pika-aloitus</span><h3>Ensimmäinen työnkulkusi 3 minuutissa</h3><p>Asenna LogicPad, yhdistä Aloitus → Tuloste → Lopetus, suorita painamalla F5 ja ota haltuun työtilan 6 keskeistä paneelia.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">Vaihe 2: Peruslogiikka</span><h3>Muuttujat, If-haarat, silmukat ja taulukot</h3><p>Ymmärrä visuaalisesti virheetön rationaalilaskenta, siistit 2D If -asettelut, silmukoiden kultaiset paluunuolisäännöt ja 2D-taulukoiden tilastot.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">Vaihe 3: Käytännön automaatio</span><h3>Tekoälyapuri, Excel, Web, OCR ja RPA</h3><p>Rakenna käytännöllisiä automaatioputkia luonnollisen kielen tekoälyllä, CSV/JSON/PDF-tiedostoilla, salamannopeilla OpenXML Excel -alueilla, reunatäytöllä, offline-OCR:llä ja RPA:lla.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">Vaihe 4: Tietosanakirja</span><h3>Kaikki 221 solmua, lunttilaput ja UKK</h3><p>Hae jokaista solmua ja parametria kaikista 15 kategoriasta sekä hyödynnä Regex/XPath/pikanäppäin-pikataulukoita, suoritettavia .lpf-esimerkkejä ja UKK-osiota.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">Avaa aloitusopas ja täydellinen käsikirja →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">Keskeiset ominaisuudet</h2>
+    <p id="ft-p">Suosi visuaalisia vakiosolmuja luettavuuden ja ylläpidettävyyden vuoksi ja hyödynnä sisäänrakennettua komentosarjojen kirjoitusta aina, kun tarvitset räätälöityjä algoritmeja.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">Tekoälyapuri</span><h3>AI Chat -työnkulkurakentaja ja paikalliset LLM-mallit</h3><p>Luo, selitä ja ohjaa vuokaavioita luonnollisella kielellä. Tukee OpenAI:ta, Claudea, Claude Code CLI:tä, Geminiä, DeepSeekiä, Grokia, Perplexityä ja paikallisia päätepisteitä (Ollama, LM Studio, vLLM).</p></div><div class="feature-card"><span class="feature-tag">221 solmua</span><h3>Kattava 15 kategorian vakiosolmukirjasto</h3><p>Toteuta kokonaisia työnkulkuja ilman koodia 221 sisäänrakennetulla solmulla: ehtolauseet, silmukat, poikkeukset, matematiikka, säännölliset lausekkeet, taulukkotilastot, CSV, JSON, ZIP, PDF, Excel-alueet, offline-OCR, TTS ja työpöydän RPA.</p></div><div class="feature-card"><span class="feature-tag">Data ja taulukot</span><h3>N-ulotteiset taulukot ja Excel-tyylinen ruudukko</h3><p>Luo 1D-listoja, 2D-taulukoita ja N-D-taulukoita kaikille tietotyypeille laskentataulukkomuokkauksella, TSV-liittämisellä, matrix[r, c] -indeksoinnilla, yhden solmun tilastoilla, kaksoiskappaleiden poistolla ja osittamisella.</p></div><div class="feature-card"><span class="feature-tag">Sisäänrakennettu Python 3.13</span><h3>Itsenäinen Python (+ Pillow) ja skriptaus</h3><p>Sisältää sulautetun Python 3.13 -ajoympäristön, jossa kaikki 20 vakio-C-laajennusta ja Pillow (PIL) ovat valmiina mukana — sekä lisäksi C#-, VB.NET-, PowerShell-, JavaScript-, VBScript- ja Batch-solmut.</p></div><div class="feature-card"><span class="feature-tag">Web ja API</span><h3>WebView2-selain, REST API ja lataukset</h3><p>Automatisoi nykyaikaiset verkkosovellukset sisäänrakennetuilla WebView2 XPath -odotuksilla, napsautuksilla, lomakesyötteillä, JavaScriptin suorituksella ja kuvakaappauksilla, tai yhdistä suoraan REST-rajapintoihin, HTTP-latauksiin ja IMAP-sähköpostiin.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF ja OCR</span><h3>Nopea Excel-alueiden luku/kirjoitus, PDF-piirto ja offline-OCR</h3><p>Lue ja kirjoita kokonaisia Excel-solualueita millisekunneissa jopa ilman asennettua Exceliä, suorita VBA-makroja, muunna PDF-sivuja kuviksi, värjää kuvien ulkoreunojen taustat (border_fill) ja käytä Windowsin offline-OCR:ää.</p></div><div class="feature-card"><span class="feature-tag">Kaavion asettelu</span><h3>Älykäs topologinen asettelu ja kulmareititys</h3><p>Automaattinen hierarkkinen 2D-muotoilu järjestää haarat ja silmukat siististi 25 pikselin ruudukkoon esteet kiertävillä nuolilla ja limittymättömillä TRUE/FALSE-tunnisteilla.</p></div><div class="feature-card"><span class="feature-tag">Viestintä ja RPA</span><h3>Discord, Slack, Teams, sähköposti ja työpöydän RPA</h3><p>Lähetä raportteja ja liitetiedostoja Discord-webhookeihin, Teamsiin, Slackiin, LINEen, SMTP-sähköpostiin ja TTS-puhesynteesiin tai automatisoi Windows-sovelluksia hiiren, näppäimistön, ikkunoiden ja prosessien ohjauksella myös lukitun näytön varatilassa.</p></div><div class="feature-card"><span class="feature-tag">Natiivi käyttökokemus</span><h3>Valintaikkunamainen ergonomia ja 97 kieltä</h3><p>Rakennettu terävällä Win32- ja Direct2D-vasteajalla: Ctrl+I-pikalisäys, otsikon napsautus ja Tab/Shift+Tab-siirtyminen ominaisuuksissa, keskeytyspisteet, Git-ystävälliset .lpf JSON -tiedostot ja 97 käyttöliittymäkieltä.</p></div><div class="feature-card"><span class="feature-tag">Itsenäinen .exe</span><h3>Itsenäisen .exe-tiedoston &amp; siirrettävän ZIP-paketin luonti</h3><p>Vie mikä tahansa työnkulku näppäimillä Ctrl+Shift+B yhdeksi .exe-tiedostoksi tai siirrettäväksi .zip-paketiksi tietokoneille ilman LogicPadia tai Pythonia – mukana syöttölomake, CLI, oma .png/.ico-kuvake, UAC, .pfx-allekirjoitus ja DPAPI-suojaus.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">Julkaisuhistoria</h2>
+      <p id="hist-p">Jatkuvaa tuotekehitystä, jonka keskiössä ovat pitkäaikainen luotettavuus, selkeä visuaalinen rakenne ja täysin omavarainen Windows-automaatio.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 vakiosolmua, N-D-taulukot ja itsenäinen ajoympäristö</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: Uudistettu &#x27;Bento Glass&#x27; -käyttöliittymä, 15 päivän maksuton kokeilu ja sovelluksen sisäinen arviointi, ↑/↓-rivinavigointi monirivikentissä sekä 86 Store-kielen tuki.</li><li>v1.0.115.0: Vakio O(1) -muistinkäyttö pitkissä silmukoissa ja 27 kohdan resurssioptimointi — Vakio O(1) -muisti ja yhden napsautuksen Kumoa/Tee uudelleen: Uudistettu suorituksen muistinhallinta vapauttaa väliaikaiset tiedot ja kuvat (OpenCV/Bitmap), taulukot ja alityönkulut välittömästi ilman RAM-kasvua säilyttäen säieturvallisen käyttöliittymän piirron. Täydellinen Excel COM-, Python-, ActiveScript-, Schannel TLS-, WinHTTP- ja väliaikaistiedostojen vapautus. Parannettu Direct2D-, WebView2-, telakointi-, RPA-tallennus- ja leikepöytävakaus.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: Siirtyminen X API v2 OAuth 2.0:aan (yhden napsautuksen PKCE ja DPAPI-tunnuskierto), puhdas C++ SMTP/IMAP-sähköposti sekä uudistetut Teams-, Slack-, LINE- ja Discord-solmut ilman Python/zlib-riippuvuutta (yli 40 Mt pienemmät .exe-tiedostot), RPA Win+R -nauhoitus ja täysi 97 kielen käännös.</li><li>v0.0.0.112: Uudistettu tarkka Direct2D-tulostusmoottori (tyhjien sivujen korjaus, automaattinen sivusovitus, tumman tilan paperivärit ja Ctrl+P) — Korjattu tyhjien sivujen tulostus ja uusi 600 DPI:n kaistatulostus: korjattu virhe, jossa solmut, nuolet ja muistilaput piirrettiin näytölle tulostimen sijaan; ohjelmistopohjainen Direct2D-rasterointi ja StretchDIBits tukevat laser-, mustesuihku-, PDF- ja 2400x600 DPI -tulostimia. Automaattinen sivulle sovitus ja terävä musta tulostus myös tummassa tilassa: laskee kaikkien solmujen, kommenttien, Bezier-nuolten ja TRUE/FALSE-tekstien rajat myös negatiivisissa koordinaateissa ja tulostaa aina mustalla musteella valkoiselle paperille ilman ruudukkoa tai valintakahvoja. Ctrl+P-pikanäppäin ja valinnan tulostus: lisätty Ctrl+P-pikanäppäin, valittujen kohteiden tulostus Windowsin tulostusikkunasta sekä tiedostonimi tulostustyön otsikkoon.</li><li>v0.0.0.111: Lukujen ja tekstin suora syöttö ehtosolmuun (If), 100 % peilisymmetrinen nuolireititys ilman päällekkäisyyksiä sekä 1 058 esimerkkiä + 60 s video — Suorat luku- ja merkkijonoarvot ehtosolmussa (If): syötä lukuja (10, -3.5, murtoluvut kuten 1/3), tekstiä, tyhjävertailuja, totuusarvoja, päivämääriä ja värikoodeja suoraan Arvo 1 ja Arvo 2 -kenttiin ilman apumuuttujia, kaikkien tyypit tukevan muuttujavalitsimen ja arr[i]-indeksoinnin rinnalla 100 % yhtenevästi IDE:ssä ja .exe-tiedostoissa. 100 % vasen-oikea-symmetrinen ja esteet kiertävä nuolireititys: yhtenäistetyt haarat (sivu-&gt;ylä), yhdistymiset (ala-&gt;sivu), ulkokehän silmukkapaluut, 45° kulmat sekä Bezier-esteentunnistus ja törmäyksettömät TRUE/FALSE-tekstit. 1 058 käytännön LPF v2 -esimerkkiä, 240 UKK- ja sanastokohtaa sekä 60 sekunnin Full-HD-opastusvideo kaikilla 97 kielellä.</li><li>v0.0.0.110: LPF v2 -muoto tekoälylle ja Gitille, kaikkien 221 solmun snake_case-yhtenäistys, kaksisuuntainen Excel-kopiointi ja valinnat 97 kielellä — LPF v2 -tiedostomuoto ja snake_case-tunnisteet kaikille 221 solmulle: deterministinen järjestys, yhden rivin Git-erot, pysyvät englanninkieliset parametriavaimet, Windowsin tunnistetietojen hallintaan kytketyt salaiset muuttujat sekä vanhojen .lpf-tiedostojen automaattinen muunnos. Kaksisuuntainen kopiointi ja liittäminen muuttujataulukon ja Excelin välillä: aluevalinta sekä Ctrl+C / Ctrl+V 1D/2D-ruudukon ja Excelin välillä automaattisella rivien ja sarakkeiden laajennuksella, Ctrl+Z-kumouksella, monirivisoluilla, etunollien säilytyksellä ja parannetuilla 2D CSV/Excel-solmuilla. Avattavien valintojen lokalisointi 97 kielelle, varma .exe-vienti ikkunoiden välillä ja RPA-vedon korjaus: 12 solmun 77 valintaa näytetään 97 kielellä, useiden LogicPad-ikkunoiden välinen liittäminen pakkaa muuttujat ja alivuot .exe-tiedostoon, ja RPA-veto tallentaa puhtaat numerokoordinaatit.</li><li>v0.0.0.109: 6-portainen työnkulun toistonopeuden säätö, nollaviiveen (0 ms) maksiminopeusmoottori ja itsenäisen .exe-tiedoston nopeusasetus — Työkalupalkin toistonopeuden valitsin (6 esiasetusta ja vaihto suorituksen aikana): Suorita-painikkeen viereen lisättiin nopeusvalitsin Maksimi (0 ms), 4x (25 ms), 2x (50 ms), 1x Normaali (100 ms), 0.5x (250 ms) ja 0.2x (500 ms), joka vaikuttaa välittömästi ja tallentuu istuntojen välillä. Aito nollaviiveen (0 ms) maksiminopeusmoottori: Maksimi-tila poistaa kaikki solmujen väliset viiveet ja solmukohtaiset käyttöliittymän uudelleenpiirto-odotukset silmukoiden huippunopeutta varten säilyttäen varsinaiset Ajastin- ja Odotus-solmut. Itsenäisen .exe-tiedoston toistonopeus ja vakauden parannus: .exe-ohjattuun toimintoon (Ctrl+Shift+B) lisättiin toistonopeuden valinta (perii IDE-nopeuden, tallentuu salattuun VM-manifestiin ja tukee --speed= / --delay-ms= -komentorivivalintoja) sekä varmistettiin piirtoalueen viitteiden tyhjennys.</li><li>v0.0.0.108: Sisäisen selaimen täysi telakointi, Direct2D-piirron nopeutus ja yhtenäinen käyttöliittymä — Sisäisen selaimen (WebView2) telakointi ja välilehtipinoaminen: selain tukee nyt nelisuuntaista jaettua telakointia, saumatonta yhdistämistä välilehdiksi ilman kaksoisotsikkoa sekä kelluvaa ikkunaa ja uudelleentelakointia muiden paneelien rinnalla. Direct2D-piirtomoottorin kiihdytys: poistettiin ruutukohtaiset sivellin- ja tekstiformaattivaraukset, jaettiin Direct2D- ja DirectWrite-tehtaat koko sovelluksessa ja yhdistettiin muuttujavalintaikkunan 20 ohjainta yhteen piirtokohteeseen noin 2x nopeampaa avausta varten. Sovelluskuvakkeen sininen liukuväri tekoälychatissa, keskitetyt asetukset ja Näytä-valikon valintamerkit: chatin odotusanimaatio käyttää purjevenekuvakkeen sinistä liukuväriä, asetusikkuna avautuu pääikkunan keskelle näytön rajojen sisällä ja Näytä-valikon valintamerkit päivittyvät oikein.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Edistynyt automaatio ja pilvipalveluintegraatiot</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>Lisätty Excel COM -automaatiosolmut työkirjojen luontiin, solujen lukuun ja kirjoitukseen, makrojen suoritukseen ja kuvien lisäämiseen.</li><li>Esitelty REST API -tiedonsiirto ja pilvitekoälysolmut (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL).</li><li>Laajennettu sähköposti-, Microsoft Teams-, Slack- ja LINE-ilmoituksia, rakenteisia JSON-työnkulkuja sekä poikkeusten reititystä.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>Julkinen esiversio ja natiivi ydinarkkitehtuuri</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>Lisätty näyttökohtainen High-DPI-tuki, joustavat telakoitavat paneelit, WebView2-selainautomaatio ja monikielinen skriptaus.</li><li>Rakennettu Direct2D-solmupiirtoalue, ruudukkoon kiinnittyminen, tarkka rationaalilukulaskin sekä rikkomaton Kumoa/Tee uudelleen -historia.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">Aloita LogicPadin käyttö</h2>
+    <p id="dl-p">Saatavilla virallisesti Microsoft Storesta Windows 10- ja Windows 11 (x64) -järjestelmille automaattisilla päivityksillä. Tutustu aloitusoppaaseen ja suoritettaviin esimerkkitiedostoihin päästäksesi alkuun.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Avaa Microsoft Storessa</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">Lue aloitusopas ja täydellinen käsikirja</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">15 päivän täyden toiminnallisuuden maksuton kokeilu Microsoft Storessa</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="fi" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. Kaikki oikeudet pidätetään.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">Etusivu</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">Aloitusopas ja käsikirja</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1 058 Reseptiä</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Ratkaisut</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Julkaisutiedot</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">Tietosuojakäytäntö</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Palaute</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

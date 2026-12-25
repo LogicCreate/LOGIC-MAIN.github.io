@@ -1900,3 +1900,500 @@ table.lp-table th {
     margin-bottom: 4px;
   }
 }
+
+/* ==========================================================================
+   SEO & Conversion Architecture Upgrades (15-Day Free Trial, Solutions Hub,
+   1,058 Programmatic Recipe Pages, Visual Flow Diagram & Copyable AI Prompts)
+   ========================================================================== */
+
+.trial-note-row {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.trial-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 15px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ecfdf5 0%, #eef5fc 100%);
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 0.86rem;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(5, 150, 105, 0.08);
+}
+
+.trial-pill-badge .trial-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--lp-emerald);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Home & Portal SEO Hubs (Solutions + 15 Recipe Categories) */
+.seo-hub-band {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7fb 100%);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.solution-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 20px 22px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.solution-card:hover {
+  transform: translateY(-2px);
+  border-color: #93c5fd;
+  box-shadow: 0 10px 26px rgba(0, 103, 192, 0.09);
+}
+
+.solution-eyebrow {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ms-blue);
+  background: var(--ms-blue-soft);
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.solution-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  line-height: 1.45;
+  color: var(--text-main);
+}
+
+.solution-card p {
+  margin: 0 0 14px;
+  font-size: 0.89rem;
+  color: var(--text-sub);
+  line-height: 1.62;
+}
+
+.solution-link-arrow {
+  font-size: 0.85rem;
+  font-weight: 650;
+  color: var(--ms-blue);
+}
+
+.cat-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.cat-hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 15px 17px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.cat-hub-card:hover {
+  border-color: #6ee7b7;
+  background: #f8fffc;
+  transform: translateY(-1px);
+}
+
+.cat-hub-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cat-hub-title {
+  font-weight: 650;
+  font-size: 0.94rem;
+  color: var(--text-main);
+}
+
+.cat-hub-count {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--lp-emerald);
+  background: var(--lp-emerald-soft);
+  border: 1px solid #a7f3d0;
+  padding: 1px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.cat-hub-desc {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-sub);
+  line-height: 1.52;
+}
+
+/* Breadcrumbs & Recipe / Solution Article Pages */
+.lp-article-wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 26px 20px 64px;
+}
+
+.lp-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.lp-breadcrumb a {
+  color: var(--ms-blue);
+  text-decoration: none;
+}
+
+.lp-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.recipe-hero-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 28px 30px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 22px;
+}
+
+.recipe-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.recipe-hero-card h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.38rem, 2.5vw, 1.88rem);
+  line-height: 1.38;
+  color: var(--text-main);
+}
+
+.recipe-lead {
+  margin: 0 0 18px;
+  font-size: 0.98rem;
+  color: var(--text-sub);
+  line-height: 1.72;
+}
+
+.recipe-cta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+}
+
+.recipe-sec-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 22px;
+}
+
+.recipe-sec-card h2 {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Bento Visual Flowchart Strip & Diagram */
+.bento-flow-canvas {
+  background: #0f172a;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.2) 1px, transparent 1px);
+  background-size: 18px 18px;
+  border-radius: 14px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  overflow-x: auto;
+}
+
+.bf-node {
+  width: min(100%, 440px);
+  background: rgba(30, 41, 59, 0.94);
+  border: 1px solid rgba(96, 165, 250, 0.38);
+  border-radius: 12px;
+  padding: 11px 16px;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 6px 16px rgba(2, 6, 23, 0.35);
+}
+
+.bf-node.bf-terminal {
+  width: min(100%, 240px);
+  border-radius: 999px;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f294a 0%, #173a6a 100%);
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.bf-node.bf-branch {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(38, 35, 26, 0.94);
+}
+
+.bf-node.bf-error {
+  border-color: rgba(248, 113, 113, 0.55);
+  background: rgba(45, 26, 32, 0.94);
+}
+
+.bf-node-main {
+  min-width: 0;
+}
+
+.bf-node-title {
+  font-weight: 650;
+  font-size: 0.92rem;
+  color: #f1f5f9;
+}
+
+.bf-node-param {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.76rem;
+  color: #93c5fd;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 280px;
+}
+
+.bf-node-type {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.75);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  flex-shrink: 0;
+}
+
+.bf-arrow {
+  color: #60a5fa;
+  font-size: 1rem;
+  line-height: 1.2;
+  padding: 4px 0;
+  user-select: none;
+}
+
+/* Copyable AI Chat Prompt & CLI Command Boxes */
+.ai-prompt-box, .cli-cmd-box {
+  position: relative;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-top: 10px;
+}
+
+.cli-cmd-box {
+  background: #0f172a;
+  border-color: #1e293b;
+  color: #e2e8f0;
+}
+
+.cli-cmd-box pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.ai-prompt-text {
+  margin: 0;
+  font-size: 0.91rem;
+  color: #1e293b;
+  line-height: 1.68;
+  white-space: pre-wrap;
+}
+
+.copy-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.81rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.copy-pill-btn:hover {
+  border-color: var(--ms-blue);
+  color: var(--ms-blue);
+}
+
+/* Related Patterns Matrix & Prev/Next Navigation */
+.related-patterns-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+}
+
+.rel-pat-link {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-page);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.rel-pat-link:hover {
+  border-color: var(--ms-blue);
+  background: var(--ms-blue-soft);
+}
+
+.rel-pat-link.current {
+  border-color: var(--lp-emerald);
+  background: var(--lp-emerald-soft);
+  pointer-events: none;
+}
+
+.rel-pat-id {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--ms-blue);
+}
+
+.rel-pat-title {
+  display: block;
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-top: 2px;
+}
+
+.recipe-prev-next {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.pn-card {
+  display: block;
+  padding: 14px 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.pn-card:hover {
+  border-color: var(--ms-blue);
+}
+
+.pn-label {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 3px;
+}
+
+.pn-title {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: var(--ms-blue);
+}
+
+.smp-permalink-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.smp-permalink-btn:hover {
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+@media (max-width: 720px) {
+  .recipe-hero-card, .recipe-sec-card {
+    padding: 18px 16px;
+  }
+  .recipe-prev-next {
+    grid-template-columns: 1fr;
+  }
+}
+

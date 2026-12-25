@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | Windows-க்கான காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளம்</title>
+  <meta name="description" content="LogicPad என்பது 221 உள்ளமைக்கப்பட்ட கணுக்கள், பல-பரிமாண அணிகள், கிளவுட் &amp; உள்ளூர் LLM-கள், Excel, WebView2, ஆஃப்லைன் OCR, RPA மற்றும் உள்ளிணைந்த Python 3.13 + Pillow ஆகியவற்றைக் கொண்ட Windows-நேட்டிவ் காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளமாகும்.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | Windows-க்கான காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளம்">
+  <meta property="og:description" content="LogicPad என்பது 221 உள்ளமைக்கப்பட்ட கணுக்கள், பல-பரிமாண அணிகள், கிளவுட் &amp; உள்ளூர் LLM-கள், Excel, WebView2, ஆஃப்லைன் OCR, RPA மற்றும் உள்ளிணைந்த Python 3.13 + Pillow ஆகியவற்றைக் கொண்ட Windows-நேட்டிவ் காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளமாகும்.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/ta/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ta">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | Windows-க்கான காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளம்">
+  <meta name="twitter:description" content="LogicPad என்பது 221 உள்ளமைக்கப்பட்ட கணுக்கள், பல-பரிமாண அணிகள், கிளவுட் &amp; உள்ளூர் LLM-கள், Excel, WebView2, ஆஃப்லைன் OCR, RPA மற்றும் உள்ளிணைந்த Python 3.13 + Pillow ஆகியவற்றைக் கொண்ட Windows-நேட்டிவ் காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளமாகும்.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="ta";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"ta","url":"https://logicpad.org/ta/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad என்பது 221 உள்ளமைக்கப்பட்ட கணுக்கள், பல-பரிமாண அணிகள், கிளவுட் & உள்ளூர் LLM-கள், Excel, WebView2, ஆஃப்லைன் OCR, RPA மற்றும் உள்ளிணைந்த Python 3.13 + Pillow ஆகியவற்றைக் கொண்ட Windows-நேட்டிவ் காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளமாகும்.","featureList":["AI உரையாடல் பணிப்பாய்வு உருவாக்கி & உள்ளூர் LLM-கள்","விரிவான 15-வகை நிலையான கணு நூலகம்","N-பரிமாண அணிகள் & Excel-பாணி கட்டம்","தன்னிறைவான Python (+ Pillow) & ஸ்கிரிப்டிங்","WebView2 உலாவி, REST API & பதிவிறக்கங்கள்","வேகமான Excel வரம்பு I/O, PDF ரெண்டரிங் & ஆஃப்லைன் OCR","புத்திசாலித்தனமான இடவியல் அமைப்பு & மடிப்புப் பாதை","Discord, Slack, Teams, மின்னஞ்சல் & டெஸ்க்டாப் RPA","உரையாடல்-பாணி பணிச்சூழலியல் & 97 மொழிகள்","தனித்து இயங்கும் .exe & கையடக்க ZIP தொகுப்பு உருவாக்கி"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"2:37 வினாடிகளில் LogicPad செயல்பாட்டைப் பாருங்கள்","description":"காட்சி நோட் தேடல், AI Chat உருவாக்கம் மற்றும் 0 ms நேரடி இயக்கம் முதல் Excel-பாணி 2D அணி கட்டம், தானாகச் சரிசெய்யும் RPA மற்றும் ஒற்றை-கோப்பு .exe ஏற்றுமதி வரை—படிப்படியான உண்மையான பணிப்பாய்வு உருவாக்கத்தை அனுபவியுங்கள்.","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/ta/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"ta"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 கணுக்கள் · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">காட்சியகம்</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">தொடக்க வழிகாட்டி &amp; கையேடு</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">மாதிரி .lpf பதிவிறக்கங்கள் (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">சிறப்பம்சங்கள்</a>
+        <a href="#features" id="nav-features">சிறப்பம்சங்கள்</a>
+        <a href="#download" id="nav-download">பதிவிறக்கம்</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">தமிழ்</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">TA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">தெளிவு, நம்பகத்தன்மை மற்றும் வேகத்திற்காக வடிவமைக்கப்பட்ட Windows-நேட்டிவ் காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளம். 221 உள்ளமைக்கப்பட்ட நிலையான கணுக்கள், பல-பரிமாண அணிகள், கிளவுட் &amp; உள்ளூர் LLM-கள், Excel, WebView2, ஆஃப்லைன் OCR, டெஸ்க்டாப் RPA மற்றும் தன்னிறைவான Python 3.13 இயக்க நேரத்துடன் எளிதாகப் பணிப்பாய்வுகளை உருவாக்குங்கள்.</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">Microsoft Store-இலிருந்து பெறுங்கள்</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">தொடக்க வழிகாட்டி &amp; முழுக் கையேட்டைப் படிக்கவும்</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">5-வினாடி தயாரிப்பு சுற்றுலாவைப் பார்க்கவும்</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">AI அரட்டை, RPA பதிவு மற்றும் தனி EXE ஏற்றுமதி உட்பட அனைத்து அம்சங்களையும் 15 நாட்கள் இலவசமாக முயற்சிக்கவும்</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">உள்ளமைக்கப்பட்ட நிலையான கணுக்கள் (15 வகைகள்)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">வகைப்படுத்தப்பட்ட அணிகள் &amp; Excel-பாணி கட்டம்</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">Pillow + C# / PS / JS உடன் இணைக்கப்பட்டது</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">UI மொழிகள் · லைட் &amp; டார்க் முறைகள்</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">5-வினாடி நேரடி தயாரிப்பு சுற்றுலா</span>
+    <h2 id="vid-h2">2:37 வினாடிகளில் LogicPad செயல்பாட்டைப் பாருங்கள்</h2>
+    <p id="vid-p">காட்சி நோட் தேடல், AI Chat உருவாக்கம் மற்றும் 0 ms நேரடி இயக்கம் முதல் Excel-பாணி 2D அணி கட்டம், தானாகச் சரிசெய்யும் RPA மற்றும் ஒற்றை-கோப்பு .exe ஏற்றுமதி வரை—படிப்படியான உண்மையான பணிப்பாய்வு உருவாக்கத்தை அனுபவியுங்கள்.</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>1. காட்சி நோடுகள்</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>2. AI இணை-வழிகாட்டி</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>3. 0 ms நேரடி இயக்கம்</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>4. 2D அணி கட்டம்</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>5. RPA பதிவு</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>6. .exe உருவாக்கம்</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">ஒலி இயக்கம்</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">மீண்டும் இயக்கு</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">1. காட்சி நோடுகள்</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">இடது நோட் உலாவியில் &#x27;csv&#x27; எனத் தேடி, நிலையான நோடுகளை கட்டத்தில் இழுத்து விடுங்கள்—CSV படி → நிபந்தனைக் கிளை → Excel வரம்பில் எழுது ஆகியவற்றை காட்சி ரீதியாக இணைக்கவும்.</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">லைட் மற்றும் டார்க் முறைகளில் தூய்மையான பணியிடம்</h2>
+    <p id="sc-p">உயர்-DPI Direct2D வெக்டர் ரெண்டரிங், நீங்கள் தேர்ந்தெடுத்த UI மொழியில் சிக்கலான கணு வரைபடங்கள், அணி அட்டவணைகள் மற்றும் AI விளக்கங்களைத் துல்லியமாகக் காட்டுகிறது.</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. AI பாய்வுப்பட உருவாக்கி</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. Excel-பாணி 2D அணி கட்டம்</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. கிளவுட் AI &amp; உள்ளூர் LLM-கள்</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. வலை, Excel &amp; Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. காட்சி ஊடக திருத்திகள்</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/ta_1.webp?v=126" alt="LogicPad | Windows-க்கான காட்சி நிரலாக்கம் மற்றும் AI தானியங்கித் தளம்">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">டார்க் முறை — இயல்பான மொழி AI உரையாடல் மூலம் கிளைகள் மற்றும் மடக்குகளுடன் பல-படி பணிப்பாய்வுகளைத் தானாக உருவாக்கி விளக்குங்கள்.</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">1,050 நடைமுறை அலுவலக மற்றும் வணிக தானியக்கப் பட்டியல் (15 பிரிவுகள் × 70 செய்முறைகள்)</span>
+      <h2>1,058 நடைமுறை மாதிரி பணிப்பாய்வுகள் (8 அடிப்படை பயிற்சிகள் + 15 வணிகத் துறைகளில் 1,050 நிஜ செய்முறைகள்)</h2>
+      <p>15 வணிகத் துறைகளில் உடனடியாக இயக்கக்கூடிய 1,050 பணிப்பாய்வுகளை ஆராயுங்கள் — Excel அறிக்கைகள், 2D CSV அட்டவணைகள், கோப்பு/ZIP/PDF மேலாண்மை, Regex உரை சுத்திகரிப்பு, உலாவி தானியக்கம், REST API, Slack/Teams/Discord/மின்னஞ்சல் அறிவிப்புகள், உருவாக்கும் AI மற்றும் உள்ளூர் LLM, டெஸ்க்டாப் RPA மற்றும் தனித்த .exe கருவிகள் உட்பட — கூடவே 8 அடிப்படை அத்தியாயப் பயிற்சிகள். வணிக நோக்கம், படிப்படியான முனை விளக்கம், மாறி அட்டவணை மற்றும் தனிப்பயனாக்க குறிப்புகளைக் காண &#x27;விரிவான வழிகாட்டியைத் திற&#x27; என்பதைக் கிளிக் செய்து, ஒரே கிளிக்கில் .lpf கோப்பைப் பதிவிறக்குங்கள்.</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel மற்றும் விரிதாள்கள்</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">மாதாந்திர விற்பனைத் தொகுப்பு, நிலுவை பட்டியல்கள், குறைந்தபட்ச இருப்பு, பட்ஜெட் வேறுபாடு மற்றும் VBA மேக்ரோக்களுக்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. CSV மற்றும் 2D அட்டவணை பகுப்பாய்வு</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">POS விற்பனை தரவரிசை, நகல் நீக்கம், குறியாக்க மாற்றம், வங்கி அறிக்கை ஒப்பீடு மற்றும் 2D அணிகளுக்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. கோப்பு, ZIP மற்றும் PDF மேலாண்மை</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">தினசரி ZIP காப்புப்பிரதி, விநியோகச் சரிபார்ப்பு, PDF பட்டியல் தணிக்கை, பதிவு சுழற்சி மற்றும் ஒப்பந்தக் காப்பகத்திற்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. உரை சுத்திகரிப்பு மற்றும் Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">மொத்த மின்னஞ்சல்/தொலைபேசி பிரித்தெடுப்பு, பூஜ்ஜிய நிரப்பல், தனிப்பட்ட தரவு மறைப்பு, URL சேகரிப்பு மற்றும் பிழைப் பதிவு பகுப்பாய்வு 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. வலை உலாவி தானியக்கம்</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">போர்டல் KPI சேகரிப்பு, போட்டி விலை கண்காணிப்பு, நாணய மாற்று வீதம், XPath காத்திருப்பு, JS DOM மற்றும் திரைப்பிடிப்புக்கான 70 WebView2 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API மற்றும் JSON கிளவுட்</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">REST இருப்பு வினவல், Webhook POST அனுப்புதல், உள்ளமைந்த JSON செயலாக்கம் மற்றும் தானியங்கி HTTP பதிவிறக்கத்திற்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. மின்னஞ்சல் மற்றும் குழு அரட்டை அறிவிப்பு</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">காலை KPI சுருக்கம், SLA எச்சரிக்கை மற்றும் இரவு தொகுதி அறிக்கைகளை Slack, Teams, Discord, LINE மற்றும் SMTP க்கு அனுப்பும் 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. உருவாக்கும் AI மற்றும் உள்ளூர் LLM</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">கூட்டக் குறிப்பு சுருக்கம், உணர்வுப் பகுப்பாய்வு, DeepL மொழிபெயர்ப்பு, உள்ளூர் Ollama மூலம் NDA ஆய்வு மற்றும் SQL தணிக்கைக்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. டெஸ்க்டாப் RPA மற்றும் UI கட்டுப்பாடு</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">ERP ஆர்டர் உள்ளீடு, UI உறுப்பு காத்திருப்பு, குறுக்குவழி விசைகள், சுட்டி இழுத்தல் மற்றும் ஆஃப்லைன் திரை OCR க்கான 70 Windows RPA செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. படம், QR குறியீடு மற்றும் OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">தயாரிப்புப் பட அளவு மாற்றம், நீர்க்குறி, சொத்து QR குறியீடு உருவாக்கம்/வாசிப்பு மற்றும் ரசீது ஆஃப்லைன் OCR க்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. தேதி, கெடு மற்றும் திட்டமிடல்</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">30-நாள் கட்டணக் கெடு, ஒப்பந்தப் புதுப்பிப்பு எச்சரிக்கை, பணிநேரக் கணக்கு, நேரமுத்திரை பெயர் மற்றும் காலை 09:00 பணிகளுக்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. நிதி, வரி மற்றும் துல்லியக் கணிதம்</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">மிதவைப் புள்ளி பிழையில்லா 10%/8% வரிக் கணக்கு, மொத்த இலாப விகிதம், கூட்டு வட்டி, விலை வரம்பு மற்றும் சமநிலைப் புள்ளிக்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. IT இயக்கம், பாதுகாப்பு மற்றும் சூழல்</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">SHA-256/512 கோப்புத் தணிக்கை, பின்னணிச் செயல்முறை கண்காணிப்பு, சூழல் மாறிகள், கிளிப்போர்டு மற்றும் TTS குரல் அறிவிப்புக்கான 70 செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell மற்றும் C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">உள்ளமைந்த Python 3.13 (Pillow உடன்), PowerShell, C#, VB.NET, JS மற்றும் CLI கருவிகளை இணைக்கும் 70 பன்மொழி ஸ்கிரிப்ட் செய்முறைகள்.</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. துணைப்பாய்வு, மீட்பு மற்றும் .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">கூறுநிலை துணைப்பாய்வுகள், பிழை சுய-மீட்பு, உறுதிப்படுத்தல் உரையாடல் மற்றும் Ctrl+Shift+B தனித்த .exe கருவிகளுக்கான 70 செய்முறைகள்.</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>மாதிரி .lpf பதிவிறக்கங்கள் (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>சிறப்பம்சங்கள் →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">அதிகாரப்பூர்வ ஆவணம் · 8 பகுதிகள் · 20 அத்தியாயங்கள் · 221-கணு கலைக்களஞ்சியம்</span>
+      <h2 id="gp-h2">தொடக்க வழிகாட்டி &amp; முழுமையான கையேடு மூலம் படிப்படியாகக் கற்றுக்கொள்ளுங்கள்</h2>
+      <p id="gp-p">உங்கள் முதல் 3-நிமிட பணிப்பாய்விலிருந்து நிபந்தனைகள், மடக்குகள், 2D அணிகள், AI தூண்டுதல் நுட்பம், Excel, WebView2, ஆஃப்லைன் OCR, டெஸ்க்டாப் RPA பற்றிய தெளிவான காட்சி வழிகாட்டிகள் மற்றும் அனைத்து 221 கணுக்களுக்கான ஊடாடும் குறிப்பேடு வரை.</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">படி 1: விரைவுத் தொடக்கம்</span><h3>3 நிமிடங்களில் உங்கள் முதல் பாய்வு</h3><p>LogicPad-ஐ நிறுவி, Start → Output → End என இணைத்து, F5 அழுத்தி இயக்கி, 6 முக்கிய பணியிடப் பலகங்களைக் கற்றுக்கொள்ளுங்கள்.</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">படி 2: அடிப்படைத் தர்க்கம்</span><h3>மாறிகள், If கிளைகள், மடக்குகள் &amp; அணிகள்</h3><p>பிழையற்ற விகிதமுறு கணிதம், தூய்மையான 2D If அமைப்புகள், மடக்கு திரும்பும் அம்புகளின் பொன்னான விதிகள் மற்றும் 2D அட்டவணைப் புள்ளிவிவரங்களைக் காட்சி வழியில் புரிந்துகொள்ளுங்கள்.</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">படி 3: நடைமுறை தானியக்கம்</span><h3>AI Co-Pilot, Excel, வலை, OCR &amp; RPA</h3><p>இயல்பான மொழி AI, CSV/JSON/PDF, உடனடி OpenXML Excel வரம்புகள், எல்லை வண்ண நிரப்புதல், ஆஃப்லைன் OCR மற்றும் RPA மூலம் நடைமுறைப் பணித்தொடர்களை உருவாக்குங்கள்.</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">படி 4: கலைக்களஞ்சியம்</span><h3>அனைத்து 221 கணுக்கள், குறிப்புப் பட்டியல்கள் &amp; FAQ</h3><p>அனைத்து 15 வகைகளிலும் உள்ள ஒவ்வொரு கணு மற்றும் அளவுருவையும் தேடுங்கள்; மேலும் Regex/XPath/குறுக்குவழி அட்டவணைகள், இயக்கக்கூடிய .lpf மாதிரிகள் மற்றும் FAQ ஆகியவற்றைப் பெறுங்கள்.</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">தொடக்க வழிகாட்டி &amp; முழுக் கையேட்டைத் திறக்கவும் →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">முக்கிய திறன்கள்</h2>
+    <p id="ft-p">எளிதாகப் படிக்கவும் பராமரிக்கவும் காட்சி நிலையான கணுக்களுக்கு முன்னுரிமை அளியுங்கள்; தனிப்பயன் வழிமுறைகள் தேவைப்படும்போது உள்ளமைக்கப்பட்ட ஸ்கிரிப்டிங்கைப் பயன்படுத்துங்கள்.</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">AI Co-Pilot</span><h3>AI உரையாடல் பணிப்பாய்வு உருவாக்கி &amp; உள்ளூர் LLM-கள்</h3><p>இயல்பான மொழியிலிருந்து பாய்வுப்படங்களை உருவாக்கவும், விளக்கவும் மற்றும் கட்டுப்படுத்தவும். OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity மற்றும் உள்ளூர் முனைகளை (Ollama, LM Studio, vLLM) ஆதரிக்கிறது.</p></div><div class="feature-card"><span class="feature-tag">221 கணுக்கள்</span><h3>விரிவான 15-வகை நிலையான கணு நூலகம்</h3><p>நிபந்தனைகள், மடக்குகள், விதிவிலக்குகள், கணிதம், regex, அணி புள்ளிவிவரங்கள், CSV, JSON, ZIP, PDF, Excel வரம்புகள், ஆஃப்லைன் OCR, TTS மற்றும் டெஸ்க்டாப் RPA ஆகியவற்றுக்கான 221 உள்ளமைக்கப்பட்ட கணுக்களைக் கொண்டு குறியீடு இல்லாமல் முழுமையான பணிப்பாய்வுகளை உருவாக்குங்கள்.</p></div><div class="feature-card"><span class="feature-tag">தரவு &amp; அணிகள்</span><h3>N-பரிமாண அணிகள் &amp; Excel-பாணி கட்டம்</h3><p>விரிதாள் திருத்தம், TSV ஒட்டுதல், matrix[r, c] சுட்டெண், ஒற்றைக்-கணு புள்ளிவிவரங்கள், நகல் நீக்கம் மற்றும் வெட்டுதல் (slicing) மூலம் அனைத்து தரவு வகைகளிலும் 1D பட்டியல்கள், 2D அட்டவணைகள் மற்றும் N-D அணிகளை உருவாக்குங்கள்.</p></div><div class="feature-card"><span class="feature-tag">உள்ளமைந்த Python 3.13</span><h3>தன்னிறைவான Python (+ Pillow) &amp; ஸ்கிரிப்டிங்</h3><p>அனைத்து 20 நிலையான C நீட்டிப்புகள் மற்றும் Pillow (PIL) உள்ளடங்கிய உட்பொதிக்கப்பட்ட Python 3.13 இயக்க நேரத்தைக் கொண்டுள்ளது—கூடுதலாக C#, VB.NET, PowerShell, JavaScript, VBScript மற்றும் Batch கணுக்களும் உள்ளன.</p></div><div class="feature-card"><span class="feature-tag">வலை &amp; API</span><h3>WebView2 உலாவி, REST API &amp; பதிவிறக்கங்கள்</h3><p>உள்ளமைக்கப்பட்ட WebView2 XPath காத்திருப்புகள், கிளிக்குகள், படிவ உள்ளீடு, JavaScript மதிப்பீடு மற்றும் திரைப்பிடிப்புகள் மூலம் நவீன வலைச் செயலிகளைத் தானியங்குபடுத்துங்கள், அல்லது நேரடியாக REST API-கள், HTTP பதிவிறக்கங்கள் மற்றும் IMAP மின்னஞ்சலுடன் இணையுங்கள்.</p></div><div class="feature-card"><span class="feature-tag">Office, PDF &amp; OCR</span><h3>வேகமான Excel வரம்பு I/O, PDF ரெண்டரிங் &amp; ஆஃப்லைன் OCR</h3><p>Excel நிறுவப்படாவிட்டாலும் மில்லி விநாடிகளில் முழு Excel வரம்புகளையும் படித்து எழுதுங்கள், VBA மேக்ரோக்களை இயக்குங்கள், PDF பக்கங்களைப் படமாக்குங்கள், வெளிப்புறப் பின்னணிகளுக்கு வண்ணமிடுங்கள் (border_fill), மற்றும் ஆஃப்லைன் Windows OCR-ஐ இயக்குங்கள்.</p></div><div class="feature-card"><span class="feature-tag">வரைபட அமைப்பு</span><h3>புத்திசாலித்தனமான இடவியல் அமைப்பு &amp; மடிப்புப் பாதை</h3><p>தானியங்கி 2D படிநிலை வடிவமைப்பு 25px கட்டத்தில் கிளைகளையும் மடக்குகளையும் நேர்த்தியாக ஒழுங்குபடுத்துகிறது; தடைகளைத் தவிர்க்கும் அம்புப் பாதைகளையும் ஒன்றோடொன்று மோதாத TRUE/FALSE பெயர்களையும் வழங்குகிறது.</p></div><div class="feature-card"><span class="feature-tag">செய்தியிடல் &amp; RPA</span><h3>Discord, Slack, Teams, மின்னஞ்சல் &amp; டெஸ்க்டாப் RPA</h3><p>Discord Webhooks, Teams, Slack, LINE, SMTP மின்னஞ்சல் மற்றும் TTS குரல் வழியாக அறிக்கைகளையும் கோப்பு இணைப்புகளையும் அனுப்புங்கள்; அல்லது பூட்டப்பட்ட திரை மாற்று ஆதரவுடன் சுட்டி, விசைப்பலகை, சாளரம் மற்றும் செயல்முறைக் கட்டுப்பாடு மூலம் Windows செயலிகளைத் தானியங்குபடுத்துங்கள்.</p></div><div class="feature-card"><span class="feature-tag">நேட்டிவ் UX</span><h3>உரையாடல்-பாணி பணிச்சூழலியல் &amp; 97 மொழிகள்</h3><p>துல்லியமான Win32 &amp; Direct2D வேகத்துடன் வடிவமைக்கப்பட்டது: Ctrl+I விரைவுக் கணு செருகல், லேபிள்-கிளிக் &amp; Tab/Shift+Tab பண்பு வழிசெலுத்தல், நிறுத்தற்புள்ளிகள், Git-இணக்கமான .lpf JSON கோப்புகள் மற்றும் 97 UI மொழிகள்.</p></div><div class="feature-card"><span class="feature-tag">தனித்த .exe</span><h3>தனித்து இயங்கும் .exe &amp; கையடக்க ZIP தொகுப்பு உருவாக்கி</h3><p>LogicPad அல்லது Python நிறுவப்படாத Windows கணினிகளில் நேரடியாக இயங்கும் ஒற்றை .exe கோப்பு அல்லது .zip தொகுப்பாக எந்தப் பணிப்பாய்வையும் Ctrl+Shift+B மூலம் ஏற்றுமதி செய்யுங்கள் – உள்ளீட்டுப் படிவம், CLI, .png/.ico படவுரு, UAC, .pfx கையொப்பம் மற்றும் DPAPI பாதுகாப்புடன்.</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">வெளியீட்டு வரலாறு</h2>
+      <p id="hist-p">நீண்டகால நம்பகத்தன்மை, தூய்மையான காட்சி அமைப்பு மற்றும் தன்னிறைவான Windows தானியக்கத்தை மையமாகக் கொண்ட தொடர்ச்சியான பொறியியல் மேம்பாடு.</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>221 நிலையான கணுக்கள், N-D அணிகள் &amp; தன்னிறைவான இயக்க நேரம்</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: AI அரட்டை, RPA பதிவு மற்றும் தனி EXE ஏற்றுமதி உட்பட அனைத்து அம்சங்களையும் 15 நாட்கள் இலவசமாக முயற்சிக்கவும்</li><li>v1.0.115.0: நீண்ட லூப் இயக்கத்தில் நிலையான O(1) நினைவகப் பயன்பாடு &amp; 27 இடங்களில் வள மேம்படுத்தல் — 1-கிளிக் Undo/Redo உடன் நிலையான O(1) நினைவகம்: புதிய நினைவக மேலாண்மை ஆயிரக்கணக்கான லூப்கள், OpenCV/Bitmap பட செயலாக்கம், அணி புதுப்பிப்புகள் மற்றும் துணை பணிப்பாய்வுகளில் இடைநிலை தரவை உடனடியாக விடுவித்து RAM உயர்வைத் தடுக்கிறது. Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP மற்றும் தற்காலிக கோப்புகளின் முழுமையான நினைவக விடுவிப்பு. Direct2D UI, WebView2, டாக்கிங் பேனல்கள், RPA பதிவு மற்றும் கிளிப்போர்டு நிலைத்தன்மை மேம்பாடு.</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: X API v2 OAuth 2.0 மேம்பாடு (1-கிளிக் PKCE &amp; DPAPI டோக்கன் சுழற்சி), Python/zlib இன்றி தூய C++ SMTP/IMAP மின்னஞ்சல் மற்றும் Teams, Slack, LINE, Discord கணுக்கள் புதுப்பிப்பு (40 MB+ சிறிய தனி .exe), RPA Win+R பதிவு மற்றும் 97 மொழிகளில் முழு மொழிபெயர்ப்பு.</li><li>v0.0.0.112: மேம்படுத்தப்பட்ட உயர்-தெளிவுத்திறன் Direct2D அச்சு இயந்திரம் (வெற்றுப் பக்கச் சிக்கல் தீர்வு, பக்கத்திற்குத் தானியங்கி பொருத்தம், டார்க் மோடிலும் தெளிவான கருப்பு மை &amp; Ctrl+P) — வெற்றுத் தாள் அச்சாகும் சிக்கல் தீர்வு மற்றும் புதிய 600-DPI அச்சு இயந்திரம்: கணுக்கள், அம்புக்குறிகள் மற்றும் குறிப்புகள் அச்சுப்பொறிக்குப் பதில் திரைக்கு வரையப்பட்டதால் தாள் வெறுமையாக வந்த பிழை மென்பொருள் Direct2D மற்றும் StretchDIBits மூலம் லேசர், இங்க்ஜெட், PDF மற்றும் 2400x600 DPI அச்சுப்பொறிகளுக்குச் சரிசெய்யப்பட்டது. பக்கத்திற்குத் தானாகப் பொருத்துதல் மற்றும் டார்க் மோடிலும் வெள்ளைத் தாளில் துல்லியமான அச்சு: எதிர்மறை ஆயத்தொலைவுகள் உட்பட அனைத்து கணுக்கள், கருத்துகள், Bezier அம்புகள் மற்றும் TRUE/FALSE பெயர்களின் எல்லையைக் கணக்கிட்டு கட்டக் கோடுகள் இன்றிப் பக்கத்தின் நடுவில் அச்சிடுகிறது. Ctrl+P குறுக்குவழி மற்றும் தேர்ந்தெடுத்த பகுதியை மட்டும் அச்சிடுதல்: Ctrl+P விசைப்பலகை குறுக்குவழி, Windows அச்சு உரையாடலில் தேர்ந்தெடுத்தவற்றை அச்சிடும் வசதி மற்றும் அச்சுப் பணித் தலைப்பில் கோப்புப் பெயர் சேர்க்கப்பட்டது.</li><li>v0.0.0.111: நிபந்தனை கிளை (If) கணுவில் எண் மற்றும் உரையை நேரடியாக உள்ளிடுதல், 100% இட-வல சமச்சீர் அம்புக்குறி பாதை மற்றும் 1,058 மாதிரிகள் + 60 விநாடி வீடியோ — நிபந்தனை (If) கணுவில் நேரடி மதிப்புகள்: தற்காலிக மாறிகள் இன்றி மதிப்பு 1 மற்றும் மதிப்பு 2-இல் எண்கள் (10, -3.5, பின்னம் 1/3), சரங்கள், வெற்று ஒப்பீடு, பூலியன், தேதி மற்றும் நிறக் குறியீடுகளை நேரடியாக உள்ளிடலாம்; அனைத்து வகை மாறி தேர்வி மற்றும் arr[i] குறியீட்டுடன் IDE மற்றும் தனி .exe-இல் 100% ஒரே முடிவு. 100% இட-வல கண்ணாடி சமச்சீர் மற்றும் கணுக்கள் மேல் படாத அம்புக்குறி பாதை: கீழ் இட/வல கிளைகள் (பக்கம்-&gt;மேல்), இணைப்புகள் (கீழ்-&gt;பக்கம்), வெளிப்புற மடக்குத் திரும்பல், 45° எல்லைகள் மற்றும் Bezier தடை தவிர்ப்புடன் தெளிவான TRUE/FALSE பெயர்கள். 97 மொழிகளிலும் 1,058 நடைமுறை LPF v2 மாதிரிகள், 240 FAQ மற்றும் கலைச்சொற்கள், 60 விநாடி Full-HD செயல்முறை விளக்க வீடியோ சேர்க்கப்பட்டுள்ளது.</li><li>v0.0.0.110: AI மற்றும் Git-க்கான LPF v2 வடிவம், அனைத்து 221 கணுக்களுக்கும் snake_case தரப்படுத்தல், Excel இருவழி நகல்-ஒட்டுதல் மற்றும் 97 மொழிகளில் விருப்பங்கள் — LPF v2 கோப்பு வடிவம் மற்றும் 221 கணுக்களுக்கும் snake_case பெயர்கள்: உறுதியான வரிசைப்படுத்தல், ஒற்றை-வரி Git diff, நிலையான ஆங்கில அளவுரு விசைகள், Windows Credential Manager வழி இரகசிய மாறிகள் மற்றும் பழைய .lpf கோப்புகளைத் திறக்கும்போது தானியங்கி மாற்றம். மாறி அணி கட்டத்திற்கும் Excel-க்கும் இடையே இருவழி நகல் மற்றும் ஒட்டுதல்: 1D/2D கட்டத்தில் வரம்புத் தேர்வு மற்றும் Ctrl+C / Ctrl+V வழி Excel பரிமாற்றம், தானியங்கி வரிசை/நெடுவரிசை விரிவாக்கம், Ctrl+Z செயல்தவிர்ப்பு, பல-வரி கலங்கள், தொடக்க பூஜ்ஜியப் பாதுகாப்பு மற்றும் மேம்பட்ட CSV/Excel 2D கணுக்கள். 97 மொழிகளில் கீழிறங்கும் விருப்பங்கள், பல சாளரங்களுக்கிடையே ஒட்டி தனி .exe உருவாக்கம் மற்றும் RPA இழுப்புத் திருத்தம்: 12 கணுக்களின் 77 விருப்பங்கள் 97 மொழிகளில் காட்டப்படுகின்றன, LogicPad சாளரங்களுக்கிடையே ஒட்டும்போது மாறிகளும் துணை ஓட்டங்களும் .exe-இல் இணைக்கப்படுகின்றன, மேலும் RPA இழுப்பு தூய எண் ஆயத்தொலைவுகளைச் சேமிக்கிறது.</li><li>v0.0.0.109: பணிப்பாய்வு இயக்க வேகத்தின் 6 நிலை கட்டுப்பாடு, காத்திருப்பற்ற (0 ms) அதிகபட்ச வேக இயந்திரம் மற்றும் தனித்த .exe வேக அமைப்பு — கருவிப்பட்டை இயக்க வேகத் தேர்வி (6 நிலைகள் மற்றும் இயங்கும் போதே உடனடி மாற்றம்): இயக்கு பொத்தானுக்கு அருகில் அதிகபட்சம் (0 ms), 4x (25 ms), 2x (50 ms), 1x இயல்பு (100 ms), 0.5x (250 ms) மற்றும் 0.2x (500 ms) தேர்வி சேர்க்கப்பட்டுள்ளது; இது இயங்கும் போதும் உடனடியாகச் செயல்பட்டு தானாகச் சேமிக்கப்படும். உண்மையான பூஜ்ஜிய-காத்திருப்பு (0 ms) அதிகபட்ச வேக இயக்க இயந்திரம்: அதிகபட்சம் தேர்ந்தெடுக்கப்படும்போது முனைகளுக்கு இடையிலான தாமதமும் ஒவ்வொரு முனைக்குப் பிறகான UI மறுவரைதல் காத்திருப்பும் முழுமையாக நீக்கப்பட்டு, நேரக்கணிப்பி மற்றும் காத்திருப்பு முனைகளைத் தக்கவைத்து சுழற்சிகள் அதிவேகமாக இயங்கும். தனித்த .exe இயக்க வேக அமைப்பு மற்றும் நிலைத்தன்மை மேம்பாடு: .exe வழிகாட்டியில் (Ctrl+Shift+B) IDE வேக மரபுரிமை, குறியாக்கப்பட்ட VM மேனிஃபெஸ்ட் சேமிப்பு மற்றும் --speed= / --delay-ms= CLI விருப்பங்களுடன் வேகத் தேர்வு சேர்க்கப்பட்டுள்ளது; புதிய கோப்பின்போது வரைபடக் குறிப்புகள் பாதுகாப்பாக அழிக்கப்படுகின்றன.</li><li>v0.0.0.108: உள்ளமைக்கப்பட்ட உலாவிக்கு முழு டாக்கிங் ஆதரவு, Direct2D வரைகலை வேகப்படுத்தல் மற்றும் ஒருங்கிணைந்த UI — உள்ளமைக்கப்பட்ட உலாவி சாளரத்திற்கு (WebView2) முழு டாக்கிங் மற்றும் தாவல் இணைப்பு: பண்புகள், மாறி பட்டியல், வெளியீடு மற்றும் AI அரட்டை போலவே நான்கு திசைகளிலும் பிரித்துப் பொருத்துதல், இரட்டைத் தலைப்பின்றி தாவல்களாக இணைத்தல் மற்றும் மிதக்கும் சாளரமாகப் பிரித்து மீண்டும் பொருத்தும் வசதி சேர்க்கப்பட்டுள்ளது. Direct2D வரைகலை இயந்திர வேகப்படுத்தல்: ஒவ்வொரு பிரேமிலும் தூரிகை மற்றும் உரை வடிவமைப்பு உருவாக்குவதை நீக்கி Direct2D மற்றும் DirectWrite தொழிற்சாலைகள் பயன்பாடு முழுவதும் பகிரப்பட்டன; மாறி உரையாடலின் 20 கட்டுப்பாடுகளும் ஒரே இலக்கில் ஒருங்கிணைக்கப்பட்டு திறக்கும் வேகம் சுமார் 2 மடங்கு உயர்ந்துள்ளது. செயலி சின்னத்தின் நீல நிறச் சாய்வு AI அரட்டை அசைவூட்டம், மையப்படுத்தப்பட்ட அமைப்புகள் மற்றும் காட்சி மெனு குறியீடு: காத்திருப்பு அசைவூட்டம் பாய்மரப் படகு சின்னத்தின் நீல நிறத்தைப் பயன்படுத்துகிறது, அமைப்புகள் சாளரம் திரையை விட்டு வெளியேறாமல் மையத்தில் திறக்கிறது மற்றும் காட்சி மெனு குறியீடுகள் சரியாக ஒத்திசைகின்றன.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>மேம்பட்ட தானியக்கம் &amp; கிளவுட் சேவை ஒருங்கிணைப்பு</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>பணிப்புத்தக உருவாக்கம், செல் படித்தல்/எழுதுதல், மேக்ரோ இயக்குதல் மற்றும் படம் செருகுதலுக்கான Excel COM தானியக்கக் கணுக்கள் சேர்க்கப்பட்டன.</li><li>REST API தொடர்பு மற்றும் கிளவுட் AI கணுக்கள் (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL) அறிமுகப்படுத்தப்பட்டன.</li><li>மின்னஞ்சல், Microsoft Teams, Slack, LINE அறிவிப்புகள், கட்டமைக்கப்பட்ட JSON பணிப்பாய்வுகள் மற்றும் விதிவிலக்கு வழித்தடங்கள் விரிவாக்கப்பட்டன.</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>பொது முன்னோட்டம் &amp; அடிப்படை நேட்டிவ் கட்டமைப்பு</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>ஒவ்வொரு திரைக்குமான உயர்-DPI ஆதரவு, நெகிழ்வான டாக்கிங் பலகங்கள், WebView2 உலாவி தானியக்கம் மற்றும் பல-மொழி ஸ்கிரிப்டிங் சேர்க்கப்பட்டன.</li><li>Direct2D கணு வரைதிரை, கட்டப் பொருத்தம் (grid snapping), துல்லியமான விகிதமுறு எண் இயந்திரம் மற்றும் அழிவற்ற Undo/Redo வரலாறு உருவாக்கப்பட்டன.</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">LogicPad-உடன் தொடங்குங்கள்</h2>
+    <p id="dl-p">தானியங்கிப் புதுப்பிப்புகளுடன் Windows 10 மற்றும் Windows 11 (x64)-க்கான Microsoft Store-இல் அதிகாரப்பூர்வமாகக் கிடைக்கிறது. தொடங்குவதற்குத் தொடக்க வழிகாட்டியையும் இயக்கக்கூடிய மாதிரிகளையும் ஆராயுங்கள்.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">Microsoft Store-இல் திறக்கவும்</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">தொடக்க வழிகாட்டி &amp; முழுக் கையேட்டைப் படிக்கவும்</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">AI அரட்டை, RPA பதிவு மற்றும் தனி EXE ஏற்றுமதி உட்பட அனைத்து அம்சங்களையும் 15 நாட்கள் இலவசமாக முயற்சிக்கவும்</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="ta" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">முகப்பு</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">தொடக்க வழிகாட்டி &amp; கையேடு</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">மாதிரி .lpf பதிவிறக்கங்கள் (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">சிறப்பம்சங்கள்</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">வெளியீட்டுக் குறிப்புகள்</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">தனியுரிமைக் கொள்கை</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">கருத்துத் தெரிவி</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>

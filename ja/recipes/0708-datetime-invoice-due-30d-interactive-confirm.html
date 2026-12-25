@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>請求書発行日から30日後支払期日の自動算出（担当者確認ダイアログ付き安全実行フロー）の自動化レシピ #0708 | LogicPad</title>
+  <meta name="description" content="【11. 日時計算・期限・定時実行】請求書発行日から30日後支払期日の自動算出を「担当者確認ダイアログ付き安全実行フロー」で自動化するLogicPad実践レシピ（#0708・全7ノード：確認ダイアログ, 条件分岐, タイマー, 変数へ代入, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="請求書発行日から30日後支払期日の自動算出（担当者確認ダイアログ付き安全実行フロー）の自動化レシピ #0708 | LogicPad">
+  <meta property="og:description" content="【11. 日時計算・期限・定時実行】請求書発行日から30日後支払期日の自動算出を「担当者確認ダイアログ付き安全実行フロー」で自動化するLogicPad実践レシピ（#0708・全7ノード：確認ダイアログ, 条件分岐, タイマー, 変数へ代入, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="請求書発行日から30日後支払期日の自動算出（担当者確認ダイアログ付き安全実行フロー）の自動化レシピ #0708 | LogicPad">
+  <meta name="twitter:description" content="【11. 日時計算・期限・定時実行】請求書発行日から30日後支払期日の自動算出を「担当者確認ダイアログ付き安全実行フロー」で自動化するLogicPad実践レシピ（#0708・全7ノード：確認ダイアログ, 条件分岐, タイマー, 変数へ代入, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html", "en": "../../recipes/0708-datetime-invoice-due-30d-interactive-confirm.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"請求書発行日から30日後支払期日の自動算出 — 担当者確認ダイアログ付き安全実行フロー","description":"実行直後に dialog_confirm（はい／いいえ確認ダイアログ）を表示し、担当者が内容を確認して「はい」を押したときだけ本処理へ進むヒューマン・イン・ザ・ループ構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"確認ダイアログ (dialog_confirm)","text":"はい／いいえの確認ダイアログを表示し、選択結果を真偽値変数に格納します。"},{"@type":"HowToStep","position":3,"name":"条件分岐 (if)","text":"条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。"},{"@type":"HowToStep","position":4,"name":"タイマー (wait_seconds)","text":"指定秒間待ちます。"},{"@type":"HowToStep","position":5,"name":"変数へ代入 (assign)","text":"入力された変数名の変数に入力された値を代入します。"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"11. 日時計算・期限・定時実行","item":"https://logicpad.org/ja/recipes/category-11-date-deadlines-schedules.html"},{"@type":"ListItem","position":4,"name":"#0708 請求書発行日から30日後支払期日の自動算出","item":"https://logicpad.org/ja/recipes/0708-datetime-invoice-due-30d-interactive-confirm.html"}]}]}</script>
+</head>
+<body data-page="recipe">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">自動化レシピ集</a> <span>/</span>
+    <a href="category-11-date-deadlines-schedules.html">11. 日時計算・期限・定時実行</a> <span>/</span>
+    <span class="ltr-token">#0708</span>
+  </nav>
+
+  <article>
+    <header class="recipe-hero-card">
+      <div class="recipe-badges-row">
+        <span class="smp-id-badge ltr-token">#0708</span>
+        <a class="smp-cat-badge" href="category-11-date-deadlines-schedules.html" style="text-decoration:none;">11. 日時計算・期限・定時実行</a>
+        <span class="smp-lvl-badge smp-lvl-1">初級・基本</span>
+        <span class="smp-nodecnt-badge">7 ノード</span>
+        <span class="smp-file-code ltr-token">0708_datetime_invoice_due_30d_interactive_confirm.lpf</span>
+      </div>
+      <h1>請求書発行日から30日後支払期日の自動算出 — 担当者確認ダイアログ付き安全実行フロー</h1>
+      <p class="recipe-lead"><strong>11. 日時計算・期限・定時実行 · 請求書発行日から30日後支払期日の自動算出</strong> — 支払期日30日後算出、契約更新アラート、勤務時間計算、タイムスタンプ命名、定刻待機バッチの70レシピです。</p>
+      <p class="recipe-lead" style="margin-top:-8px;">実行直後に <code class="ltr-token">dialog_confirm</code>（はい／いいえ確認ダイアログ）を表示し、担当者が内容を確認して「はい」を押したときだけ本処理へ進むヒューマン・イン・ザ・ループ構成です。</p>
+      <div class="recipe-cta-bar">
+        <a class="btn-emerald" href="../../samples/0708_datetime_invoice_due_30d_interactive_confirm.lpf" download>.lpf をダウンロード</a>
+        <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+        <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+      </div>
+    </header>
+
+    <section class="recipe-sec-card">
+      <h2>視覚フローチャート設計図</h2>
+      <div class="bento-flow-canvas"><div class="bf-node bf-terminal"><span class="bf-node-title">開始</span><span class="bf-node-type">start</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">2. 確認ダイアログ</div><div class="bf-node-param ltr-token">DT_INVDUE Execution · Run invoice_due_30d automation now? · $user_confirmed</div></div><span class="bf-node-type">dialog_confirm</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-branch"><div class="bf-node-main"><div class="bf-node-title">3. 条件分岐</div><div class="bf-node-param ltr-token">$user_confirmed · = · True</div></div><span class="bf-node-type">if</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">4. タイマー</div><div class="bf-node-param ltr-token">0</div></div><span class="bf-node-type">wait_seconds</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">5. 変数へ代入</div><div class="bf-node-param ltr-token">$status_msg · [DT_INVDUE] Cancelled by operator</div></div><span class="bf-node-type">assign</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node"><div class="bf-node-main"><div class="bf-node-title">6. 出力</div><div class="bf-node-param ltr-token">$status_msg · True</div></div><span class="bf-node-type">output_write</span></div><div class="bf-arrow" aria-hidden="true">↓</div><div class="bf-node bf-terminal"><span class="bf-node-title">終了</span><span class="bf-node-type">end</span></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>② ステップ順の詳しい処理フロー解説</h2>
+      <div class="smp-steps-list"><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 1</span><strong>開始</strong><span class="type-pill">start</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。</div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 2</span><strong>確認ダイアログ</strong><span class="type-pill">dialog_confirm</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">はい／いいえの確認ダイアログを表示し、選択結果を真偽値変数に格納します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>タイトル:</strong> <code class="ltr-token">DT_INVDUE Execution</code></span><span class="smp-param-kv"><strong>メッセージ:</strong> <code class="ltr-token">Run invoice_due_30d automation now?</code></span><span class="smp-param-kv"><strong>出力変数:</strong> <code class="ltr-token">$user_confirmed</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 3</span><strong>条件分岐</strong><span class="type-pill">if</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>値1:</strong> <code class="ltr-token">$user_confirmed</code></span><span class="smp-param-kv"><strong>条件 (=/!=/&lt;/&lt;=/&gt;...):</strong> <code class="ltr-token">=</code></span><span class="smp-param-kv"><strong>値2:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 4</span><strong>タイマー</strong><span class="type-pill">wait_seconds</span><span class="smp-step-cat">時間</span></div><div class="smp-step-desc">指定秒間待ちます。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>指定秒数:</strong> <code class="ltr-token">0</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 5</span><strong>変数へ代入</strong><span class="type-pill">assign</span><span class="smp-step-cat">変数</span></div><div class="smp-step-desc">入力された変数名の変数に入力された値を代入します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>変数名:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>値:</strong> <code class="ltr-token">[DT_INVDUE] Cancelled by operator</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 6</span><strong>出力</strong><span class="type-pill">output_write</span><span class="smp-step-cat">LogicPad</span></div><div class="smp-step-desc">入力された文字列を出力します。</div><div class="smp-step-params"><span>設定パラメータ:</span> <span class="smp-param-kv"><strong>入力:</strong> <code class="ltr-token">$status_msg</code></span><span class="smp-param-kv"><strong>末尾に改行を付加する:</strong> <code class="ltr-token">True</code></span></div></div><div class="smp-step-item"><div class="smp-step-head"><span class="smp-step-num">ステップ 7</span><strong>終了</strong><span class="type-pill">end</span><span class="smp-step-cat">基本</span></div><div class="smp-step-desc">プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。</div></div></div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>③ 使用する変数・データ型・初期値と役割</h2>
+      <div class="table-scroll">
+        <table class="lp-table">
+          <thead>
+            <tr>
+              <th>変数名</th>
+              <th>データ型 / 配列形状</th>
+              <th>初期サンプル値</th>
+              <th>役割とカスタマイズ箇所</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="ltr-token"><code>$in_base_datetime</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>2026-12-01 09:00:00</code></td><td>入力パラメータ変数（実務のファイルパス・URL・対象値に変更して使用。Ctrl+Shift+B 単体 .exe 出力時の公開入力フォームや --var: CLI引数にも対応）</td></tr><tr><td class="ltr-token"><code>$schedule_arr</code></td><td><span class="type-pill">string[2]</span></td><td class="ltr-token"><code>[&quot;2026-12-01 09:00:00&quot;, &quot;2026-12-31 17:00:00&quot;]</code></td><td>配列・2次元テーブル変数（変数ダイアログのグリッド上で Excel と Ctrl+C / Ctrl+V 双方向コピー＆ペーストが可能）</td></tr><tr><td class="ltr-token"><code>$metric_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>30</code></td><td>集計・計測数値変数（行数、金額、文字数、ステータスコードなどの算出結果を保持）</td></tr><tr><td class="ltr-token"><code>$threshold_val</code></td><td><span class="type-pill">number</span></td><td class="ltr-token"><code>7</code></td><td>判定しきい値変数（条件分岐ノードで処理実行／スキップを切り替える基準値）</td></tr><tr><td class="ltr-token"><code>$status_msg</code></td><td><span class="type-pill">string</span></td><td class="ltr-token"><code>&quot;&quot;</code></td><td>出力・結果格納変数（整形済みテキスト、抽出データ、画像、最終ログメッセージを格納）</td></tr><tr><td class="ltr-token"><code>$ok_flag</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>真偽値フラグ変数（条件一致、UI待機結果、ドライラン切替などの ON/OFF 状態を保持）</td></tr><tr><td class="ltr-token"><code>$user_confirmed</code></td><td><span class="type-pill">bool</span></td><td class="ltr-token"><code>True</code></td><td>真偽値フラグ変数（条件一致、UI待機結果、ドライラン切替などの ON/OFF 状態を保持）</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>✨ 内蔵AIチャット（Ctrl+Space）用カスタマイズプロンプト</h2>
+      <p style="margin:0 0 8px;font-size:0.9rem;color:#4b5563;">LogicPad の AI チャット欄にそのまま貼り付けて、自社のファイルパスや通知先へ自在にアレンジできます。</p>
+      <div class="ai-prompt-box">
+        <p class="ai-prompt-text" id="ai-prompt-src">「請求書発行日から30日後支払期日の自動算出」の業務自動化フロー（担当者確認ダイアログ付き安全実行フロー）を作成してください。
+使用ノードの目安: 確認ダイアログ, 条件分岐, タイマー, 変数へ代入, 出力。
+入力変数は単体 .exe 出力時の公開フォームに対応できるよう in_ プレフィックスで定義し、完了時に結果サマリを出力ウィンドウへ表示してください。</p>
+        <button type="button" class="copy-pill-btn" data-copy-target="ai-prompt-src" data-copied-label="✓ コピーしました">プロンプトをコピー</button>
+      </div>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>実務運用のコツ ＆ 単体 .exe バッチ実行例（Ctrl+Shift+B）</h2>
+      <p style="margin:0 0 10px;color:#374151;">一括上書きや外部送信など、実行前にワンクッション確認を挟みたい現場ツールに最適です。「いいえ」選択時もエラーではなくキャンセルメッセージを出力して安全に終了します。</p>
+      <div class="cli-cmd-box">
+        <pre id="cli-cmd-src" class="ltr-token">datetime_invoice_due_30d_interactive_confirm.exe --var:in_base_datetime=&quot;2026-12-01 09:00:00&quot;</pre>
+      </div>
+      <button type="button" class="copy-pill-btn" data-copy-target="cli-cmd-src" data-copied-label="✓ コピーしました">CLIコマンド例をコピー</button>
+    </section>
+
+    <section class="recipe-sec-card">
+      <h2>「請求書発行日から30日後支払期日の自動算出」の関連実装パターン比較（全10種）</h2>
+      <div class="related-patterns-grid"><a class="rel-pat-link" href="0701-datetime-invoice-due-30d-standard-pipeline.html"><span class="rel-pat-id">#0701 · 7 nodes</span><span class="rel-pat-title">標準ストレート自動実行フロー</span></a><a class="rel-pat-link" href="0702-datetime-invoice-due-30d-threshold-branch.html"><span class="rel-pat-id">#0702 · 8 nodes</span><span class="rel-pat-title">しきい値判定・条件分岐＆合流フロー</span></a><a class="rel-pat-link" href="0703-datetime-invoice-due-30d-table-loop-scan.html"><span class="rel-pat-id">#0703 · 8 nodes</span><span class="rel-pat-title">配列・2次元テーブル全件反復ループ</span></a><a class="rel-pat-link" href="0704-datetime-invoice-due-30d-error-self-heal.html"><span class="rel-pat-id">#0704 · 7 nodes</span><span class="rel-pat-title">エラー捕捉・自己修復フォールバック構成</span></a><a class="rel-pat-link" href="0705-datetime-invoice-due-30d-stats-and-export.html"><span class="rel-pat-id">#0705 · 7 nodes</span><span class="rel-pat-title">データ変換・集計＆別形式エクスポート</span></a><a class="rel-pat-link" href="0706-datetime-invoice-due-30d-timestamped-audit.html"><span class="rel-pat-id">#0706 · 9 nodes</span><span class="rel-pat-title">実行日時スタンプ付与＆監査ログ追記</span></a><a class="rel-pat-link" href="0707-datetime-invoice-due-30d-multi-rule-gate.html"><span class="rel-pat-id">#0707 · 8 nodes</span><span class="rel-pat-title">複合ビジネスルール（論理演算AND）承認ゲート</span></a><a class="rel-pat-link current" href="0708-datetime-invoice-due-30d-interactive-confirm.html"><span class="rel-pat-id">#0708 · 7 nodes</span><span class="rel-pat-title">担当者確認ダイアログ付き安全実行フロー</span></a><a class="rel-pat-link" href="0709-datetime-invoice-due-30d-subflow-modular.html"><span class="rel-pat-id">#0709 · 9 nodes</span><span class="rel-pat-title">汎用例外ハンドラ＋共通サブフロー分割設計</span></a><a class="rel-pat-link" href="0710-datetime-invoice-due-30d-standalone-exe-tool.html"><span class="rel-pat-id">#0710 · 9 nodes</span><span class="rel-pat-title">単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a></div>
+    </section>
+
+    <nav class="recipe-prev-next" aria-label="Adjacent recipes">
+      <a class="pn-card" href="0707-datetime-invoice-due-30d-multi-rule-gate.html">
+        <span class="pn-label">← 前のレシピ</span>
+        <span class="pn-title">#0707 請求書発行日から30日後支払期日の自動算出 — 複合ビジネスルール（論理演算AND）承認ゲート</span>
+      </a>
+      <a class="pn-card" href="0709-datetime-invoice-due-30d-subflow-modular.html" style="text-align:right;">
+        <span class="pn-label">次のレシピ →</span>
+        <span class="pn-title">#0709 請求書発行日から30日後支払期日の自動算出 — 汎用例外ハンドラ＋共通サブフロー分割設計</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=126"></script>
+<script src="../../js/i18n-core.js?v=126"></script>
+</body>
+</html>

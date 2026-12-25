@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogicPad | វេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI សម្រាប់ Windows</title>
+  <meta name="description" content="LogicPad គឺជាវេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI ផ្ទាល់លើ Windows ដែលមានណូតស្តង់ដារភ្ជាប់មកស្រាប់ចំនួន 221 អារេពហុវិមាត្រ LLM លើ Cloud និងក្នុងម៉ាស៊ីន Excel WebView2 OCR ក្រៅបណ្តាញ RPA និង Python 3.13 + Pillow។">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/en/">
+  <link rel="alternate" hreflang="en-US" href="https://logicpad.org/en-US/">
+  <link rel="alternate" hreflang="en-GB" href="https://logicpad.org/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://logicpad.org/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://logicpad.org/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://logicpad.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://logicpad.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://logicpad.org/fr/">
+  <link rel="alternate" hreflang="es" href="https://logicpad.org/es/">
+  <link rel="alternate" hreflang="it" href="https://logicpad.org/it/">
+  <link rel="alternate" hreflang="pt" href="https://logicpad.org/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://logicpad.org/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://logicpad.org/pt-PT/">
+  <link rel="alternate" hreflang="nl" href="https://logicpad.org/nl/">
+  <link rel="alternate" hreflang="ru" href="https://logicpad.org/ru/">
+  <link rel="alternate" hreflang="uk" href="https://logicpad.org/uk/">
+  <link rel="alternate" hreflang="pl" href="https://logicpad.org/pl/">
+  <link rel="alternate" hreflang="cs" href="https://logicpad.org/cs/">
+  <link rel="alternate" hreflang="sk" href="https://logicpad.org/sk/">
+  <link rel="alternate" hreflang="hu" href="https://logicpad.org/hu/">
+  <link rel="alternate" hreflang="ro" href="https://logicpad.org/ro/">
+  <link rel="alternate" hreflang="bg" href="https://logicpad.org/bg/">
+  <link rel="alternate" hreflang="el" href="https://logicpad.org/el/">
+  <link rel="alternate" hreflang="tr" href="https://logicpad.org/tr/">
+  <link rel="alternate" hreflang="sv" href="https://logicpad.org/sv/">
+  <link rel="alternate" hreflang="da" href="https://logicpad.org/da/">
+  <link rel="alternate" hreflang="fi" href="https://logicpad.org/fi/">
+  <link rel="alternate" hreflang="no" href="https://logicpad.org/no/">
+  <link rel="alternate" hreflang="is" href="https://logicpad.org/is/">
+  <link rel="alternate" hreflang="et" href="https://logicpad.org/et/">
+  <link rel="alternate" hreflang="lv" href="https://logicpad.org/lv/">
+  <link rel="alternate" hreflang="lt" href="https://logicpad.org/lt/">
+  <link rel="alternate" hreflang="sl" href="https://logicpad.org/sl/">
+  <link rel="alternate" hreflang="sr" href="https://logicpad.org/sr/">
+  <link rel="alternate" hreflang="bs" href="https://logicpad.org/bs/">
+  <link rel="alternate" hreflang="bs-Latn" href="https://logicpad.org/bs-Latn/">
+  <link rel="alternate" hreflang="mk" href="https://logicpad.org/mk/">
+  <link rel="alternate" hreflang="sq" href="https://logicpad.org/sq/">
+  <link rel="alternate" hreflang="be" href="https://logicpad.org/be/">
+  <link rel="alternate" hreflang="ca" href="https://logicpad.org/ca/">
+  <link rel="alternate" hreflang="gl" href="https://logicpad.org/gl/">
+  <link rel="alternate" hreflang="eu" href="https://logicpad.org/eu/">
+  <link rel="alternate" hreflang="ga" href="https://logicpad.org/ga/">
+  <link rel="alternate" hreflang="gd" href="https://logicpad.org/gd/">
+  <link rel="alternate" hreflang="cy" href="https://logicpad.org/cy/">
+  <link rel="alternate" hreflang="br" href="https://logicpad.org/br/">
+  <link rel="alternate" hreflang="fy" href="https://logicpad.org/fy/">
+  <link rel="alternate" hreflang="lb" href="https://logicpad.org/lb/">
+  <link rel="alternate" hreflang="mt" href="https://logicpad.org/mt/">
+  <link rel="alternate" hreflang="ar" href="https://logicpad.org/ar/">
+  <link rel="alternate" hreflang="he" href="https://logicpad.org/he/">
+  <link rel="alternate" hreflang="fa" href="https://logicpad.org/fa/">
+  <link rel="alternate" hreflang="ur" href="https://logicpad.org/ur/">
+  <link rel="alternate" hreflang="ps" href="https://logicpad.org/ps/">
+  <link rel="alternate" hreflang="ku" href="https://logicpad.org/ku/">
+  <link rel="alternate" hreflang="ug" href="https://logicpad.org/ug/">
+  <link rel="alternate" hreflang="dv" href="https://logicpad.org/dv/">
+  <link rel="alternate" hreflang="hy" href="https://logicpad.org/hy/">
+  <link rel="alternate" hreflang="az" href="https://logicpad.org/az/">
+  <link rel="alternate" hreflang="uz" href="https://logicpad.org/uz/">
+  <link rel="alternate" hreflang="kk" href="https://logicpad.org/kk/">
+  <link rel="alternate" hreflang="ky" href="https://logicpad.org/ky/">
+  <link rel="alternate" hreflang="tk" href="https://logicpad.org/tk/">
+  <link rel="alternate" hreflang="tg" href="https://logicpad.org/tg/">
+  <link rel="alternate" hreflang="tt" href="https://logicpad.org/tt/">
+  <link rel="alternate" hreflang="ba" href="https://logicpad.org/ba/">
+  <link rel="alternate" hreflang="mn" href="https://logicpad.org/mn/">
+  <link rel="alternate" hreflang="hi" href="https://logicpad.org/hi/">
+  <link rel="alternate" hreflang="bn" href="https://logicpad.org/bn/">
+  <link rel="alternate" hreflang="pa" href="https://logicpad.org/pa/">
+  <link rel="alternate" hreflang="gu" href="https://logicpad.org/gu/">
+  <link rel="alternate" hreflang="mr" href="https://logicpad.org/mr/">
+  <link rel="alternate" hreflang="ta" href="https://logicpad.org/ta/">
+  <link rel="alternate" hreflang="te" href="https://logicpad.org/te/">
+  <link rel="alternate" hreflang="kn" href="https://logicpad.org/kn/">
+  <link rel="alternate" hreflang="ml" href="https://logicpad.org/ml/">
+  <link rel="alternate" hreflang="as" href="https://logicpad.org/as/">
+  <link rel="alternate" hreflang="sa" href="https://logicpad.org/sa/">
+  <link rel="alternate" hreflang="ne" href="https://logicpad.org/ne/">
+  <link rel="alternate" hreflang="si" href="https://logicpad.org/si/">
+  <link rel="alternate" hreflang="th" href="https://logicpad.org/th/">
+  <link rel="alternate" hreflang="vi" href="https://logicpad.org/vi/">
+  <link rel="alternate" hreflang="id" href="https://logicpad.org/id/">
+  <link rel="alternate" hreflang="ms" href="https://logicpad.org/ms/">
+  <link rel="alternate" hreflang="km" href="https://logicpad.org/km/">
+  <link rel="alternate" hreflang="lo" href="https://logicpad.org/lo/">
+  <link rel="alternate" hreflang="mi" href="https://logicpad.org/mi/">
+  <link rel="alternate" hreflang="am" href="https://logicpad.org/am/">
+  <link rel="alternate" hreflang="sw" href="https://logicpad.org/sw/">
+  <link rel="alternate" hreflang="af" href="https://logicpad.org/af/">
+  <link rel="alternate" hreflang="zu" href="https://logicpad.org/zu/">
+  <link rel="alternate" hreflang="xh" href="https://logicpad.org/xh/">
+  <link rel="alternate" hreflang="ha" href="https://logicpad.org/ha/">
+  <link rel="alternate" hreflang="yo" href="https://logicpad.org/yo/">
+  <link rel="alternate" hreflang="ig" href="https://logicpad.org/ig/">
+  <link rel="alternate" hreflang="rw" href="https://logicpad.org/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="LogicPad | វេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI សម្រាប់ Windows">
+  <meta property="og:description" content="LogicPad គឺជាវេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI ផ្ទាល់លើ Windows ដែលមានណូតស្តង់ដារភ្ជាប់មកស្រាប់ចំនួន 221 អារេពហុវិមាត្រ LLM លើ Cloud និងក្នុងម៉ាស៊ីន Excel WebView2 OCR ក្រៅបណ្តាញ RPA និង Python 3.13 + Pillow។">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicpad.org/km/">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="km">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LogicPad | វេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI សម្រាប់ Windows">
+  <meta name="twitter:description" content="LogicPad គឺជាវេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI ផ្ទាល់លើ Windows ដែលមានណូតស្តង់ដារភ្ជាប់មកស្រាប់ចំនួន 221 អារេពហុវិមាត្រ LLM លើ Cloud និងក្នុងម៉ាស៊ីន Excel WebView2 OCR ក្រៅបណ្តាញ RPA និង Python 3.13 + Pillow។">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=126">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="km";</script>
+  <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://logicpad.org/#software","name":"LogicPad","applicationCategory":"BusinessApplication","applicationSubCategory":"Workflow Automation, RPA & Visual Programming","operatingSystem":"Windows 10, Windows 11 (x64)","softwareVersion":"1.0.120.0","inLanguage":"km","url":"https://logicpad.org/km/","downloadUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","installUrl":"https://apps.microsoft.com/detail/9P3KN8CGSW72","screenshot":"https://logicpad.org/screenshot.png?v=126","description":"LogicPad គឺជាវេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI ផ្ទាល់លើ Windows ដែលមានណូតស្តង់ដារភ្ជាប់មកស្រាប់ចំនួន 221 អារេពហុវិមាត្រ LLM លើ Cloud និងក្នុងម៉ាស៊ីន Excel WebView2 OCR ក្រៅបណ្តាញ RPA និង Python 3.13 + Pillow។","featureList":["កម្មវិធីបង្កើតលំហូរការងារតាមការជជែក AI និង LLM ក្នុងម៉ាស៊ីន","បណ្ណាល័យណូតស្តង់ដារពេញលេញទាំង 15 ប្រភេទ","អារេ N-វិមាត្រ និងក្រឡាតារាងបែប Excel","Python ពេញលេញក្នុងខ្លួន (+ Pillow) និងការសរសេរស្គ្រីប","កម្មវិធីរុករក WebView2, REST API និងការទាញយក","ការអាន/សរសេរជួរ Excel ល្បឿនលឿន ការបំប្លែង PDF និង OCR ក្រៅបណ្តាញ","ការរៀបប្លង់ឆ្លាតវៃ និងការតម្រង់ព្រួញបត់កែង","Discord, Slack, Teams, អ៊ីមែល និង RPA លើផ្ទៃតុ","ភាពងាយស្រួលបែបប្រអប់សន្ទនា និង 97 ភាសា","កម្មវិធីបង្កើតឯកសារ .exe ឯករាជ្យ និងកញ្ចប់ ZIP ចល័ត"],"publisher":{"@type":"Organization","name":"LogicPad Project","url":"https://logicpad.org/","logo":"https://logicpad.org/icon.png"}},{"@type":"VideoObject","name":"មើល LogicPad ដំណើរការជាក់ស្តែងក្នុង ៦០ វិនាទី","description":"ទទួលបទពិសោធន៍ការបង្កើតលំហូរការងារជាជំហានៗពិតប្រាកដ—ចាប់ពីការស្វែងរកណូដបែបរូបភាព ការបង្កើតដោយ AI Chat និងការដំណើរការផ្ទាល់ 0 ms រហូតដល់ក្រឡាអារេ 2D បែប Excel ប្រព័ន្ធ RPA ជួសជុលដោយខ្លួនឯង និងការនាំចេញជាឯកសារ .exe តែមួយ។","thumbnailUrl":["https://logicpad.org/assets/video/poster_en.webp?v=126","https://logicpad.org/screenshot.png?v=126"],"uploadDate":"2026-12-20T00:00:00+09:00","duration":"PT2M37S","contentUrl":"https://logicpad.org/assets/video/logicpad_promo_en.mp4?v=126","embedUrl":"https://logicpad.org/km/#tour","inLanguage":"en"},{"@type":"WebSite","@id":"https://logicpad.org/#website","url":"https://logicpad.org/","name":"LogicPad","inLanguage":"km"}]}</script>
+</head>
+<body data-page="home">
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 ណូត · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="#showcase" id="nav-showcase">ការបង្ហាញ</a>
+        <a href="guide.html" data-keep-lang class="nav-guide-pill" id="nav-guide">ការចាប់ផ្តើម និងមគ្គុទ្ទេសក៍</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">ទាញយកគំរូ .lpf (1,058)</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">មុខងារពិសេស</a>
+        <a href="#features" id="nav-features">មុខងារពិសេស</a>
+        <a href="#download" id="nav-download">ទាញយក</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">ខ្មែរ</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">KM</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo-row">
+      <div class="hero-logo-wrap">
+        <img src="../icon.png" width="56" height="56" alt="LogicPad origami sailboat icon">
+      </div>
+      <h1>LogicPad</h1>
+    </div>
+
+    <p class="hero-lead" id="hero-lead">វេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI ផ្ទាល់លើ Windows ដែលត្រូវបានរចនាឡើងសម្រាប់ភាពច្បាស់លាស់ ភាពជឿជាក់ និងល្បឿនលឿន។ បង្កើតលំហូរការងារយ៉ាងងាយស្រួលជាមួយណូតស្តង់ដារភ្ជាប់មកស្រាប់ចំនួន 221 អារេពហុវិមាត្រ LLM លើ Cloud និងក្នុងម៉ាស៊ីន Excel WebView2 OCR ក្រៅបណ្តាញ RPA លើផ្ទៃតុ និងបរិស្ថាន Python 3.13 ពេញលេញក្នុងខ្លួន។</p>
+
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="hero-btn-store">ទាញយកពី Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="hero-btn-guide">អានការចាប់ផ្តើម និងមគ្គុទ្ទេសក៍ពេញលេញ</span>
+      </a>
+      <a class="btn-secondary" href="#tour" id="hero-btn-video" onclick="if(window.focusPromoTour){window.focusPromoTour();}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+        <span id="hero-btn-explore">ទស្សនាការណែនាំផលិតផល ៦០ វិនាទី</span>
+      </a>
+    </div>
+
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="hero-trial-badge-txt">សាកល្បងមុខងារទាំងអស់ដោយឥតគិតថ្លៃរយៈពេល 15 ថ្ងៃ រួមទាំង AI Chat, RPA និង EXE</span>
+      </span>
+    </div>
+
+    <div class="metrics-bar">
+      <div class="metric-item">
+        <div class="metric-value" id="m1-val">221</div>
+        <div class="metric-label" id="m1-lbl">ណូតស្តង់ដារភ្ជាប់មកស្រាប់ (15 ប្រភេទ)</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m2-val">1D / 2D / N-D</div>
+        <div class="metric-label" id="m2-lbl">អារេកំណត់ប្រភេទទិន្នន័យ និងក្រឡាបែប Excel</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m3-val">Python 3.13</div>
+        <div class="metric-label" id="m3-lbl">ភ្ជាប់មកស្រាប់ជាមួយ Pillow + C# / PS / JS</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value" id="m4-val">97</div>
+        <div class="metric-label" id="m4-lbl">ភាសាផ្ទៃកម្មវិធី · របៀបភ្លឺ និងងងឹត</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-section promo-tour-section" id="tour">
+  <div class="section-header">
+    <span class="eyebrow-pill" id="vid-badge">ការណែនាំផលិតផលជាក់ស្តែង ៦០ វិនាទី</span>
+    <h2 id="vid-h2">មើល LogicPad ដំណើរការជាក់ស្តែងក្នុង ៦០ វិនាទី</h2>
+    <p id="vid-p">ទទួលបទពិសោធន៍ការបង្កើតលំហូរការងារជាជំហានៗពិតប្រាកដ—ចាប់ពីការស្វែងរកណូដបែបរូបភាព ការបង្កើតដោយ AI Chat និងការដំណើរការផ្ទាល់ 0 ms រហូតដល់ក្រឡាអារេ 2D បែប Excel ប្រព័ន្ធ RPA ជួសជុលដោយខ្លួនឯង និងការនាំចេញជាឯកសារ .exe តែមួយ។</p>
+  </div>
+
+  <div class="promo-chapter-tabs" id="vid-chapter-tabs" role="tablist" aria-label="Product tour chapters"><button type="button" class="promo-ch-btn active" data-promo-ch="0"><span class="promo-ch-time ltr-token">0:04</span><bdi>១. ណូដបែបរូបភាព</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="1"><span class="promo-ch-time ltr-token">0:28</span><bdi>២. ជំនួយការ AI</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="2"><span class="promo-ch-time ltr-token">1:23</span><bdi>៣. ដំណើរការផ្ទាល់ 0 ms</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="3"><span class="promo-ch-time ltr-token">1:35</span><bdi>៤. ក្រឡាអារេ 2D</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="4"><span class="promo-ch-time ltr-token">1:51</span><bdi>៥. ថត RPA</bdi></button><button type="button" class="promo-ch-btn" data-promo-ch="5"><span class="promo-ch-time ltr-token">2:17</span><bdi>៦. បង្កើត .exe</bdi></button></div>
+
+  <div class="promo-theater-card">
+    <div class="promo-video-stage">
+      <video
+        id="lp-promo-video"
+        class="promo-video-el"
+        data-vid-lang="en"
+        src="../assets/video/logicpad_promo_en.mp4?v=126"
+        poster="../assets/video/poster_en.webp?v=126"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <track id="lp-promo-track" kind="captions" srclang="en" src="../assets/video/captions/captions_en.vtt?v=126">
+      </video>
+    </div>
+
+    <div class="promo-controls-bar">
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-play" aria-label="Play or Pause">
+        <span id="vid-icon-play">❚❚</span>
+      </button>
+      <span class="promo-time-label ltr-token" id="vid-time-label">0:00 / 2:37</span>
+      <div class="promo-progress-track" id="vid-progress-track" role="slider" aria-label="Seek video" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0" tabindex="0">
+        <div class="promo-progress-fill" id="vid-progress-fill"></div>
+      </div>
+      <button type="button" class="promo-ctrl-pill" id="vid-btn-sound">
+        <span id="vid-icon-sound">🔇</span>
+        <span id="vid-lbl-sound">បើកសំឡេង</span>
+      </button>
+      <button type="button" class="promo-ctrl-pill secondary" id="vid-btn-replay">
+        <span>↺</span>
+        <span id="vid-lbl-replay">ចាក់ឡើងវិញ</span>
+      </button>
+      <button type="button" class="promo-ctrl-btn" id="vid-btn-fs" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+    </div>
+
+    <div class="promo-live-caption">
+      <span class="promo-live-step ltr-token" id="vid-live-time">0:04</span>
+      <strong id="vid-live-title">១. ណូដបែបរូបភាព</strong>
+      <span class="promo-live-sep">—</span>
+      <span id="vid-live-desc">ស្វែងរក &#x27;csv&#x27; ក្នុងកម្មវិធីរុករកណូដខាងឆ្វេង រួចទម្លាក់ណូដស្តង់ដារលើក្រឡា—តភ្ជាប់ អាន CSV → មែកធាងលក្ខខណ្ឌ → សរសេរជួរ Excel ដោយមើលឃើញផ្ទាល់។</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="showcase">
+  <div class="section-header">
+    <h2 id="sc-h2">កន្លែងធ្វើការស្អាតមានរបៀបរៀបរយ ទាំងរបៀបភ្លឺ និងងងឹត</h2>
+    <p id="sc-p">ការបង្ហាញក្រាហ្វិកវ៉ិចទ័រ Direct2D កម្រិត High-DPI រក្សាក្រាហ្វណូតស្មុគស្មាញ តារាងអារេ និងការពន្យល់របស់ AI ឱ្យច្បាស់ល្អនៅក្នុងភាសាដែលអ្នកជ្រើសរើស។</p>
+  </div>
+
+  <div class="showcase-tabs" role="tablist"><button type="button" class="showcase-tab active" data-slide="1" onclick="selectHomeSlide(1)">1. កម្មវិធីបង្កើតដ្យាក្រាមលំហូរ AI</button><button type="button" class="showcase-tab" data-slide="2" onclick="selectHomeSlide(2)">2. ក្រឡាអារេ 2D បែប Excel</button><button type="button" class="showcase-tab" data-slide="3" onclick="selectHomeSlide(3)">3. Cloud AI និង LLM ក្នុងម៉ាស៊ីន</button><button type="button" class="showcase-tab" data-slide="4" onclick="selectHomeSlide(4)">4. វេប Excel និង Python</button><button type="button" class="showcase-tab" data-slide="5" onclick="selectHomeSlide(5)">5. ឧបករណ៍កែសម្រួលមេឌៀបែបរូបភាព</button></div>
+
+  <div class="window-frame" id="showcase-window">
+    <div class="window-titlebar">
+      <div class="win-tb-left">
+        <img src="../icon.png" alt="">
+        <span id="showcase-wintitle">ai_kpi_pipeline.lpf — LogicPad</span>
+      </div>
+      <div class="win-dots" aria-hidden="true"><span>—</span><span>□</span><span>✕</span></div>
+    </div>
+    <div class="window-body">
+      <img id="showcase-img" src="../assets/ui/km_1.webp?v=126" alt="LogicPad | វេទិកាសរសេរកម្មវិធីបែបរូបភាព និងស្វ័យប្រវត្តិកម្ម AI សម្រាប់ Windows">
+    </div>
+  </div>
+
+  <div class="showcase-caption" id="showcase-caption">របៀបងងឹត — បង្កើត និងពន្យល់លំហូរការងារច្រើនជំហានដែលមានការបែកមែក និងរង្វិលជុំដោយស្វ័យប្រវត្តិ តាមរយៈការជជែកជាមួយ AI ជាភាសាធម្មជាតិ។</div>
+</section>
+
+<div class="seo-hub-band" id="automation-hub">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill">កាតាឡុកស្វ័យប្រវត្តិកម្មការិយាល័យ និងអាជីវកម្មជាក់ស្តែង 1,050 (15 ផ្នែក × 70 រូបមន្ត)</span>
+      <h2>លំហូរការងារគំរូអនុវត្តជាក់ស្តែងចំនួន 1,058 (មេរៀនមូលដ្ឋាន 8 + រូបមន្តអាជីវកម្មពិត 1,050 ក្នុង 15 វិស័យ)</h2>
+      <p>ស្វែងយល់ពីលំហូរការងារត្រៀមដំណើរការចំនួន 1,050 ក្នុង 15 វិស័យការងារ — របាយការណ៍ Excel តារាង 2D CSV ការគ្រប់គ្រងឯកសារ/ZIP/PDF ការសម្អាតអត្ថបទដោយ Regex ស្វ័យប្រវត្តិកម្មកម្មវិធីរុករក REST API ការជូនដំណឹង Slack/Teams/Discord/អ៊ីមែល បញ្ញាសិប្បនិម្មិតបង្កើតថ្មី និង LLM ក្នុងម៉ាស៊ីន RPA លើផ្ទៃតុ និងឧបករណ៍ .exe ឯករាជ្យ — រួមជាមួយមេរៀនមូលដ្ឋានចំនួន 8។ ចុច &#x27;បើកការណែនាំលម្អិត&#x27; ដើម្បីមើលគោលបំណងអាជីវកម្ម ការពន្យល់ថ្នាំងមួយជំហានម្តងៗ តារាងអថេរ និងគន្លឹះកែសម្រួល រួចទាញយកឯកសារ .lpf ដោយចុចតែម្តង។</p>
+    </div>
+
+    <div class="cat-hub-grid">
+      <a class="cat-hub-card" href="../recipes/category-01-excel-spreadsheets.html"><div class="cat-hub-top"><span class="cat-hub-title">01. Excel និងសៀវភៅបញ្ជី</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តការិយាល័យ 70 សម្រាប់បូកសរុបការលក់ប្រចាំខែ វិក្កយបត្រមិនទាន់បង់ ស្តុកអប្បបរមា គម្លាតថវិកា និងម៉ាក្រូ VBA។</p></a><a class="cat-hub-card" href="../recipes/category-02-csv-2d-table-analytics.html"><div class="cat-hub-top"><span class="cat-hub-title">02. ការវិភាគ CSV និងតារាង 2D</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តទិន្នន័យ 70 សម្រាប់ចំណាត់ថ្នាក់ POS លុបទិន្នន័យស្ទួន បម្លែងកូដអក្សរ ផ្ទៀងផ្ទាត់របាយការណ៍ធនាគារ និងតារាង 2D។</p></a><a class="cat-hub-card" href="../recipes/category-03-file-zip-pdf-ops.html"><div class="cat-hub-top"><span class="cat-hub-title">03. ឯកសារ ZIP និង PDF</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តរដ្ឋបាល 70 សម្រាប់បម្រុងទុក ZIP ប្រចាំថ្ងៃ ផ្ទៀងផ្ទាត់កញ្ចប់ប្រគល់ សវនកម្មវិក្កយបត្រ PDF បង្វិលកំណត់ហេតុ និងទុកកិច្ចសន្យា។</p></a><a class="cat-hub-card" href="../recipes/category-04-text-cleansing-regex.html"><div class="cat-hub-top"><span class="cat-hub-title">04. ការសម្អាតអត្ថបទ និង Regex</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តអត្ថបទ 70 សម្រាប់ស្រង់អ៊ីមែល/ទូរស័ព្ទ បំពេញលេខសូន្យ បិទបាំងទិន្នន័យផ្ទាល់ខ្លួន ប្រមូល URL និងវិភាគកំហុស។</p></a><a class="cat-hub-card" href="../recipes/category-05-web-browser-automation.html"><div class="cat-hub-top"><span class="cat-hub-title">05. ស្វ័យប្រវត្តិកម្មកម្មវិធីរុករក</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្ត WebView2 70 សម្រាប់ទាញ KPI ពីផតថល តាមដានតម្លៃ អត្រាប្តូរប្រាក់ រង់ចាំ XPath ដំណើរការ JS DOM និងថតអេក្រង់។</p></a><a class="cat-hub-card" href="../recipes/category-06-rest-api-json-cloud.html"><div class="cat-hub-top"><span class="cat-hub-title">06. REST API និងពពក JSON</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តតភ្ជាប់ 70 សម្រាប់សួរស្តុកតាម REST ផ្ញើ Webhook POST អាន/បង្កើត JSON ត្រួតគ្នា និងទាញយកឯកសារតាម HTTP។</p></a><a class="cat-hub-card" href="../recipes/category-07-email-team-chat-alerts.html"><div class="cat-hub-top"><span class="cat-hub-title">07. ការជូនដំណឹងអ៊ីមែល និងជជែកក្រុម</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តជូនដំណឹង 70 សម្រាប់ផ្ញើសង្ខេប KPI ពេលព្រឹក សំឡេងរោទិ៍ SLA និងរបាយការណ៍យប់ទៅ Slack, Teams, Discord, LINE និង SMTP។</p></a><a class="cat-hub-card" href="../recipes/category-08-generative-ai-local-llm.html"><div class="cat-hub-top"><span class="cat-hub-title">08. បញ្ញាសិប្បនិម្មិត និង LLM ក្នុងម៉ាស៊ីន</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្ត AI 70 សម្រាប់សង្ខេបកំណត់ហេតុប្រជុំ វិភាគអារម្មណ៍ បកប្រែ DeepL ពិនិត្យកិច្ចសន្យា NDA ដោយ Ollama និងពិនិត្យ SQL។</p></a><a class="cat-hub-card" href="../recipes/category-09-desktop-rpa-ui-control.html"><div class="cat-hub-top"><span class="cat-hub-title">09. RPA លើផ្ទៃតុ និងការបញ្ជា UI</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្ត Windows RPA 70 សម្រាប់បញ្ចូលការបញ្ជាទិញក្នុង ERP រង់ចាំធាតុ UI ផ្លូវកាត់ក្តារចុច អូសកណ្តុរ និង OCR អេក្រង់ក្រៅបណ្តាញ។</p></a><a class="cat-hub-card" href="../recipes/category-10-image-qr-offline-ocr.html"><div class="cat-hub-top"><span class="cat-hub-title">10. រូបភាព កូដ QR និង OCR</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តមេឌៀ 70 សម្រាប់ប្តូរទំហំរូបទំនិញ បោះត្រាទឹក បង្កើត/អាន QR ទ្រព្យសម្បត្តិ និងអានវិក្កយបត្រដោយ OCR ក្រៅបណ្តាញ។</p></a><a class="cat-hub-card" href="../recipes/category-11-date-deadlines-schedules.html"><div class="cat-hub-top"><span class="cat-hub-title">11. កាលបរិច្ឆេទ ថ្ងៃផុតកំណត់ និងកាលវិភាគ</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តពេលវេលា 70 សម្រាប់គណនាថ្ងៃបង់ប្រាក់ +30 ថ្ងៃ រំលឹកបន្តកិច្ចសន្យា គណនាម៉ោងធ្វើការ ដាក់ឈ្មោះតាមពេល និងការងារម៉ោង 09:00។</p></a><a class="cat-hub-card" href="../recipes/category-12-finance-tax-exact-math.html"><div class="cat-hub-top"><span class="cat-hub-title">12. ហិរញ្ញវត្ថុ ពន្ធ និងគណិតវិទ្យាជាក់លាក់</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តប្រភាគជាក់លាក់គ្មានល្អៀង 70 សម្រាប់ពន្ធ 10%/8% អត្រាប្រាក់ចំណេញដុល ការប្រាក់សមាស និងចំណុចរួចដើម។</p></a><a class="cat-hub-card" href="../recipes/category-13-it-ops-security-env.html"><div class="cat-hub-top"><span class="cat-hub-title">13. ប្រតិបត្តិការ IT និងសុវត្ថិភាព</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តប្រព័ន្ធ 70 សម្រាប់ផ្ទៀងផ្ទាត់ SHA-256/512 តាមដានដំណើរការ អថេរបរិស្ថាន សម្អាតក្តារតម្បៀតខ្ទាស់ និងសំឡេង TTS។</p></a><a class="cat-hub-card" href="../recipes/category-14-python-powershell-csharp.html"><div class="cat-hub-top"><span class="cat-hub-title">14. Python, PowerShell និង C#</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តស្គ្រីបពហុភាសា 70 ដែលរួមបញ្ចូល Python 3.13 ក្នុងកម្មវិធី (មាន Pillow), PowerShell, C#, VB.NET, JS និងឧបករណ៍ CLI។</p></a><a class="cat-hub-card" href="../recipes/category-15-subflows-recovery-standalone-exe.html"><div class="cat-hub-top"><span class="cat-hub-title">15. លំហូររង ការស្តារកំហុស និង .exe</span><span class="cat-hub-count ltr-token">70</span></div><p class="cat-hub-desc">រូបមន្តស្ថាបត្យកម្ម 70 សម្រាប់លំហូររងម៉ូឌុល ការជួសជុលកំហុសស្វ័យប្រវត្តិ ប្រអប់បញ្ជាក់ និងបង្កើត .exe ដោយ Ctrl+Shift+B។</p></a>
+    </div>
+
+    <div style="margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-emerald" href="../recipes/" data-recipes-link>ទាញយកគំរូ .lpf (1,058) →</a>
+      <a class="btn-secondary" href="../solutions/" data-solutions-link>មុខងារពិសេស →</a>
+    </div>
+  </section>
+</div>
+
+<div class="guide-portal-band" id="guide-portal">
+  <section class="page-section">
+    <div class="section-header">
+      <span class="eyebrow-pill" id="gp-badge">ឯកសារផ្លូវការ · 8 ផ្នែក · 20 ជំពូក · សព្វវចនាធិប្បាយណូតទាំង 221</span>
+      <h2 id="gp-h2">រៀនមួយជំហានម្តងៗជាមួយមគ្គុទ្ទេសក៍ចាប់ផ្តើម និងសៀវភៅណែនាំពេញលេញ</h2>
+      <p id="gp-p">ចាប់ពីលំហូរការងារ 3 នាទីដំបូងរបស់អ្នក រហូតដល់ការណែនាំដោយរូបភាពច្បាស់លាស់អំពីលក្ខខណ្ឌ រង្វិលជុំ អារេ 2D ការសរសេរបញ្ជា AI Excel WebView2 OCR ក្រៅបណ្តាញ RPA លើផ្ទៃតុ និងឯកសារយោងអន្តរកម្មសម្រាប់ណូតទាំង 221។</p>
+    </div>
+
+    <div class="gp-grid" id="gp-cards-grid"><a class="gp-card" href="guide.html#quickstart"><span class="gp-step">ជំហានទី 1៖ ការចាប់ផ្តើមរហ័ស</span><h3>លំហូរការងារដំបូងរបស់អ្នកក្នុង 3 នាទី</h3><p>ដំឡើង LogicPad ភ្ជាប់ Start → Output → End ចុច F5 ដើម្បីដំណើរការ និងស្ទាត់ជំនាញលើផ្ទាំងកន្លែងធ្វើការសំខាន់ៗទាំង 6។</p></a><a class="gp-card" href="guide.html#part-1"><span class="gp-step">ជំហានទី 2៖ តក្កវិជ្ជាមូលដ្ឋាន</span><h3>អថេរ ការបែកមែក If រង្វិលជុំ និងអារេ</h3><p>ស្វែងយល់ដោយរូបភាពអំពីគណិតវិទ្យាប្រភាគគ្មានកំហុស ប្លង់ If 2D ស្អាតៗ ច្បាប់មាសនៃព្រួញត្រឡប់ក្នុងរង្វិលជុំ និងស្ថិតិតារាង 2D។</p></a><a class="gp-card" href="guide.html#part-4"><span class="gp-step">ជំហានទី 3៖ ស្វ័យប្រវត្តិកម្មជាក់ស្តែង</span><h3>ជំនួយការ AI, Excel, វេប, OCR និង RPA</h3><p>បង្កើតប្រព័ន្ធការងារជាក់ស្តែងជាមួយ AI ភាសាធម្មជាតិ CSV/JSON/PDF ជួរក្រឡា Excel OpenXML ល្បឿនលឿន ការចាក់ពណ៌គែមក្រៅ OCR ក្រៅបណ្តាញ និង RPA។</p></a><a class="gp-card" href="guide.html#reference"><span class="gp-step">ជំហានទី 4៖ សព្វវចនាធិប្បាយ</span><h3>ណូតទាំង 221 តារាងសង្ខេបរហ័ស និងសំណួរគេសួរញឹកញាប់</h3><p>ស្វែងរកគ្រប់ណូត និងប៉ារ៉ាម៉ែត្រក្នុងប្រភេទទាំង 15 រួមជាមួយតារាងសង្ខេប Regex/XPath/ផ្លូវកាត់ គំរូ .lpf ដែលអាចដំណើរការបាន និង FAQ។</p></a></div>
+
+    <div style="text-align:center;">
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="gp-cta">បើកមគ្គុទ្ទេសក៍ចាប់ផ្តើម និងសៀវភៅណែនាំពេញលេញ →</a>
+    </div>
+  </section>
+</div>
+
+<section class="page-section" id="features">
+  <div class="section-header">
+    <h2 id="ft-h2">សមត្ថភាពសំខាន់ៗ</h2>
+    <p id="ft-p">ផ្តល់អាទិភាពលើណូតស្តង់ដារបែបរូបភាពដើម្បីងាយស្រួលអាន និងថែទាំ ហើយអាចប្រើស្គ្រីបភ្ជាប់មកស្រាប់គ្រប់ពេលដែលត្រូវការក្បួនដោះស្រាយពិសេស។</p>
+  </div>
+  <div class="features" id="features-grid"><div class="feature-card"><span class="feature-tag">ជំនួយការ AI</span><h3>កម្មវិធីបង្កើតលំហូរការងារតាមការជជែក AI និង LLM ក្នុងម៉ាស៊ីន</h3><p>បង្កើត ពន្យល់ និងបញ្ជាដ្យាក្រាមលំហូរពីភាសាធម្មជាតិ។ គាំទ្រ OpenAI, Claude, Claude Code CLI, Gemini, DeepSeek, Grok, Perplexity និងម៉ូដែលក្នុងម៉ាស៊ីន (Ollama, LM Studio, vLLM)។</p></div><div class="feature-card"><span class="feature-tag">221 ណូត</span><h3>បណ្ណាល័យណូតស្តង់ដារពេញលេញទាំង 15 ប្រភេទ</h3><p>សម្រេចបាននូវលំហូរការងារពេញលេញដោយមិនបាច់សរសេរកូដ ដោយប្រើណូតភ្ជាប់មកស្រាប់ទាំង 221 សម្រាប់លក្ខខណ្ឌ រង្វិលជុំ ករណីលើកលែង គណិតវិទ្យា regex ស្ថិតិអារេ CSV JSON ZIP PDF ជួរក្រឡា Excel OCR ក្រៅបណ្តាញ TTS និង RPA លើផ្ទៃតុ។</p></div><div class="feature-card"><span class="feature-tag">ទិន្នន័យ និងអារេ</span><h3>អារេ N-វិមាត្រ និងក្រឡាតារាងបែប Excel</h3><p>បង្កើតបញ្ជី 1D តារាង 2D និងអារេ N-D សម្រាប់គ្រប់ប្រភេទទិន្នន័យ ជាមួយការកែសម្រួលដូចសៀវភៅបញ្ជី ការបិទភ្ជាប់ TSV ការហៅលិបិក្រម matrix[r, c] ស្ថិតិក្នុងណូតតែមួយ ការលុបទិន្នន័យស្ទួន និងការកាត់យកផ្នែក។</p></div><div class="feature-card"><span class="feature-tag">Python 3.13 ភ្ជាប់មកស្រាប់</span><h3>Python ពេញលេញក្នុងខ្លួន (+ Pillow) និងការសរសេរស្គ្រីប</h3><p>រួមបញ្ចូលបរិស្ថាន Python 3.13 ភ្ជាប់មកស្រាប់ជាមួយម៉ូឌុល C ស្តង់ដារទាំង 20 និង Pillow (PIL) រួចជាស្រេច—ព្រមទាំងណូត C#, VB.NET, PowerShell, JavaScript, VBScript និង Batch។</p></div><div class="feature-card"><span class="feature-tag">វេប និង API</span><h3>កម្មវិធីរុករក WebView2, REST API និងការទាញយក</h3><p>ធ្វើស្វ័យប្រវត្តិកម្មកម្មវិធីវេបទំនើបដោយប្រើការរង់ចាំ WebView2 XPath ការចុច ការបញ្ចូលទម្រង់ ការដំណើរការ JavaScript និងការថតអេក្រង់ ឬភ្ជាប់ផ្ទាល់ទៅ REST API ការទាញយក HTTP និងអ៊ីមែល IMAP។</p></div><div class="feature-card"><span class="feature-tag">Office, PDF និង OCR</span><h3>ការអាន/សរសេរជួរ Excel ល្បឿនលឿន ការបំប្លែង PDF និង OCR ក្រៅបណ្តាញ</h3><p>អាន និងសរសេរជួរក្រឡា Excel ទាំងមូលក្នុងរយៈពេលមិល្លីវិនាទី ទោះបីមិនបានដំឡើង Excel ក៏ដោយ ដំណើរការម៉ាក្រូ VBA បំប្លែងទំព័រ PDF ជារូបភាព ប្តូរពណ៌ផ្ទៃខាងក្រោយរូបភាពផ្នែកខាងក្រៅ (border_fill) និងដំណើរការ Windows OCR ក្រៅបណ្តាញ។</p></div><div class="feature-card"><span class="feature-tag">ប្លង់ក្រាហ្វ</span><h3>ការរៀបប្លង់ឆ្លាតវៃ និងការតម្រង់ព្រួញបត់កែង</h3><p>ការរៀបទម្រង់តាមឋានានុក្រម 2D ដោយស្វ័យប្រវត្តិ រៀបចំមែកធាង និងរង្វិលជុំយ៉ាងមានរបៀបលើក្រឡា 25px ជាមួយនឹងព្រួញវាងឧបសគ្គ និងស្លាក TRUE/FALSE ដែលមិនត្រួតស៊ីគ្នា។</p></div><div class="feature-card"><span class="feature-tag">ការផ្ញើសារ និង RPA</span><h3>Discord, Slack, Teams, អ៊ីមែល និង RPA លើផ្ទៃតុ</h3><p>បញ្ជូនរបាយការណ៍ និងឯកសារភ្ជាប់ទៅកាន់ Discord Webhooks, Teams, Slack, LINE, អ៊ីមែល SMTP និងសំឡេង TTS ឬបញ្ជាកម្មវិធី Windows តាមរយៈកណ្តុរ ក្តារចុច បង្អួច និងដំណើរការ ទោះបីជាអេក្រង់ចាក់សោក៏ដោយ។</p></div><div class="feature-card"><span class="feature-tag">បទពិសោធន៍ប្រើប្រាស់ផ្ទាល់លើ Windows</span><h3>ភាពងាយស្រួលបែបប្រអប់សន្ទនា និង 97 ភាសា</h3><p>ផលិតឡើងដោយភាពរហ័សរហួននៃ Win32 និង Direct2D៖ ការបញ្ចូលណូតរហ័ស Ctrl+I ការចុចស្លាក និងរំកិលដោយ Tab/Shift+Tab ក្នុងផ្ទាំងលក្ខណសម្បត្តិ ចំណុចផ្អាក ឯកសារ .lpf JSON ដែលត្រូវគ្នាល្អជាមួយ Git និងផ្ទៃកម្មវិធី 97 ភាសា។</p></div><div class="feature-card"><span class="feature-tag">ឯកសារ .exe ឯករាជ្យ</span><h3>កម្មវិធីបង្កើតឯកសារ .exe ឯករាជ្យ និងកញ្ចប់ ZIP ចល័ត</h3><p>នាំចេញលំហូរការងារណាមួយដោយចុច Ctrl+Shift+B ជាឯកសារ .exe តែមួយ ឬកញ្ចប់ .zip ចល័តដែលដំណើរការលើកុំព្យូទ័រ Windows ដោយមិនបាច់ដំឡើង LogicPad ឬ Python — ភ្ជាប់មកជាមួយទម្រង់បញ្ចូល, CLI, រូបតំណាង .png/.ico, UAC, ហត្ថលេខា .pfx និងការការពារ DPAPI។</p></div></div>
+</section>
+
+<div class="surface-band">
+  <section class="page-section" id="history">
+    <div class="section-header">
+      <h2 id="hist-h2">ប្រវត្តិកំណែ</h2>
+      <p id="hist-p">វិស្វកម្មឥតឈប់ឈរដែលផ្តោតលើភាពជឿជាក់រយៈពេលវែង រចនាសម្ព័ន្ធរូបភាពស្អាតច្បាស់ និងស្វ័យប្រវត្តិកម្ម Windows ពេញលេញក្នុងខ្លួន។</p>
+    </div>
+    <div class="timeline" id="timeline-container"><div class="timeline-card latest"><div class="timeline-head"><h3>ណូតស្តង់ដារទាំង 221 អារេ N-D និងបរិស្ថានដំណើរការក្នុងខ្លួន</h3><span class="timeline-period">2026 — v1.0.120 Latest</span></div><ul class="history-list"><li>v1.0.120.0: សាកល្បងមុខងារទាំងអស់ដោយឥតគិតថ្លៃរយៈពេល 15 ថ្ងៃ រួមទាំង AI Chat, RPA និង EXE</li><li>v1.0.115.0: ការដំណើរការរង្វិលជុំវែងដោយប្រើអង្គចងចាំថេរ O(1) និងការបង្កើនប្រសិទ្ធភាពធនធាន 27 ចំណុច — អង្គចងចាំថេរ O(1) ជាមួយ Undo/Redo តែមួយចុច៖ ការគ្រប់គ្រងអង្គចងចាំថ្មីរំដោះទិន្នន័យ និងរូបភាពកណ្ដាល (OpenCV/Bitmap) អារេ និងលំហូររងភ្លាមៗដោយមិនឱ្យកើន RAM និងរក្សាការគូរ UI ប្រកបដោយសុវត្ថិភាព។ ការសម្អាតធនធានពេញលេញសម្រាប់ Excel COM, Python, ActiveScript, Schannel TLS, WinHTTP និងឯកសារបណ្ដោះអាសន្ន។ បង្កើនភាពស្ថិតស្ថេរសម្រាប់ Direct2D, WebView2, បន្ទះភ្ជាប់, ការថត RPA និងក្ដារតម្បៀតខ្ទាស់។</li><li>v1.0.114.0: Full 97-Language Property Palette Localization, 5-Layer AI Chat Secret Vault &amp; Store-Native Update Check — Complete 97-Language Property Palette &amp; Popup Localization: Localized 21,728 node property labels, dropdown options, and Color/DateTime/Variable pickers across all 97 UI languages with DirectWrite auto-fit overflow protection while keeping .lpf files 100% cross-language compatible. 5-Layer AI Chat Secret Masking &amp; Privacy Transparency: API keys, tokens, and passwords are automatically masked with local placeholders before reaching any AI provider and safely restored locally, accompanied by clear in-app disclosure of transmitted context. Unified 1.0.114.0 Versioning &amp; Microsoft Store Native Update Check: Aligned internal and Store version numbers and integrated Windows StoreContext update checking. Refreshed 15-language hands-on tutorial videos featuring authentic 1x playback, live RPA screen action recording, and brisk pacing.</li><li>v1.0.113.0: ការផ្លាស់ប្តូរទៅ X API v2 OAuth 2.0 (PKCE ១-ចុច និងការបង្វិលថូខឹន DPAPI), ម៉ាស៊ីន C++ សុទ្ធសម្រាប់អ៊ីមែល SMTP/IMAP និងការធ្វើឱ្យប្រសើរថ្នាំង Teams, Slack, LINE និង Discord ដោយគ្មាន Python/zlib (ឯកសារ .exe តូចជាងមុន 40 MB+), ការថត RPA Win+R និងការបកប្រែពេញលេញ 97 ភាសា។</li><li>v0.0.0.112: ម៉ាស៊ីនបោះពុម្ព Direct2D កម្រិតច្បាស់ខ្ពស់ដែលបានកែលម្អ (កែបញ្ហាទំព័រទទេ តម្រូវទំព័រស្វ័យប្រវត្តិ ទឹកថ្នាំច្បាស់ក្នុងរបៀបងងឹត និង Ctrl+P) — កែបញ្ហាបោះពុម្ពចេញក្រដាសទទេ និងម៉ាស៊ីនបោះពុម្ព 600-DPI ថ្មី៖ បានដោះស្រាយបញ្ហាដែលថ្នាំង ព្រួញ និងកំណត់ចំណាំត្រូវបានគូរទៅកាន់អេក្រង់ជំនួសឱ្យម៉ាស៊ីនបោះពុម្ព ដោយប្រើ Direct2D និង StretchDIBits សម្រាប់ម៉ាស៊ីនបោះពុម្ពឡាស៊ែរ ទឹកថ្នាំ PDF និង 2400x600 DPI។ តម្រូវ និងដាក់កណ្ដាលទំព័រស្វ័យប្រវត្តិ ព្រមទាំងទឹកថ្នាំខ្មៅច្បាស់ក្នុងរបៀបងងឹត៖ គណនាព្រំដែននៃថ្នាំង មតិយោបល់ ព្រួញ Bezier និងស្លាក TRUE/FALSE ទាំងអស់រួមទាំងកូអរដោណេអវិជ្ជមាន ហើយបោះពុម្ពលើក្រដាសសដោយគ្មានក្រឡាចត្រង្គ ឬចំណុចជ្រើសរើស។ ផ្លូវកាត់ Ctrl+P និងការបោះពុម្ពផ្នែកដែលបានជ្រើស៖ បានបន្ថែមផ្លូវកាត់ Ctrl+P ការបោះពុម្ពតែធាតុដែលបានជ្រើសក្នុងប្រអប់ Windows និងឈ្មោះឯកសារក្នុងចំណងជើងការងារបោះពុម្ព។</li><li>v0.0.0.111: ការបញ្ចូលលេខ និងអត្ថបទដោយផ្ទាល់ក្នុងថ្នាំងលក្ខខណ្ឌ (If) ការតម្រង់ព្រួញឆ្វេង-ស្តាំស៊ីមេទ្រី 100% មិនជាន់គ្នា និងគំរូ 1,058 + វីដេអូ 60 វិនាទី — ការបញ្ចូលតម្លៃផ្ទាល់ក្នុងថ្នាំងលក្ខខណ្ឌ (If)៖ វាយបញ្ចូលលេខ (10, -3.5, ប្រភាគ 1/3) អត្ថបទ ការប្រៀបធៀបទទេ តម្លៃពិត/មិនពិត កាលបរិច្ឆេទ និងកូដពណ៌ដោយផ្ទាល់ក្នុងតម្លៃ 1 និងតម្លៃ 2 ដោយមិនបាច់បង្កើតអថេរបណ្ដោះអាសន្ន រួមជាមួយឧបករណ៍ជ្រើសអថេរគ្រប់ប្រភេទ និង arr[i] ដោយឱ្យលទ្ធផលដូចគ្នា 100% ទាំងក្នុង IDE និង .exe។ ការតម្រង់ព្រួញស៊ីមេទ្រីឆ្វេង-ស្តាំ 100% ដោយមិនកាត់ថ្នាំង៖ បង្រួបបង្រួមការបំបែកមែក (ចំហៀង-&gt;លើ) ការរួមបញ្ចូល (ក្រោម-&gt;ចំហៀង) ការវិលជុំខាងក្រៅ មុំ 45° និងការគេចឧបសគ្គ Bezier ព្រមទាំងស្លាក TRUE/FALSE មិនជាន់គ្នា។ បានបន្ថែមគំរូ LPF v2 អនុវត្តជាក់ស្តែង 1,058 សំណួរចម្លើយ FAQ និងវាក្យសព្ទ 240 មុខ និងវីដេអូបង្ហាញ Full-HD រយៈពេល 60 វិនាទីជា 97 ភាសា។</li><li>v0.0.0.110: ទម្រង់ LPF v2 សម្រាប់ AI និង Git ការកំណត់ស្តង់ដារ snake_case សម្រាប់ថ្នាំងទាំង 221 ការចម្លង-បិទភ្ជាប់ទ្វេទិសជាមួយ Excel និងជម្រើសជា 97 ភាសា — ទម្រង់ឯកសារ LPF v2 និងឈ្មោះ snake_case សម្រាប់ថ្នាំងទាំង 221៖ ការតម្រៀបជាក់លាក់ ភាពខុសគ្នា Git មួយបន្ទាត់ សោប៉ារ៉ាម៉ែត្រភាសាអង់គ្លេសថេរ អថេរសម្ងាត់តាម Windows Credential Manager និងការបម្លែងឯកសារ .lpf ចាស់ៗដោយស្វ័យប្រវត្តិពេលបើក។ ការចម្លង និងបិទភ្ជាប់ទ្វេទិសរវាងក្រឡាអារេអថេរ និង Excel៖ ការជ្រើសរើសជួរ និង Ctrl+C / Ctrl+V រវាងក្រឡា 1D/2D និង Excel ជាមួយការពង្រីកជួរដេក/ជួរឈរស្វ័យប្រវត្តិ ការមិនធ្វើវិញ Ctrl+Z ក្រឡាច្រើនបន្ទាត់ ការរក្សាលេខសូន្យខាងមុខ និងថ្នាំង CSV/Excel 2D កាន់តែប្រសើរ។ ការបកប្រែជម្រើសទម្លាក់ចុះជា 97 ភាសា ការនាំចេញ .exe រវាងបង្អួចកាន់តែរឹងមាំ និងការកែកូអរដោនេអូស RPA៖ ជម្រើស 77 ក្នុងថ្នាំង 12 បង្ហាញជា 97 ភាសា ការបិទភ្ជាប់រវាងបង្អួច LogicPad វេចខ្ចប់អថេរនិងលំហូររងទៅក្នុង .exe ហើយការអូសកណ្ដុរ RPA រក្សាទុកកូអរដោនេជាលេខសុទ្ធ។</li><li>v0.0.0.109: ការគ្រប់គ្រងល្បឿនចាក់លំហូរការងារ 6 កម្រិត ម៉ាស៊ីនល្បឿនអតិបរមាគ្មានការរង់ចាំ (0 ms) និងការកំណត់ល្បឿនសម្រាប់ .exe ឯករាជ្យ — ឧបករណ៍ជ្រើសល្បឿនចាក់នៅលើរបារឧបករណ៍ (6 កម្រិត និងប្ដូរខណៈកំពុងដំណើរការ)៖ នៅជាប់ប៊ូតុងដំណើរការ បានបន្ថែមការជ្រើសរើស អតិបរមា (0 ms), 4x (25 ms), 2x (50 ms), 1x ធម្មតា (100 ms), 0.5x (250 ms) និង 0.2x (500 ms) ដែលមានប្រសិទ្ធភាពភ្លាមៗ និងរក្សាទុកដោយស្វ័យប្រវត្តិ។ ម៉ាស៊ីនដំណើរការល្បឿនអតិបរមាគ្មានការរង់ចាំពិតប្រាកដ (0 ms)៖ របៀបអតិបរមាលុបការពន្យារពេលទាំងអស់រវាងថ្នាំង និងការរង់ចាំគូរផ្ទៃឡើងវិញក្រោយថ្នាំងនីមួយៗ ដើម្បីឱ្យរង្វិលជុំដំណើរការលឿនបំផុត ខណៈរក្សាថ្នាំងកម្មវិធីកំណត់ពេល និងរង់ចាំ។ ការកំណត់ល្បឿនសម្រាប់ .exe ឯករាជ្យ និងស្ថិរភាពប្រសើរឡើង៖ អ្នកជំនួយការ .exe (Ctrl+Shift+B) ទទួលយកល្បឿនពី IDE រក្សាទុកក្នុងបញ្ជីព័ត៌មាន VM ដែលបានអ៊ិនគ្រីប ជាមួយជម្រើស --speed= / --delay-ms= និងសម្អាតឯកសារយោងផ្ទាំងគំនូរដោយសុវត្ថិភាពពេលបង្កើតថ្មី ឬបើក។</li><li>v0.0.0.108: ការភ្ជាប់ពេញលេញសម្រាប់កម្មវិធីរុករកខាងក្នុង ការបង្កើនល្បឿន Direct2D និងភាពស៊ីសង្វាក់នៃផ្ទៃកម្មវិធី — ការភ្ជាប់ពេញលេញ និងការដាក់បញ្ចូលជាផ្ទាំងសម្រាប់កម្មវិធីរុករកខាងក្នុង (WebView2)៖ គាំទ្រការបែងចែកភ្ជាប់ទាំង 4 ទិស ការរួមបញ្ចូលជាផ្ទាំងដោយគ្មានក្បាលទំព័រស្ទួន និងការផ្តាច់ជាបង្អួចអណ្តែតហើយភ្ជាប់ឡើងវិញដូចបន្ទះលក្ខណសម្បត្តិ អថេរ លទ្ធផល និងជំនួយការជជែក AI។ ការបង្កើនល្បឿនម៉ាស៊ីនបង្ហាញ Direct2D៖ បានលុបការបង្កើតជក់ និងទម្រង់អត្ថបទរៀងរាល់ហ្វ្រេម ចែករំលែករោងចក្រ Direct2D និង DirectWrite ទូទាំងកម្មវិធី និងបញ្ចូលធាតុបញ្ជាទាំង 20 ក្នុងប្រអប់អថេរទៅលើផ្ទៃបង្ហាញតែមួយ ធ្វើឱ្យការបើកលឿនជាងមុនប្រហែល 2 ដង។ ចលនារង់ចាំជជែក AI ពណ៌ខៀវតាមរូបតំណាង ការដាក់ប្រអប់ការកំណត់នៅចំកណ្តាល និងសញ្ញាធីកម៉ឺនុយទិដ្ឋភាព៖ ចលនារង់ចាំប្រើពណ៌ខៀវដេញពណ៌របស់រូបតំណាងទូកក្ដោង ប្រអប់ការកំណត់បើកនៅចំកណ្តាលដោយមិនដាច់ចេញក្រៅអេក្រង់ ហើយសញ្ញាធីកក្នុងម៉ឺនុយទិដ្ឋភាពធ្វើសមកាលកម្មយ៉ាងត្រឹមត្រូវ។</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>ស្វ័យប្រវត្តិកម្មកម្រិតខ្ពស់ និងការភ្ជាប់សេវាកម្ម Cloud</h3><span class="timeline-period">2025</span></div><ul class="history-list"><li>បន្ថែមណូតស្វ័យប្រវត្តិកម្ម Excel COM សម្រាប់ការបង្កើតសៀវភៅការងារ ការអាន/សរសេរក្រឡា ការដំណើរការម៉ាក្រូ និងការបញ្ចូលរូបភាព។</li><li>ណែនាំការទំនាក់ទំនង REST API និងណូត Cloud AI (OpenAI, Claude, Gemini, Grok, DeepSeek, DeepL)។</li><li>ពង្រីកការជូនដំណឹងតាមអ៊ីមែល Microsoft Teams, Slack, LINE លំហូរការងារ JSON មានរចនាសម្ព័ន្ធ និងការបញ្ជូនផ្លូវករណីលើកលែង។</li></ul></div><div class="timeline-card"><div class="timeline-head"><h3>កំណែសាកល្បងសាធារណៈ និងស្ថាបត្យកម្មស្នូលលើ Windows</h3><span class="timeline-period">2021 – 2024</span></div><ul class="history-list"><li>បន្ថែមការគាំទ្រ High-DPI តាមអេក្រង់នីមួយៗ ផ្ទាំងកម្មវិធីដែលអាចផ្តាច់ និងភ្ជាប់បានបត់បែន ស្វ័យប្រវត្តិកម្មកម្មវិធីរុករក WebView2 និងការសរសេរស្គ្រីបច្រើនភាសា។</li><li>បង្កើតផ្ទៃគំនូរណូត Direct2D ការឆក់ចូលក្រឡា ម៉ាស៊ីនគណនាចំនួនប្រភាគសុក្រឹតឥតខ្ចោះ និងប្រវត្តិ Undo/Redo ដោយមិនបាត់បង់ទិន្នន័យ។</li></ul></div></div>
+  </section>
+</div>
+
+<div class="cta" id="download">
+  <div class="cta-inner">
+    <h2 id="dl-h2">ចាប់ផ្តើមប្រើប្រាស់ LogicPad</h2>
+    <p id="dl-p">មានផ្តល់ជូនជាផ្លូវការនៅលើ Microsoft Store សម្រាប់ Windows 10 និង Windows 11 (x64) ជាមួយនឹងការធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិ។ ស្វែងយល់ពីមគ្គុទ្ទេសក៍ចាប់ផ្តើម និងគំរូដែលអាចដំណើរការបានដើម្បីចាប់ផ្តើម។</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 21 21" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>
+        </svg>
+        <span id="dl-btn-store">បើកនៅក្នុង Microsoft Store</span>
+      </a>
+      <a class="btn-emerald" href="guide.html" data-keep-lang id="dl-btn-guide">អានការចាប់ផ្តើម និងមគ្គុទ្ទេសក៍ពេញលេញ</a>
+    </div>
+    <div class="trial-note-row">
+      <span class="trial-pill-badge">
+        <span class="trial-check" aria-hidden="true">✓</span>
+        <span id="dl-trial-badge-txt">សាកល្បងមុខងារទាំងអស់ដោយឥតគិតថ្លៃរយៈពេល 15 ថ្ងៃ រួមទាំង AI Chat, RPA និង EXE</span>
+      </span>
+    </div>
+    <div class="store-badge-wrap">
+      <ms-store-badge id="ms-badge-bottom" productid="9p3kn8cgsw72" productname="LogicPad" window-mode="direct" theme="auto" size="large" language="km" animation="on"></ms-store-badge>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. រក្សាសិទ្ធិគ្រប់យ៉ាង។</div>
+    <div class="footer-links">
+      <a href="./" data-keep-lang id="ft-home">ទំព័រដើម</a>
+      <a href="guide.html" data-keep-lang id="ft-guide">ការចាប់ផ្តើម និងមគ្គុទ្ទេសក៍</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">ទាញយកគំរូ .lpf (1,058)</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">មុខងារពិសេស</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">កំណត់ចំណាំកំណែ</a>
+      <a href="privacy.html" data-keep-lang id="ft-privacy">គោលការណ៍ឯកជនភាព</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">មតិកែលម្អ</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/lang-manifest.js?v=126"></script>
+<script src="../js/i18n-core.js?v=126"></script>
+</body>
+</html>
