@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline Windows OCR Automation for PDFs, Invoices &amp; Legacy Apps | LogicPad</title>
+  <meta name="description" content="Extract text from scanned invoices, PDFs, and uncopyable legacy Windows screens into Excel using native offline Windows OCR—zero cloud uploads or per-page fees. 15-day Free Trial.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/offline-ocr-invoice-automation.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Offline Windows OCR Automation for PDFs, Invoices &amp; Legacy Apps | LogicPad">
+  <meta property="og:description" content="Extract text from scanned invoices, PDFs, and uncopyable legacy Windows screens into Excel using native offline Windows OCR—zero cloud uploads or per-page fees. 15-day Free Trial.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/solutions/offline-ocr-invoice-automation.html">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=127">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Offline Windows OCR Automation for PDFs, Invoices &amp; Legacy Apps | LogicPad">
+  <meta name="twitter:description" content="Extract text from scanned invoices, PDFs, and uncopyable legacy Windows screens into Excel using native offline Windows OCR—zero cloud uploads or per-page fees. 15-day Free Trial.">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=127">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../css/site.css?v=127">
+  <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/solutions/offline-ocr-invoice-automation.html", "en": "../solutions/offline-ocr-invoice-automation.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Automate Invoice, PDF & Legacy Screen Text Extraction with 100% Offline Windows OCR","description":"Extract text from scanned invoices, PDFs, and uncopyable legacy Windows screens into Excel using native offline Windows OCR—zero cloud uploads or per-page fees. 15-day Free Trial.","inLanguage":"en","url":"https://logicpad.org/solutions/offline-ocr-invoice-automation.html","image":"https://logicpad.org/screenshot.png?v=127","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Solutions","item":"https://logicpad.org/solutions/"},{"@type":"ListItem","position":3,"name":"100% Offline OCR · PDF & Legacy Screen Extraction","item":"https://logicpad.org/solutions/offline-ocr-invoice-automation.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does LogicPad's OCR work on air-gapped PCs with no internet connection?","acceptedAnswer":{"@type":"Answer","text":"Yes. image_ocr and screen_ocr use the Windows OS local OCR language pack installed on the PC, requiring zero internet connectivity."}},{"@type":"Question","name":"Can I extract specific fields like Invoice Date and Total Amount automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. Combine image_ocr with string_regex (or a local Ollama prompt) to pull exact fields and write them into an Excel 2D table."}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img src="../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 nodes · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../" id="nav-home">Home</a>
+        <a href="../guide.html" class="nav-guide-pill" id="nav-guide">Getting Started &amp; Guide</a>
+        <a href="../recipes/" data-recipes-link id="nav-recipes">1,058 Recipes</a>
+        <a href="../solutions/" data-solutions-link id="nav-solutions">Solutions</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">Download</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">English</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">EN</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad Home</a> <span>/</span>
+    <a href="./">Solutions</a> <span>/</span>
+    <span>100% Offline OCR · PDF &amp; Legacy Screen Extraction</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">100% Offline OCR · PDF &amp; Legacy Screen Extraction</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>Automate Invoice, PDF &amp; Legacy Screen Text Extraction with 100% Offline Windows OCR</h1>
+    <p class="recipe-lead">Re-typing numbers from scanned PDF invoices or custom-rendered legacy ERP screens wastes hours, yet uploading financial or medical documents to cloud OCR APIs triggers privacy reviews and per-page fees. LogicPad harnesses Windows&#x27; built-in local OCR engine visually—keeping 100% of your document images on your own PC.</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
+      <a class="btn-open-app" href="logicpad://open-sample?file=0633_image_product_thumb_table_loop_scan.lpf" data-open-lpf="0633_image_product_thumb_table_loop_scan.lpf" data-open-lpf-long="1">▶ Open This Sample in LogicPad</a>
+      <a class="btn-emerald" href="../recipes/category-10-image-qr-offline-ocr.html">Browse 70 10. Image, QR Code &amp; OCR Recipes →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>Side-by-Side Comparison &amp; When to Choose Each</h2>
+    <div class="table-scroll">
+      <table class="lp-table cmp-table">
+        <thead>
+          <tr>
+            <th>Aspect</th>
+            <th>Cloud OCR APIs / Manual Re-Typing</th>
+            <th>LogicPad (Offline Windows OCR + PDF + Regex/Local AI)</th>
+          </tr>
+        </thead>
+        <tbody><tr><td>Data Privacy &amp; Compliance</td><td>Uploads document images to external cloud servers</td><td><strong>100% local on-device processing</strong> via native Windows WinRT OCR—zero bytes leave the machine</td></tr><tr><td>Per-Page Metering Cost</td><td>Per-page or monthly API usage charges</td><td>Process thousands of pages locally with zero per-page OCR fees</td></tr><tr><td>Uncopyable Legacy App Screens</td><td>Staff manually read and re-key values across windows</td><td><code class="ltr-token">screen_ocr</code> captures a specific window, UI element, or region and extracts text in one step</td></tr><tr><td>Field Parsing &amp; Structuring</td><td>Raw text still needs custom post-processing scripts</td><td>Pipe OCR text straight into <code class="ltr-token">string_regex</code> or a local Ollama LLM (<code class="ltr-token">ai_openai_compatible</code>) and write to Excel 2D arrays</td></tr><tr><td>Optional Cloud Vision Hybrid</td><td>Locked into one vendor</td><td>Freely mix offline <code class="ltr-token">image_ocr</code> for sensitive records and <code class="ltr-token">ai_cloud_vision</code> when needed</td></tr><tr><td>Best Fit Use Case</td><td>Specialized cursive-handwriting cloud form SaaS</td><td>Printed PDFs, scanned receipts, legacy Win32/Citrix/CAD screens, and QR + OCR audit labels</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Key Capabilities &amp; Architecture</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>Three Native Extraction Modes: <code class="ltr-token">pdf_read</code>, <code class="ltr-token">image_ocr</code>, and <code class="ltr-token">screen_ocr</code></h3><p>Extract embedded PDF text directly, render scanned PDF pages to images for offline OCR, or read live pixels straight off legacy desktop windows.</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>Built-In Image Pre-Processing &amp; QR Code Verification</h3><p>Crop target regions (<code class="ltr-token">image_crop</code>), resize, and pair OCR text with <code class="ltr-token">qr_decode</code> asset/waybill tags in the same visual loop.</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>Lightweight Native WinRT Module in Standalone .exe Builds</h3><p>Compiles into a lean standalone <code class="ltr-token">.exe</code> (<code class="ltr-token">lp_mod_media.dll</code> only—no 60 MB OpenCV or Python required for pure WinRT OCR pipelines!).</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>Export directly to Excel Workbooks or UTF-8 BOM CSVs</h3><p>Append extracted invoice dates, totals, and vendor names cleanly into structured spreadsheets.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Core Built-In Nodes Used in This Solution</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>Node / type</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Parameters</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>Local OCR (Text Recognition)</strong><br><span class="type-pill">image_ocr</span></td><td>Images</td><td>Recognizes text from an image offline using the built-in Windows OCR engine.</td><td>image, Language Code, output variable</td></tr><tr><td><strong>Screen Region OCR</strong><br><span class="type-pill">screen_ocr</span></td><td>Windows</td><td>Captures a window, UI element, or screen region and extracts visible text offline using Windows OCR.</td><td>UI Selector, X coordinate, Y-coordinate, width, height, Language Code, output variable</td></tr><tr><td><strong>Read / Render PDF</strong><br><span class="type-pill">pdf_read</span></td><td>Files</td><td>Extracts text, renders a page as an image, or gets page count from a PDF file.</td><td>input file path, Action Mode (extract_text/render_image/page_count), Page Number, output variable</td></tr><tr><td><strong>Regex Match / Replace</strong><br><span class="type-pill">string_regex</span></td><td>Strings</td><td>Extracts matches (first, all array, or capture groups), replaces text, or tests a regular expression.</td><td>Action Mode (match_first/match_all/groups/replace/test), input, Pattern, Replacement, Ignore Case, output variable</td></tr><tr><td><strong>OpenAI Compatible</strong><br><span class="type-pill">ai_openai_compatible</span></td><td>AI</td><td>Sends the value to a service compatible with OpenAI&#x27;s API and stores the result in an output variable (including local LLMs such as Ollama, LM Studio, and vLLM).</td><td>Base URL, model, API Key, user, system, assistant, image, output variable</td></tr><tr><td><strong>Excel Set Range</strong><br><span class="type-pill">excel_set_range</span></td><td>Excel</td><td>Writes a 1D or 2D array variable to an Excel sheet starting at the specified cell.</td><td>input file path, Sheet name, Cell Range, Array Variable</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Ready-to-Run Sample Workflows (1-Click Open &amp; .lpf Included)</h2>
+    <div class="sol-samples-grid"><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0633-image-product-thumb-table-loop-scan.html"><span class="rel-pat-id">#0633 · 0633_image_product_thumb_table_loop_scan.lpf</span><span class="rel-pat-title">E-Commerce Product Photo Resize &amp; QR Overlay — 2D Table / Array Batch Iteration Loop</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0633_image_product_thumb_table_loop_scan.lpf" data-open-lpf="0633_image_product_thumb_table_loop_scan.lpf" data-open-lpf-long="0">▶ Open in LogicPad</a><a class="smp-permalink-btn" href="../recipes/0633-image-product-thumb-table-loop-scan.html">Recipe Guide →</a></div></div><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0142-file-daily-backup-zip-threshold-branch.html"><span class="rel-pat-id">#0142 · 0142_file_daily_backup_zip_threshold_branch.lpf</span><span class="rel-pat-title">Daily Business Reports Automated ZIP Backup — Threshold Conditional Branch &amp; Merge</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0142_file_daily_backup_zip_threshold_branch.lpf" data-open-lpf="0142_file_daily_backup_zip_threshold_branch.lpf" data-open-lpf-long="0">▶ Open in LogicPad</a><a class="smp-permalink-btn" href="../recipes/0142-file-daily-backup-zip-threshold-branch.html">Recipe Guide →</a></div></div><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0495-ai-minutes-summary-stats-and-export.html"><span class="rel-pat-id">#0495 · 0495_ai_minutes_summary_stats_and_export.lpf</span><span class="rel-pat-title">Meeting Minutes AI Action-Item &amp; Summary — Data Transformation &amp; Secondary Export</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0495_ai_minutes_summary_stats_and_export.lpf" data-open-lpf="0495_ai_minutes_summary_stats_and_export.lpf" data-open-lpf-long="0">▶ Open in LogicPad</a><a class="smp-permalink-btn" href="../recipes/0495-ai-minutes-summary-stats-and-export.html">Recipe Guide →</a></div></div><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0581-rpa-hr-onboarding-app-standard-pipeline.html"><span class="rel-pat-id">#0581 · 0581_rpa_hr_onboarding_app_standard_pipeline.lpf</span><span class="rel-pat-title">HR Master App Employee ID Onboarding RPA — Standard Straight-Through Pipeline</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0581_rpa_hr_onboarding_app_standard_pipeline.lpf" data-open-lpf="0581_rpa_hr_onboarding_app_standard_pipeline.lpf" data-open-lpf-long="0">▶ Open in LogicPad</a><a class="smp-permalink-btn" href="../recipes/0581-rpa-hr-onboarding-app-standard-pipeline.html">Recipe Guide →</a></div></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Frequently Asked Questions</h2>
+    <div><div class="faq-item"><p class="faq-q">Does LogicPad&#x27;s OCR work on air-gapped PCs with no internet connection?</p><p class="faq-a">Yes. <code class="ltr-token">image_ocr</code> and <code class="ltr-token">screen_ocr</code> use the Windows OS local OCR language pack installed on the PC, requiring zero internet connectivity.</p></div><div class="faq-item"><p class="faq-q">Can I extract specific fields like Invoice Date and Total Amount automatically?</p><p class="faq-a">Yes. Combine <code class="ltr-token">image_ocr</code> with <code class="ltr-token">string_regex</code> (or a local Ollama prompt) to pull exact fields and write them into an Excel 2D table.</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>Explore Other Comparisons &amp; Automation Solutions</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="rpa-desktop-automation.html"><span class="rel-pat-id">Desktop RPA · 4-Layer Self-Healing UI</span><span class="rel-pat-title">Resilient Windows Desktop RPA That Survives Layout &amp; Coordinate Shifts</span></a><a class="rel-pat-link" href="standalone-exe-builder.html"><span class="rel-pat-id">Standalone .exe Export · Zero-Install Distribution</span><span class="rel-pat-title">Compile Visual Workflows into Single-File Windows .exe Tools</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">Cloud AI · Local LLMs · 5-Layer Secret Masking</span><span class="rel-pat-title">Orchestrate ChatGPT, Claude, Gemini &amp; Local Ollama LLMs in Visual Workflows</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel · CSV · Visual 2D Array Grid</span><span class="rel-pat-title">Automate Excel Reports, CSV Pipelines &amp; 2D Table Analytics Without Macros</span></a><a class="rel-pat-link" href="web-scraping-api-automation.html"><span class="rel-pat-id">Built-In WebView2 · REST APIs · Native Messaging</span><span class="rel-pat-title">Automate Web Portals, REST APIs &amp; Instant Team Alerts (Email, Slack, Teams, Discord, LINE)</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">Algorithm Education · Citizen Developer Training · Python 3.13</span><span class="rel-pat-title">Learn Algorithms Visually &amp; Scale Smoothly from No-Code to Python 3.13</span></a><a class="rel-pat-link" href="power-automate-desktop-alternative.html"><span class="rel-pat-id">RPA Comparison · Lightweight Native Windows Automation</span><span class="rel-pat-title">When Power Automate Desktop Feels Heavy or Hard to Share: A Native .exe Alternative</span></a><a class="rel-pat-link" href="python-to-exe-gui-builder.html"><span class="rel-pat-id">Python Distribution · GUI .exe Compiler</span><span class="rel-pat-title">How to Ship Python Scripts to Non-Engineers as Single-File Windows .exe Tools with Input Forms</span></a><a class="rel-pat-link" href="local-llm-ollama-automation.html"><span class="rel-pat-id">Offline AI · Local Ollama &amp; LM Studio Workflows</span><span class="rel-pat-title">How to Automate Business Documents with Local LLMs (Ollama / LM Studio) — 100% Offline &amp; No-Code</span></a><a class="rel-pat-link" href="excel-vba-alternative-automation.html"><span class="rel-pat-id">Spreadsheet Modernization · 2D Array Automation</span><span class="rel-pat-title">Outgrowing Brittle Excel VBA Macros: Visual 2D Array Pipelines That Anyone Can Maintain</span></a><a class="rel-pat-link" href="selenium-chromedriver-alternative.html"><span class="rel-pat-id">Driverless Web Automation · Built-In WebView2</span><span class="rel-pat-title">Stop Fixing Broken ChromeDriver Scripts: Driverless Windows Web Automation with Built-In WebView2</span></a><a class="rel-pat-link" href="lightweight-windows-rpa-comparison.html"><span class="rel-pat-id">RPA Buyer&#x27;s Guide · Agile Team Automation</span><span class="rel-pat-title">Enterprise RPA Suites vs. Lightweight Native Windows RPA: How to Start Small and Scale Fast</span></a><a class="rel-pat-link current" href="offline-ocr-invoice-automation.html"><span class="rel-pat-id">100% Offline OCR · PDF &amp; Legacy Screen Extraction</span><span class="rel-pat-title">Automate Invoice, PDF &amp; Legacy Screen Text Extraction with 100% Offline Windows OCR</span></a><a class="rel-pat-link" href="windows-task-scheduler-batch-automation.html"><span class="rel-pat-id">Scheduled Batch Modernization · Visual Error Recovery</span><span class="rel-pat-title">Upgrade Fragile .bat &amp; PowerShell Scheduled Tasks into Visual Self-Healing .exe Pipelines</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../" id="ft-home">Home</a>
+      <a href="../guide.html" id="ft-guide">Getting Started &amp; Guide</a>
+      <a href="../recipes/" data-recipes-link id="ft-recipes">1,058 Recipes</a>
+      <a href="../solutions/" data-solutions-link id="ft-solutions">Solutions</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">Release Notes</a>
+      <a href="../privacy.html" id="ft-privacy">Privacy Policy</a>
+      <a href="../feedback.html" target="_blank" rel="noopener" id="ft-feedback">Feedback</a>
+    </div>
+  </div>
+</footer>
+<script src="../js/lang-manifest.js?v=127"></script>
+<script src="../js/i18n-core.js?v=127"></script>
+</body>
+</html>

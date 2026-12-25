@@ -130,7 +130,7 @@
     pendingCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = BASE + 'i18n/' + encodeURIComponent(target) + '.js?v=126';
+      sc.src = BASE + 'i18n/' + encodeURIComponent(target) + '.js?v=127';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadLocale('en', callback);
@@ -150,7 +150,7 @@
     pendingSampleCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = BASE + 'i18n/samples/' + encodeURIComponent(target) + '.js?v=126';
+      sc.src = BASE + 'i18n/samples/' + encodeURIComponent(target) + '.js?v=127';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadSampleLocale('en', callback);
@@ -170,7 +170,7 @@
     pendingFaqCallbacks[target].push(callback);
     if (firstWaiter) {
       var sc = document.createElement('script');
-      sc.src = BASE + 'i18n/faq/' + encodeURIComponent(target) + '.js?v=126';
+      sc.src = BASE + 'i18n/faq/' + encodeURIComponent(target) + '.js?v=127';
       sc.async = true;
       sc.onerror = function () {
         if (target !== 'en') loadFaqLocale('en', callback);
@@ -340,7 +340,126 @@
     setText('ft-feedback', loc.nav.feedback);
 
     renderLangModal(loc);
+    syncOpenAppLabels(loc);
     syncInternalLinks(loc.code);
+  }
+
+  var STORE_TRIAL_URL = 'https://apps.microsoft.com/detail/9P3KN8CGSW72';
+  var VALID_LPF_RE = /^[A-Za-z0-9_-]{1,176}\.lpf$/;
+
+  function getOpenAppCopy(loc) {
+    var oa = (loc && loc.open_app) ? loc.open_app : null;
+    return {
+      btn: (oa && oa.btn) || '▶ Open in LogicPad',
+      btn_long: (oa && oa.btn_long) || '▶ Open This Sample in LogicPad',
+      title: (oa && oa.title) || 'Run This Workflow Instantly in LogicPad',
+      body: (oa && oa.body) || "Don't have LogicPad installed yet? Get it from the Microsoft Store (with a 15-day full-feature Free Trial) to open and run any of our 1,058 web samples in one click.",
+      btn_store: (oa && oa.btn_store) || 'Start 15-Day Free Trial on Microsoft Store',
+      btn_dl: (oa && oa.btn_dl) || 'Download .lpf File Directly',
+      btn_retry: (oa && oa.btn_retry) || 'Already installed? Launch LogicPad again'
+    };
+  }
+
+  function syncOpenAppLabels(loc) {
+    var oa = getOpenAppCopy(loc);
+    var btns = document.querySelectorAll('a[data-open-lpf]');
+    for (var i = 0; i < btns.length; i++) {
+      var isLong = btns[i].getAttribute('data-open-lpf-long') === '1';
+      btns[i].textContent = isLong ? oa.btn_long : oa.btn;
+    }
+    var bd = document.getElementById('lp-open-app-backdrop');
+    if (bd) {
+      setText('lp-open-app-title', oa.title);
+      setText('lp-open-app-desc', oa.body);
+      setText('lp-open-app-store-lbl', oa.btn_store);
+      setText('lp-open-app-dl', oa.btn_dl);
+      setText('lp-open-app-retry', oa.btn_retry);
+    }
+  }
+
+  function showOpenAppFallbackModal(fileName) {
+    if (!VALID_LPF_RE.test(fileName)) return;
+    var oa = getOpenAppCopy(activeLocale);
+    var bd = document.getElementById('lp-open-app-backdrop');
+    if (!bd) {
+      bd = document.createElement('div');
+      bd.id = 'lp-open-app-backdrop';
+      bd.className = 'open-app-backdrop';
+      bd.innerHTML =
+        '<div class="open-app-modal" role="dialog" aria-modal="true" aria-labelledby="lp-open-app-title">' +
+          '<div class="open-app-head">' +
+            '<div class="open-app-brand">' +
+              '<img src="' + BASE + 'icon.png" alt="LogicPad">' +
+              '<h3 id="lp-open-app-title"></h3>' +
+            '</div>' +
+            '<button type="button" class="lang-close-btn" id="lp-open-app-close" aria-label="Close">✕</button>' +
+          '</div>' +
+          '<div class="open-app-body">' +
+            '<div class="open-app-file-pill ltr-token" id="lp-open-app-file"></div>' +
+            '<p class="open-app-desc" id="lp-open-app-desc"></p>' +
+            '<div class="open-app-actions">' +
+              '<a class="btn-store" id="lp-open-app-store" href="' + STORE_TRIAL_URL + '" target="_blank" rel="noopener">' +
+                '<svg width="17" height="17" viewBox="0 0 21 21" fill="none" aria-hidden="true">' +
+                  '<rect x="1" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>' +
+                  '<rect x="11.5" y="1" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>' +
+                  '<rect x="1" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>' +
+                  '<rect x="11.5" y="11.5" width="8.5" height="8.5" fill="#ffffff" fill-opacity="0.95"/>' +
+                '</svg>' +
+                '<span id="lp-open-app-store-lbl"></span>' +
+              '</a>' +
+              '<a class="btn-emerald" id="lp-open-app-dl" href="#" download></a>' +
+              '<a class="open-app-retry-link" id="lp-open-app-retry" href="#"></a>' +
+            '</div>' +
+          '</div>' +
+        '</div>';
+      document.body.appendChild(bd);
+
+      bd.addEventListener('click', function (ev) {
+        if (ev.target === bd) bd.classList.remove('open');
+      });
+      document.getElementById('lp-open-app-close').addEventListener('click', function () {
+        bd.classList.remove('open');
+      });
+      document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape') bd.classList.remove('open');
+      });
+    }
+
+    var protoHref = 'logicpad://open-sample?file=' + encodeURIComponent(fileName);
+    var dlHref = BASE + 'samples/' + encodeURIComponent(fileName);
+    setText('lp-open-app-title', oa.title);
+    setText('lp-open-app-file', fileName);
+    setText('lp-open-app-desc', oa.body);
+    setText('lp-open-app-store-lbl', oa.btn_store);
+    var dlEl = document.getElementById('lp-open-app-dl');
+    if (dlEl) {
+      dlEl.textContent = oa.btn_dl;
+      dlEl.setAttribute('href', dlHref);
+    }
+    var retryEl = document.getElementById('lp-open-app-retry');
+    if (retryEl) {
+      retryEl.textContent = oa.btn_retry;
+      retryEl.setAttribute('href', protoHref);
+    }
+    bd.classList.add('open');
+  }
+  window.showLogicPadOpenModal = showOpenAppFallbackModal;
+
+  function triggerProtocolViaIframe(protoUri) {
+    try {
+      var ifr = document.createElement('iframe');
+      ifr.setAttribute('aria-hidden', 'true');
+      ifr.tabIndex = -1;
+      ifr.style.display = 'none';
+      ifr.style.width = '0';
+      ifr.style.height = '0';
+      ifr.style.border = '0';
+      document.body.appendChild(ifr);
+      ifr.src = protoUri;
+      setTimeout(function () {
+        if (ifr && ifr.parentNode) ifr.parentNode.removeChild(ifr);
+      }, 3000);
+    } catch (e) {}
   }
 
   /* =========================================================
@@ -368,7 +487,7 @@
       else win.classList.remove('light');
     }
     if (img) {
-      img.src = BASE + 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=126';
+      img.src = BASE + 'assets/ui/' + encodeURIComponent(activeLocale.shot) + '_' + homeSlideIdx + '.webp?v=127';
     }
     if (wt) wt.textContent = sm.title;
     if (cap) cap.textContent = h.sc_caps[homeSlideIdx - 1] || '';
@@ -445,10 +564,10 @@
     if (vid) {
       var PROMO_VIDEO_MAP = {"ja": "ja", "en": "en", "en-US": "en", "en-GB": "en", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "ko": "ko", "de": "de", "lb": "de", "fr": "fr", "br": "fr", "es": "es", "ca": "es", "gl": "es", "eu": "es", "pt": "pt", "pt-BR": "pt", "pt-PT": "pt", "it": "it", "mt": "it", "ru": "ru", "be": "ru", "kk": "ru", "ky": "ru", "tg": "ru", "tt": "ru", "ba": "ru", "uk": "ru", "id": "id", "ms": "id", "tr": "tr", "az": "tr", "vi": "vi", "ar": "ar"};
       var targetTag = PROMO_VIDEO_MAP[loc.code] || 'en';
-      var wantSrc = BASE + 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=126';
-      var wantPoster = BASE + 'assets/video/poster_' + targetTag + '.webp?v=126';
+      var wantSrc = BASE + 'assets/video/logicpad_promo_' + targetTag + '.mp4?v=127';
+      var wantPoster = BASE + 'assets/video/poster_' + targetTag + '.webp?v=127';
       var trk = document.getElementById('lp-promo-track');
-      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', BASE + 'assets/video/captions/captions_' + targetTag + '.vtt?v=126'); }
+      if (trk) { trk.setAttribute('srclang', targetTag); trk.setAttribute('src', BASE + 'assets/video/captions/captions_' + targetTag + '.vtt?v=127'); }
       if (vid.getAttribute('data-vid-lang') !== targetTag) {
         var prevTime = vid.currentTime || 0;
         var wasPaused = vid.paused;
@@ -891,14 +1010,17 @@
     if (smpGrid) {
       var tutRecPrefix = recipesPrefixForLang(loc.code);
       var tutDetailLbl = (loc.code === 'ja') ? '解説ページ →' : 'Full Recipe →';
+      var oaTut = getOpenAppCopy(loc);
       smpGrid.innerHTML = su.list.map(function (s) {
         var recHref = tutRecPrefix + recipeSlugFromLpfFile(s[0], true);
+        var protoHref = 'logicpad://open-sample?file=' + encodeURIComponent(s[0]);
         return (
           '<div class="sample-card">' +
             '<div><div class="ltr-token" style="font-family:Consolas,monospace;font-size:0.8rem;color:#0067c0;font-weight:700;margin-bottom:4px;">' + esc(s[0]) + '</div>' +
             '<h4 style="margin:0 0 6px;font-size:0.96rem;"><a href="' + recHref + '" style="color:inherit;text-decoration:none;">' + esc(s[1]) + '</a></h4>' +
             '<p style="margin:0;font-size:0.86rem;color:#4b5563;">' + esc(s[2]) + '</p></div>' +
             '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+              '<a class="btn-open-app sm" href="' + protoHref + '" data-open-lpf="' + esc(s[0]) + '" data-open-lpf-long="0">' + esc(oaTut.btn) + '</a>' +
               '<a class="smp-permalink-btn" href="' + recHref + '">' + esc(tutDetailLbl) + '</a>' +
               '<a class="btn-secondary" style="padding:7px 14px;font-size:0.83rem;" href="' + BASE + 'samples/' + encodeURIComponent(s[0]) + '" download>' + esc(su.btn_dl) + '</a>' +
             '</div>' +
@@ -1166,6 +1288,7 @@
           '<p class="smp-card-summary">' + fmtCode(patTri[1]) + '</p>' +
           flowStrip +
           '<div class="smp-card-actions">' +
+            '<a class="btn-open-app sm" href="logicpad://open-sample?file=' + encodeURIComponent(item.file) + '" data-open-lpf="' + esc(item.file) + '" data-open-lpf-long="0">' + esc(getOpenAppCopy(loc).btn) + '</a>' +
             '<button type="button" class="smp-toggle-btn' + (isOpen ? ' open' : '') + '" data-smp-toggle="' + item.id + '" aria-expanded="' + (isOpen ? 'true' : 'false') + '">' +
               esc(isOpen ? ui.btn_close : ui.btn_open) +
             '</button>' +
@@ -1240,6 +1363,14 @@
     if (pageKind === 'home') renderHomePage(loc);
     else if (pageKind === 'guide') renderGuidePage(loc);
     else if (pageKind === 'privacy') renderPrivacyPage(loc);
+
+    try {
+      var qOpen = new URLSearchParams(window.location.search).get('open_sample');
+      if (qOpen && VALID_LPF_RE.test(qOpen) && !window.__LP_AUTO_MODAL_SHOWN) {
+        window.__LP_AUTO_MODAL_SHOWN = true;
+        showOpenAppFallbackModal(qOpen);
+      }
+    } catch (eOpen) {}
   }
 
   window.setLogicPadLang = function (code) {
@@ -1313,6 +1444,40 @@
     }
     document.addEventListener('click', function (ev) {
       if (ev.target) {
+        var openLpfBtn = ev.target.closest('[data-open-lpf]');
+        if (openLpfBtn) {
+          var lpfFile = openLpfBtn.getAttribute('data-open-lpf') || '';
+          if (VALID_LPF_RE.test(lpfFile)) {
+            var ua = navigator.userAgent || '';
+            var plat = navigator.platform || '';
+            var isWindows = /Win(?:dows|32|64)/i.test(plat + ' ' + ua);
+            var isInAppWebView = /Line\/|FBAN|FBAV|Instagram|Twitter|MicroMessenger/i.test(ua);
+            if (!isWindows || isInAppWebView) {
+              ev.preventDefault();
+              showOpenAppFallbackModal(lpfFile);
+              return;
+            }
+            var isFirefox = /Firefox\//i.test(ua);
+            var protoUri = 'logicpad://open-sample?file=' + encodeURIComponent(lpfFile);
+            if (isFirefox) {
+              ev.preventDefault();
+              triggerProtocolViaIframe(protoUri);
+            }
+            var appTookFocus = false;
+            var onFocusLost = function () { appTookFocus = true; };
+            var onVisChange = function () { if (document.hidden) appTookFocus = true; };
+            window.addEventListener('blur', onFocusLost, { once: true });
+            document.addEventListener('visibilitychange', onVisChange);
+            setTimeout(function () {
+              window.removeEventListener('blur', onFocusLost);
+              document.removeEventListener('visibilitychange', onVisChange);
+              if (!appTookFocus && !document.hidden) {
+                showOpenAppFallbackModal(lpfFile);
+              }
+            }, 1450);
+          }
+          return;
+        }
         var copyBtn = ev.target.closest('[data-copy-target]');
         if (copyBtn) {
           var targetId = copyBtn.getAttribute('data-copy-target');

@@ -27,11 +27,12 @@ from datetime import date
 SITE_DIR = r"D:\develop\logic\LOGIC-MAIN.github.io"
 BASE_URL = "https://logicpad.org"
 TODAY_ISO = date.today().isoformat()
-ASSET_VER = "126"
+ASSET_VER = "127"
 STORE_URL = "https://apps.microsoft.com/detail/9P3KN8CGSW72"
 
 sys.path.insert(0, os.path.join(SITE_DIR, "tools"))
 from seo_solutions_data import CATEGORY_SLUGS, SOLUTIONS
+from seo_comparisons_data import COMPARISONS
 
 PROMO_VIDEO_MAP = {
     "ja": "ja", "en": "en", "en-US": "en", "en-GB": "en",
@@ -51,6 +52,23 @@ def esc(val) -> str:
 
 def fmt_code(val) -> str:
     return re.sub(r"`([^`]+)`", r'<code class="ltr-token">\1</code>', esc(val))
+
+
+def fmt_rich(val) -> str:
+    s = fmt_code(val)
+    return re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+
+
+def build_open_app_btn(loc: dict, file_name: str, long_label: bool = False, compact: bool = False) -> str:
+    oa = loc.get("open_app") or {}
+    fallback = "▶ Open This Sample in LogicPad" if long_label else "▶ Open in LogicPad"
+    lbl = oa.get("btn_long" if long_label else "btn") or fallback
+    cls = "btn-open-app sm" if compact else "btn-open-app"
+    long_attr = "1" if long_label else "0"
+    return (
+        f'<a class="{cls}" href="logicpad://open-sample?file={esc(file_name)}" '
+        f'data-open-lpf="{esc(file_name)}" data-open-lpf-long="{long_attr}">{esc(lbl)}</a>'
+    )
 
 
 def strip_backticks(val) -> str:
@@ -331,7 +349,24 @@ def build_seo_hub_section_html(loc: dict, sloc: dict, base_rel: str) -> str:
                 f'<span class="solution-link-arrow">{esc(read_more)}</span>'
                 f'</a>'
             )
-        sol_grid_html = f'\n    <div class="solutions-grid">\n      {"".join(sol_cards)}\n    </div>\n'
+        cmp_cards = []
+        cmp_more = "比較・解決策を見る →" if is_ja else "Read Comparison Guide →"
+        for cmp_entry in COMPARISONS:
+            cd = cmp_entry[sol_lang]
+            cmp_cards.append(
+                f'<a class="solution-card" href="{sol_prefix}{cmp_entry["slug"]}.html">'
+                f'<div><span class="cmp-eyebrow-badge">{esc(cd["eyebrow"])}</span>'
+                f'<h3>{esc(cd["title"])}</h3>'
+                f'<p>{esc(cd["meta_desc"])}</p></div>'
+                f'<span class="solution-link-arrow">{esc(cmp_more)}</span>'
+                f'</a>'
+            )
+        cmp_h3 = "ツール比較・現場課題別の導入＆移行ガイド" if is_ja else "Tool Comparisons & Practical Problem-Solving Guides"
+        sol_grid_html = (
+            f'\n    <div class="solutions-grid">\n      {"".join(sol_cards)}\n    </div>\n'
+            f'    <h3 style="margin:6px 0 14px;font-size:1.15rem;color:var(--text-main);text-align:center;">{esc(cmp_h3)}</h3>\n'
+            f'    <div class="solutions-grid">\n      {"".join(cmp_cards)}\n    </div>\n'
+        )
 
     cat_cards = []
     cats = sloc.get("cats") or []
@@ -387,7 +422,7 @@ def render_home_ssr(loc: dict, sloc: dict, lang_meta: dict, canonical_url: str, 
                 "applicationCategory": "BusinessApplication",
                 "applicationSubCategory": "Workflow Automation, RPA & Visual Programming",
                 "operatingSystem": "Windows 10, Windows 11 (x64)",
-                "softwareVersion": "1.0.120.0",
+                "softwareVersion": "1.0.121.0",
                 "inLanguage": code,
                 "url": canonical_url,
                 "downloadUrl": STORE_URL,
@@ -845,6 +880,7 @@ def render_guide_ssr(loc: dict, sloc: dict, floc: dict, catalog_1050: list, lang
             f'<h4 style="margin:0 0 6px;font-size:0.96rem;"><a href="{r_href}" style="color:inherit;text-decoration:none;">{esc(s[1])}</a></h4>'
             f'<p style="margin:0;font-size:0.86rem;color:#4b5563;">{esc(s[2])}</p></div>'
             f'<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">'
+            f'{build_open_app_btn(loc, s[0], long_label=False, compact=True)}'
             f'<a class="smp-permalink-btn" href="{r_href}">{esc(tut_lbl)}</a>'
             f'<a class="btn-secondary" style="padding:7px 14px;font-size:0.83rem;" href="{base_rel}samples/{esc(s[0])}" download>{esc(su["btn_dl"])}</a>'
             f'</div></div>'
@@ -889,6 +925,7 @@ def render_guide_ssr(loc: dict, sloc: dict, floc: dict, catalog_1050: list, lang
             f'<p class="smp-card-summary">{fmt_code(pat_tri[1])}</p>'
             f'{flow_strip}'
             f'<div class="smp-card-actions">'
+            f'{build_open_app_btn(loc, item["file"], long_label=False, compact=True)}'
             f'<button type="button" class="smp-toggle-btn" data-smp-toggle="{item["id"]}" aria-expanded="false">{esc(sui.get("btn_open", "Details"))}</button>'
             f'<a class="smp-permalink-btn" href="{r_href}">{esc(perm_lbl)}</a>'
             f'<a class="btn-emerald smp-dl-btn" href="{base_rel}samples/{esc(item["file"])}" download>{esc(sui.get("btn_dl", "Download .lpf"))}</a>'
@@ -1189,8 +1226,18 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
             cards.append(
                 f'<a class="solution-card" href="{sol["slug"]}.html">'
                 f'<div><span class="solution-eyebrow">{esc(sd["eyebrow"])}</span>'
-                f'<h3>{esc(sd["title"])}</h3><p>{esc(sd["lead"])}</p></div>'
+                f'<h3>{esc(sd["title"])}</h3><p>{fmt_rich(sd["lead"])}</p></div>'
                 f'<span class="solution-link-arrow">{esc("ソリューション詳細を見る →" if is_ja else "Read Full Solution Guide →")}</span></a>'
+            )
+
+        cmp_idx_cards = []
+        for cmp_entry in COMPARISONS:
+            cd = cmp_entry[lang_key]
+            cmp_idx_cards.append(
+                f'<a class="solution-card" href="{cmp_entry["slug"]}.html">'
+                f'<div><span class="cmp-eyebrow-badge">{esc(cd["eyebrow"])}</span>'
+                f'<h3>{esc(cd["title"])}</h3><p>{fmt_rich(cd["lead"])}</p></div>'
+                f'<span class="solution-link-arrow">{esc("比較＆導入ガイドを見る →" if is_ja else "Read Comparison & Migration Guide →")}</span></a>'
             )
 
         idx_html = f"""<!doctype html>
@@ -1206,14 +1253,17 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
     <span>{esc("用途別活用法" if is_ja else "Solutions")}</span>
   </nav>
   <header class="recipe-hero-card">
-    <span class="eyebrow-pill">{esc("用途別ソリューションガイド" if is_ja else "Windows Automation Solutions")}</span>
-    <h1>{esc("現場の課題をノーコードで解決する LogicPad 活用ソリューション" if is_ja else "Solve Everyday Windows & Business Challenges Visually with LogicPad")}</h1>
+    <span class="eyebrow-pill">{esc("用途別ソリューション＆比較ガイド" if is_ja else "Windows Automation Solutions & Comparisons")}</span>
+    <h1>{esc("現場の課題をノーコードで解決する LogicPad 活用ソリューション＆比較ガイド" if is_ja else "Solve Everyday Windows & Business Challenges Visually with LogicPad")}</h1>
     <p class="recipe-lead">{esc(idx_desc)}</p>
     <div class="recipe-cta-bar">
       <a class="btn-store" href="{STORE_URL}" target="_blank" rel="noopener">{esc(loc['home']['btn_store'])}</a>
       <span class="trial-pill-badge"><span class="trial-check">✓</span><span>{esc(trial_txt)}</span></span>
     </div>
   </header>
+  <h2 style="margin:6px 0 14px;font-size:1.25rem;color:var(--text-main);">{esc("ツール比較・現場課題別の解決ガイド（8選）" if is_ja else "Tool Comparisons & Problem-Solving Guides (8 Guides)")}</h2>
+  <div class="solutions-grid">{"".join(cmp_idx_cards)}</div>
+  <h2 style="margin:28px 0 14px;font-size:1.25rem;color:var(--text-main);">{esc("業務分野別ソリューション（6選）" if is_ja else "Core Use-Case Solutions (6 Domains)")}</h2>
   <div class="solutions-grid">{"".join(cards)}</div>
 </main>
 {build_footer_html(loc, base_rel, False)}
@@ -1225,8 +1275,9 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
         open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8").write(idx_html)
         urls_out.append((idx_canon, idx_hreflangs))
 
-        # 2) Individual 6 Solution Landing Pages
-        for sol in SOLUTIONS:
+        # 2) Individual 6 Solution Landing Pages + 8 Comparison & Problem-Solving Landing Pages (= 14 per lang = 28 pages)
+        all_sol_entries = [(sol, False) for sol in SOLUTIONS] + [(cmp_item, True) for cmp_item in COMPARISONS]
+        for sol, is_comparison in all_sol_entries:
             sd = sol[lang_key]
             slug_fn = f'{sol["slug"]}.html'
             canon = url_prefix + slug_fn
@@ -1258,7 +1309,7 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
                     {
                         "@type": "FAQPage",
                         "mainEntity": [
-                            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                            {"@type": "Question", "name": strip_backticks(q), "acceptedAnswer": {"@type": "Answer", "text": strip_backticks(a).replace("**", "")}}
                             for q, a in sd["faqs"]
                         ],
                     },
@@ -1277,8 +1328,34 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
                 alt_lang_urls={"ja": f"{base_rel}ja/solutions/{slug_fn}", "en": f"{base_rel}solutions/{slug_fn}"},
             )
 
+            cmp_sec_html = ""
+            if is_comparison and sd.get("cmp_headers") and sd.get("cmp_rows"):
+                ch0, ch1, ch2 = sd["cmp_headers"]
+                c_rows = "".join(
+                    f"<tr><td>{esc(r[0])}</td><td>{fmt_rich(r[1])}</td><td>{fmt_rich(r[2])}</td></tr>"
+                    for r in sd["cmp_rows"]
+                )
+                cmp_sec_title = "アプローチ徹底比較と使い分けの目安" if is_ja else "Side-by-Side Comparison & When to Choose Each"
+                cmp_sec_html = f"""
+  <section class="recipe-sec-card">
+    <h2>{esc(cmp_sec_title)}</h2>
+    <div class="table-scroll">
+      <table class="lp-table cmp-table">
+        <thead>
+          <tr>
+            <th>{esc(ch0)}</th>
+            <th>{esc(ch1)}</th>
+            <th>{esc(ch2)}</th>
+          </tr>
+        </thead>
+        <tbody>{c_rows}</tbody>
+      </table>
+    </div>
+  </section>
+"""
+
             hl_html = "".join(
-                f'<div class="feature-card"><span class="feature-tag">0{i+1}</span><h3>{esc(ht[0])}</h3><p>{fmt_code(ht[1])}</p></div>'
+                f'<div class="feature-card"><span class="feature-tag">0{i+1}</span><h3>{fmt_rich(ht[0])}</h3><p>{fmt_rich(ht[1])}</p></div>'
                 for i, ht in enumerate(sd["highlights"])
             )
 
@@ -1297,18 +1374,23 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
             for sid in sol["sample_ids"]:
                 s_item = catalog_by_id.get(sid)
                 if not s_item:
-                    continue
+                    raise KeyError(f"Unknown sample_id '{sid}' in solution '{sol['slug']}'")
                 dom_t = sloc["doms"][s_item["cat"]][s_item["dom"]]
                 pat_t = sloc["pats"][s_item["pat"]][0]
                 r_slug = recipe_slug(s_item["file"], False)
                 rel_samples_html.append(
-                    f'<a class="rel-pat-link" href="{rec_rel}{r_slug}">'
+                    f'<div class="sol-sample-card">'
+                    f'<a class="sol-sample-link" href="{rec_rel}{r_slug}">'
                     f'<span class="rel-pat-id">#{sid:04d} · {esc(s_item["file"])}</span>'
                     f'<span class="rel-pat-title">{fmt_code(dom_t)} — {fmt_code(pat_t)}</span></a>'
+                    f'<div class="sol-sample-actions">'
+                    f'{build_open_app_btn(loc, s_item["file"], long_label=False, compact=True)}'
+                    f'<a class="smp-permalink-btn" href="{rec_rel}{r_slug}">{esc("レシピ詳細 →" if is_ja else "Recipe Guide →")}</a>'
+                    f'</div></div>'
                 )
 
             faq_html = "".join(
-                f'<div class="faq-item"><p class="faq-q">{esc(q)}</p><p class="faq-a">{fmt_code(a)}</p></div>'
+                f'<div class="faq-item"><p class="faq-q">{fmt_rich(q)}</p><p class="faq-a">{fmt_rich(a)}</p></div>'
                 for q, a in sd["faqs"]
             )
 
@@ -1316,11 +1398,13 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
                 f'<a class="rel-pat-link{" current" if o["slug"] == sol["slug"] else ""}" href="{o["slug"]}.html">'
                 f'<span class="rel-pat-id">{esc(o[lang_key]["eyebrow"])}</span>'
                 f'<span class="rel-pat-title">{esc(o[lang_key]["title"])}</span></a>'
-                for o in SOLUTIONS
+                for o, _ in all_sol_entries
             )
 
             cat_slug = CATEGORY_SLUGS[sol["related_cat"]]
             cat_name = sloc["cats"][sol["related_cat"]][0]
+            first_sid = sol["sample_ids"][0]
+            first_sample_file = catalog_by_id[first_sid]["file"]
 
             page_html = f"""<!doctype html>
 <html lang="{lang_key}">
@@ -1342,14 +1426,15 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
       <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
     </div>
     <h1>{esc(sd["title"])}</h1>
-    <p class="recipe-lead">{esc(sd["lead"])}</p>
+    <p class="recipe-lead">{fmt_rich(sd["lead"])}</p>
     <div class="recipe-cta-bar">
       <a class="btn-store" href="{STORE_URL}" target="_blank" rel="noopener">{esc(loc['home']['btn_store'])}</a>
+      {build_open_app_btn(loc, first_sample_file, long_label=True, compact=False)}
       <a class="btn-emerald" href="{rec_rel}{cat_slug}.html">{esc(f"{cat_name} の実践レシピ70選を見る →" if is_ja else f"Browse 70 {cat_name} Recipes →")}</a>
       <span class="trial-pill-badge"><span class="trial-check">✓</span><span>{esc(trial_txt)}</span></span>
     </div>
   </header>
-
+{cmp_sec_html}
   <section class="recipe-sec-card">
     <h2>{esc("主な特長と解決アプローチ" if is_ja else "Key Capabilities & Architecture")}</h2>
     <div class="features">{hl_html}</div>
@@ -1373,8 +1458,8 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
   </section>
 
   <section class="recipe-sec-card">
-    <h2>{esc("すぐ試せる関連サンプルワークフロー（.lpf 付き）" if is_ja else "Ready-to-Run Sample Workflows (.lpf Included)")}</h2>
-    <div class="related-patterns-grid">{"".join(rel_samples_html)}</div>
+    <h2>{esc("すぐ試せる関連サンプルワークフロー（1クリック起動 ＆ .lpf 付き）" if is_ja else "Ready-to-Run Sample Workflows (1-Click Open & .lpf Included)")}</h2>
+    <div class="sol-samples-grid">{"".join(rel_samples_html)}</div>
   </section>
 
   <section class="recipe-sec-card">
@@ -1383,7 +1468,7 @@ def render_solutions_pages(locales: dict, slocales: dict, lang_meta_map: dict, c
   </section>
 
   <section class="recipe-sec-card">
-    <h2>{esc("その他の用途別ソリューション" if is_ja else "Explore Other Automation Solutions")}</h2>
+    <h2>{esc("その他の比較ガイド・用途別ソリューション" if is_ja else "Explore Other Comparisons & Automation Solutions")}</h2>
     <div class="related-patterns-grid">{other_sols}</div>
   </section>
 </main>
@@ -1803,6 +1888,7 @@ def render_recipes_pages(locales: dict, slocales: dict, lang_meta_map: dict, cat
     <h1>{esc(t_name)}</h1>
     <p class="recipe-lead">{esc(t_desc)}</p>
     <div class="recipe-cta-bar">
+      {build_open_app_btn(loc, t_file, long_label=True, compact=False)}
       <a class="btn-emerald" href="{base_rel}samples/{esc(t_file)}" download>{esc(loc["guide"]["samples_ui"]["btn_dl"])}</a>
       <a class="btn-store" href="{STORE_URL}" target="_blank" rel="noopener">{esc(loc['home']['btn_store'])}</a>
       <span class="trial-pill-badge"><span class="trial-check">✓</span><span>{esc(trial_txt)}</span></span>
@@ -2030,6 +2116,7 @@ def render_recipes_pages(locales: dict, slocales: dict, lang_meta_map: dict, cat
       <p class="recipe-lead"><strong>{esc(cat_pair[0])} · {esc(dom_title)}</strong> — {esc(cat_pair[1])}</p>
       <p class="recipe-lead" style="margin-top:-8px;">{fmt_code(pat_tri[1])}</p>
       <div class="recipe-cta-bar">
+        {build_open_app_btn(loc, item['file'], long_label=True, compact=False)}
         <a class="btn-emerald" href="{base_rel}samples/{esc(item['file'])}" download>{esc(sui['btn_dl'])}</a>
         <a class="btn-store" href="{STORE_URL}" target="_blank" rel="noopener">{esc(loc['home']['btn_store'])}</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>{esc(trial_txt)}</span></span>
@@ -2255,8 +2342,8 @@ def main():
         core_clusters.append((g_url, prio_g, guide_hreflangs))
         core_clusters.append((p_url, "0.35", priv_hreflangs))
 
-    # 3) Use-Case Solution Landing Pages (JA & EN = 14 pages)
-    print("Rendering 14 Use-Case Solution landing pages (JA & EN)...")
+    # 3) Use-Case Solution & Tool Comparison Landing Pages (JA & EN = 30 pages)
+    print("Rendering 30 Use-Case Solution & Tool Comparison landing pages (JA & EN)...")
     sol_entries = render_solutions_pages(locales, slocales, lang_meta_map, catalog_by_id)
 
     # 4) Programmatic SEO Recipe Hubs, 15 Categories, 8 Tutorials & 1,050 Recipes (JA & EN = 2,148 pages)

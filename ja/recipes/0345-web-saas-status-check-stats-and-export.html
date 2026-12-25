@@ -15,20 +15,20 @@
   <meta property="og:description" content="【05. Webブラウザ自動操作】クラウドSaaS稼働ステータスページ監視を「データ変換・集計＆別形式エクスポート」で自動化するLogicPad実践レシピ（#0345・全7ノード：内部ブラウザ URL を開く, 内部ブラウザ要素待機, XPath 文字列取得, 内部ブラウザ表示切替, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/recipes/0345-web-saas-status-check-stats-and-export.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="クラウドSaaS稼働ステータスページ監視（データ変換・集計＆別形式エクスポート）の自動化レシピ #0345 | LogicPad">
   <meta name="twitter:description" content="【05. Webブラウザ自動操作】クラウドSaaS稼働ステータスページ監視を「データ変換・集計＆別形式エクスポート」で自動化するLogicPad実践レシピ（#0345・全7ノード：内部ブラウザ URL を開く, 内部ブラウザ要素待機, XPath 文字列取得, 内部ブラウザ表示切替, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <link rel="stylesheet" href="../../css/site.css?v=127">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0345-web-saas-status-check-stats-and-export.html", "en": "../../recipes/0345-web-saas-status-check-stats-and-export.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"クラウドSaaS稼働ステータスページ監視 — データ変換・集計＆別形式エクスポート","description":"元データの読み込み後、ソート・集計・フォーマット変換などの二次加工を施してから別ファイルや別シートへ書き出す、実務レポート作成の定番パイプラインです。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"内部ブラウザ URL を開く (web_open_url)","text":"内部ブラウザで入力された URL を開きます。"},{"@type":"HowToStep","position":3,"name":"内部ブラウザ要素待機 (web_wait_xpath)","text":"内部ブラウザ上で指定 XPath の要素が出現するまで（タイムアウト秒数付きで）待機します。"},{"@type":"HowToStep","position":4,"name":"XPath 文字列取得 (web_get_xpath_text)","text":"XPath を使ってヒットしたタグの文字列を取得"},{"@type":"HowToStep","position":5,"name":"内部ブラウザ表示切替 (web_show_panel)","text":"内部ブラウザの表示 ON/OFF を切り替えます"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"05. Webブラウザ自動操作","item":"https://logicpad.org/ja/recipes/category-05-web-browser-automation.html"},{"@type":"ListItem","position":4,"name":"#0345 クラウドSaaS稼働ステータスページ監視","item":"https://logicpad.org/ja/recipes/0345-web-saas-status-check-stats-and-export.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"クラウドSaaS稼働ステータスページ監視 — データ変換・集計＆別形式エクスポート","description":"元データの読み込み後、ソート・集計・フォーマット変換などの二次加工を施してから別ファイルや別シートへ書き出す、実務レポート作成の定番パイプラインです。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"内部ブラウザ URL を開く (web_open_url)","text":"内部ブラウザで入力された URL を開きます。"},{"@type":"HowToStep","position":3,"name":"内部ブラウザ要素待機 (web_wait_xpath)","text":"内部ブラウザ上で指定 XPath の要素が出現するまで（タイムアウト秒数付きで）待機します。"},{"@type":"HowToStep","position":4,"name":"XPath 文字列取得 (web_get_xpath_text)","text":"XPath を使ってヒットしたタグの文字列を取得"},{"@type":"HowToStep","position":5,"name":"内部ブラウザ表示切替 (web_show_panel)","text":"内部ブラウザの表示 ON/OFF を切り替えます"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"05. Webブラウザ自動操作","item":"https://logicpad.org/ja/recipes/category-05-web-browser-automation.html"},{"@type":"ListItem","position":4,"name":"#0345 クラウドSaaS稼働ステータスページ監視","item":"https://logicpad.org/ja/recipes/0345-web-saas-status-check-stats-and-export.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -85,6 +85,7 @@
       <p class="recipe-lead"><strong>05. Webブラウザ自動操作 · クラウドSaaS稼働ステータスページ監視</strong> — 社内ポータル巡回、競合価格調査、為替確認、XPath待機入力、JavaScript抽出、証跡キャプチャを行う70レシピです。</p>
       <p class="recipe-lead" style="margin-top:-8px;">元データの読み込み後、ソート・集計・フォーマット変換などの二次加工を施してから別ファイルや別シートへ書き出す、実務レポート作成の定番パイプラインです。</p>
       <div class="recipe-cta-bar">
+        <a class="btn-open-app" href="logicpad://open-sample?file=0345_web_saas_status_check_stats_and_export.lpf" data-open-lpf="0345_web_saas_status_check_stats_and_export.lpf" data-open-lpf-long="1">▶ LogicPad でこのサンプルを開く</a>
         <a class="btn-emerald" href="../../samples/0345_web_saas_status_check_stats_and_export.lpf" download>.lpf をダウンロード</a>
         <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
@@ -170,7 +171,7 @@
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=126"></script>
-<script src="../../js/i18n-core.js?v=126"></script>
+<script src="../../js/lang-manifest.js?v=127"></script>
+<script src="../../js/i18n-core.js?v=127"></script>
 </body>
 </html>

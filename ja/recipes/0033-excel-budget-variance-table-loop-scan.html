@@ -15,20 +15,20 @@
   <meta property="og:description" content="【01. Excel・表計算業務】年度予算・実績差異（予実対比）表を「配列・2次元テーブル全件反復ループ」で自動化するLogicPad実践レシピ（#0033・全8ノード：変数へ代入, 配列サイズ取得, 条件分岐, Excel シート情報取得, 出力, 1 を足す）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/recipes/0033-excel-budget-variance-table-loop-scan.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="年度予算・実績差異（予実対比）表（配列・2次元テーブル全件反復ループ）の自動化レシピ #0033 | LogicPad">
   <meta name="twitter:description" content="【01. Excel・表計算業務】年度予算・実績差異（予実対比）表を「配列・2次元テーブル全件反復ループ」で自動化するLogicPad実践レシピ（#0033・全8ノード：変数へ代入, 配列サイズ取得, 条件分岐, Excel シート情報取得, 出力, 1 を足す）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <link rel="stylesheet" href="../../css/site.css?v=127">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0033-excel-budget-variance-table-loop-scan.html", "en": "../../recipes/0033-excel-budget-variance-table-loop-scan.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"年度予算・実績差異（予実対比）表 — 配列・2次元テーブル全件反復ループ","description":"配列データの件数を array_size で自動取得し、カウンタ $loop_idx を 0 から increment で1ずつ増やしながら全行を順番に処理する実践ループ構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"変数へ代入 (assign)","text":"入力された変数名の変数に入力された値を代入します。"},{"@type":"HowToStep","position":3,"name":"配列サイズ取得 (array_size)","text":"配列（リスト・表）の要素数や行数・列数を取得して変数に格納します。"},{"@type":"HowToStep","position":4,"name":"条件分岐 (if)","text":"条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。"},{"@type":"HowToStep","position":5,"name":"Excel シート情報取得 (excel_get_info)","text":"Excel シートの最終行・最終列番号、またはブック内のシート名一覧を取得します。"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"1 を足す (increment)","text":"指定された変数を 1 加算します。"},{"@type":"HowToStep","position":8,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"01. Excel・表計算業務","item":"https://logicpad.org/ja/recipes/category-01-excel-spreadsheets.html"},{"@type":"ListItem","position":4,"name":"#0033 年度予算・実績差異（予実対比）表","item":"https://logicpad.org/ja/recipes/0033-excel-budget-variance-table-loop-scan.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"年度予算・実績差異（予実対比）表 — 配列・2次元テーブル全件反復ループ","description":"配列データの件数を array_size で自動取得し、カウンタ $loop_idx を 0 から increment で1ずつ増やしながら全行を順番に処理する実践ループ構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"変数へ代入 (assign)","text":"入力された変数名の変数に入力された値を代入します。"},{"@type":"HowToStep","position":3,"name":"配列サイズ取得 (array_size)","text":"配列（リスト・表）の要素数や行数・列数を取得して変数に格納します。"},{"@type":"HowToStep","position":4,"name":"条件分岐 (if)","text":"条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。"},{"@type":"HowToStep","position":5,"name":"Excel シート情報取得 (excel_get_info)","text":"Excel シートの最終行・最終列番号、またはブック内のシート名一覧を取得します。"},{"@type":"HowToStep","position":6,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":7,"name":"1 を足す (increment)","text":"指定された変数を 1 加算します。"},{"@type":"HowToStep","position":8,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"01. Excel・表計算業務","item":"https://logicpad.org/ja/recipes/category-01-excel-spreadsheets.html"},{"@type":"ListItem","position":4,"name":"#0033 年度予算・実績差異（予実対比）表","item":"https://logicpad.org/ja/recipes/0033-excel-budget-variance-table-loop-scan.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -85,6 +85,7 @@
       <p class="recipe-lead"><strong>01. Excel・表計算業務 · 年度予算・実績差異（予実対比）表</strong> — 月次売上集計、請求・売掛管理、在庫チェック、予実対比、マクロ連携など、日々のExcel定型実務を自動化する70レシピです。</p>
       <p class="recipe-lead" style="margin-top:-8px;">配列データの件数を <code class="ltr-token">array_size</code> で自動取得し、カウンタ <code class="ltr-token">$loop_idx</code> を <code class="ltr-token">0</code> から <code class="ltr-token">increment</code> で1ずつ増やしながら全行を順番に処理する実践ループ構成です。</p>
       <div class="recipe-cta-bar">
+        <a class="btn-open-app" href="logicpad://open-sample?file=0033_excel_budget_variance_table_loop_scan.lpf" data-open-lpf="0033_excel_budget_variance_table_loop_scan.lpf" data-open-lpf-long="1">▶ LogicPad でこのサンプルを開く</a>
         <a class="btn-emerald" href="../../samples/0033_excel_budget_variance_table_loop_scan.lpf" download>.lpf をダウンロード</a>
         <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
@@ -170,7 +171,7 @@
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=126"></script>
-<script src="../../js/i18n-core.js?v=126"></script>
+<script src="../../js/lang-manifest.js?v=127"></script>
+<script src="../../js/i18n-core.js?v=127"></script>
 </body>
 </html>

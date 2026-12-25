@@ -15,20 +15,20 @@
   <meta property="og:description" content="[03. File, ZIP &amp; PDF Ops] Automate Signed Legal Contract PDF Vault Archiving using the Standard Straight-Through Pipeline pattern in LogicPad (#0181, 7 nodes: Output Clear, Create Folder, file existence check, ZIP Compress, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone .exe">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/recipes/0181-file-contract-archive-standard-pipeline.html">
-  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=127">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Signed Legal Contract PDF Vault Archiving: Standard Straight-Through Pipeline — Windows Automation Recipe #0181 | LogicPad">
   <meta name="twitter:description" content="[03. File, ZIP &amp; PDF Ops] Automate Signed Legal Contract PDF Vault Archiving using the Standard Straight-Through Pipeline pattern in LogicPad (#0181, 7 nodes: Output Clear, Create Folder, file existence check, ZIP Compress, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone .exe">
-  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=127">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../icon.png">
   <link rel="apple-touch-icon" href="../icon.png">
-  <link rel="stylesheet" href="../css/site.css?v=126">
+  <link rel="stylesheet" href="../css/site.css?v=127">
   <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0181-file-contract-archive-standard-pipeline.html", "en": "../recipes/0181-file-contract-archive-standard-pipeline.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Signed Legal Contract PDF Vault Archiving — Standard Straight-Through Pipeline","description":"A clean, linear end-to-end automation pipeline from input acquisition through processing to output—ideal for replacing repetitive daily manual tasks with a single F5 run.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Output Clear (output_clear)","text":"Clears the characters in the output window."},{"@type":"HowToStep","position":3,"name":"Create Folder (folder_create)","text":"Creates a folder with the entered name"},{"@type":"HowToStep","position":4,"name":"file existence check (file_exists)","text":"Checks whether the file or folder at the path specified by the argument exists."},{"@type":"HowToStep","position":5,"name":"ZIP Compress (zip_compress)","text":"Compresses a file or folder into a ZIP archive."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"03. File, ZIP & PDF Ops","item":"https://logicpad.org/recipes/category-03-file-zip-pdf-ops.html"},{"@type":"ListItem","position":4,"name":"#0181 Signed Legal Contract PDF Vault Archiving","item":"https://logicpad.org/recipes/0181-file-contract-archive-standard-pipeline.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Signed Legal Contract PDF Vault Archiving — Standard Straight-Through Pipeline","description":"A clean, linear end-to-end automation pipeline from input acquisition through processing to output—ideal for replacing repetitive daily manual tasks with a single F5 run.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Output Clear (output_clear)","text":"Clears the characters in the output window."},{"@type":"HowToStep","position":3,"name":"Create Folder (folder_create)","text":"Creates a folder with the entered name"},{"@type":"HowToStep","position":4,"name":"file existence check (file_exists)","text":"Checks whether the file or folder at the path specified by the argument exists."},{"@type":"HowToStep","position":5,"name":"ZIP Compress (zip_compress)","text":"Compresses a file or folder into a ZIP archive."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"03. File, ZIP & PDF Ops","item":"https://logicpad.org/recipes/category-03-file-zip-pdf-ops.html"},{"@type":"ListItem","position":4,"name":"#0181 Signed Legal Contract PDF Vault Archiving","item":"https://logicpad.org/recipes/0181-file-contract-archive-standard-pipeline.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -85,6 +85,7 @@
       <p class="recipe-lead"><strong>03. File, ZIP &amp; PDF Ops · Signed Legal Contract PDF Vault Archiving</strong> — 70 admin recipes for daily ZIP backups, delivery verification, invoice PDF inspection, log rotation, and contract archiving.</p>
       <p class="recipe-lead" style="margin-top:-8px;">A clean, linear end-to-end automation pipeline from input acquisition through processing to output—ideal for replacing repetitive daily manual tasks with a single F5 run.</p>
       <div class="recipe-cta-bar">
+        <a class="btn-open-app" href="logicpad://open-sample?file=0181_file_contract_archive_standard_pipeline.lpf" data-open-lpf="0181_file_contract_archive_standard_pipeline.lpf" data-open-lpf-long="1">▶ Open This Sample in LogicPad</a>
         <a class="btn-emerald" href="../samples/0181_file_contract_archive_standard_pipeline.lpf" download>Download .lpf</a>
         <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
@@ -170,7 +171,7 @@ Define input parameters with an in_ prefix so they can be exposed on a standalon
     </div>
   </div>
 </footer>
-<script src="../js/lang-manifest.js?v=126"></script>
-<script src="../js/i18n-core.js?v=126"></script>
+<script src="../js/lang-manifest.js?v=127"></script>
+<script src="../js/i18n-core.js?v=127"></script>
 </body>
 </html>

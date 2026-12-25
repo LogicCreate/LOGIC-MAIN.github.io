@@ -15,20 +15,20 @@
   <meta property="og:description" content="【03. ファイル・ZIP・PDF管理】受領請求書PDFページ数・容量監査を「汎用例外ハンドラ＋共通サブフロー分割設計」で自動化するLogicPad実践レシピ（#0159・全9ノード：フォルダー作成, ファイル情報・パス分解, サブフロー実行, 出力, 汎用例外, ファイル追記）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/recipes/0159-file-invoice-pdf-audit-subflow-modular.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="受領請求書PDFページ数・容量監査（汎用例外ハンドラ＋共通サブフロー分割設計）の自動化レシピ #0159 | LogicPad">
   <meta name="twitter:description" content="【03. ファイル・ZIP・PDF管理】受領請求書PDFページ数・容量監査を「汎用例外ハンドラ＋共通サブフロー分割設計」で自動化するLogicPad実践レシピ（#0159・全9ノード：フォルダー作成, ファイル情報・パス分解, サブフロー実行, 出力, 汎用例外, ファイル追記）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <link rel="stylesheet" href="../../css/site.css?v=127">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0159-file-invoice-pdf-audit-subflow-modular.html", "en": "../../recipes/0159-file-invoice-pdf-audit-subflow-modular.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"受領請求書PDFページ数・容量監査 — 汎用例外ハンドラ＋共通サブフロー分割設計","description":"右列に catch_all（汎用例外）を配置してフロー全体の予期せぬエラーを一括捕捉・ログ記録しつつ、run_workflow で共通サブフローを呼び出す大規模開発向けのモジュラー構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"フォルダー作成 (folder_create)","text":"入力された名前のフォルダーを作成します"},{"@type":"HowToStep","position":3,"name":"ファイル情報・パス分解 (path_info)","text":"ファイルサイズ・更新日時・拡張子・親フォルダー・拡張子なしファイル名等を取得します。"},{"@type":"HowToStep","position":4,"name":"サブフロー実行 (run_workflow)","text":"別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。"},{"@type":"HowToStep","position":5,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":6,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"},{"@type":"HowToStep","position":7,"name":"汎用例外 (catch_all)","text":"例外が設定されていないノードで例外が発生した際に実行されます。 フロー内のどこで予期せぬ実行時エラーが発生しても一括捕捉し、エラーログ記録へ安全に誘導する全体例外ハンドラです。"},{"@type":"HowToStep","position":8,"name":"ファイル追記 (file_append)","text":"指定ファイルの末尾にテキストを追記します（ログ出力等に最適）。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"03. ファイル・ZIP・PDF管理","item":"https://logicpad.org/ja/recipes/category-03-file-zip-pdf-ops.html"},{"@type":"ListItem","position":4,"name":"#0159 受領請求書PDFページ数・容量監査","item":"https://logicpad.org/ja/recipes/0159-file-invoice-pdf-audit-subflow-modular.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"受領請求書PDFページ数・容量監査 — 汎用例外ハンドラ＋共通サブフロー分割設計","description":"右列に catch_all（汎用例外）を配置してフロー全体の予期せぬエラーを一括捕捉・ログ記録しつつ、run_workflow で共通サブフローを呼び出す大規模開発向けのモジュラー構成です。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"フォルダー作成 (folder_create)","text":"入力された名前のフォルダーを作成します"},{"@type":"HowToStep","position":3,"name":"ファイル情報・パス分解 (path_info)","text":"ファイルサイズ・更新日時・拡張子・親フォルダー・拡張子なしファイル名等を取得します。"},{"@type":"HowToStep","position":4,"name":"サブフロー実行 (run_workflow)","text":"別の LogicPad ワークフロー（.lpf）をサブルーチンとして呼び出して実行します。"},{"@type":"HowToStep","position":5,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":6,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"},{"@type":"HowToStep","position":7,"name":"汎用例外 (catch_all)","text":"例外が設定されていないノードで例外が発生した際に実行されます。 フロー内のどこで予期せぬ実行時エラーが発生しても一括捕捉し、エラーログ記録へ安全に誘導する全体例外ハンドラです。"},{"@type":"HowToStep","position":8,"name":"ファイル追記 (file_append)","text":"指定ファイルの末尾にテキストを追記します（ログ出力等に最適）。"},{"@type":"HowToStep","position":9,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"03. ファイル・ZIP・PDF管理","item":"https://logicpad.org/ja/recipes/category-03-file-zip-pdf-ops.html"},{"@type":"ListItem","position":4,"name":"#0159 受領請求書PDFページ数・容量監査","item":"https://logicpad.org/ja/recipes/0159-file-invoice-pdf-audit-subflow-modular.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -85,6 +85,7 @@
       <p class="recipe-lead"><strong>03. ファイル・ZIP・PDF管理 · 受領請求書PDFページ数・容量監査</strong> — 日次フォルダのZIP圧縮バックアップ、納品ファイル検証、請求書PDF読取、ログローテーションを自動化する70レシピです。</p>
       <p class="recipe-lead" style="margin-top:-8px;">右列に <code class="ltr-token">catch_all</code>（汎用例外）を配置してフロー全体の予期せぬエラーを一括捕捉・ログ記録しつつ、<code class="ltr-token">run_workflow</code> で共通サブフローを呼び出す大規模開発向けのモジュラー構成です。</p>
       <div class="recipe-cta-bar">
+        <a class="btn-open-app" href="logicpad://open-sample?file=0159_file_invoice_pdf_audit_subflow_modular.lpf" data-open-lpf="0159_file_invoice_pdf_audit_subflow_modular.lpf" data-open-lpf-long="1">▶ LogicPad でこのサンプルを開く</a>
         <a class="btn-emerald" href="../../samples/0159_file_invoice_pdf_audit_subflow_modular.lpf" download>.lpf をダウンロード</a>
         <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
@@ -170,7 +171,7 @@
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=126"></script>
-<script src="../../js/i18n-core.js?v=126"></script>
+<script src="../../js/lang-manifest.js?v=127"></script>
+<script src="../../js/i18n-core.js?v=127"></script>
 </body>
 </html>

@@ -150,7 +150,7 @@ def main():
     all_html_files.sort()
     print(f"[1/5] Discovered {len(all_html_files)} generated SEO HTML pages ({total_html_bytes / (1024*1024):.2f} MB)")
 
-    expected_count = 3 + (len(manifest["languages"]) * 3) + 14 + (2 * (1 + 15 + 8 + 1050))
+    expected_count = 3 + (len(manifest["languages"]) * 3) + 30 + (2 * (1 + 15 + 8 + 1050))
     errors = []
     if len(all_html_files) != expected_count:
         errors.append(f"Expected {expected_count} generated HTML pages, found {len(all_html_files)}")
@@ -175,6 +175,8 @@ def main():
         txt = open(full, "r", encoding="utf-8").read()
         if not txt.lstrip().lower().startswith("<!doctype html>"):
             errors.append(f"{rel}: Missing <!doctype html>")
+        if ("/solutions/" in rel) and ("**" in txt):
+            errors.append(f"{rel}: Raw unformatted markdown '**' found in rendered HTML")
         m_price = forbidden_price_re.search(txt)
         if m_price:
             errors.append(f"{rel}: Forbidden price/freeware token matched: {m_price.group(0)}")
@@ -260,8 +262,20 @@ def main():
     print("[3/5] Checking 100% of internal links, .lpf downloads, scripts, images, videos & #fragments...")
     total_links_checked = 0
     total_assets_checked = 0
+    total_proto_links_checked = 0
+    proto_re = re.compile(r"^logicpad://open-sample\?file=([A-Za-z0-9_-]{1,176}\.lpf)$")
     for rel, (full, anchors, assets) in parsed_cache.items():
         for href in anchors:
+            if href.startswith("logicpad://"):
+                total_proto_links_checked += 1
+                mp = proto_re.match(href)
+                if not mp:
+                    broken_links.append(f"{rel} -> invalid logicpad:// URI syntax: {href}")
+                else:
+                    lpf_disk = os.path.join(SITE_DIR, "samples", mp.group(1))
+                    if not os.path.isfile(lpf_disk):
+                        broken_links.append(f"{rel} -> logicpad:// sample missing on disk: {lpf_disk}")
+                continue
             if not href.startswith(("http://", "https://", "mailto:", "#")) and (href == "index.html" or href.endswith("/index.html")):
                 non_canonical_index_links.append(f"{rel} -> {href}")
             tdisk, frag, is_ext = resolve_ref_to_disk(full, href)
@@ -293,7 +307,7 @@ def main():
     if non_canonical_index_links:
         errors.extend([f"NON-CANONICAL index.html LINK: {x}" for x in non_canonical_index_links[:30]])
 
-    print(f"      Verified {total_links_checked:,} internal links & {total_assets_checked:,} local asset references.")
+    print(f"      Verified {total_links_checked:,} internal links, {total_proto_links_checked:,} logicpad:// sample links & {total_assets_checked:,} local asset references.")
 
     print("[4/5] Validating XML Sitemap Index, 3 Sub-Sitemaps & robots.txt...")
     robots_path = os.path.join(SITE_DIR, "robots.txt")

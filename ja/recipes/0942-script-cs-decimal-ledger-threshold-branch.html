@@ -15,20 +15,20 @@
   <meta property="og:description" content="【14. Python・PowerShell・C#連携】C# decimal型による高精度金額計算連携を「しきい値判定・条件分岐＆合流フロー」で自動化するLogicPad実践レシピ（#0942・全8ノード：Python 実行, PowerShell 実行, 条件分岐, PowerShell 実行, 変数へ代入, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/ja/recipes/0942-script-cs-decimal-ledger-threshold-branch.html">
-  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="C# decimal型による高精度金額計算連携（しきい値判定・条件分岐＆合流フロー）の自動化レシピ #0942 | LogicPad">
   <meta name="twitter:description" content="【14. Python・PowerShell・C#連携】C# decimal型による高精度金額計算連携を「しきい値判定・条件分岐＆合流フロー」で自動化するLogicPad実践レシピ（#0942・全8ノード：Python 実行, PowerShell 実行, 条件分岐, PowerShell 実行, 変数へ代入, 出力）。そのまま動く .lpf サンプルと設定手順・単体EXE化コマンドを解説。">
-  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=126">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../icon.png">
   <link rel="apple-touch-icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../css/site.css?v=126">
+  <link rel="stylesheet" href="../../css/site.css?v=127">
   <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/recipes/0942-script-cs-decimal-ledger-threshold-branch.html", "en": "../../recipes/0942-script-cs-decimal-ledger-threshold-branch.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"C# decimal型による高精度金額計算連携 — しきい値判定・条件分岐＆合流フロー","description":"集計値・件数・ステータス（$metric_val）を基準値（$threshold_val）と if ノードで比較し、基準以上のときだけ本処理を実行、未満のときはスキップ記録を残して綺麗に合流します。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"Python 実行 (run_python)","text":"入力された Python のコードを実行します。"},{"@type":"HowToStep","position":3,"name":"PowerShell 実行 (run_powershell)","text":"入力された PowerShell コードを実行します。"},{"@type":"HowToStep","position":4,"name":"条件分岐 (if)","text":"条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。"},{"@type":"HowToStep","position":5,"name":"PowerShell 実行 (run_powershell)","text":"入力された PowerShell コードを実行します。"},{"@type":"HowToStep","position":6,"name":"変数へ代入 (assign)","text":"入力された変数名の変数に入力された値を代入します。"},{"@type":"HowToStep","position":7,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":8,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"14. Python・PowerShell・C#連携","item":"https://logicpad.org/ja/recipes/category-14-python-powershell-csharp.html"},{"@type":"ListItem","position":4,"name":"#0942 C# decimal型による高精度金額計算連携","item":"https://logicpad.org/ja/recipes/0942-script-cs-decimal-ledger-threshold-branch.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"C# decimal型による高精度金額計算連携 — しきい値判定・条件分岐＆合流フロー","description":"集計値・件数・ステータス（$metric_val）を基準値（$threshold_val）と if ノードで比較し、基準以上のときだけ本処理を実行、未満のときはスキップ記録を残して綺麗に合流します。","inLanguage":"ja","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"開始 (start)","text":"プログラムの開始点です。 ワークフローの実行を開始するエントリポイントです（F5キーまたは単体 .exe 起動時にここから処理が始まります）。"},{"@type":"HowToStep","position":2,"name":"Python 実行 (run_python)","text":"入力された Python のコードを実行します。"},{"@type":"HowToStep","position":3,"name":"PowerShell 実行 (run_powershell)","text":"入力された PowerShell コードを実行します。"},{"@type":"HowToStep","position":4,"name":"条件分岐 (if)","text":"条件分岐を行います。 左辺と右辺を指定演算子で比較し、条件成立（True：下方向）と不成立（False：右列）へ実行ルートを分岐します。"},{"@type":"HowToStep","position":5,"name":"PowerShell 実行 (run_powershell)","text":"入力された PowerShell コードを実行します。"},{"@type":"HowToStep","position":6,"name":"変数へ代入 (assign)","text":"入力された変数名の変数に入力された値を代入します。"},{"@type":"HowToStep","position":7,"name":"出力 (output_write)","text":"入力された文字列を出力します。"},{"@type":"HowToStep","position":8,"name":"終了 (end)","text":"プログラムの終了点です。 ワークフローの全ステップを正常に完了し、実行を安全に終了します。"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"自動化レシピ集","item":"https://logicpad.org/ja/recipes/"},{"@type":"ListItem","position":3,"name":"14. Python・PowerShell・C#連携","item":"https://logicpad.org/ja/recipes/category-14-python-powershell-csharp.html"},{"@type":"ListItem","position":4,"name":"#0942 C# decimal型による高精度金額計算連携","item":"https://logicpad.org/ja/recipes/0942-script-cs-decimal-ledger-threshold-branch.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -85,6 +85,7 @@
       <p class="recipe-lead"><strong>14. Python・PowerShell・C#連携 · C# decimal型による高精度金額計算連携</strong> — 組込Python 3.13（Pillow同梱）、PowerShell、C#、VB.NET、バッチを組み合わせる多言語スクリプト70レシピです。</p>
       <p class="recipe-lead" style="margin-top:-8px;">集計値・件数・ステータス（<code class="ltr-token">$metric_val</code>）を基準値（<code class="ltr-token">$threshold_val</code>）と <code class="ltr-token">if</code> ノードで比較し、基準以上のときだけ本処理を実行、未満のときはスキップ記録を残して綺麗に合流します。</p>
       <div class="recipe-cta-bar">
+        <a class="btn-open-app" href="logicpad://open-sample?file=0942_script_cs_decimal_ledger_threshold_branch.lpf" data-open-lpf="0942_script_cs_decimal_ledger_threshold_branch.lpf" data-open-lpf-long="1">▶ LogicPad でこのサンプルを開く</a>
         <a class="btn-emerald" href="../../samples/0942_script_cs_decimal_ledger_threshold_branch.lpf" download>.lpf をダウンロード</a>
         <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
@@ -172,7 +173,7 @@ print...</code></span></div></div><div class="smp-step-item"><div class="smp-ste
     </div>
   </div>
 </footer>
-<script src="../../js/lang-manifest.js?v=126"></script>
-<script src="../../js/i18n-core.js?v=126"></script>
+<script src="../../js/lang-manifest.js?v=127"></script>
+<script src="../../js/i18n-core.js?v=127"></script>
 </body>
 </html>

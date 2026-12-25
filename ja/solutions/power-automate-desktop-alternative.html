@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power Automate Desktop（PAD）が重い・配布できない課題の解決策と比較 | LogicPad</title>
+  <meta name="description" content="起動や編集の重さ、他PCへのフロー配布の手間、クラウドサインイン制限でお悩みの方へ。純粋C++ネイティブ高速起動＆単体 .exe 配布ができる LogicPad との客観比較と使い分けを解説。15日間無料試用あり。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html">
+  <link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html">
+  <link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/power-automate-desktop-alternative.html">
+  <link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/power-automate-desktop-alternative.html">
+  <meta property="og:site_name" content="LogicPad">
+  <meta property="og:title" content="Power Automate Desktop（PAD）が重い・配布できない課題の解決策と比較 | LogicPad">
+  <meta property="og:description" content="起動や編集の重さ、他PCへのフロー配布の手間、クラウドサインイン制限でお悩みの方へ。純粋C++ネイティブ高速起動＆単体 .exe 配布ができる LogicPad との客観比較と使い分けを解説。15日間無料試用あり。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html">
+  <meta property="og:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Power Automate Desktop（PAD）が重い・配布できない課題の解決策と比較 | LogicPad">
+  <meta name="twitter:description" content="起動や編集の重さ、他PCへのフロー配布の手間、クラウドサインイン制限でお悩みの方へ。純粋C++ネイティブ高速起動＆単体 .exe 配布ができる LogicPad との客観比較と使い分けを解説。15日間無料試用あり。">
+  <meta name="twitter:image" content="https://logicpad.org/assets/showcase_ja_1.png?v=127">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../icon.png">
+  <link rel="apple-touch-icon" href="../../icon.png">
+  <link rel="stylesheet" href="../../css/site.css?v=127">
+  <script>window.__LP_BASE_PATH="../../";window.__LP_PAGE_LANG="ja";window.__LP_ALT_LANG_URLS={"ja": "../../ja/solutions/power-automate-desktop-alternative.html", "en": "../../solutions/power-automate-desktop-alternative.html"};</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Power Automate Desktop が重い・他 PC に .exe で配れないときの軽量代替＆解決策","description":"起動や編集の重さ、他PCへのフロー配布の手間、クラウドサインイン制限でお悩みの方へ。純粋C++ネイティブ高速起動＆単体 .exe 配布ができる LogicPad との客観比較と使い分けを解説。15日間無料試用あり。","inLanguage":"ja","url":"https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html","image":"https://logicpad.org/assets/showcase_ja_1.png?v=127","author":{"@type":"Organization","name":"LogicPad Project"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/ja/"},{"@type":"ListItem","position":2,"name":"用途別活用法","item":"https://logicpad.org/ja/solutions/"},{"@type":"ListItem","position":3,"name":"RPA比較・軽量デスクトップ自動化","item":"https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Power Automate Desktop と同じパソコンに共存インストールできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、問題なく共存できます。Microsoft 365 クラウドトリガー連携は PAD、社内配布用の軽量 .exe ツールやローカルAI・高速Excel集計は LogicPad といった併用もおすすめです。"}},{"@type":"Question","name":"まずは無料で自分の業務アプリが動くか試せますか？","acceptedAnswer":{"@type":"Answer","text":"はい。Microsoft Store 公式の「15日間無料試用」ですべての機能（操作記録・単体 .exe 出力・AI連携を含む）を制限なくお試しいただけます。法人での大量導入相談はフィードバックフォームまたは contact@logicpad.org までお問い合わせください。"}}]}]}</script>
+</head>
+<body data-page="solution">
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../../ja/">
+      <img src="../../icon.png" alt="LogicPad logo">
+      <span>LogicPad</span>
+      <span class="version-pill" id="nav-version-pill">221 種 · 97 🌐</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links" id="lp-nav-links">
+        <a href="../../ja/" id="nav-home">ホーム</a>
+        <a href="../../ja/guide.html" class="nav-guide-pill" id="nav-guide">入門・完全解説書</a>
+        <a href="../../ja/recipes/" data-recipes-link id="nav-recipes">自動化レシピ 1,058選</a>
+        <a href="../../ja/solutions/" data-solutions-link id="nav-solutions">用途別活用法</a>
+        <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener" id="nav-download">入手方法</a>
+      </div>
+      <button type="button" class="lang-picker-btn" id="lp-lang-btn" aria-label="Select Language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        <span class="lang-cur-native" id="lp-cur-lang-native">日本語</span>
+        <span class="lang-code-badge" id="lp-cur-lang-code">JA</span>
+      </button>
+      <button type="button" class="nav-menu-btn" id="lp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="lp-nav-links">
+        <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="lp-article-wrap">
+  <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+    <a href="../">LogicPad ホーム</a> <span>/</span>
+    <a href="./">用途別活用法</a> <span>/</span>
+    <span>RPA比較・軽量デスクトップ自動化</span>
+  </nav>
+
+  <header class="recipe-hero-card">
+    <div class="recipe-badges-row">
+      <span class="eyebrow-pill">RPA比較・軽量デスクトップ自動化</span>
+      <span class="smp-nodecnt-badge">Windows 10 / 11 (x64)</span>
+    </div>
+    <h1>Power Automate Desktop が重い・他 PC に .exe で配れないときの軽量代替＆解決策</h1>
+    <p class="recipe-lead">Windows 標準で利用できる Power Automate Desktop（PAD）は非常に優れたRPAツールですが、実務で使い込むと「エディタ起動やフロー保存が重い」「同僚のPCへ配るのにアカウント設定や環境準備が大変」「オフライン端末やGitで管理しづらい」という壁にぶつかることがあります。両ツールの得意領域を整理し、現場に合った使い分けを解説します。</p>
+    <div class="recipe-cta-bar">
+      <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store から入手</a>
+      <a class="btn-open-app" href="logicpad://open-sample?file=0561_rpa_erp_order_entry_standard_pipeline.lpf" data-open-lpf="0561_rpa_erp_order_entry_standard_pipeline.lpf" data-open-lpf-long="1">▶ LogicPad でこのサンプルを開く</a>
+      <a class="btn-emerald" href="../recipes/category-09-desktop-rpa-ui-control.html">09. デスクトップRPA・UI操作 の実践レシピ70選を見る →</a>
+      <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15日間すべての機能を無料でお試し可能（Microsoft Store 公式配信）</span></span>
+    </div>
+  </header>
+
+  <section class="recipe-sec-card">
+    <h2>アプローチ徹底比較と使い分けの目安</h2>
+    <div class="table-scroll">
+      <table class="lp-table cmp-table">
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>Power Automate Desktop（PAD）</th>
+            <th>LogicPad（Windows ネイティブ）</th>
+          </tr>
+        </thead>
+        <tbody><tr><td>起動・エディタ動作速度</td><td>.NET / Webコンポーネント基盤のため端末スペックによっては起動・保存に数秒〜十数秒かかる場合がある</td><td>純粋 C++ / Direct2D ネイティブ実装のため瞬時に起動し、数百ノードのフローも軽快に編集・6段階速度でトレース可能</td></tr><tr><td>同僚・他PCへのツール配布</td><td>配布先PCにもPAD環境・Microsoftアカウントサインイン・ライセンス条件の確認が必要</td><td><code class="ltr-token">Ctrl+Shift+B</code> で1ファイルの単体 <code class="ltr-token">.exe</code>（またはポータブルZIP）に変換し、LogicPad未導入のPCでもダブルクリックで即実行</td></tr><tr><td>完全オフライン・閉域網運用</td><td>原則クラウド連携・サインイン前提の運用設計</td><td>ローカル <code class="ltr-token">.lpf</code> ファイル完結。Windows標準オフラインOCRやローカルLLM（Ollama）と組み合わせて外部通信ゼロ運用が可能</td></tr><tr><td>Gitによる差分・バージョン管理</td><td>クラウド保存中心でGitの行単位差分レビューが難しい</td><td>AIフレンドリーな整形済み JSON（<code class="ltr-token">.lpf</code> v2）形式で、1ノードの変更がGit上で1〜数行の明確な差分として追跡可能</td></tr><tr><td>Python / スクリプト統合</td><td>主にPowerShell・VBScript・Python 2/外部呼び出し</td><td>設定不要の組込 Python 3.13（Pillow同梱）＋ C#・PowerShell・JavaScript を標準搭載</td></tr><tr><td>それぞれが向いている用途</td><td>SharePoint・Dataverse・Power Apps など Microsoft 365 クラウド基盤と密結合した全社フロー</td><td>高速起動・単体 <code class="ltr-token">.exe</code> での現場ツール配布・2次元配列Excel集計・ローカルAI連携・Git管理を重視する業務自動化</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>主な特長と解決アプローチ</h2>
+    <div class="features"><div class="feature-card"><span class="feature-tag">01</span><h3>他PCへ環境構築ゼロで配れる「単体 .exe 出力」</h3><p>自分が作った自動化フローを <code class="ltr-token">Ctrl+Shift+B</code> で単体 <code class="ltr-token">.exe</code> にコンパイルすれば、現場スタッフのPCにRPAソフトやPythonをインストールしてもらう必要がありません。</p></div><div class="feature-card"><span class="feature-tag">02</span><h3>4層自己修復UIエンジンで画面ズレに強い</h3><p>UI Automation セレクター、近傍ラベルアンカー、テンプレート画像一致、オフライン Windows OCR の4段階フォールバックで業務アプリを安定操作します。</p></div><div class="feature-card"><span class="feature-tag">03</span><h3>内蔵AIチャット（Ctrl+Space）で自然言語からフロー生成</h3><p>やりたい作業を日本語で入力するだけで、ノード配置・分岐接続・変数定義まで自動構築。APIキー等の機密情報は端末内5層マスクで保護されます。</p></div><div class="feature-card"><span class="feature-tag">04</span><h3>フロー図をそのまま手順書・SNSへ高解像度PNG出力</h3><p><code class="ltr-token">Ctrl+Shift+E</code> / <code class="ltr-token">Ctrl+Shift+C</code> で美しいフローチャート画像（透過PNGやSNSカード枠）を1クリック出力でき、引き継ぎ資料作成も一瞬です。</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>この用途で活躍する代表的な標準ノード</h2>
+    <div class="table-scroll">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>ノード名 / type</th>
+            <th>カテゴリ</th>
+            <th>機能説明</th>
+            <th>主なパラメータ</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><strong>UI要素クリック</strong><br><span class="type-pill">ui_click</span></td><td>Windows</td><td>Windows UI Automationと4層自己修復エンジンでデスクトップ上のボタンやUI要素をクリック・トグル・バックグラウンド実行します。</td><td>UIセレクター, 動作モード (click/doubleclick/rightclick/invoke_bg/toggle), 代替アンカー画像変数, タイムアウト(秒)</td></tr><tr><td><strong>UI要素テキスト入力</strong><br><span class="type-pill">ui_set_value</span></td><td>Windows</td><td>日本語IME確定文字列やDPAPI保護シークレットをUI入力欄へ直接設定または自動入力します。</td><td>UIセレクター, 入力, 動作モード (auto_value_or_ime/background_value/clear_and_type/append_type), シークレット名(任意), タイムアウト(秒)</td></tr><tr><td><strong>UI要素待機</strong><br><span class="type-pill">ui_wait</span></td><td>Windows</td><td>対象のUI要素が出現・消滅・有効化、または指定テキストを含む状態になるまで待機します。</td><td>UIセレクター, 待機条件 (appear/disappear/enabled/text_contains), 期待テキスト, タイムアウト(秒), 出力変数</td></tr><tr><td><strong>画面領域OCR読み取り</strong><br><span class="type-pill">screen_ocr</span></td><td>Windows</td><td>指定ウィンドウ・UI要素・画面領域をキャプチャし、オフラインWindows OCRでテキストを抽出します。</td><td>UIセレクター, X 座標, Y 座標, 幅, 高さ, 言語コード, 出力変数</td></tr><tr><td><strong>Excel 範囲一括取得</strong><br><span class="type-pill">excel_get_range</span></td><td>Excel</td><td>Excel シートの指定範囲（または使用範囲全体）を2次元配列変数に一括読み込みます。</td><td>入力ファイルパス, シート名, セル範囲, 出力変数</td></tr><tr><td><strong>個別例外</strong><br><span class="type-pill">catch_error</span></td><td>基本</td><td>指定したノードで例外が発生した際に実行されます。</td><td>-</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>すぐ試せる関連サンプルワークフロー（1クリック起動 ＆ .lpf 付き）</h2>
+    <div class="sol-samples-grid"><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0561-rpa-erp-order-entry-standard-pipeline.html"><span class="rel-pat-id">#0561 · 0561_rpa_erp_order_entry_standard_pipeline.lpf</span><span class="rel-pat-title">基幹受注システムへの伝票データ自動入力 — 標準ストレート自動実行フロー</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0561_rpa_erp_order_entry_standard_pipeline.lpf" data-open-lpf="0561_rpa_erp_order_entry_standard_pipeline.lpf" data-open-lpf-long="0">▶ LogicPad で開く</a><a class="smp-permalink-btn" href="../recipes/0561-rpa-erp-order-entry-standard-pipeline.html">レシピ詳細 →</a></div></div><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0570-rpa-erp-order-entry-standalone-exe-tool.html"><span class="rel-pat-id">#0570 · 0570_rpa_erp_order_entry_standalone_exe_tool.lpf</span><span class="rel-pat-title">基幹受注システムへの伝票データ自動入力 — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0570_rpa_erp_order_entry_standalone_exe_tool.lpf" data-open-lpf="0570_rpa_erp_order_entry_standalone_exe_tool.lpf" data-open-lpf-long="0">▶ LogicPad で開く</a><a class="smp-permalink-btn" href="../recipes/0570-rpa-erp-order-entry-standalone-exe-tool.html">レシピ詳細 →</a></div></div><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0010-excel-monthly-sales-standalone-exe-tool.html"><span class="rel-pat-id">#0010 · 0010_excel_monthly_sales_standalone_exe_tool.lpf</span><span class="rel-pat-title">月次売上集計ブック（部門別シート） — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0010_excel_monthly_sales_standalone_exe_tool.lpf" data-open-lpf="0010_excel_monthly_sales_standalone_exe_tool.lpf" data-open-lpf-long="0">▶ LogicPad で開く</a><a class="smp-permalink-btn" href="../recipes/0010-excel-monthly-sales-standalone-exe-tool.html">レシピ詳細 →</a></div></div><div class="sol-sample-card"><a class="sol-sample-link" href="../recipes/0990-tool-subflow-auth-log-standalone-exe-tool.html"><span class="rel-pat-id">#0990 · 0990_tool_subflow_auth_log_standalone_exe_tool.lpf</span><span class="rel-pat-title">共通認証・監査ログ記録サブフロー呼び出し — 単体 .exe 配布・公開入力フォーム＆ドライラン対応</span></a><div class="sol-sample-actions"><a class="btn-open-app sm" href="logicpad://open-sample?file=0990_tool_subflow_auth_log_standalone_exe_tool.lpf" data-open-lpf="0990_tool_subflow_auth_log_standalone_exe_tool.lpf" data-open-lpf-long="0">▶ LogicPad で開く</a><a class="smp-permalink-btn" href="../recipes/0990-tool-subflow-auth-log-standalone-exe-tool.html">レシピ詳細 →</a></div></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>よくある質問（FAQ）</h2>
+    <div><div class="faq-item"><p class="faq-q">Power Automate Desktop と同じパソコンに共存インストールできますか？</p><p class="faq-a">はい、問題なく共存できます。Microsoft 365 クラウドトリガー連携は PAD、社内配布用の軽量 <code class="ltr-token">.exe</code> ツールやローカルAI・高速Excel集計は LogicPad といった併用もおすすめです。</p></div><div class="faq-item"><p class="faq-q">まずは無料で自分の業務アプリが動くか試せますか？</p><p class="faq-a">はい。Microsoft Store 公式の「15日間無料試用」ですべての機能（操作記録・単体 <code class="ltr-token">.exe</code> 出力・AI連携を含む）を制限なくお試しいただけます。法人での大量導入相談はフィードバックフォームまたは contact@logicpad.org までお問い合わせください。</p></div></div>
+  </section>
+
+  <section class="recipe-sec-card">
+    <h2>その他の比較ガイド・用途別ソリューション</h2>
+    <div class="related-patterns-grid"><a class="rel-pat-link" href="rpa-desktop-automation.html"><span class="rel-pat-id">デスクトップRPA・4層自己修復UI</span><span class="rel-pat-title">画面変更や座標ズレで止まらない Windows デスクトップRPA自動化</span></a><a class="rel-pat-link" href="standalone-exe-builder.html"><span class="rel-pat-id">単体 .exe 出力・環境構築ゼロ配布</span><span class="rel-pat-title">作った自動化フローやPython処理を「1ファイルの単体 .exe」にして社内PCへ配布</span></a><a class="rel-pat-link" href="ai-workflow-local-llm.html"><span class="rel-pat-id">生成AI・ローカルLLM・5層機密保護</span><span class="rel-pat-title">ChatGPT・Claude・Gemini とローカルAI（Ollama）を自在に結ぶAI業務自動化</span></a><a class="rel-pat-link" href="excel-csv-2d-array-automation.html"><span class="rel-pat-id">Excel・CSV・2次元配列グリッド</span><span class="rel-pat-title">Excel集計・CSV変換・月次帳票作成を視覚的な2次元配列グリッドで高速自動化</span></a><a class="rel-pat-link" href="web-scraping-api-automation.html"><span class="rel-pat-id">内蔵ブラウザ WebView2・REST API・チャット通知</span><span class="rel-pat-title">社内Web自動操作・API連携からメール／Slack／Teams／Discord／LINE通知まで一気通貫</span></a><a class="rel-pat-link" href="visual-programming-education.html"><span class="rel-pat-id">アルゴリズム学習・DX人材育成・スクリプト拡張</span><span class="rel-pat-title">処理の流れが目で見える！フローチャートで学ぶプログラミング教育＆社内DX研修</span></a><a class="rel-pat-link current" href="power-automate-desktop-alternative.html"><span class="rel-pat-id">RPA比較・軽量デスクトップ自動化</span><span class="rel-pat-title">Power Automate Desktop が重い・他 PC に .exe で配れないときの軽量代替＆解決策</span></a><a class="rel-pat-link" href="python-to-exe-gui-builder.html"><span class="rel-pat-id">Python配布・単体EXE化・GUI自動生成</span><span class="rel-pat-title">Python スクリプトを非エンジニアの社内 PC へ「入力画面付きの単体 .exe」で配る方法</span></a><a class="rel-pat-link" href="local-llm-ollama-automation.html"><span class="rel-pat-id">ローカルLLM・機密データAI自動化</span><span class="rel-pat-title">社内機密を外部に出さない！ローカル AI（Ollama / LM Studio）をノーコードで業務に組み込む方法</span></a><a class="rel-pat-link" href="excel-vba-alternative-automation.html"><span class="rel-pat-id">脱・属人化マクロ · Excel・CSV高速集計</span><span class="rel-pat-title">Excel VBA / マクロの属人化・文字化け・保守限界を脱却する 2 次元配列フロー自動化</span></a><a class="rel-pat-link" href="selenium-chromedriver-alternative.html"><span class="rel-pat-id">ブラウザ自動化 · ドライバ更新エラー解消</span><span class="rel-pat-title">Selenium / ChromeDriver の更新エラーから解放される！内蔵 WebView2 ブラウザ自動化</span></a><a class="rel-pat-link" href="lightweight-windows-rpa-comparison.html"><span class="rel-pat-id">RPA導入比較 · スモールスタートDX</span><span class="rel-pat-title">高額 RPA ツール導入前に試したい！個人・中小チームから始められる Windows RPA 比較と選び方</span></a><a class="rel-pat-link" href="offline-ocr-invoice-automation.html"><span class="rel-pat-id">完全オフラインOCR · PDF・帳票自動転記</span><span class="rel-pat-title">PDF・請求書・レガシー画面を「完全オフライン Windows OCR」で自動読み取り＆Excel 転記する方法</span></a><a class="rel-pat-link" href="windows-task-scheduler-batch-automation.html"><span class="rel-pat-id">脱ブラックボックス .bat · 夜間バッチ可視化</span><span class="rel-pat-title">バッチファイル（.bat）・PowerShell の夜間定期処理を可視化＆エラー時 Slack / Teams 自動通知付きにする方法</span></a></div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div id="ft-rights">© LogicPad Project. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="../../ja/" id="ft-home">ホーム</a>
+      <a href="../../ja/guide.html" id="ft-guide">入門・完全解説書</a>
+      <a href="../../ja/recipes/" data-recipes-link id="ft-recipes">自動化レシピ 1,058選</a>
+      <a href="../../ja/solutions/" data-solutions-link id="ft-solutions">用途別活用法</a>
+      <a href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://github.com/LogicCreate/LOGIC-MAIN.github.io/releases" target="_blank" rel="noopener" id="ft-release">リリースノート</a>
+      <a href="../../ja/privacy.html" id="ft-privacy">プライバシーポリシー</a>
+      <a href="../../feedback.html" target="_blank" rel="noopener" id="ft-feedback">フィードバック</a>
+    </div>
+  </div>
+</footer>
+<script src="../../js/lang-manifest.js?v=127"></script>
+<script src="../../js/i18n-core.js?v=127"></script>
+</body>
+</html>

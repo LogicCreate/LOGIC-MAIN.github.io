@@ -30640,6 +30640,78 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/visual-programming-education.html"/>
   </url>
   <url>
+    <loc>https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/power-automate-desktop-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/power-automate-desktop-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/python-to-exe-gui-builder.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/python-to-exe-gui-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/python-to-exe-gui-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/python-to-exe-gui-builder.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/local-llm-ollama-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/local-llm-ollama-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/local-llm-ollama-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/local-llm-ollama-automation.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/excel-vba-alternative-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/excel-vba-alternative-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/excel-vba-alternative-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/excel-vba-alternative-automation.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/selenium-chromedriver-alternative.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/selenium-chromedriver-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/selenium-chromedriver-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/selenium-chromedriver-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/lightweight-windows-rpa-comparison.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/lightweight-windows-rpa-comparison.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/lightweight-windows-rpa-comparison.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/lightweight-windows-rpa-comparison.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/offline-ocr-invoice-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/offline-ocr-invoice-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html"/>
+  </url>
+  <url>
     <loc>https://logicpad.org/solutions/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -30701,5 +30773,77 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/visual-programming-education.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/visual-programming-education.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/visual-programming-education.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/power-automate-desktop-alternative.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/power-automate-desktop-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/power-automate-desktop-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/power-automate-desktop-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/python-to-exe-gui-builder.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/python-to-exe-gui-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/python-to-exe-gui-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/python-to-exe-gui-builder.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/local-llm-ollama-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/local-llm-ollama-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/local-llm-ollama-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/local-llm-ollama-automation.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/excel-vba-alternative-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/excel-vba-alternative-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/excel-vba-alternative-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/excel-vba-alternative-automation.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/selenium-chromedriver-alternative.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/selenium-chromedriver-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/selenium-chromedriver-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/selenium-chromedriver-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/lightweight-windows-rpa-comparison.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/lightweight-windows-rpa-comparison.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/lightweight-windows-rpa-comparison.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/lightweight-windows-rpa-comparison.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/offline-ocr-invoice-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/offline-ocr-invoice-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/offline-ocr-invoice-automation.html"/>
+  </url>
+  <url>
+    <loc>https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://logicpad.org/ja/solutions/windows-task-scheduler-batch-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://logicpad.org/solutions/windows-task-scheduler-batch-automation.html"/>
   </url>
 </urlset>

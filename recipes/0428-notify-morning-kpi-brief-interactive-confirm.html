@@ -15,20 +15,20 @@
   <meta property="og:description" content="[07. Email &amp; Team Chat Alerts] Automate Morning Standup KPI Achievement Alert using the Operator Confirmation Dialog Guard pattern in LogicPad (#0428, 7 nodes: Confirm Dialog, conditional branch, Send Email, Assign to variable, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone ">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://logicpad.org/recipes/0428-notify-morning-kpi-brief-interactive-confirm.html">
-  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta property="og:image" content="https://logicpad.org/screenshot.png?v=127">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Morning Standup KPI Achievement Alert: Operator Confirmation Dialog Guard — Windows Automation Recipe #0428 | LogicPad">
   <meta name="twitter:description" content="[07. Email &amp; Team Chat Alerts] Automate Morning Standup KPI Achievement Alert using the Operator Confirmation Dialog Guard pattern in LogicPad (#0428, 7 nodes: Confirm Dialog, conditional branch, Send Email, Assign to variable, Output). Downloadable .lpf workflow, parameters, AI prompt &amp; standalone ">
-  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=126">
+  <meta name="twitter:image" content="https://logicpad.org/screenshot.png?v=127">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../icon.png">
   <link rel="apple-touch-icon" href="../icon.png">
-  <link rel="stylesheet" href="../css/site.css?v=126">
+  <link rel="stylesheet" href="../css/site.css?v=127">
   <script>window.__LP_BASE_PATH="../";window.__LP_PAGE_LANG="en";window.__LP_ALT_LANG_URLS={"ja": "../ja/recipes/0428-notify-morning-kpi-brief-interactive-confirm.html", "en": "../recipes/0428-notify-morning-kpi-brief-interactive-confirm.html"};</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Morning Standup KPI Achievement Alert — Operator Confirmation Dialog Guard","description":"Prompts the user with a native dialog_confirm Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=126","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Confirm Dialog (dialog_confirm)","text":"Displays a Yes/No confirmation dialog and stores the user's choice in a boolean variable."},{"@type":"HowToStep","position":3,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":4,"name":"Send Email (mail_send)","text":"Sends mail via the specified SMTP server."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"07. Email & Team Chat Alerts","item":"https://logicpad.org/recipes/category-07-email-team-chat-alerts.html"},{"@type":"ListItem","position":4,"name":"#0428 Morning Standup KPI Achievement Alert","item":"https://logicpad.org/recipes/0428-notify-morning-kpi-brief-interactive-confirm.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"Morning Standup KPI Achievement Alert — Operator Confirmation Dialog Guard","description":"Prompts the user with a native dialog_confirm Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.","inLanguage":"en","image":"https://logicpad.org/screenshot.png?v=127","tool":[{"@type":"HowToTool","name":"LogicPad for Windows"}],"step":[{"@type":"HowToStep","position":1,"name":"start (start)","text":"This is the starting point of the program. Workflow entry point where execution begins when you press F5 or launch the compiled .exe."},{"@type":"HowToStep","position":2,"name":"Confirm Dialog (dialog_confirm)","text":"Displays a Yes/No confirmation dialog and stores the user's choice in a boolean variable."},{"@type":"HowToStep","position":3,"name":"conditional branch (if)","text":"Performs conditional branching. Compares left and right values and routes execution to the True branch (downward) or False branch (right column)."},{"@type":"HowToStep","position":4,"name":"Send Email (mail_send)","text":"Sends mail via the specified SMTP server."},{"@type":"HowToStep","position":5,"name":"Assign to variable (assign)","text":"Assigns the entered value to the variable with the entered variable name."},{"@type":"HowToStep","position":6,"name":"Output (output_write)","text":"Outputs the input string."},{"@type":"HowToStep","position":7,"name":"end (end)","text":"This is the end point of the program. Cleanly terminates the workflow once all upstream steps complete."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LogicPad","item":"https://logicpad.org/"},{"@type":"ListItem","position":2,"name":"Recipes","item":"https://logicpad.org/recipes/"},{"@type":"ListItem","position":3,"name":"07. Email & Team Chat Alerts","item":"https://logicpad.org/recipes/category-07-email-team-chat-alerts.html"},{"@type":"ListItem","position":4,"name":"#0428 Morning Standup KPI Achievement Alert","item":"https://logicpad.org/recipes/0428-notify-morning-kpi-brief-interactive-confirm.html"}]}]}</script>
 </head>
 <body data-page="recipe">
 <nav class="site-nav" aria-label="Primary">
@@ -85,6 +85,7 @@
       <p class="recipe-lead"><strong>07. Email &amp; Team Chat Alerts · Morning Standup KPI Achievement Alert</strong> — 70 notification recipes routing KPI briefs, SLA alerts, and nightly batch reports to Slack, Teams, Discord, LINE, and SMTP/IMAP.</p>
       <p class="recipe-lead" style="margin-top:-8px;">Prompts the user with a native <code class="ltr-token">dialog_confirm</code> Yes/No dialog before executing the action, proceeding on confirmation and exiting gracefully with a cancelled status otherwise.</p>
       <div class="recipe-cta-bar">
+        <a class="btn-open-app" href="logicpad://open-sample?file=0428_notify_morning_kpi_brief_interactive_confirm.lpf" data-open-lpf="0428_notify_morning_kpi_brief_interactive_confirm.lpf" data-open-lpf-long="1">▶ Open This Sample in LogicPad</a>
         <a class="btn-emerald" href="../samples/0428_notify_morning_kpi_brief_interactive_confirm.lpf" download>Download .lpf</a>
         <a class="btn-store" href="https://apps.microsoft.com/detail/9P3KN8CGSW72" target="_blank" rel="noopener">Get it from Microsoft Store</a>
         <span class="trial-pill-badge"><span class="trial-check">✓</span><span>15-day full-feature Free Trial available officially on Microsoft Store</span></span>
@@ -170,7 +171,7 @@ Define input parameters with an in_ prefix so they can be exposed on a standalon
     </div>
   </div>
 </footer>
-<script src="../js/lang-manifest.js?v=126"></script>
-<script src="../js/i18n-core.js?v=126"></script>
+<script src="../js/lang-manifest.js?v=127"></script>
+<script src="../js/i18n-core.js?v=127"></script>
 </body>
 </html>
